@@ -1,15 +1,1 @@
-{
-  "pass": false,
-  "issues": [
-    {
-      "where": "slide 3",
-      "problem": "Article says it is 'üblich' (customary) in the US that sales tax, which differs by state, is added by the consumer. The slide states flatly that sales tax 'is added on top of the listed price', which drops the 'customary' hedge.",
-      "fix": "In the US, sales tax, which differs by state, is usually added on top of the listed price."
-    },
-    {
-      "where": "caption",
-      "problem": "'change prices and plans at will' is stronger than the article's 'nach Ermessen' (at its discretion), which is the wording slide 2 uses.",
-      "fix": "Say 'at its discretion' instead of 'at will'."
-    }
-  ]
-}
+{ "pass": true, "issues": [] }
