@@ -7,21 +7,21 @@
   "cover": {
     "tag": "EUROPE AI · POLICY",
     "headline": [
-      "GERMANY WARNS",
-      "**OPENAI**, CLAUDE"
+      "GERMAN WATCHDOG",
+      "WARNS **2** AI FIRMS"
     ],
     "hook_options": [
       [
-        "GERMANY WARNS",
+        "GERMAN WATCHDOG",
+        "WARNS **2** AI FIRMS"
+      ],
+      [
+        "GERMAN CENTRE VS",
         "**OPENAI**, CLAUDE"
       ],
       [
-        "GERMAN WATCHDOG",
-        "VS **2** AI GIANTS"
-      ],
-      [
-        "AI PLAN SWITCHED?",
-        "ASK **REFUND**"
+        "PLUS USERS: MORE",
+        "**CREDITS** TO BUY?"
       ],
       [
         "CHATGPT, CLAUDE:",
@@ -35,7 +35,7 @@
       "claim"
     ],
     "hook_type": "claim",
-    "hook_pick_reason": "The headline names both companies and the action (formal warnings by a German consumer centre), which slides 1 to 5 back directly and which does not call anything illegal. The reader-impact option is backed by the centre's advice to demand the original plan and reclaim overpaid money, but it only applies if a plan was changed without explicit consent, so it overreaches as a cover. The 'unfair prices' option states the centre's accusation as fact. The rivalry option frames a consumer centre as an opponent, which is looser than the claim.",
+    "hook_pick_reason": "The headline says what happened (a German consumer centre issued formal warnings to two AI companies) without calling anything illegal, and slides 1 to 5 back it directly; OpenAI and Anthropic are named on slide 1 because they do not fit a 16-character line. The reader-impact option rests on the centre saying it cannot rule out Plus users having to buy extra credits more often, but it is only a question about a possible effect, so it is not the strongest cover. The 'unfair prices' option states the centre's accusation as fact. The rivalry option frames a consumer centre as an opponent and names Claude, not Anthropic.",
     "image_prompt": "Cinematic scene of a vast glowing digital price tag and subscription tiers floating as translucent panels over a dark European cityscape at dusk, with a heavy brass balance scale in the foreground tipping slightly, cool blue and amber light, shallow depth of field, soft haze. Main subject in the upper half, lower third fading to near black. No text, no letters, no logos, no people."
   },
   "slides": [
@@ -57,21 +57,21 @@
       "kicker": "The tax issue",
       "title": "Prices without tax",
       "body": [
-        "The centre says advertising Claude plans without taxes is not allowed in Germany, where the **total price** must be shown. In the US, sales tax is usually added at checkout."
+        "The centre says advertising Claude plans without taxes is not allowed in Germany, where the **total price** must be shown. In the US, sales tax, which differs by state, is added on top of the listed price."
       ]
     },
     {
       "kicker": "OpenAI's Plus plan",
       "title": "Unclear limits on ChatGPT Plus",
       "body": [
-        "OpenAI plans to merge Plus's chat and work areas, pool ChatGPT and Codex usage limits and meter by tokens, not messages. The centre calls the effect on real limits unclear and says users may buy paid extra credits **more often**."
+        "OpenAI plans to merge Plus's chat and work areas, pool ChatGPT and Codex limits and meter by tokens, not messages. The centre calls the effect unclear and cannot rule out similar users buying extra credits **more often**."
       ]
     },
     {
       "kicker": "Not a ruling",
       "title": "A warning, not a verdict",
       "body": [
-        "Both firms' legal notice pages are hard to find and name no authorised representative, the centre says. Neither firm had replied to heise by publication. A separate centre, Brandenburg's, is already **suing OpenAI**."
+        "Both firms' legal notice pages are hard to find and name no authorised representative, the centre says. Neither firm had replied to heise. Brandenburg's separate centre is already **suing OpenAI**."
       ]
     }
   ],
@@ -90,7 +90,7 @@
     },
     {
       "source": 0,
-      "text": "According to the centre, advertising Claude subscriptions with prices excluding tax is not permitted in Germany, where the total price must be shown. In the US, sales tax, which varies by state, is added by the consumer."
+      "text": "According to the centre, advertising Claude subscriptions with prices excluding tax is not permitted in Germany, where the total price must be shown. In the US, sales tax, which varies by state, must be added by the consumer on top."
     },
     {
       "source": 0,
