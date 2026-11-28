@@ -1,0 +1,134 @@
+{
+  "id": "2026-11-28-verbraucherzentrale-openai-anthropic",
+  "date": "2026-11-28",
+  "category": "POLICY",
+  "status": "draft",
+  "korean_refs": [],
+  "cover": {
+    "tag": "EUROPE AI · POLICY",
+    "headline": [
+      "GERMANY WARNS",
+      "**OPENAI**, CLAUDE"
+    ],
+    "hook_options": [
+      [
+        "GERMANY WARNS",
+        "**OPENAI**, CLAUDE"
+      ],
+      [
+        "GERMAN WATCHDOG",
+        "VS **2** AI GIANTS"
+      ],
+      [
+        "AI PLAN SWITCHED?",
+        "ASK **REFUND**"
+      ],
+      [
+        "CHATGPT, CLAUDE:",
+        "**UNFAIR** PRICES?"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "rivalry",
+      "reader-impact",
+      "claim"
+    ],
+    "hook_type": "claim",
+    "hook_pick_reason": "The headline names both companies and the action (formal warnings by a German consumer centre), which slides 1 to 5 back directly and which does not call anything illegal. The reader-impact option is backed by the centre's advice to demand the original plan and reclaim overpaid money, but it only applies if a plan was changed without explicit consent, so it overreaches as a cover. The 'unfair prices' option states the centre's accusation as fact. The rivalry option frames a consumer centre as an opponent, which is looser than the claim.",
+    "image_prompt": "Cinematic scene of a vast glowing digital price tag and subscription tiers floating as translucent panels over a dark European cityscape at dusk, with a heavy brass balance scale in the foreground tipping slightly, cool blue and amber light, shallow depth of field, soft haze. Main subject in the upper half, lower third fading to near black. No text, no letters, no logos, no people."
+  },
+  "slides": [
+    {
+      "kicker": "The warning",
+      "title": "A German consumer group says no",
+      "body": [
+        "Verbraucherzentrale Niedersachsen, the consumer advice centre of Lower Saxony, Germany, has sent **formal warning letters** to OpenAI and Anthropic. They went to the firms' Irish subsidiaries."
+      ]
+    },
+    {
+      "kicker": "Anthropic's terms",
+      "title": "Claude prices and plans",
+      "body": [
+        "The centre says Anthropic lists subscription prices incompletely and reserves the right to change prices and plans at its discretion. It argues German rules on contract changes forbid that."
+      ]
+    },
+    {
+      "kicker": "The tax issue",
+      "title": "Prices without tax",
+      "body": [
+        "The centre says advertising Claude plans without taxes is not allowed in Germany, where the **total price** must be shown. In the US, sales tax is usually added at checkout."
+      ]
+    },
+    {
+      "kicker": "OpenAI's Plus plan",
+      "title": "Unclear limits on ChatGPT Plus",
+      "body": [
+        "OpenAI plans to merge Plus's chat and work areas, pool ChatGPT and Codex usage limits and meter by tokens, not messages. The centre calls the effect on real limits unclear and says users may buy paid extra credits **more often**."
+      ]
+    },
+    {
+      "kicker": "Not a ruling",
+      "title": "A warning, not a verdict",
+      "body": [
+        "Both firms' legal notice pages are hard to find and name no authorised representative, the centre says. Neither firm had replied to heise by publication. A separate centre, Brandenburg's, is already **suing OpenAI**."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Verbraucherzentrale Niedersachsen (the consumer centre of Lower Saxony) sent formal warning letters (Abmahnungen) to OpenAI and Anthropic; the letters went to the Irish subsidiaries of the two US companies."
+    },
+    {
+      "source": 0,
+      "text": "The centre accuses Anthropic of stating subscription prices incompletely and reserving the right to make unilateral price and plan changes, which it says is not permitted."
+    },
+    {
+      "source": 0,
+      "text": "Anthropic's terms reserve the right to change prices and plans at its discretion; the centre says this breaches rules on subsequent contract changes, which require reasons to be named in advance."
+    },
+    {
+      "source": 0,
+      "text": "According to the centre, advertising Claude subscriptions with prices excluding tax is not permitted in Germany, where the total price must be shown. In the US, sales tax, which varies by state, is added by the consumer."
+    },
+    {
+      "source": 0,
+      "text": "The accusations against OpenAI concern the planned merger of the Plus plan's chat and work areas, for which OpenAI wants to pool ChatGPT and Codex usage limits and switch usage metering from message count to tokens."
+    },
+    {
+      "source": 0,
+      "text": "The centre considers the effect on actual limits completely unclear and says it cannot be ruled out that users with comparable use will have to buy paid extra credits more often."
+    },
+    {
+      "source": 0,
+      "text": "The centre also criticises both firms' legal notice (Impressum): it is very hard to find and names no authorised representative."
+    },
+    {
+      "source": 0,
+      "text": "A lawsuit by Verbraucherzentrale Brandenburg against OpenAI over harder-to-cancel ChatGPT subscriptions and a unilateral price adjustment clause is already running; Brandenburg warned OpenAI in July 2026 and OpenAI gave no binding cease-and-desist declaration."
+    },
+    {
+      "source": 0,
+      "text": "heise online asked OpenAI and Anthropic for comment; no reply had been received by publication."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "heise online",
+      "title": "Verbraucherzentrale mahnt OpenAI und Anthropic ab",
+      "title_en": "Consumer centre issues formal warnings to OpenAI and Anthropic",
+      "language": "German",
+      "date": "Nov 27, 2026",
+      "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-OpenAI-und-Anthropic-ab-11540670.html"
+    }
+  ],
+  "caption": "A German consumer centre just sent formal warning letters to OpenAI and Anthropic over ChatGPT and Claude subscriptions.\n\nThis is one outlet's report (heise online), and the letters are warnings, not a court ruling. The centre's claims are its own; neither company had replied to heise.\n\n→ It says Anthropic's terms let it change prices and plans at will, and that prices without tax are not allowed in Germany\n→ It calls OpenAI's planned Plus changes unclear and says users may buy extra credits more often\n→ A different German centre, Brandenburg, is already suing OpenAI\n\nWould you notice if your AI plan changed?\n\nSource: heise online (in German), \"Consumer centre issues formal warnings to OpenAI and Anthropic\", Nov 27, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#OpenAI",
+    "#Anthropic",
+    "#AIPolicy"
+  ],
+  "threads_caption": "A German consumer centre sent formal warning letters to OpenAI and Anthropic over ChatGPT and Claude subscription terms. It is a warning, not a ruling, and neither firm had replied.\n\nSource: heise online (in German), \"Consumer centre issues formal warnings to OpenAI and Anthropic\". #OpenAI"
+}
