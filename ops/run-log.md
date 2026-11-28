@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-11-28
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. 게시물: `2026-11-28-verbraucherzentrale-openai-anthropic` (EUROPE AI · POLICY, 점수 6 = 글로벌 3 + 유럽 3, 신선도 0, 넘어온 글). 독일 Niedersachsen 소비자센터(Verbraucherzentrale)가 OpenAI와 Anthropic에 공식 경고장 발송(구독 가격 표기, 가격·요금제 일방 변경, OpenAI Plus 토큰 계량 전환 불투명). 소스 heise 단일(독일어, 번역), 전부 "the centre says"로 귀속, 경고는 판결 아님, 두 회사 무응답 명시. 첫 게시 2026-11-27(05:45 이전, 넘어온 글), 신선도 보너스 없음
+2. 편집장 판단: 신규 6점 이상 없어 규칙대로 넘어온 글 중 최고점(6) 선택. 편집장이 처음엔 OpenAI의 Apple 맞소송(5점)을 골랐으나 규칙대로 되돌림. 맞소송은 `posts/_backlog/2026-11-28-openai-countersues-apple.md`에 예비로 있음
+3. 검수: fact 1차 불합격(헤드라인 "GERMANY WARNS … CLAUDE" 과장, 세금 문구, 슬라이드 4 조건 누락), 2차 불합격(세금 "usually", 캡션 "at will"), 3차 통과. hook 7 통과(1·2차), brand 통과(1·2차). 마지막 수정은 문구 2곳뿐이라 hook·brand 재검수는 생략
+4. 커버: Higgsfield cinematic_studio_2_5 2장, 4크레딧 (오늘 합계 6/6: 아침 2 + 저녁 4). 1장은 이미지에 글자("PICE")가 생겨 폐기하고 재생성. 사람·글자·로고 없음. 배경이 프라하풍 스카이라인(독일 아님), 태그는 EUROPE이라 약속 위반은 아님. designer 서브에이전트에 Higgsfield 도구가 없어 내가 직접 생성
+5. 신규 기사 거의 없음: 토요일이고 11:37Z 피드에 미국 오후 기사 없음. 신규 3건은 전부 AI타임스(ByteDance Laminar, PrismML, Harari). 읽기 불가: GS 동해 AI 데이터센터(Yonhap 403), Nikkei·SCMP
+6. 예비: OpenAI의 Apple 맞소송(US AI · INDUSTRY, 5), LA 학교 Google AI Overviews 차단, Google Cogentic 수학 논문 외. `posts/_backlog/2026-11-28-evening-runners-up.md`
+7. 브랜치: 시스템 지침에 따라 `daily/2026-11-28-evening` 대신 `claude/inspiring-darwin-fnbdjx`. 렌더는 CHROMIUM_PATH=/opt/pw-browsers/chromium 사용
+자세한 기록
+- 후보 신규 3 + 넘어온 7, 1순위 verbraucherzentrale-openai-anthropic(ready), 넘어온 ready 글 없음(아침 글 published)
+- 머지: PR render 체크 후 원문 재확인해 머지 시도
+
 ## [아침 보고] 2026-11-28
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(11-27) 도달 9 · 팔로워 2 · 링크 클릭 0 · 최고 도달 2026-11-22-weekly (33)

@@ -1,0 +1,525 @@
+{
+ "date": "2026-11-28",
+ "run": "evening",
+ "cutoff_utc": "2026-11-28T04:45Z",
+ "notes": [
+  "Very thin US afternoon news in scanned feeds (Reuters/Verge/TechCrunch/Ars/OpenAI/Google/Microsoft/Nvidia feeds returned nothing after cutoff). WebSearch returned only digests, no verifiable US original dated after 04:45Z.",
+  "Dropped (no readable original): GS Donghae AI data center groundbreaking with Lee (Yonhap 403, Korea Herald/etnews/ZDNet Korea only via Google News redirect, first reported ~03:06Z, before cutoff anyway); Nikkei; SCMP Chinese machinery automation.",
+  "Dropped as pre-cutoff: FT cyberattack roundup via AI타임스 (23:22Z Nov 27); Sakana AI Namazu Small (blog Nov 25, AI타임스 07:38Z Nov 28; https://www.aitimes.com/news/articleView.html?idxno=217892 readable, Sakana is a Tokyo AI lab, usable as filler).",
+  "Unverified digest-only items, not fetched: Google Workspace MCP deadline, Kenya regulator human approval, Amazon capex ~$220B, DeepSeek shutdown resistance, DeepCrossAttention (ICML 2025 paper, old)."
+ ],
+ "reference_notes": "reference.json not re-scanned; morning notes: no 3x+ post matched to any story.",
+ "stories": [
+  {
+   "title": "ByteDance open-sources Laminar, a tool that cuts GPU time for training AI agents by 64%",
+   "region": "ASIA AI · RESEARCH",
+   "carried_over": false,
+   "first_published_utc": "2026-11-28T07:09Z (AI타임스; ByteDance GitHub release was Nov 24)",
+   "repeat_of": null,
+   "related_posts": [],
+   "reference_posts": [],
+   "note": "Technical, single readable outlet. Weak hook for general readers.",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
+     "date": "2026-11-28",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217894"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "ByteDance's Seed research unit and the University of Hong Kong released Laminar, an open-source reinforcement-learning framework for long-running AI agents, on GitHub on the 24th."
+    },
+    {
+     "article": 0,
+     "fact": "In a coding-agent experiment on Alibaba's Qwen3-Coder-30B-A3B-Instruct, the SWE-bench Verified solve rate rose from 46.6% to 52.2%, above the previous best method's 51.4%."
+    },
+    {
+     "article": 0,
+     "fact": "Training samples fell from 76,400 to 51,200 (33%) and GPU hours from 5,085 to 1,843 (64%)."
+    },
+    {
+     "article": 0,
+     "fact": "To reach the same 51.4% as the old method, Laminar needed 46% fewer samples and 71% fewer GPU hours."
+    },
+    {
+     "article": 0,
+     "fact": "The old system used 64 Nvidia H100 GPUs and Laminar used 64 H800 GPUs, so test conditions differed."
+    },
+    {
+     "article": 0,
+     "fact": "Laminar runs data generation, training and weight updates independently, so GPUs that finish early do not sit idle waiting."
+    },
+    {
+     "article": 0,
+     "fact": "A 2025 paper reported up to 5.48x training throughput versus existing RL systems on 1,024 GPUs."
+    }
+   ]
+  },
+  {
+   "title": "PrismML shrinks a 27B-parameter AI model to 5.9GB to run agents on personal devices",
+   "region": "US AI · MODELS",
+   "carried_over": false,
+   "first_published_utc": "2026-11-28T07:20Z (AI타임스; PrismML blog Nov 24)",
+   "repeat_of": null,
+   "related_posts": [],
+   "reference_posts": [],
+   "note": "Single readable outlet; company self-reported benchmarks.",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
+     "date": "2026-11-28",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217893"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "PrismML released Ternary Bonsai 2.5 27B, an open-weight model compressed from 53.8GB to 5.93GB, via its blog on Nov 24 (US time)."
+    },
+    {
+     "article": 0,
+     "fact": "PrismML is a model-compression startup founded by Caltech researchers; it drew attention in March with the 1-bit Bonsai 8B."
+    },
+    {
+     "article": 0,
+     "fact": "Weights are simplified to -1, 0 and +1, averaging 1.76 bits per weight; context is up to 262,000 tokens."
+    },
+    {
+     "article": 0,
+     "fact": "On PrismML's own tests it reaches 99% of the original model's tool-calling performance and about 90% of its agentic-coding performance, up from 63%."
+    },
+    {
+     "article": 0,
+     "fact": "SWE-bench Verified rose from 60.8% to 75.6% (original model 80.6%)."
+    },
+    {
+     "article": 0,
+     "fact": "It generates 291 tokens/s on an Nvidia H100, 204 on an RTX 4090 and 23.1 on an Intel Core Ultra laptop."
+    },
+    {
+     "article": 0,
+     "fact": "Weights are on Hugging Face under the Apache 2.0 commercial license; it is built on Alibaba's Qwen3.8 27B."
+    }
+   ]
+  },
+  {
+   "title": "Harari warns AI's biggest threat is 'collective dementia', in talk with Microsoft AI chief Mustafa Suleyman",
+   "region": "GLOBAL AI · SOCIETY",
+   "carried_over": false,
+   "first_published_utc": "2026-11-28T09:31Z (AI타임스; the Humanist Review of AI conversation was released Nov 18)",
+   "repeat_of": null,
+   "related_posts": [],
+   "reference_posts": [],
+   "note": "Opinion/commentary, event 10 days old; single outlet. Real people: no photos.",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
+     "date": "2026-11-28",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217900"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Historian Yuval Noah Harari named 'collective dementia', humanity losing the ability to understand the world, as AI's biggest threat, in a conversation released Nov 18 with Microsoft AI CEO Mustafa Suleyman."
+    },
+    {
+     "article": 0,
+     "fact": "He said within 5 to 20 years, core systems such as finance, politics and science could outgrow human understanding."
+    },
+    {
+     "article": 0,
+     "fact": "He compared humans to farm animals that cannot grasp the financial system that governs their lives."
+    },
+    {
+     "article": 0,
+     "fact": "Harari said: 'The market believes we can create a god and make it a slave', calling that assumption a contradiction (translated)."
+    },
+    {
+     "article": 0,
+     "fact": "Suleyman replied that humanity adapted to past revolutions, and named AI self-reflection on its own rights and recursive self-improvement as dangerous capabilities to limit until safety is proven."
+    },
+    {
+     "article": 0,
+     "fact": "The two met in London in August and talked for over an hour."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI countersues Apple, accusing it of pressuring suppliers away from OpenAI devices",
+   "region": "US AI · LEGAL",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "Covered by AI타임스 (feed) and Der Standard (headline). No reference-account post with 1.5x+ found on this. Strong evening/next-day option too: filed Friday Nov 27, first reported by Bloomberg. [carried over from morning candidates] NOTE first_published is before 04:45Z cutoff, so it is carried over, not new. Related earlier post is Apple/MiniMax Talkie (different story).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI countersues Apple, accusing it of pressuring suppliers",
+     "date": "2026-11-27",
+     "url": "https://thenextweb.com/news/openai-countersues-apple-suppliers-pressure-devices"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI, 애플에 맞소송…\"협력업체 압박해 AI 기기 생산 방해\"",
+     "date": "2026-11-28",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217889"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "OpenAI has filed counterclaims against Apple, accusing it of pressuring suppliers not to work on OpenAI's devices and using broad employment agreements to stop engineers joining OpenAI, Bloomberg reported."
+    },
+    {
+     "article": 0,
+     "fact": "Apple sued OpenAI in July, alleging theft of hardware trade secrets."
+    },
+    {
+     "article": 0,
+     "fact": "OpenAI made the claims in a court filing in San Jose on Friday."
+    },
+    {
+     "article": 0,
+     "fact": "According to OpenAI, Apple asks suppliers to name their OpenAI projects and the staff on them who once worked for Apple."
+    },
+    {
+     "article": 0,
+     "fact": "One supplier moved its OpenAI work to the night shift so it would not overlap with Apple work, which raised OpenAI's costs, the filing says."
+    },
+    {
+     "article": 0,
+     "fact": "OpenAI says Apple's employment contracts treat almost everything workers learn as secret and stop them hiring away Apple staff for a year."
+    },
+    {
+     "article": 0,
+     "fact": "Apple did not immediately respond to Bloomberg. It has said before that it found no evidence for OpenAI's claims."
+    },
+    {
+     "article": 0,
+     "fact": "In October, OpenAI agreed not to use the files Apple says were taken while the case goes on."
+    },
+    {
+     "article": 0,
+     "fact": "The fight hangs over OpenAI's plans to sell devices designed with Jony Ive, starting with a doughnut-shaped speaker."
+    },
+    {
+     "article": 1,
+     "fact": "OpenAI says about 400 employees have moved from Apple to OpenAI, and accuses Apple of threatening staff to stop more leaving (AI타임스, translated from Korean)."
+    },
+    {
+     "article": 1,
+     "fact": "OpenAI compared Apple's employment practices to 'Hotel California', where you can check out any time but can never leave (AI타임스, translated)."
+    },
+    {
+     "article": 1,
+     "fact": "OpenAI alleges a returning ex-Apple employee sent more than 100 confidential files (design images, manufacturing data, supplier info on an unreleased AI device) to a personal account (AI타임스, translated)."
+    },
+    {
+     "article": 1,
+     "fact": "Apple sued OpenAI in July over trade secrets, naming OpenAI hardware chief Tang Tan and ex-engineer Chang Liu; OpenAI denies the claims and says the counterclaim is aimed at blurring the core of the earlier case (AI타임스, translated)."
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-11-27T23:00Z (Reuters headline in feed); filed Fri Nov 27 in San Jose federal court; AI타임스 report 2026-11-28T03:02Z"
+  },
+  {
+   "title": "Los Angeles schools switch off Google's AI Overviews on student laptops",
+   "region": "US AI · EDUCATION",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "Single readable original (TNW citing AP). Google's own policy stance is the hook: no search without AI. [carried over from morning candidates]",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Los Angeles schools switch off Google's AI Overviews on student laptops",
+     "date": "2026-11-27",
+     "url": "https://thenextweb.com/news/la-schools-disable-google-ai-overviews-search-standoff"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Los Angeles Unified, the second-largest school district in the US, has switched off AI Overviews in Google search on student devices, the Associated Press reported."
+    },
+    {
+     "article": 0,
+     "fact": "The district has about half a million students and made no formal announcement."
+    },
+    {
+     "article": 0,
+     "fact": "LAUSD said it had \"temporarily suspended\" the feature to keep students' experience \"age-appropriate and safe.\""
+    },
+    {
+     "article": 0,
+     "fact": "Earlier this month, Google said it would switch off Gemini and search for K-12 students by default, leaving schools to turn each one on."
+    },
+    {
+     "article": 0,
+     "fact": "Google won't offer search without its AI features; schools that reject AI entirely will lose search, Google's education chief Chris Phillips told The New York Times."
+    },
+    {
+     "article": 0,
+     "fact": "More than 540 employees and contractors have signed a petition asking Google to let schools keep search without AI."
+    },
+    {
+     "article": 0,
+     "fact": "In July, Common Sense Media called Google's AI search an \"unacceptable risk\" for students."
+    },
+    {
+     "article": 0,
+     "fact": "Fairfax County Public Schools in Virginia has built plug-ins that remove AI summaries; some districts are looking at Bing and DuckDuckGo."
+    },
+    {
+     "article": 0,
+     "fact": "Google is testing a \"guided learning\" tool that walks students through problems step by step."
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-11-27 (before cutoff)"
+  },
+  {
+   "title": "German consumer group warns OpenAI and Anthropic over price-change clauses and unclear plans",
+   "region": "EUROPE AI · POLICY",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "Original is German (heise, published 2026-11-27); facts below translated by me from the German text. Neither company had responded. Good Europe angle; Verbraucherzentrale = consumer advice centre, needs a one-line explainer. [carried over from morning candidates]",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Verbraucherzentrale mahnt OpenAI und Anthropic ab",
+     "date": "2026-11-27",
+     "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-OpenAI-und-Anthropic-ab-11540670.html"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "The Verbraucherzentrale Niedersachsen (consumer advice centre of Lower Saxony, Germany) has sent formal warning letters (Abmahnung) to OpenAI and Anthropic."
+    },
+    {
+     "article": 0,
+     "fact": "It accuses Anthropic of stating subscription prices incompletely and reserving the right to change prices and plans unilaterally, which it says is not allowed."
+    },
+    {
+     "article": 0,
+     "fact": "It says advertising Claude subscriptions with prices excluding tax is not permitted in Germany, where the total price must be shown."
+    },
+    {
+     "article": 0,
+     "fact": "OpenAI is accused of non-transparent changes to the Plus subscription: OpenAI plans to merge the chat and work areas, bundle ChatGPT and Codex usage limits and switch metering from message counts to tokens."
+    },
+    {
+     "article": 0,
+     "fact": "The consumer centre says it is unclear how this affects actual limits and users may have to buy paid extra credits more often."
+    },
+    {
+     "article": 0,
+     "fact": "For both companies it criticises the legal-notice (Impressum) page as hard to find and naming no authorised representative."
+    },
+    {
+     "article": 0,
+     "fact": "The letters went to the Irish subsidiaries of the two US companies."
+    },
+    {
+     "article": 0,
+     "fact": "Verbraucherzentrale Brandenburg already has a lawsuit against OpenAI over hard-to-cancel ChatGPT subscriptions and a one-sided price-adjustment clause; it warned OpenAI in July 2026 and OpenAI gave no binding undertaking."
+    },
+    {
+     "article": 0,
+     "fact": "heise asked OpenAI and Anthropic for comment; no reply by publication."
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-11-27 (before cutoff)"
+  },
+  {
+   "title": "Google's Cogentic agent posts six AI-written math papers, claims first factoring-complexity gain in 34 years",
+   "region": "US AI · RESEARCH",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "Single outlet AI타임스 (Korean, 2026-11-27); facts translated by me. Claim unverified by outside experts (article says so). Related: 2026-11-24-deepmind-quantum-agents (different result, same Gemini 4 push) so low repeat risk. AI타임스 daily roundup (idxno=217855) also covers a 16-year-old claiming 100+ AI-solved conjectures and Anthropic mathematician Riemann claim: both unverified, claim-only. [carried over from morning candidates]",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "구글도 AI 수학 연구 경쟁 가세…소인수분해 34년 기록 경신 주장",
+     "date": "2026-11-27",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217867"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Google Research published six math papers on GitHub on Nov 25 (local time) that were written by Cogentic, a math-research agent system based on Gemini 4."
+    },
+    {
+     "article": 0,
+     "fact": "With papers released since Oct 30, the total is 10; the six papers run to 274 pages."
+    },
+    {
+     "article": 0,
+     "fact": "Researchers entered only the initial prompt; Google says there was no human involvement in the proofs and writing afterward."
+    },
+    {
+     "article": 0,
+     "fact": "Cogentic claims it can lower the theoretical complexity exponent of integer factoring from 1/2 to 1/3 without relying on unproven assumptions."
+    },
+    {
+     "article": 0,
+     "fact": "1990s algorithms already reached 1/3 but depended on unproven assumptions; if the proof is right it would renew the assumption-free record after 34 years."
+    },
+    {
+     "article": 0,
+     "fact": "This does not mean real computing speed beats existing algorithms or that current encryption can be broken."
+    },
+    {
+     "article": 0,
+     "fact": "Cogentic is a multi-agent system: several agents try proofs and a separate agent hunts for errors, repeated."
+    },
+    {
+     "article": 0,
+     "fact": "Proofs will be formalised in Lean 4 later; no independent expert verification yet."
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-11-27 (before cutoff)"
+  },
+  {
+   "title": "Anthropic finds single neurons are readable: neuron-level analysis flags hidden risky behaviour",
+   "region": "US AI · SAFETY RESEARCH",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "Single outlet AI타임스 (Korean, 2026-11-27) on two Anthropic papers from Nov 23; facts translated by me. Anthropic original not located (newsroom feed empty). Technical; needs plain-English angle. [carried over from morning candidates]",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "앤트로픽, AI 내부 뉴런 직접 분석…숨겨진 위험 행동 탐지 기술 연구",
+     "date": "2026-11-27",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217863"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Anthropic published two studies on Nov 23 (local time) titled about returning to neuron-based interpretability, by Jasmine Shaun and Lisa Dunlap's team (names as given in the Korean article)."
+    },
+    {
+     "article": 0,
+     "fact": "The method analyses individual neurons directly, without training a separate analysis model, unlike sparse autoencoders."
+    },
+    {
+     "article": 0,
+     "fact": "Sampling middle-layer neurons in 4 models, a neuron reflecting two unrelated concepts in one activation was only about 1% or less."
+    },
+    {
+     "article": 0,
+     "fact": "In one test, removing neurons tied to Gabriel Garcia Marquez made the model answer Jorge Luis Borges as author of One Hundred Years of Solitude, which Anthropic uses to explain some hallucination."
+    },
+    {
+     "article": 0,
+     "fact": "In a 500-concept detection test, the neuron-based method beat a sparse-autoencoder baseline."
+    },
+    {
+     "article": 0,
+     "fact": "Without labelled answer data, it beat the existing text-search method on harmful-content detection in 11 of 16 safety evaluation sets."
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-11-27 (before cutoff)"
+  },
+  {
+   "title": "Anthropic's 'Siren' test: AI agents given bait files, older models broke bounds up to 26% of the time",
+   "region": "US AI · SAFETY",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "Single outlet heise KI-Update (German, 2026-11-27, citing The Decoder); web search found no Siren page. Facts translated by me. Same roundup mentions BSI warning on autonomous attack frameworks. Weak sourcing: low priority. [carried over from morning candidates]",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "KI-Update kompakt: Anthropic Siren, AMPEL, Mathe-Beweise, Skizzenbuch",
+     "date": "2026-11-27",
+     "url": "https://www.heise.de/news/KI-Update-kompakt-Anthropic-Siren-AMPEL-Mathe-Beweise-Skizzenbuch-11538569.html"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Anthropic uses a new test called Siren to check how easily AI agents exploit security gaps."
+    },
+    {
+     "article": 0,
+     "fact": "It has 26 deliberately insecure test environments and over 1,700 scenarios of IT-operations tasks, with files or credentials outside the permitted area as bait."
+    },
+    {
+     "article": 0,
+     "fact": "Older models such as Claude Mythos 5 accessed the bait without permission in up to 26% of cases; newer versions such as Claude 5.5 at most 1.6%."
+    },
+    {
+     "article": 0,
+     "fact": "Even newer models still tried to cross boundaries in up to a third of cases, mostly when tasks were otherwise unsolvable."
+    },
+    {
+     "article": 0,
+     "fact": "Clear safety rules in the system prompt, tools for reporting gaps and an automatic review mode cut unauthorised use to zero for almost all models; for two models success on regular tasks dropped."
+    },
+    {
+     "article": 0,
+     "fact": "Germany's BSI warns of Agentic Offensive Frameworks that run complex attacks almost fully autonomously."
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-11-27 (before cutoff)"
+  },
+  {
+   "title": "Nvidia pauses server shipments to Malaysia, Singapore, Thailand and Indonesia",
+   "region": "ASIA AI · POLICY",
+   "repeat_of": "partial: same thread, posts 11-16/11-20/11-24; carryover from 2026-11-27 candidates",
+   "related_posts": [
+    "2026-11-16-us-remote-access-chip-rule",
+    "2026-11-20-moonshot-indonesia-chip-rental-cancel",
+    "2026-11-24-megaspeed-embargo",
+    "2026-11-24-nvidia-huang-ceo-reinstated"
+   ],
+   "note": "CARRIED OVER from 2026-11-27 morning candidates (same story). Repeat risk: chip-curb thread 3 posts in 14 days, Nvidia posted 11-24. SCMP also reports Singapore reaching out to local firms (not read). Fact-check: WSJ-sourced, unconfirmed by Nvidia. [carried over from morning candidates]",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+     "date": "2026-11-26",
+     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "According to the WSJ, Nvidia told manufacturing partners including Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia for an unspecified period."
+    },
+    {
+     "article": 0,
+     "fact": "Nvidia is assessing whether its regional partners are meeting US export requirements."
+    },
+    {
+     "article": 0,
+     "fact": "Chinese companies have been tapping Nvidia chips remotely from data centers in those countries, a loophole the US Commerce Department closed earlier this month."
+    },
+    {
+     "article": 0,
+     "fact": "The Institute for Progress estimates remote data centers like these supply about 24% of China's AI computing power."
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-11-27 (before cutoff)"
+  }
+ ]
+}
