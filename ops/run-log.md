@@ -5,7 +5,7 @@ Newest first. Format is in CLAUDE.md ("보고").
 ## [저녁 보고] 2026-11-29
 처리 1건 (ready 1) · 실패 0건
 결정할 일
-1. 게시물: `2026-11-29-google-belgium-farciennes-halt` (EUROPE AI · INDUSTRY, 점수 10 = 글로벌 3 + 숫자 2 + 유럽 3 + 신선도 2). Google 벨기에 Farciennes AI 데이터센터 공사 중단(허가 분쟁: 2024년 공랭 허가 → Sambre 강 물 냉각 계획, 8월 수정 허가 거부, 항소 심리 1/7). 소스 The Next Web 단일(POLITICO·DH·RTBF 중계, 원문 미열람), 전부 "POLITICO reported"/"Google says"로 귀속, 유로만 표기(기사에 환율 없음). 첫 게시 2026-11-29 15:34Z(16:34 Vienna), ready 시점(약 20:30 Vienna)에 약 4시간 경과. 아침 GS그룹/AI타임스와 다른 회사·매체. 독자 영향 훅 없음(기사에 근거 없음)
+1. 게시물: `2026-11-29-google-belgium-farciennes-halt` (EUROPE AI · INDUSTRY, 점수 10 = 글로벌 3 + 숫자 2 + 유럽 3 + 신선도 2). Google 벨기에 Farciennes AI 데이터센터 공사 중단(허가 분쟁: 2024년 공랭 허가 → Sambre 강 물 냉각 계획, 8월 수정 허가 거부, 항소 심리 1/7). 소스 The Next Web 단일(POLITICO·DH·RTBF 중계, 원문 미열람), 전부 "POLITICO reported"/"Google says"로 귀속, 유로만 표기(기사에 환율 없음). 첫 게시 2026-11-29 15:34Z(16:34 Vienna), ready 시점(19:22 Vienna)에 약 3시간 50분 경과. 아침 GS그룹/AI타임스와 다른 회사·매체. 독자 영향 훅 없음(기사에 근거 없음)
 2. 검수: fact 1차 불합격(소스 기사 제목이 실제 제목과 다름) → 제목 수정, 2차 통과. hook 1차 7 통과(헤드라인 모호 지적) → 헤드라인을 "300 TOLD TO STOP / WORK AT GOOGLE"로 수정, 2차 7 통과. brand 1·2차 통과. 참고: 심사위원 둘이 "AT GOOGLE"이 구글 직원으로 읽힐 수 있다고 지적(불합격 아님; 대안 "WORK AT GOOGLE SITE"는 줄 길이 확인 필요)
 3. 커버: Higgsfield cinematic_studio_2_5 1장, 2크레딧 (오늘 합계 4/6: 아침 2 + 저녁 2, 이달 합계 약 128/140, 재생성 없음). 사람·글자·로고 없음. designer 서브에이전트에 Higgsfield 도구가 없어 내가 직접 생성. 렌더는 CHROMIUM_PATH=/opt/pw-browsers/chromium
 4. 신규 기사 3건뿐(일요일, 전부 TNW). 읽기 불가: Euractiv·Meta AI·Mistral·DeepL·JoongAng 피드, TechCrunch·VentureBeat RSS(HTML 반환), Politico Europe(Cloudflare), Der Standard(동의창), Korea Herald/Times·Nikkei는 구글뉴스 리다이렉트만
