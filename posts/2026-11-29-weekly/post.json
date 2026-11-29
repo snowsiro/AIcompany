@@ -6,11 +6,37 @@
   "status": "draft",
   "cover": {
     "tag": "GLOBAL AI · WEEKLY",
-    "headline": [],
-    "hook_options": [],
-    "hook_types": [],
-    "hook_type": null,
-    "image_prompt": "Cinematic macro scene of a glowing translucent molecular chain, a single luminous peptide strand, bridging two distinct crystalline protein structures, one in cool teal and one in warm amber, suspended in dark space with drifting particles and soft light rays, shallow depth of field, futuristic laboratory feel. Main subject in the upper half, lower third fading to near black. No text, no letters, no logos, no people."
+    "headline": [
+      "TENCENT SAYS AI",
+      "HITS **2** TARGETS"
+    ],
+    "hook_options": [
+      [
+        "TENCENT'S AI HITS",
+        "**2** DRUG TARGETS"
+      ],
+      [
+        "TENCENT SAYS AI",
+        "HITS **2** TARGETS"
+      ],
+      [
+        "TENCENT'S FIRST",
+        "**NATURE** PAPER"
+      ],
+      [
+        "8 OF 15 CANCER",
+        "PEPTIDES HIT **2**"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "claim",
+      "claim",
+      "number"
+    ],
+    "hook_type": "claim",
+    "image_prompt": "Cinematic macro scene of a glowing translucent molecular chain, a single luminous peptide strand, bridging two distinct crystalline protein structures, one in cool teal and one in warm amber, suspended in dark space with drifting particles and soft light rays, shallow depth of field, futuristic laboratory feel. Main subject in the upper half, lower third fading to near black. No text, no letters, no logos, no people.",
+    "hook_pick_reason": "Lead is Tencent's Nature study (announced Nov 26, reported Nov 28), inside the Nov 23-28 roundup week. The headline attributes the claim to Tencent ('says') and states only the lead's core fact, one AI-designed molecule acting on two targets, which story 1 backs. It avoids the 1/10 dose and 94.2% tumour figures, which are animal-test-only and cannot be qualified on a cover; the 8-of-15 option omits the preclinical caveat so it is an alternate. No reader-impact hook: the lead article reports only preclinical animal results and says effect in humans and safety are unverified, so it states no effect on ordinary readers."
   },
   "slides": [
     {
