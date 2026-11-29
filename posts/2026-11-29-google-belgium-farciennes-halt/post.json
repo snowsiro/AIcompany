@@ -7,13 +7,13 @@
   "cover": {
     "tag": "EUROPE AI · INDUSTRY",
     "headline": [
-      "300 WORKERS TOLD",
-      "TO STOP **GOOGLE**"
+      "300 TOLD TO STOP",
+      "WORK AT **GOOGLE**"
     ],
     "hook_options": [
       [
-        "300 WORKERS TOLD",
-        "TO STOP **GOOGLE**"
+        "300 TOLD TO STOP",
+        "WORK AT **GOOGLE**"
       ],
       [
         "GOOGLE'S €1BN AI",
@@ -35,7 +35,7 @@
       "quote"
     ],
     "hook_type": "number",
-    "hook_pick_reason": "Leads with the one hard number in the story that slide 2 backs up: Wallonia officials told 300 workers to stop, per POLITICO as reported by TNW, and names Google. It claims no outcome and no wrongdoing. The €1bn option is also supported (slide 3), but the figure is the 2024 air-cooled plan, not the current build, so 'halted' next to it could mislead. The rivalry option frames a permit dispute as a fight with a whole region, which is looser. The quote option is accurate (slide 1) but has no number. No reader-impact hook: the article states no effect on ordinary readers (what they pay, use or risk); it covers a permit dispute over one data centre.",
+    "hook_pick_reason": "Leads with the one hard number in the story (300 workers told to stop, per POLITICO as reported by TNW; slide 3) and names Google; 'stop work at' avoids reading as workers stopping Google. It claims no outcome and no wrongdoing. The €1bn option is also supported (slide 3), but the figure is the 2024 air-cooled plan, not the current build, so 'halted' next to it could mislead. The rivalry option frames a permit dispute as a fight with a whole region, which is looser. The quote option is accurate (slide 1) but has no number. No reader-impact hook: the article states no effect on ordinary readers (what they pay, use or risk); it covers a permit dispute over one data centre.",
     "image_prompt": "Cinematic dusk aerial view of a huge unfinished data-centre shell in a business park, pale concrete walls and rows of cooling units, idle tower cranes standing still, a slow river winding past the site with mist rising from the water, scattered floodlights just switching on, fading blue-orange sky. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
     "image_url": ""
   },
@@ -124,17 +124,17 @@
   "sources": [
     {
       "outlet": "The Next Web",
-      "title": "Google reportedly halts its Belgian data centre in a Wallonia permit row",
+      "title": "Google halts Belgian data centre in permit dispute",
       "date": "Nov 29, 2026",
       "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
     }
   ],
-  "caption": "Google has halted work on its AI data centre in Farciennes, Belgium, after Wallonia officials said it was building without the right permit, The Next Web reports.\n\nGoogle confirmed the halt to POLITICO. The dispute is about cooling water, and Google says other permits for the site remain valid.\n\n→ Wallonia officials told 300 workers to stop, per POLITICO\n→ A 2024 permit covered a €1bn air-cooled campus; the amended water-cooled plan was refused in August, DH reported\n→ Google's appeal is due before Belgium's Council of State on 7 January\n\nShould data centres need a fresh permit when the cooling plan changes?\n\nSource: The Next Web, \"Google reportedly halts its Belgian data centre in a Wallonia permit row\", Nov 29, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "caption": "Google has halted work on its AI data centre in Farciennes, Belgium, after Wallonia officials said it was building without the right permit, The Next Web reports.\n\nGoogle confirmed the halt to POLITICO. The dispute is about cooling water, and Google says other permits for the site remain valid.\n\n→ Wallonia officials told 300 workers to stop, per POLITICO\n→ A 2024 permit covered a €1bn air-cooled campus; the amended water-cooled plan was refused in August, DH reported\n→ Google's appeal is due before Belgium's Council of State on 7 January\n\nShould data centres need a fresh permit when the cooling plan changes?\n\nSource: The Next Web, \"Google halts Belgian data centre in permit dispute\", Nov 29, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
   "hashtags": [
     "#AINews",
     "#Google",
     "#DataCenters",
     "#Belgium"
   ],
-  "threads_caption": "Google has halted work on its AI data centre in Farciennes, Belgium, after Wallonia officials said it lacked the right permit.\n\nPOLITICO reported 300 workers were told to stop; Google says other permits remain valid.\n\nSource: The Next Web, \"Google reportedly halts its Belgian data centre in a Wallonia permit row\". #Google"
+  "threads_caption": "Google has halted work on its AI data centre in Farciennes, Belgium, after Wallonia officials said it lacked the right permit.\n\nPOLITICO reported 300 workers were told to stop; Google says other permits remain valid.\n\nSource: The Next Web, \"Google halts Belgian data centre in permit dispute\". #Google"
 }

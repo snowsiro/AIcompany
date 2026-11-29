@@ -1,7 +1,4 @@
 {
   "pass": true,
-  "issues": [
-    "Non-blocking: the cover headline '300 WORKERS TOLD TO STOP GOOGLE' can be misread as workers being told to stop the company. Slide 2 ('300 workers told to stop', POLITICO) supports the claim, so it is not clickbait. Consider 'STOP WORK' phrasing if the hook is revised.",
-    "Non-blocking: only cover (slides/01.jpg, cover.png) and post.json were reviewed. Slides 2 onward were not rendered-checked, only their text in post.json."
-  ]
+  "issues": []
 }

@@ -1,11 +1,10 @@
 {
-  "pass": false,
+  "pass": true,
   "issues": [
     {
-      "where": "sources[0].title, caption, threads_caption",
-      "problem": "The article text printed by scripts/article.mjs has the title 'Google halts Belgian data centre in permit dispute'. post.json, the caption and threads_caption use 'Google reportedly halts its Belgian data centre in a Wallonia permit row'. That string matches only the URL slug, so I could not confirm it as the published title.",
-      "fix": "Use the published title 'Google halts Belgian data centre in permit dispute' in sources[0].title, the caption Source line and the threads_caption. If the writer can show the page has another headline (for example the og:title), keep it and note where it came from."
+      "where": "cover (non-blocking note)",
+      "problem": "\"300 TOLD TO STOP WORK AT GOOGLE\" could be read as 300 Google employees. The article says only that officials told 300 workers at the site to stop work, and does not say who employs them.",
+      "fix": "Optional. Slide 2 already says \"300 workers\" at the site, so the claim is supported. If you want it tighter, use \"300 TOLD TO STOP / WORK AT **GOOGLE SITE**\" or similar."
     }
-  ],
-  "checked_ok": "Every name, number, date and quote on the cover, slides 1-6, caption and threads_caption matches the article. These include 300 workers, 30,000 sq m, the 2024 €1bn air-cooled permit, River Sambre, the April 2026 amended permit, the August refusal by Desquesnes reported by DH, the 7 January Council of State hearing, Greenpeace's urgent legal action, and TNW not having confirmed the inspection details. The 'who is this' lines (Wallonia, Charleroi) are plain background and are allowed."
+  ]
 }
