@@ -6,20 +6,47 @@
   "status": "draft",
   "cover": {
     "tag": "GLOBAL AI · WEEKLY",
-    "headline": [],
-    "hook_options": [],
-    "hook_types": [],
-    "hook_type": null,
-    "image_prompt": "Cinematic macro scene of a glowing translucent molecular chain, a single luminous peptide strand, bridging two distinct crystalline protein structures, one in cool teal and one in warm amber, suspended in dark space with drifting particles and soft light rays, shallow depth of field, futuristic laboratory feel. Main subject in the upper half, lower third fading to near black. No text, no letters, no logos, no people."
+    "headline": [
+      "NASDAQ **-10.4%**",
+      "IN ONE WEEK"
+    ],
+    "hook_options": [
+      [
+        "NASDAQ **-10.4%**",
+        "IN ONE WEEK"
+      ],
+      [
+        "NVIDIA **-14%**",
+        "IN ONE DAY"
+      ],
+      [
+        "NASDAQ 100 IS IN",
+        "A **BEAR** MARKET"
+      ],
+      [
+        "TAIWAN'S MARKET",
+        "FELL **17.5%**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "number",
+      "claim",
+      "number"
+    ],
+    "hook_type": "number",
+    "image_prompt": "Cinematic abstract scene of a glowing yellow line chart carved into a dark glass landscape, the line plunging down a steep cliff of faceted semiconductor-like crystals, shards of light scattering at the drop, cold blue haze, grid reflections on a polished black floor, shallow depth of field. Main subject in the upper half, lower third fading to near black. No text, no letters, no logos, no people.",
+    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261123_045353_dace36cf-961a-4b04-9c68-802dafa886cd.png",
+    "hook_pick_reason": "Lead is the Nasdaq sell-off: the most broadly relevant story of the week, and -10.4% in one week is a figure stated in the lead facts with the week framing a roundup needs. It avoids overclaiming: the bear-market label (Bloomberg/FT, 20% below the October high) and the Nvidia -14% day (tied to a reported regulator probe) are kept as alternates. No reader-impact hook: the lead articles state no effect on ordinary readers, only market moves and a question about AI spending."
   },
   "slides": [
     {
       "kicker": "Story 1",
-      "from": "2026-11-28-tencent-nature-dual-target-peptides",
-      "tag": "CHINA AI · RESEARCH",
-      "title": "ONE MOLECULE, **2** DRUG TARGETS",
+      "from": "2026-11-23-nasdaq-bear-market",
+      "tag": "GLOBAL AI · ECONOMY",
+      "title": "NASDAQ **-10.4%** IN ONE WEEK",
       "body": [
-        "Tencent says its AI can design one molecule that hits two drug targets at once, in a study published in Nature."
+        "The Nasdaq 100 lost 10.4% in one week as Nvidia and AI stocks sank."
       ],
       "sources": [
         0
@@ -27,11 +54,11 @@
     },
     {
       "kicker": "Story 2",
-      "from": "2026-11-24-nvidia-huang-ceo-reinstated",
-      "tag": "US AI · INDUSTRY",
-      "title": "NVIDIA'S BOARD **REINSTATES** HUANG",
+      "from": "2026-11-28-tencent-nature-dual-target-peptides",
+      "tag": "CHINA AI · RESEARCH",
+      "title": "ONE MOLECULE, **2** DRUG TARGETS",
       "body": [
-        "Nvidia says its board just reinstated Jensen Huang as President and CEO, effective immediately."
+        "Tencent says its AI can design one molecule that hits two drug targets at once, in a study published in Nature."
       ],
       "sources": [
         1
@@ -39,11 +66,11 @@
     },
     {
       "kicker": "Story 3",
-      "from": "2026-11-26-apple-minimax-talkie",
-      "tag": "CHINA AI · POLICY",
-      "title": "APPLE PULLS **TALKIE** AI APP",
+      "from": "2026-11-24-nvidia-huang-ceo-reinstated",
+      "tag": "US AI · INDUSTRY",
+      "title": "NVIDIA'S BOARD **REINSTATES** HUANG",
       "body": [
-        "Apple has removed Talkie, an AI companion app from Chinese AI company MiniMax, from its App Store worldwide."
+        "Nvidia says its board just reinstated Jensen Huang as President and CEO, effective immediately."
       ],
       "sources": [
         2
@@ -51,6 +78,18 @@
     },
     {
       "kicker": "Story 4",
+      "from": "2026-11-26-apple-minimax-talkie",
+      "tag": "CHINA AI · POLICY",
+      "title": "APPLE PULLS **TALKIE** AI APP",
+      "body": [
+        "Apple has removed Talkie, an AI companion app from Chinese AI company MiniMax, from its App Store worldwide."
+      ],
+      "sources": [
+        3
+      ]
+    },
+    {
+      "kicker": "Story 5",
       "from": "2026-11-23-openai-perplexity-speed-limit",
       "tag": "GLOBAL AI · POLICY",
       "title": "OPENAI PROPOSES A **SPEED LIMIT**",
@@ -58,29 +97,17 @@
         "OpenAI's chief scientist just proposed a shared speed limit for AI labs."
       ],
       "sources": [
-        3,
-        4
-      ]
-    },
-    {
-      "kicker": "Story 5",
-      "from": "2026-11-28-verbraucherzentrale-openai-anthropic",
-      "tag": "EUROPE AI · POLICY",
-      "title": "GERMAN WATCHDOG WARNS **2** AI FIRMS",
-      "body": [
-        "A German consumer centre just sent formal warning letters to OpenAI and Anthropic over ChatGPT and Claude subscriptions."
-      ],
-      "sources": [
+        4,
         5
       ]
     },
     {
       "kicker": "Story 6",
-      "from": "2026-11-23-nasdaq-bear-market",
-      "tag": "GLOBAL AI · ECONOMY",
-      "title": "NASDAQ **-10.4%** IN ONE WEEK",
+      "from": "2026-11-28-verbraucherzentrale-openai-anthropic",
+      "tag": "EUROPE AI · POLICY",
+      "title": "GERMAN WATCHDOG WARNS **2** AI FIRMS",
       "body": [
-        "The Nasdaq 100 lost 10.4% in one week as Nvidia and AI stocks sank."
+        "A German consumer centre just sent formal warning letters to OpenAI and Anthropic over ChatGPT and Claude subscriptions."
       ],
       "sources": [
         6
@@ -103,42 +130,46 @@
   "facts": [
     {
       "source": 0,
-      "text": "Tencent said on Nov 26 (local time) that joint research led by its Life Sciences Lab, with Shenzhen Technology University and Chengdu University of Traditional Chinese Medicine among others, was published in Nature."
+      "text": "The tech-heavy stock index Nasdaq 100 lost 10.4 percent of its points over the course of the week; the broader S&P 500 fared little better with a weekly loss of 8.6 percent."
     },
     {
       "source": 0,
-      "text": "It is the first Tencent-led study to appear in Nature itself."
+      "text": "The Nasdaq 100 closed the day (Friday, 20 November) down 5.61 percent; the S&P 500 went into the weekend with a daily loss of 3.70 percent."
     },
     {
       "source": 0,
-      "text": "The team built an AI drug-design platform called ORIDTP that designs dual-target peptides: single molecules acting on two therapeutic targets at once."
+      "text": "This made the Nvidia share price drop by 39 percent this month."
     },
     {
       "source": 0,
-      "text": "The platform has three models: PepDif (diffusion model generating peptide sequences), PepDRL (reinforcement learning to optimise binding to both targets) and PepDAF (predicts binding affinity)."
+      "text": "As the news agency Reuters reported on Friday, US market regulators are investigating Nvidia. After this became known, the share closed Friday down 14 percent."
     },
     {
       "source": 0,
-      "text": "Training started from 17,268 selected protein-peptide pairs and grew to 483,764 high-confidence pairs through self-distillation."
+      "text": "Taiex, the index of companies traded on the Taiwanese stock exchange, lost 17.5 percent this week."
     },
     {
       "source": 0,
-      "text": "In animal tests, the obesity candidate (acting on GLP-1R and GCGR) produced greater weight loss at one-tenth the dose of an existing obesity drug."
+      "text": "Bloomberg and the Financial Times now speak of a bear market for the Nasdaq 100, citing as evidence the 20 percent price loss since the most recent high in October."
     },
     {
       "source": 0,
-      "text": "For cancer, 8 of 15 candidates showed inhibition of both targets from a single design round, and the best cut tumour volume by 94.2% versus control in animal tests."
+      "text": "An investigation alone is not yet an indicator of misconduct. What exactly is investigated was not disclosed; Nvidia declined to comment."
     },
     {
       "source": 0,
-      "text": "The results are preclinical; effect in humans, duration, safety and long-term side effects remain to be verified."
-    },
-    {
-      "source": 0,
-      "text": "Tencent released ORIDTP's source code, model weights and processed research data."
+      "text": "Instead of the big AI euphoria, the question is now whether AI makers spend and borrow too much money to end up profitable."
     }
   ],
   "sources": [
+    {
+      "outlet": "heise online",
+      "title": "Nvidia gerät weiter unter Druck – und US-Tech-Aktien in den Bärenmarkt",
+      "title_en": "Nvidia comes under further pressure – and US tech stocks into a bear market",
+      "language": "German",
+      "date": "Nov 22, 2026",
+      "url": "https://www.heise.de/news/Nvidia-geraet-weiter-unter-Druck-und-US-Tech-Aktien-in-den-Baerenmarkt-11533802.html"
+    },
     {
       "outlet": "AI타임스",
       "title": "텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과",
@@ -181,14 +212,6 @@
     },
     {
       "outlet": "heise online",
-      "title": "Nvidia gerät weiter unter Druck – und US-Tech-Aktien in den Bärenmarkt",
-      "title_en": "Nvidia comes under further pressure – and US tech stocks into a bear market",
-      "language": "German",
-      "date": "Nov 22, 2026",
-      "url": "https://www.heise.de/news/Nvidia-geraet-weiter-unter-Druck-und-US-Tech-Aktien-in-den-Baerenmarkt-11533802.html"
-    },
-    {
-      "outlet": "heise online",
       "title": "SAP: KI zuerst, 10.000 Mitarbeiter weniger",
       "title_en": "SAP: AI first, 10,000 fewer employees",
       "language": "German",
@@ -204,13 +227,13 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217860"
     }
   ],
-  "caption": "This week in AI: Tencent says its AI can design one molecule that hits two drug targets at once, in a study published in Nature.\n\n→ Nvidia says its board just reinstated Jensen Huang as President and CEO, effective immediately.\n→ Apple has removed Talkie, an AI companion app from Chinese AI company MiniMax, from its App Store worldwide.\n→ OpenAI's chief scientist just proposed a shared speed limit for AI labs.\n→ A German consumer centre just sent formal warning letters to OpenAI and Anthropic over ChatGPT and Claude subscriptions.\n→ The Nasdaq 100 lost 10.4% in one week as Nvidia and AI stocks sank.\n→ SAP is reportedly weighing at least 10,000 job cuts under an AI-first strategy.\n\nSources:\n1. AI타임스, \"Tencent designs obesity and cancer drug candidates with AI, research published in Nature\" (in Korean)\n2. Nvidia Newsroom, \"NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director\"\n3. The Next Web, \"Apple removes MiniMax's Talkie AI app from App Store over child safety\"\n4. OpenAI, \"Perplexity and Intelligence\"; TechCrunch, \"OpenAI’s chief scientist has thoughts on how to limit AI development\"\n5. heise online, \"Consumer centre issues formal warnings to OpenAI and Anthropic\" (in German)\n6. heise online, \"Nvidia comes under further pressure – and US tech stocks into a bear market\" (in German)\n7. heise online, \"SAP: AI first, 10,000 fewer employees\" (in German); AI Times, \"SAP pursues AI-centred restructuring... weighs cutting at least 10,000 staff\" (in Korean)\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "caption": "This week in AI: The Nasdaq 100 lost 10.4% in one week as Nvidia and AI stocks sank.\n\n→ Tencent says its AI can design one molecule that hits two drug targets at once, in a study published in Nature.\n→ Nvidia says its board just reinstated Jensen Huang as President and CEO, effective immediately.\n→ Apple has removed Talkie, an AI companion app from Chinese AI company MiniMax, from its App Store worldwide.\n→ OpenAI's chief scientist just proposed a shared speed limit for AI labs.\n→ A German consumer centre just sent formal warning letters to OpenAI and Anthropic over ChatGPT and Claude subscriptions.\n→ SAP is reportedly weighing at least 10,000 job cuts under an AI-first strategy.\n\nSources:\n1. heise online, \"Nvidia comes under further pressure – and US tech stocks into a bear market\" (in German)\n2. AI타임스, \"Tencent designs obesity and cancer drug candidates with AI, research published in Nature\" (in Korean)\n3. Nvidia Newsroom, \"NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director\"\n4. The Next Web, \"Apple removes MiniMax's Talkie AI app from App Store over child safety\"\n5. OpenAI, \"Perplexity and Intelligence\"; TechCrunch, \"OpenAI’s chief scientist has thoughts on how to limit AI development\"\n6. heise online, \"Consumer centre issues formal warnings to OpenAI and Anthropic\" (in German)\n7. heise online, \"SAP: AI first, 10,000 fewer employees\" (in German); AI Times, \"SAP pursues AI-centred restructuring... weighs cutting at least 10,000 staff\" (in Korean)\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
   "hashtags": [
     "#AINews",
+    "#Nasdaq",
     "#Tencent",
     "#Nvidia",
-    "#Talkie",
-    "#OpenAI"
+    "#Talkie"
   ],
-  "threads_caption": "This week in AI: 7 stories from around the world. Sources: AI타임스, Nvidia Newsroom, The Next Web, OpenAI, TechCrunch, heise online, AI Times. Details on each card."
+  "threads_caption": "This week in AI: 7 stories from around the world. Sources: heise online, AI타임스, Nvidia Newsroom, The Next Web, OpenAI, TechCrunch, AI Times. Details on each card."
 }
