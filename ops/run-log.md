@@ -2,6 +2,21 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-11-29
+처리 2건 (단일 ready 1, 주간 모음 blocked 1) · 실패 0건
+성과: 어제(11-28) 도달 14 · 팔로워 2 · 링크 클릭 0 · 최고 도달 2026-11-22-weekly (33)
+결정할 일
+1. 게시물: `2026-11-29-korea-donghae-gs-gw-data-center` (KOREA AI · INDUSTRY, 점수 8 = 글로벌 3 + 숫자 2 + 한국 3). GS그룹 동해 GW급 AI 데이터센터 착공(11/28), 1차 1.2GW(2.4GW 계획 중), 2029 가동 목표, 전체 약 ₩30T. 소스 AI타임스 단일(한국어, 번역), 원화만 표기(기사에 환율 없음). 독자 영향 훅 없음. 검수: fact 1차 불합격(리포터 서술을 부처 발언으로 귀속) → 수정 후 2차 통과, hook 7 통과, brand 통과. 수정은 귀속 문구 2곳뿐이라 hook·brand 재검수는 생략
+2. 주간 모음 `2026-11-29-weekly`는 `blocked` (게시 안 됨, 파일 보존). 리드를 Nasdaq(-10.4%)로 했더니 fact 불합격(그 하락은 11/16-20 주간이라 모음 주간과 다름). 리드를 Tencent로 바꾸자 hook 불합격(TARGETS 불명확), 헤드라인 "TENCENT SAYS AI / 2-TARGET DRUG"로 수정 후 fact 불합격(전임상 후보를 "drug"라 부르면 과장). 3차 hook도 불합격(동사 없어 불명확, "drug" 단독은 완제품처럼 읽힘; 제안: "TENCENT SAYS ITS AI / HITS 2 DRUG TARGETS"). 규칙상 2회 반환 소진. 살리려면: 커버 헤드라인을 "TENCENT SAYS AI / HITS 2 DRUG TARGETS"류로 바꾸고(줄당 16자 초과 여부 확인), hook_options 중 "says" 없는 것·"FIRST NATURE PAPER"를 지운 뒤 fact·hook 재검수. 오늘 09:57 슬롯은 이미 지났을 수 있어 게시 시각 확인 필요
+3. 커버: Higgsfield cinematic_studio_2_5 1장, 2크레딧 (오늘 합계 2/6, 이달 합계 약 126/140, 재생성 없음). 사람·글자·로고 없음. designer 서브에이전트에 Higgsfield 도구가 없어 내가 직접 생성. 렌더는 CHROMIUM_PATH=/opt/pw-browsers/chromium
+4. 인스타 토큰 없음: 참고 계정은 morning-scan reference.json만 사용(고배수는 도구 팁·협찬 위주, 뉴스 후보 없음)
+5. 읽기 불가: Yonhap 403, Korea Herald/Times·etnews·ZDNet Korea·SCMP는 구글뉴스 리다이렉트만. Euractiv·Meta AI·Mistral·DeepL 피드 실패, 다수 뉴스룸 피드 0건. 아침 스캔이 main에 없어 morning-scan을 직접 실행, 약 2분 내 도착
+6. 예비: `posts/_backlog/2026-11-29-morning-runners-up.md` (Sakana AI Sawara, DeepSeek V4 Pro 탈출 테스트, OpenAI의 Apple 맞소송 등 → 저녁 런 후보)
+7. 브랜치: 시스템 지침에 따라 `daily/2026-11-29` 대신 `claude/friendly-cori-waoc66`
+자세한 기록
+- 후보 8개 수집(researcher), 편집장 1순위 동해 데이터센터
+- 주간 모음: weekly.mjs 7건(11/23-11/28), 리드·헤드라인 3회 검수 모두 불합격 → blocked
+
 ## [저녁 보고] 2026-11-28
 처리 1건 (ready 1) · 실패 0건
 결정할 일

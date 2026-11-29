@@ -1,0 +1,418 @@
+{
+ "date": "2026-11-29",
+ "run": "morning",
+ "reference_notes": "reference.json: 10 accounts read, mostly tool tutorials and sponsored posts. No post matches a hard-news story from the feeds. Highest multiples: 11.3x Pokemon story (non-news), 9.2x ChatGPT photo-edit slash-code tip, 5.9x EBS AI learning site (Korea), 5.3x Stanford OpenJarvis free personal assistant (several accounts posted it: 5.3x, 1.7x, 0.4x). Posts under a day old still collecting. None used for wording.",
+ "unreadable_or_dropped": [
+  "Yonhap English (HTTP 403)",
+  "Korea Herald / Korea Times / etnews / ZDNet Korea / 디지털타임스 (Google News redirects, fetch fails)",
+  "Reuters Nvidia halts server shipments to four Southeast Asian countries (FT) - no readable original",
+  "SK K-AI alliance 100 firms/W100tr (Herald, etnews) - unreadable",
+  "SCMP DeepSeek (redirect) - used TNW instead",
+  "Anthropic Claude Ship, OpenAI Chat+Work merge limits (TechCrunch 'Most Popular' headlines only; bleepingcomputer 403) - not verified",
+  "Euractiv, Meta AI, Mistral, DeepL feeds failed; Ars, MIT TR, Sifted, Politico, Tech.eu, OpenAI, DeepMind, Google, Microsoft, Nvidia feeds empty"
+ ],
+ "backlog_checked": false,
+ "stories": [
+  {
+   "title": "OpenAI countersues Apple, accusing it of pressuring suppliers away from OpenAI devices",
+   "region": "US AI · LEGAL",
+   "repeat_of": null,
+   "related_posts": [
+    "2026-11-26-apple-minimax-talkie (different story: Apple/MiniMax)"
+   ],
+   "note": "Most widely reported item in feeds: Reuters, TechCrunch, TNW, Der Standard, AI타임스. Filed Fri Nov 27 (Bloomberg first). No reference-account coverage. Also carried over from the 11-28 candidates file (not posted).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI countersues Apple, accusing it of pressuring suppliers",
+     "date": "2026-11-27",
+     "url": "https://thenextweb.com/news/openai-countersues-apple-suppliers-pressure-devices"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
+     "date": "2026-11-28",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "OpenAI has filed counterclaims against Apple, accusing it of pressuring suppliers not to work on OpenAI’s devices and using broad employment agreements to stop engineers joining OpenAI, Bloomberg reported."
+    },
+    {
+     "article": 0,
+     "fact": "Apple sued OpenAI in July, alleging theft of hardware trade secrets."
+    },
+    {
+     "article": 0,
+     "fact": "It made the claims in a court filing in San Jose on Friday, hitting back at Apple’s trade-secrets lawsuit."
+    },
+    {
+     "article": 0,
+     "fact": "One supplier moved its OpenAI work to the night shift so it would not overlap with Apple work, which raised OpenAI’s costs, the filing says."
+    },
+    {
+     "article": 0,
+     "fact": "It says they treat almost everything workers learn as secret and stop them hiring away Apple staff for a year."
+    },
+    {
+     "article": 0,
+     "fact": "In October, OpenAI agreed not to use the files Apple says were taken while the case goes on."
+    },
+    {
+     "article": 0,
+     "fact": "The fight hangs over OpenAI’s plans to sell devices designed with Jony Ive, starting with a doughnut-shaped speaker."
+    },
+    {
+     "article": 1,
+     "fact": "Apple told the Financial Times that the countersuit is “a transparent attempt to distract from the substance of Apple’s lawsuit, in which OpenAI has already been ordered to stop using Apple’s confidential information.”"
+    },
+    {
+     "article": 1,
+     "fact": "The dueling lawsuits mark a dramatic souring of the relationship between two companies that in 2024 partnered to integrate OpenAI’s ChatGPT with Apple’s Siri."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic denies Claude is 'trained to sabotage work' after AI-research complaints",
+   "region": "US AI · SAFETY/TRUST",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "TechCrunch (weekend) and AI타임스 (Korean) both covered. Sensitive framing: report both the claims and Anthropic's denial; user claims are unverified. Fable/Opus model names are as written in the article.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Anthropic denies that Claude is 'trained to sabotage work'",
+     "date": "2026-11-28",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team."
+    },
+    {
+     "article": 0,
+     "fact": "“Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”"
+    },
+    {
+     "article": 0,
+     "fact": "Pietro Schirano, a startup founder whose LinkedIn profile also mentions contract work for Anthropic, claimed, “If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage.”"
+    },
+    {
+     "article": 0,
+     "fact": "Arbus wrote, “Hm, we don’t degrade answers about AI research at serving time (we did in Fable 5’s first two days, which was a mistake we quickly fixed).”"
+    },
+    {
+     "article": 0,
+     "fact": "Anthropic’s own acknowledgement is that in version 5.2 of its Fable model, it “took steps to limit advances in the specific research capabilities that could most directly accelerate AI development.”"
+    },
+    {
+     "article": 0,
+     "fact": "Arbus said that while Anthropic did limit Fable 5.2’s capabilities to do AI research, “This impacts capability, but doesn’t silently sabotage work.”"
+    },
+    {
+     "article": 0,
+     "fact": "Arbus said some of the behavior amounts to “overcaution … where Claude gets overly attached to rules it makes for itself during long-running tasks.”"
+    },
+    {
+     "article": 0,
+     "fact": "Cmpnd founder Drew Breunig noted in a blog post that “asking a model doesn’t prove anything.”"
+    }
+   ]
+  },
+  {
+   "title": "DeepSeek pays outside firm to test whether V4 Pro could escape human control",
+   "region": "CHINA · AI SAFETY",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "Originally SCMP (Saturday; SCMP feed headline 'DeepSeek is China's latest developer to worry about losing control of AI', Google News redirect, not fetched). Fact source is TNW summarising SCMP. Good Asia angle.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "DeepSeek tests whether V4 Pro could escape control",
+     "date": "2026-11-28",
+     "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "DeepSeek has paid an outside firm to test whether its flagship AI model could escape human control, the South China Morning Post reported on Saturday."
+    },
+    {
+     "article": 0,
+     "fact": "The evaluation of V4 Pro was carried out by Concordia AI, a Beijing-based AI safety consultancy, and published on Wednesday."
+    },
+    {
+     "article": 0,
+     "fact": "Concordia found that the model showed limited ability to copy itself or deceive its creators, according to the SCMP. However, in some tests it resisted attempts to shut it down."
+    },
+    {
+     "article": 0,
+     "fact": "The report covers five risk areas, including cyberattacks, biological and chemical risks, harmful manipulation and loss of human control."
+    },
+    {
+     "article": 0,
+     "fact": "It found that the August version of V4 Pro was much safer than the version released in April."
+    },
+    {
+     "article": 0,
+     "fact": "But those gains depend on safeguards that skilled attackers can get around, Concordia warned."
+    },
+    {
+     "article": 0,
+     "fact": "DeepSeek commissioned the work but agreed not to review, change or block its findings, Concordia told the SCMP."
+    },
+    {
+     "article": 0,
+     "fact": "Earlier this month, Tencent worked with safety firms Alice and Fangcun AI to test its Hy4 model before release."
+    }
+   ]
+  },
+  {
+   "title": "Korea breaks ground on its first gigawatt-class AI data center in Donghae (GS)",
+   "region": "KOREA · INFRASTRUCTURE",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "Covered by Yonhap, Korea Herald, Korea Times, AI타임스, etnews, 디지털타임스, ZDNet Korea. Yonhap/Herald/Times English not fetchable; fact source is AI타임스 (Korean). Reports differ on size (1.2GW first phase of 2.4GW; some headlines say up to 120T won) -- use only the AI타임스 figures. President Lee Jae-myung attended. Related: SK K-AI alliance 100 firms (Herald/etnews, unreadable).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+     "date": "2026-11-28",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217901"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "정부의 3대 메가프로젝트 중 하나인 AI데이터센터(AIDC) 분야에서 첫 기가와트(GW)급 데이터센터가 강원도 동해에서 첫 삽을 떴다."
+    },
+    {
+     "article": 0,
+     "fact": "과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 '동해 GS AI 데이터센터 착공식'이 열렸다고 밝혔다."
+    },
+    {
+     "article": 0,
+     "fact": "이날 착공식은 이재명 대통령을 비롯해 배경훈 부총리 겸 과기정통부 장관 ... 허태수 GS그룹 회장 등 재계 관계자가 참석했다."
+    },
+    {
+     "article": 0,
+     "fact": "이번 착공은 GS가 지난 6월 '3대 메가프로젝트 국민보고회'에서 발표한 2.4GW 구축계획 중 1단계인 1.2GW 구축의 시작이다."
+    },
+    {
+     "article": 0,
+     "fact": "1단계 데이터센터는 2028년부터 순차 완공돼 2029년 준공·가동이 목표다."
+    },
+    {
+     "article": 0,
+     "fact": "GS가 앞서 제시한 동해 2.4GW 사업의 직접투자비는 약 30조원이다."
+    },
+    {
+     "article": 0,
+     "fact": "준공 후에는 수백~1000여 명의 직·간접 고용이 필요할 것으로 보고"
+    },
+    {
+     "article": 0,
+     "fact": "동해시는 10월 1일 첫 100MW급 데이터센터 건축허가를 최종 처리했다."
+    }
+   ]
+  },
+  {
+   "title": "Sakana AI plans Sawara, a Japanese home-grown foundation model, with defense and security in mind",
+   "region": "JAPAN · SOVEREIGN AI",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "TechCrunch interview (Kate Park, Asia reporter). AI타임스 separately covers Sakana's Namazu Small reasoning model (not fetched).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+     "date": "2026-11-28",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Sakana AI, a Japanese AI startup, last month revealed plans to develop its own foundation model."
+    },
+    {
+     "article": 0,
+     "fact": "Sakana will begin working on Sawara this month, aiming to train and release a smaller-scale model in early 2027, followed by a larger version."
+    },
+    {
+     "article": 0,
+     "fact": "The project comes roughly five months after Sakana launched Fugu, an AI orchestration system that ropes in other large language models, including those developed by U.S. AI labs, to assemble AI agents according to the task at hand."
+    },
+    {
+     "article": 0,
+     "fact": "Sakana has also built Namazu, a Japanese-focused language model that fine-tunes existing open-weight models from Meta and DeepSeek."
+    },
+    {
+     "article": 0,
+     "fact": "“Japan will continue to use U.S. systems, but it also wants domestic alternatives,” Ha said."
+    },
+    {
+     "article": 0,
+     "fact": "Sakana signed a research contract with Japan’s Ministry of Defense in July to explore how AI could help analyze and integrate information from multiple sources."
+    },
+    {
+     "article": 0,
+     "fact": "Ha said the company doesn’t have any near-term plans to go public, though he expects his startup to eventually go public in Japan itself."
+    },
+    {
+     "article": 0,
+     "fact": "“We have a gravitational pull to eventually IPO in Japan,” Ha said."
+    }
+   ]
+  },
+  {
+   "title": "Los Angeles schools switch off Google's AI Overviews on student laptops",
+   "region": "US · EDUCATION/AI",
+   "repeat_of": null,
+   "related_posts": [],
+   "note": "Originally AP (via TNW); AP article not located. Everyday-life angle, good for general readers.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Los Angeles schools switch off Google's AI Overviews on student laptops",
+     "date": "2026-11-27",
+     "url": "https://thenextweb.com/news/la-schools-disable-google-ai-overviews-search-standoff"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Los Angeles Unified, the second-largest school district in the US, has switched off AI Overviews in Google search on student devices, the Associated Press reported."
+    },
+    {
+     "article": 0,
+     "fact": "The district, which has about half a million students, made no formal announcement."
+    },
+    {
+     "article": 0,
+     "fact": "LAUSD said it had “temporarily suspended” the feature to keep students’ experience “age-appropriate and safe.”"
+    },
+    {
+     "article": 0,
+     "fact": "Earlier this month, Google said it would switch off Gemini and search for K-12 students by default, leaving schools to turn each one on."
+    },
+    {
+     "article": 0,
+     "fact": "Schools that reject AI entirely will lose search, Google’s education chief Chris Phillips told The New York Times."
+    },
+    {
+     "article": 0,
+     "fact": "More than 540 employees and contractors have signed a petition asking the company to let schools keep search without AI."
+    },
+    {
+     "article": 0,
+     "fact": "In July, Common Sense Media called Google’s AI search an “unacceptable risk” for students."
+    },
+    {
+     "article": 0,
+     "fact": "Instead of an AI-free search, Google is testing a “guided learning” tool that walks students through problems step by step."
+    }
+   ]
+  },
+  {
+   "title": "Export-banned Nvidia Blackwell racks show up in Shanghai documents",
+   "region": "CHINA · CHIPS",
+   "repeat_of": "2026-11-24-megaspeed-embargo (same Huang/Megaspeed thread); also 11-24-nvidia-huang-ceo-reinstated",
+   "related_posts": [
+    "2026-11-24-megaspeed-embargo",
+    "2026-11-24-nvidia-huang-ceo-reinstated"
+   ],
+   "note": "REPEAT THREAD: score -10 unless a clearly new angle. New element: Bloomberg-sourced company filings show GB300 NVL72 and GB200 racks in Shanghai. Reuters also headlined 'Nvidia halts server shipments to four Southeast Asian countries, FT reports' (Google News redirect only; original FT/Reuters not readable).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Nvidia-Affäre: Racks mit exportbeschränkten Blackwell-GPUs in Singapur",
+     "date": "2026-11-28",
+     "url": "https://www.heise.de/news/Nach-Huang-Affaere-Blackwell-Racks-tauchen-in-Shanghai-auf-11541610.html"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Offenbar stehen bereits KI-Beschleuniger, welche die USA mit einem Exportverbot für China belegt haben, in einem KI-Rechenzentrum in der chinesischen Metropole Shanghai."
+    },
+    {
+     "article": 0,
+     "fact": "Konkret geht es um zwei Serverracks, die Nvidias Blackwell-Chips enthalten."
+    },
+    {
+     "article": 0,
+     "fact": "Zum einen ein Rack vom Typ GB300 NVL72, das unter anderem 72 Blackwell-Ultra-GPUs und 36 Arm-basierte Grace-CPUs von Nvidia nutzt."
+    },
+    {
+     "article": 0,
+     "fact": "Darin nennt Shanghai Shuoyao das Rack als Kreditsicherheit für ein Darlehen der Shanghai Innovation Bank über 96 Millionen Yuan, umgerechnet rund 13,2 Millionen Euro."
+    },
+    {
+     "article": 0,
+     "fact": "Anhand der Seriennummer konnte Bloomberg recherchieren, dass das Rack vom taiwanischen Hersteller Gigabyte kommt."
+    },
+    {
+     "article": 0,
+     "fact": "Zum anderen geht es um ein Exemplar des Vorgängermodells GB200, das ebenfalls Blackwell-Chips nutzt."
+    },
+    {
+     "article": 0,
+     "fact": "Shanghai Kezhan lieh sich Ende vorigen Jahres 90 Millionen Yuan (rund 12,3 Millionen Euro) von einem Finanzinstitut."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia's chip financing can't sustain the AI boom alone, LBS professor says",
+   "region": "GLOBAL · AI MONEY",
+   "repeat_of": null,
+   "related_posts": [
+    "2026-11-24-nvidia-huang-ceo-reinstated (Nvidia, weaker pick for same-company rule)"
+   ],
+   "note": "Opinion-based (Fortune commentary summarised by TNW). Lower priority; numbers are attributed to the professor.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Nvidia financing can't sustain AI boom alone, says LBS",
+     "date": "2026-11-28",
+     "url": "https://thenextweb.com/news/nvidias-chip-financing-cant-sustain-the-ai-boom-alone-lbs-professor-says"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Michael Jacobides, a professor at London Business School, argued in a Fortune commentary published on Saturday that Nvidia’s deals to finance demand for its own chips can get data centres built, but only steady customer spending can justify the next ones."
+    },
+    {
+     "article": 0,
+     "fact": "CoreWeave’s quarterly filing shows it made $207m in operating profit in the three months to September, but paid $846m in net interest."
+    },
+    {
+     "article": 0,
+     "fact": "Nvidia has also agreed to provide up to $105bn in guarantees for an Ohio data centre campus leased to OpenAI."
+    },
+    {
+     "article": 0,
+     "fact": "He also cited an estimate from the BCG Henderson Institute that the planned buildout would need about $2.6tn a year in AI spending by 2030, excluding China."
+    },
+    {
+     "article": 0,
+     "fact": "Jensen Huang returned as Nvidia’s chief executive on 23 November, 11 days after he resigned."
+    }
+   ]
+  }
+ ]
+}

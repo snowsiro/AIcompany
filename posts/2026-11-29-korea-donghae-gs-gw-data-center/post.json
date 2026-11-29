@@ -1,0 +1,131 @@
+{
+  "id": "2026-11-29-korea-donghae-gs-gw-data-center",
+  "date": "2026-11-29",
+  "category": "INDUSTRY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · INDUSTRY",
+    "headline": [
+      "KOREA BREAKS",
+      "GROUND ON **1.2 GW**"
+    ],
+    "hook_options": [
+      [
+        "KOREA BREAKS",
+        "GROUND ON **1.2 GW**"
+      ],
+      [
+        "**₩30 TRILLION**",
+        "AI DATA CENTER"
+      ],
+      [
+        "KOREA'S FIRST",
+        "**GIGAWATT** AI HUB"
+      ],
+      [
+        "AI'S **POWER** RACE",
+        "HITS KOREA'S COAST"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "number",
+      "claim",
+      "claim"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "No reader-impact hook: the AI Times article states the groundbreaking, schedule, investment and expected jobs, but no effect on what ordinary readers pay, use or risk. The headline leads with the hard number (1.2 GW, first phase) and the verb 'breaks ground', both fully covered by slides 1 and 2. The 30 trillion won option is strong but that figure is for the full 2.4 GW plan, not phase 1, so it could mislead on a cover. 'Korea's first gigawatt hub' overstates scope: the article only says first GW-class under the government's mega-project.",
+    "image_prompt": "Cinematic wide shot at dusk of a vast empty construction site on a coastal industrial plain, giant glowing excavators and cranes silhouetted against a dark sea, rows of high-voltage transmission towers stretching to the horizon with pulses of golden light running along the cables, a faint grid of blue light marking the footprint of a future huge data hall on the ground, moody teal sky with amber highlights, volumetric haze. Main subject in the upper half, lower third fading to near black. No text, no letters, no logos, no people.",
+    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261129_045230_636e7750-b0eb-4f64-bb5c-56ebd407eb9e.png"
+  },
+  "slides": [
+    {
+      "kicker": "The groundbreaking",
+      "title": "Korea starts building a GW-class AI hub",
+      "body": [
+        "On **Nov 28**, ground was broken for the GS Donghae AI Data Center in Donghae, Gangwon Province. AI Times reports it is the first gigawatt-class data center under the government's mega-project."
+      ]
+    },
+    {
+      "kicker": "The size",
+      "title": "Phase one is 1.2 GW",
+      "body": [
+        "The start covers **1.2 GW**, phase one of GS's **2.4 GW** plan announced in June. GS Group is a major Korean business group. The site is the Bukpyeong Second General Industrial Complex."
+      ]
+    },
+    {
+      "kicker": "The timeline",
+      "title": "Operation is targeted for 2029",
+      "body": [
+        "Phase one is to be completed in stages from **2028**, with completion and operation targeted for **2029**. Donghae city finalized the building permit for the first 100 MW-class data center on Oct 1."
+      ]
+    },
+    {
+      "kicker": "The money",
+      "title": "₩30 trillion for the full plan",
+      "body": [
+        "GS earlier put direct investment for the whole 2.4 GW project at about **₩30 trillion**. That figure covers the full plan, not phase one alone."
+      ]
+    },
+    {
+      "kicker": "The jobs",
+      "title": "Up to about 1,000 jobs expected",
+      "body": [
+        "After completion, the project is expected to need **hundreds to about 1,000** direct and indirect workers, the report says. President Lee Jae-myung attended the ceremony, along with GS Group chairman Huh Tae-soo."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "The first gigawatt (GW)-class data center in the AI data center field, one of the government's three mega-projects, broke ground in Donghae, Gangwon Province."
+    },
+    {
+      "source": 0,
+      "text": "The Ministry of Science and ICT said the 'Donghae GS AI Data Center groundbreaking ceremony' was held on the 28th at the Bukpyeong Second General Industrial Complex in Donghae."
+    },
+    {
+      "source": 0,
+      "text": "The ceremony was attended by President Lee Jae-myung, Deputy Prime Minister and Science Minister Bae Kyung-hoon, and business figures including GS Group chairman Huh Tae-soo."
+    },
+    {
+      "source": 0,
+      "text": "The groundbreaking is the start of phase one, 1.2 GW, of the 2.4 GW build plan GS announced in June at the three mega-projects national report meeting."
+    },
+    {
+      "source": 0,
+      "text": "Phase one data centers are to be completed in stages from 2028, with completion and operation targeted for 2029."
+    },
+    {
+      "source": 0,
+      "text": "Direct investment for the Donghae 2.4 GW project that GS presented earlier is about 30 trillion won."
+    },
+    {
+      "source": 0,
+      "text": "After completion, hundreds to about 1,000 direct and indirect jobs are expected to be needed."
+    },
+    {
+      "source": 0,
+      "text": "Donghae city finalized the building permit for the first 100 MW-class data center on October 1."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI Times",
+      "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+      "title_en": "First GW-class AI data center under the government's mega-project breaks ground in 'Donghae'",
+      "language": "Korean",
+      "date": "Nov 28, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217901"
+    }
+  ],
+  "caption": "South Korea broke ground on the GS Donghae AI Data Center, its first gigawatt-class data center under the government's mega-project.\n\nAI Times reports the first phase is 1.2 GW of GS's 2.4 GW plan, with operation targeted for 2029.\n\n→ Groundbreaking Nov 28 in Donghae, Gangwon Province\n→ Phase one completes in stages from 2028; operation targeted for 2029\n→ About ₩30 trillion in direct investment for the full 2.4 GW plan\n\nIs power the next big limit on AI where you live?\n\nSource: AI Times (in Korean), \"First GW-class AI data center under the government's mega-project breaks ground in 'Donghae'\", Nov 28, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#KoreaAI",
+    "#DataCenter",
+    "#Korea"
+  ],
+  "threads_caption": "South Korea broke ground on the GS Donghae AI Data Center, its first gigawatt-class data center under the government's mega-project.\n\nPhase one is 1.2 GW of a 2.4 GW plan, with operation targeted for 2029.\n\nSource: AI Times (in Korean), \"First GW-class AI data center under the government's mega-project breaks ground in 'Donghae'\". #KoreaAI"
+}
