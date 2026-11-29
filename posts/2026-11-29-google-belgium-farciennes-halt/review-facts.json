@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "issues": [
+    {
+      "where": "cover (non-blocking note)",
+      "problem": "\"300 TOLD TO STOP WORK AT GOOGLE\" could be read as 300 Google employees. The article says only that officials told 300 workers at the site to stop work, and does not say who employs them.",
+      "fix": "Optional. Slide 2 already says \"300 workers\" at the site, so the claim is supported. If you want it tighter, use \"300 TOLD TO STOP / WORK AT **GOOGLE SITE**\" or similar."
+    }
+  ]
+}
