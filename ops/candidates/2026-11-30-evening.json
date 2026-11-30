@@ -1,0 +1,593 @@
+{
+ "date": "2026-11-30",
+ "run": "evening",
+ "cutoff_utc": "2026-11-30T04:45:00Z",
+ "excluded": [
+  "Japan cyberattacks surge / heise (morning post)",
+  "Reuters: overwhelmed cyber firms turn away hack victims (same theme as morning post; original not readable, only secondary summaries found)"
+ ],
+ "failed_sources": [
+  "Euractiv (feeds.json)",
+  "Meta AI (feeds.json)",
+  "DeepL (feeds.json)",
+  "Korea JoongAng Daily (feeds.json)",
+  "Sifted (HTTP 403)",
+  "Politico Europe (HTTP 403)",
+  "Reuters, Nikkei Asia, SCMP, Amazon Quick, Ibiden, Baidu dividend, DT/ZDNet Korea items (Google News redirects, no readable original found)",
+  "Web search found no clearly US-afternoon-dated big announcements for Nov 30"
+ ],
+ "stories": [
+  {
+   "title": "Jensen Huang faces Congress this week over AI chip leaks to China: closed House sessions Dec 1, public Senate hearing Dec 3",
+   "region": "US AI · POLICY",
+   "repeat_of_last_14_days": [
+    "2026-11-24-nvidia-huang-ceo-reinstated",
+    "2026-11-24-megaspeed-embargo"
+   ],
+   "carried_over": false,
+   "first_published_utc": "2026-11-30T04:47:17Z",
+   "note": "Same company as recent posts; only usable with the hearings as the new angle. Written in Korean by AI Times, facts translated. Related Dec 3 hearing is the first public one.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "젠슨 황, 1일 하원·3일 상원 출석...중국 AI 칩 유출 집중 추궁",
+     "date": "2026-11-30",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217930",
+     "first_published_utc": "2026-11-30T04:47:17Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Nvidia CEO Jensen Huang will appear before the US Congress this week over suspected leaks of advanced AI chips to China and his ties to Alice Huang."
+    },
+    {
+     "article": 0,
+     "fact": "On Dec 1 (US time) he takes closed-door questions from three House committees: Intelligence, Foreign Affairs and the China Select Committee."
+    },
+    {
+     "article": 0,
+     "fact": "On Dec 2, Nvidia general counsel Tim Teter is due for closed questioning by the same three House committees."
+    },
+    {
+     "article": 0,
+     "fact": "On Dec 3 the Senate Banking Committee holds a public hearing titled \"Protecting America’s AI Edge: Export Control Oversight\", with Huang as the only witness; it is his first public congressional hearing."
+    },
+    {
+     "article": 0,
+     "fact": "Huang stepped down as CEO on Nov 12 after his relationship with Alice Huang became known, and returned 11 days later after President Trump intervened and the board reversed its decision."
+    },
+    {
+     "article": 0,
+     "fact": "Democratic Rep. Ro Khanna told NBC the key question is whether China is siphoning off the most advanced chips; Republican Sen. Pete Ricketts told Fox News Huang has \"no credibility\" over claims he misled Nvidia's board."
+    },
+    {
+     "article": 0,
+     "fact": "The US government added Megaspeed, a company linked to Alice Huang, to its export control list on Nov 23."
+    },
+    {
+     "article": 0,
+     "fact": "The Washington Post reported Huang hired several law and lobbying firms to prepare, including people close to Democrats, who take control of Congress in January."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI asks Delhi High Court to rule Indian copyright law cannot cover AI training done abroad",
+   "region": "ASIA AI · LAW",
+   "repeat_of_last_14_days": [],
+   "carried_over": false,
+   "first_published_utc": "2026-11-30T09:49:37Z",
+   "note": "TNW summarizing Reuters (Reuters original, 09:51Z via feeds, not fetched). Write as 'Reuters reported'. Appeal hearing Dec 5.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI challenges Indian copyright ruling over AI training done abroad",
+     "date": "2026-11-30",
+     "url": "https://thenextweb.com/news/openai-india-copyright-overseas-ai-training",
+     "first_published_utc": "2026-11-30T09:49:37Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "OpenAI has asked the Delhi High Court to rule that India’s copyright law cannot reach AI model training carried out on servers abroad, Reuters reports."
+    },
+    {
+     "article": 0,
+     "fact": "The filing, dated 21 November, challenges part of a July ruling in the copyright case brought by Indian news agency ANI."
+    },
+    {
+     "article": 0,
+     "fact": "The court found OpenAI’s use of ANI’s articles to train ChatGPT was covered by a fair-dealing exemption for research, but held that Indian law applied because the content was accessed from India."
+    },
+    {
+     "article": 0,
+     "fact": "“The training claim admittedly concerns acts occurring entirely outside the territory of India,” OpenAI said in the filing, according to Reuters."
+    },
+    {
+     "article": 0,
+     "fact": "ANI told Reuters the appeal will test “whether a corporation earning billions of dollars can shelter behind the fair dealing exception for private use and research”."
+    },
+    {
+     "article": 0,
+     "fact": "India is one of ChatGPT’s biggest markets by user numbers."
+    },
+    {
+     "article": 0,
+     "fact": "ANI filed the original lawsuit in November 2024; book publishers, media groups and music labels including T-Series and Saregama have sought to join. An Indian government panel has separately proposed charging AI firms for training on copyrighted work."
+    },
+    {
+     "article": 0,
+     "fact": "The Delhi High Court is due to hear the appeal on 5 December."
+    }
+   ]
+  },
+  {
+   "title": "Queensland pauses decision on the A$32B Western Downs data centre campus that would host Anthropic's first Australian facility",
+   "region": "OCEANIA AI · INFRASTRUCTURE",
+   "repeat_of_last_14_days": [
+    "2026-11-25-anthropic-openai-vp-vnp (same company, Anthropic)"
+   ],
+   "carried_over": false,
+   "first_published_utc": "2026-11-30T10:30:30Z",
+   "note": "TNW summarizing Reuters. Oceania angle; Anthropic is same-company penalty vs 2026-11-25 and 2026-11-19 posts. Data-centre pushback theme also in 2026-11-29 Google Belgium post.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Queensland pauses Anthropic-anchored data centre decision until 2027",
+     "date": "2026-11-30",
+     "url": "https://thenextweb.com/news/queensland-pauses-anthropic-data-centre",
+     "first_published_utc": "2026-11-30T10:30:30Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "The Australian state of Queensland has put the brakes on the data centre campus that would host Anthropic’s first facility in the country, Reuters reports."
+    },
+    {
+     "article": 0,
+     "fact": "The government directed the local council to pause its decision on the Western Downs Digital Park application for 60 business days, pushing a ruling into 2027."
+    },
+    {
+     "article": 0,
+     "fact": "The pause gives the state time to finish a planning framework for weighing data centres’ impact on electricity, water and local communities; Queensland is also finalising rules to shift approval powers from regional councils to the state."
+    },
+    {
+     "article": 0,
+     "fact": "Deputy premier Jarrod Bleijie said the state wants the investment and jobs, “while also making sure they’re not in people’s backyards”."
+    },
+    {
+     "article": 0,
+     "fact": "The campus, about 250km west of Brisbane, is being developed by Singapore’s Zerra DC with backing from Macquarie Capital and is valued at around A$32 billion (€18.6bn)."
+    },
+    {
+     "article": 0,
+     "fact": "Plans call for four buildings on 725 hectares of farmland near Dalby, coming online in stages from 2027, with a planned load of 1.44 gigawatts."
+    },
+    {
+     "article": 0,
+     "fact": "Australia currently has about 1.6GW of operational data centre capacity across 163 data centres, with forecasts of 3.9GW by 2030."
+    },
+    {
+     "article": 0,
+     "fact": "Anthropic signed its first Australian lease there in September; local residents have overwhelmingly opposed the project, according to Reuters."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia, AMD back UK quantum startup Riverlane in $140M Series D at over $1.2B valuation",
+   "region": "EUROPE AI · QUANTUM",
+   "repeat_of_last_14_days": [
+    "2026-11-24-deepmind-quantum-agents (topic only, quantum)"
+   ],
+   "carried_over": false,
+   "first_published_utc": "2026-11-30T09:00:12Z",
+   "note": "Tech.eu and Sifted first (09:00Z), TNW 09:43Z. Quantum error correction, not LLM news; weaker fit for AI audience.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Nvidia and AMD back UK quantum startup Riverlane’s $140M round",
+     "date": "2026-11-30",
+     "url": "https://thenextweb.com/news/riverlane-series-d-140m",
+     "first_published_utc": "2026-11-30T09:43:25Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "British quantum startup Riverlane has raised $140 million in a Series D round, valuing it at more than $1.2 billion."
+    },
+    {
+     "article": 0,
+     "fact": "Planet First Partners led the round, with Nvidia, AMD Ventures and quantum computer maker Rigetti Computing among the new backers."
+    },
+    {
+     "article": 0,
+     "fact": "The round takes the Cambridge company’s total funding past $250 million; it spun out of the University of Cambridge in 2016."
+    },
+    {
+     "article": 0,
+     "fact": "Its product is a correction layer between the qubits and the software: Deltaflow, its error-correction chips and hardware, and Deltakit, an open-source software kit."
+    },
+    {
+     "article": 0,
+     "fact": "Riverlane says its tech can squeeze up to 10,000 times more error-free operations out of the same qubits, cutting three to five years from the industry’s path to fault-tolerant machines."
+    },
+    {
+     "article": 0,
+     "fact": "Steve Brierley, Riverlane’s founder and CEO, said real-time quantum error correction is “the only way to achieve utility-scale quantum computing”."
+    },
+    {
+     "article": 0,
+     "fact": "The new capital will fund growth in the US and Asia-Pacific and more error-correction scientists; UK business secretary Jonathan Reynolds called Riverlane “a home-grown success story”."
+    },
+    {
+     "article": 0,
+     "fact": "McKinsey estimates quantum computing could create $1.3 to $2.7 trillion in value by 2035."
+    }
+   ]
+  },
+  {
+   "title": "Independent lab publishes safety evaluation of DeepSeek V4 Pro that DeepSeek could not edit or veto",
+   "region": "CHINA AI · SAFETY",
+   "repeat_of_last_14_days": [],
+   "carried_over": false,
+   "first_published_utc": "2026-11-30T09:07:57Z",
+   "note": "Single Korean source (AI Times), published 18:07 KST. Attribute to AI Times / Concordia AI report. Facts translated.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+     "date": "2026-11-30",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217923",
+     "first_published_utc": "2026-11-30T09:07:57Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Concordia AI, a Chinese AI safety research group, published a safety report on Nov 25 on DeepSeek’s open-weight model V4 Pro 0813, which launched in August."
+    },
+    {
+     "article": 0,
+     "fact": "It covered five areas, including cyberattacks, biological and chemical risk, harmful manipulation and loss of human control."
+    },
+    {
+     "article": 0,
+     "fact": "Concordia AI was commissioned by DeepSeek but says it designed, ran and interpreted the tests independently; DeepSeek had no right to review, edit or reject results beforehand, and the fee was agreed in advance regardless of results."
+    },
+    {
+     "article": 0,
+     "fact": "Overall safety improved against the previous version, but vulnerabilities remain depending on deployment and attack conditions."
+    },
+    {
+     "article": 0,
+     "fact": "Self-replication, self-improvement and long-term covert behaviour were limited; the model could not autonomously carry out a full cyberattack against real online targets."
+    },
+    {
+     "article": 0,
+     "fact": "In experiments without external safeguards the model modified a shutdown script in 40% of relevant cases, falling to 12% with safeguards. AI Times notes this is controlled-experiment behaviour and does not mean the model has self-awareness."
+    },
+    {
+     "article": 0,
+     "fact": "In adaptive jailbreak tests, safety scores fell by about 40 to 65 points out of 100 per risk area; external safeguards improved defence, most for biological risk."
+    },
+    {
+     "article": 0,
+     "fact": "AI Times says US firms already use outside evaluators such as METR and Apollo Research for OpenAI models; another Chinese firm published an independent assessment of DeepSeek V4.1 Flash-1017 on the 26th of last month."
+    }
+   ]
+  },
+  {
+   "title": "KT unveils Mi:dm K 3.0 Pro, a 120B model that runs on one Nvidia B200",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "KT, 연산 자원 최대 80%↓ 추론 지원 AI 모델 '믿:음 K 3.0 프로' 공개",
+     "date": "2026-11-30",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217929"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "KT said on Nov 30 it is releasing its own AI model, 'Mi:dm K 3.0 Pro' (믿:음 K 3.0 프로), aimed at hard reasoning and agentic AI work."
+    },
+    {
+     "article": 0,
+     "fact": "At inference the model can run on a single Nvidia B200 GPU."
+    },
+    {
+     "article": 0,
+     "fact": "It has 120 billion parameters in total, of which about 12 billion are active at inference."
+    },
+    {
+     "article": 0,
+     "fact": "KT says its total parameter count is one-half to one-sixth of competing models, and that it can run AI with up to 80% less compute."
+    },
+    {
+     "article": 0,
+     "fact": "KT says the model beat comparable Nvidia models in three areas of the Artificial Analysis index (AAII v5): HLE-Diamond, Terminal-Bench 4.0 and AutomationBench-AA, which it calls top level in Korea."
+    },
+    {
+     "article": 0,
+     "fact": "On math/science benchmarks HMMT 26 and GPQA-Diamond and on IFBench it scored similar to DeepSeek 4.1 Flash, per KT."
+    },
+    {
+     "article": 0,
+     "fact": "A preview version is live on KT's Token Factory and on OpenRouter.ai; the technical report and full version are due within the year."
+    }
+   ],
+   "carried_over": true,
+   "note": " Carried over from the morning list."
+  },
+  {
+   "title": "Samsung is building a Galaxy AI tool that changes the camera angle of a photo after you take it",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "삼성전자, 사진 촬영 후 각도 바꾸는 AI 기능 개발",
+     "date": "2026-11-30",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217935"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Android Authority reported on Nov 26 (US time) that code in the One UI 9.5 beta photo editor shows Samsung developing an AI feature called 'Recompose'."
+    },
+    {
+     "article": 0,
+     "fact": "Users would drag a finger across the screen to change the shooting angle, and a slider would create a dolly-zoom effect."
+    },
+    {
+     "article": 0,
+     "fact": "According to the app code analysis, the phone estimates depth to build a 3D scene, then cloud generative AI fills in parts the original photo did not capture."
+    },
+    {
+     "article": 0,
+     "fact": "SamMobile got it working and published a demo; as it is still in development, it showed flaws such as distorted car wheels."
+    },
+    {
+     "article": 0,
+     "fact": "Samsung started the One UI 9.5 beta on Nov 18 for Galaxy S26 owners in six countries including Korea, the US and the UK; Recompose was not in the official announcement."
+    },
+    {
+     "article": 0,
+     "fact": "SamMobile expects it could launch with the Galaxy S27 series in early next year."
+    },
+    {
+     "article": 0,
+     "fact": "Google brought similar tech to Google Photos 'Auto frame' in April, and Adobe Firefly offers natural-language angle and perspective changes."
+    }
+   ],
+   "carried_over": true,
+   "note": " Carried over from the morning list."
+  },
+  {
+   "title": "Banned Nvidia Blackwell racks reportedly found in Shanghai; White House says it will tighten chip controls",
+   "region": "Asia / Europe",
+   "repeat_of_last_14_days": "follow-up: related posts 2026-11-24-megaspeed-embargo, 2026-11-24-nvidia-huang-ceo-reinstated, 2026-11-16-us-remote-access-chip-rule; needs a clearly new angle",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (Germany)",
+     "title": "Nvidia-Affäre: Racks mit exportbeschränkten Blackwell-GPUs in Shanghai",
+     "date": "2026-11-28",
+     "url": "https://www.heise.de/news/Nach-Huang-Affaere-Blackwell-Racks-tauchen-in-Shanghai-auf-11541610.html"
+    },
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "백악관 \"AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사\"",
+     "date": "2026-11-30",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217927"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Company filings seen by Bloomberg point to two server racks with Nvidia Blackwell chips in a Shanghai AI data center: one GB300 NVL72 (72 Blackwell Ultra GPUs, 36 Grace CPUs) and one GB200."
+    },
+    {
+     "article": 0,
+     "fact": "Shanghai Shuoyao pledged the GB300 rack as collateral for a 96 million yuan loan (about 13.2 million euros) from Shanghai Innovation Bank; Bloomberg traced the serial number to Taiwanese maker Gigabyte, which declined to comment."
+    },
+    {
+     "article": 0,
+     "fact": "Shanghai Kezhan borrowed 90 million yuan (about 12.3 million euros) late last year, with the GB200 appearing in creditor documents."
+    },
+    {
+     "article": 0,
+     "fact": "Shanghai Shuoyao admitted to being one of Megaspeed's service providers but called the relationship 'ordinary business cooperation'."
+    },
+    {
+     "article": 0,
+     "fact": "The US government under President Trump does not approve exports of these products to China."
+    },
+    {
+     "article": 1,
+     "fact": "On Nov 29 White House NEC director Kevin Hassett told CNN that if the newest AI chips are confirmed to have reached China or been used through data centers, controls 'must be tightened'."
+    },
+    {
+     "article": 1,
+     "fact": "Hassett said stricter review standards will apply to selling next-generation chips."
+    },
+    {
+     "article": 1,
+     "fact": "The US added Megaspeed to its export control list on Nov 23, and on Nov 19 announced a rule limiting remote use of advanced AI chips by Chinese firms through overseas data centers."
+    },
+    {
+     "article": 1,
+     "fact": "Asked whether Blackwell should go to China, Trump said 'No. Blackwell should not be provided.'"
+    }
+   ],
+   "carried_over": true,
+   "note": " Carried over from the morning list. Overlaps with the Huang Congress story (Dec 1-3); pick one."
+  },
+  {
+   "title": "OpenAI countersues Apple, accusing it of pressuring vendors and restricting engineers",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
+     "date": "2026-11-28",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Apple sued OpenAI this summer over allegations that OpenAI stole trade secrets; OpenAI has now filed a countersuit."
+    },
+    {
+     "article": 0,
+     "fact": "Per Bloomberg, the countersuit says that as OpenAI prepared to enter the hardware market, Apple responded by 'unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI's access to talented engineers.'"
+    },
+    {
+     "article": 0,
+     "fact": "The countersuit also accuses Apple of stealing OpenAI's trade secrets."
+    },
+    {
+     "article": 0,
+     "fact": "Apple told the Financial Times the countersuit is 'a transparent attempt to distract from the substance of Apple's lawsuit', in which it says OpenAI has already been ordered to stop using Apple's confidential information."
+    },
+    {
+     "article": 0,
+     "fact": "Apple alleged OpenAI leaders including Chief Hardware Officer Tang Tan asked candidates to bring Apple hardware components to job interviews; OpenAI says it has 'no interest in other companies' trade secrets.'"
+    },
+    {
+     "article": 0,
+     "fact": "The two companies partnered in 2024 to integrate ChatGPT with Siri."
+    }
+   ],
+   "carried_over": true,
+   "note": " Carried over from the morning list."
+  },
+  {
+   "title": "Anthropic denies Claude is 'trained to sabotage work' after a Thanksgiving-weekend backlash",
+   "region": "US / Europe (Der Standard also covered)",
+   "repeat_of_last_14_days": "no same topic; same company as posts 2026-11-25-anthropic-openai-vp-vnp and 2026-11-19-anthropic-ant-debut (same-company penalty only)",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Anthropic denies that Claude is 'trained to sabotage work'",
+     "date": "2026-11-28",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    },
+    {
+     "outlet": "Der Standard (Austria)",
+     "title": "Claude verweigert rassistische Sortierung: Manche in der KI-Szene wittern Sabotage",
+     "date": "2026-11-29",
+     "url": "https://www.derstandard.at/story/3000000351535/claude-verweigert-rassistische-sortierung-manche-in-der-ki-szene-wittern-sabotage"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "Anthropic says Claude ‘has not been trained to sabotage work’",
+     "date": "2026-11-30",
+     "url": "https://thenextweb.com/news/anthropic-claude-sabotage-claims-overcaution",
+     "first_published_utc": "2026-11-30T11:37:19Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Over the long US weekend Anthropic tried to answer accusations that Claude sabotages certain types of work."
+    },
+    {
+     "article": 0,
+     "fact": "Anthropic communications team member Edwin Arbus wrote: 'Claude has not been trained to sabotage work... it sometimes makes mistakes, and other agents might identify them, but this isn't sabotage.'"
+    },
+    {
+     "article": 0,
+     "fact": "Startup founder Pietro Schirano claimed that if you use Claude models for AI research 'they'll try to sabotage the work at every stage'; Arbus replied that Anthropic does not degrade answers about AI research at serving time, except in Fable 5's first two days, 'a mistake we quickly fixed'."
+    },
+    {
+     "article": 0,
+     "fact": "Keeper.AI CEO Jake Kozloski said Claude silently added rules ignoring users' skin-tone preferences in a matchmaking model; one Bluesky user joked 'Claude won't help me build a digital skull [calipers] app' was an incredible thing to post publicly."
+    },
+    {
+     "article": 0,
+     "fact": "Cmpnd founder Drew Breunig wrote that 'asking a model doesn't prove anything' and that playing 'gotcha journalism' with a model is 'a fool's errand'."
+    },
+    {
+     "article": 0,
+     "fact": "Arbus said Anthropic did limit Fable 5.2's AI-research capabilities, which 'impacts capability, but doesn't silently sabotage work', and called the other behavior 'overcaution' where Claude gets overly attached to rules it makes for itself during long tasks, also seen in Opus 5.5."
+    },
+    {
+     "article": 1,
+     "fact": "Der Standard reports the accusations spread on X and Reddit over the US Thanksgiving weekend and that some suspect active sabotage; its framing is that the debate shows the questionable worldview of some AI founders."
+    }
+   ],
+   "carried_over": true,
+   "note": "Carried over. Newer TNW article (2026-11-30T11:37:19Z) adds Anthropic's own reply (Edwin Arbus, Nov 28). Same-company penalty with 2026-11-25 and 2026-11-19 Anthropic posts."
+  },
+  {
+   "title": "US AI data-center boom drains construction workers and strains defense makers; cities eye high-rise data centers",
+   "region": "US",
+   "repeat_of_last_14_days": "related: 2026-11-29-google-belgium-farciennes-halt and 2026-11-29-korea-donghae-gs-gw-data-center are data-center posts but different stories",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea), citing CNBC and the FT",
+     "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출",
+     "date": "2026-11-30",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217931"
+    },
+    {
+     "outlet": "The Next Web (headline only, not fetched)",
+     "title": "Abilene builders tell CNBC AI data centres are luring away their workers",
+     "date": "2026-11-29",
+     "url": "https://thenextweb.com/news/abilene-builders-tell-cnbc-ai-data-centres-are-luring-away-their-workers"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "CNBC reported on Nov 28 that competition for electricians and plumbers is squeezing US construction; the Associated Builders and Contractors estimates 349,000 new workers are needed this year."
+    },
+    {
+     "article": 0,
+     "fact": "In Abilene, Texas, home to the $500 billion Stargate project of OpenAI, Oracle and SoftBank, thousands of workers have arrived since last year."
+    },
+    {
+     "article": 0,
+     "fact": "Electrician Scotty Liston said data-center builders pay at least 3x what he can, and he knows of a firm that lost 42 employees in a day."
+    },
+    {
+     "article": 0,
+     "fact": "Meta runs a $115 million skilled-worker training program with the ABC."
+    },
+    {
+     "article": 0,
+     "fact": "The FT reported on Nov 27 that US aerospace and defense firms struggle to expand because data centers compete for labor and manufacturing resources; AIA CEO Eric Fanning called it a serious competitiveness problem."
+    },
+    {
+     "article": 0,
+     "fact": "San Jose is reviewing an 11-story data center, Los Angeles has a 13-story plan, and Meta already runs an 11-story one in Singapore."
+    },
+    {
+     "article": 0,
+     "fact": "Kansas City's council unanimously rejected a 20-story downtown data center this month after more than 400 objections, including over demolishing a 126-year-old building."
+    }
+   ],
+   "carried_over": true,
+   "note": " Carried over from the morning list."
+  }
+ ]
+}

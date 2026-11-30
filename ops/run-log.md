@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-11-30
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. 게시물: `2026-11-30-openai-india-copyright-appeal` (INDIA AI · POLICY, 점수 8 = 글로벌 3 + 숫자·날짜 2 + 아시아 3, 신선도 0). OpenAI가 인도 델리 고등법원에 "해외에서 이뤄진 AI 학습에는 인도 저작권법이 미치지 않는다"는 판단을 요청(ANI 소송 7월 판결 중 일부에 항소, 12/5 심리). 소스 The Next Web 단일(Reuters 중계, 원문 미열람), "Reuters reports, via TNW"로 귀속, 결과 예측 없음. 첫 게시 2026-11-30 09:49Z(10:49 Vienna), 19:20 기준 약 9시간 경과. 아침 일본 사이버 글(AI타임스)과 다른 회사·매체. 독자 영향 훅 없음. 편집장이 원한 태그 LAW는 lint가 허용하지 않아 POLICY 사용. 참고: 최근 14일에 OpenAI가 나온 글이 3개(11-23, 11-25, 11-28)라 회사 쏠림 있음
+2. 검수: fact 1차 통과, hook 7 통과, brand 통과 (재작업 0회). 작성자 지적 2건(슬라이드 5 "not yet settled", 슬라이드 3 fair dealing 설명)은 검수 전에 직접 수정함
+3. 커버: Higgsfield cinematic_studio_2_5 1장, 2크레딧 (오늘 합계 4/6: 아침 2 + 저녁 2, 이달 합계 약 132/140, 재생성 없음). 사람·글자·로고 없음. designer 서브에이전트에 Higgsfield 도구가 없어 내가 직접 생성
+4. 신규 미국 오후 대형 기사 없음. 읽기 불가: Euractiv·Meta AI·DeepL·JoongAng 피드 실패, Sifted·Politico Europe 403, Reuters·Nikkei·SCMP는 구글뉴스 리다이렉트만
+5. 예비: `posts/_backlog/2026-11-30-evening-runners-up.md` (DeepSeek V4 Pro 독립 안전 평가, KT Mi:dm K 3.0 Pro, Riverlane 1.4억 달러, Queensland 데이터센터 보류, Huang 의회 12/3 이후)
+6. 브랜치: 시스템 지침에 따라 `daily/2026-11-30-evening` 대신 `claude/inspiring-darwin-ybxslh`. 이달 크레딧 한도 근접(132/140): 내일부터 재생성 여유 적음
+자세한 기록
+- 후보 신규 5 + 넘어온 6, 1순위 openai-india-copyright-appeal(ready), 넘어온 ready 글 없음(아침 글 published)
+- 머지: PR render 체크 후 원문 재확인해 머지 시도
+
 ## [아침 보고] 2026-11-30
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(11-29) 도달 143 · 팔로워 2 · 링크 클릭 0 · 최고 도달 2026-11-29-google-belgium-farciennes-halt (108)
