@@ -1,0 +1,136 @@
+{
+  "id": "2026-11-30-openai-india-copyright-appeal",
+  "date": "2026-11-30",
+  "category": "POLICY",
+  "status": "draft",
+  "korean_refs": [],
+  "cover": {
+    "tag": "INDIA AI · POLICY",
+    "headline": [
+      "OPENAI SAYS",
+      "LAW STOPS **ABROAD**"
+    ],
+    "hook_options": [
+      [
+        "OPENAI SAYS",
+        "LAW STOPS **ABROAD**"
+      ],
+      [
+        "OPENAI VS",
+        "INDIA'S **ANI**"
+      ],
+      [
+        "5 DEC: OPENAI",
+        "FACES **INDIA**"
+      ],
+      [
+        "\"OUTSIDE INDIA\"",
+        "SAYS **OPENAI**"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "rivalry",
+      "number",
+      "quote"
+    ],
+    "hook_type": "claim",
+    "hook_pick_reason": "Names OpenAI and states its actual argument (Indian copyright law cannot reach AI training done on servers abroad, slide 2) without predicting an outcome. It is the only option that carries the story's point. The rivalry option is accurate (ANI brought the case, slide 2) but says nothing about the dispute. The date option is supported (slide 6) but is weaker. The quote option (OpenAI's 'outside the territory of India', slide 4) is paraphrased on the cover and weaker. No reader-impact hook: the article states no effect on ordinary readers (what they pay, use or risk); it covers a court appeal over copyright and where AI training happens.",
+    "image_prompt": "Cinematic wide shot of a golden scale of justice standing over a glowing server hall, rows of illuminated server racks stretching into the distance, an abstract Indian-style sandstone arch framing the scene, warm amber light and soft haze, deep blue shadows. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261130_182004_110e6541-e47c-4f6e-97f6-258414fc4dc1.png"
+  },
+  "slides": [
+    {
+      "kicker": "The filing",
+      "title": "OpenAI takes on India's law",
+      "body": [
+        "OpenAI has asked the **Delhi High Court** to rule that India's copyright law cannot reach AI training done on servers abroad, Reuters reports, via The Next Web. The filing is dated 21 November."
+      ]
+    },
+    {
+      "kicker": "The case",
+      "title": "A July ruling, in part",
+      "body": [
+        "The filing challenges **part** of a July ruling in a case brought by ANI, India's largest news agency. The court found OpenAI's use of ANI's articles to train ChatGPT was covered by a fair-dealing exemption for research."
+      ]
+    },
+    {
+      "kicker": "The catch",
+      "title": "But Indian law still applied",
+      "body": [
+        "The court also held Indian law applied because the content was **accessed from India**. OpenAI wants that second part overturned, arguing access alone does not breach copyright."
+      ]
+    },
+    {
+      "kicker": "Both sides",
+      "title": "Two quotes, one question",
+      "body": [
+        "OpenAI said the training claim \"admittedly concerns acts occurring entirely outside the territory of India.\" ANI told Reuters the appeal will test whether a corporation \"earning billions of dollars\" can shelter behind **fair dealing**."
+      ]
+    },
+    {
+      "kicker": "The stakes",
+      "title": "India is a huge ChatGPT market",
+      "body": [
+        "TNW says India is one of ChatGPT's biggest markets by users. A win for OpenAI would leave Indian publishers **little room** to challenge offshore training in their own courts. The appeal is undecided."
+      ]
+    },
+    {
+      "kicker": "What's next",
+      "title": "Hearing is set for 5 December",
+      "body": [
+        "ANI sued in November 2024. Publishers, media groups and music labels T-Series and Saregama have **sought to join**. An Indian government panel has proposed charging AI firms for training on copyrighted work. The appeal is due **5 December**."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "OpenAI has asked the Delhi High Court to rule that India's copyright law cannot reach AI model training carried out on servers abroad, Reuters reports. The filing, dated from 21 November, challenges part of a July ruling in the copyright case brought by Indian news agency ANI."
+    },
+    {
+      "source": 0,
+      "text": "The court found OpenAI's use of ANI's articles to train ChatGPT was covered by a fair-dealing exemption for research. At the same time, it held that Indian law applied because the content was accessed from India."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI now wants the second part overturned, as simply accessing content does not breach copyright, the company argues, and the law does not stretch to training that happens overseas."
+    },
+    {
+      "source": 0,
+      "text": "'The training claim admittedly concerns acts occurring entirely outside the territory of India,' OpenAI said in the filing, according to Reuters."
+    },
+    {
+      "source": 0,
+      "text": "The appeal will test 'whether a corporation earning billions of dollars can shelter behind the fair dealing exception for private use and research', ANI told Reuters."
+    },
+    {
+      "source": 0,
+      "text": "India is one of ChatGPT's biggest markets by user numbers, and a win for OpenAI would leave Indian publishers with little room to challenge offshore training in their own courts."
+    },
+    {
+      "source": 0,
+      "text": "ANI filed the original lawsuit in November 2024. Book publishers, media groups, and Bollywood music labels including T-Series and Saregama have sought to join the proceedings. An Indian government panel has separately proposed charging AI firms for training on copyrighted work."
+    },
+    {
+      "source": 0,
+      "text": "The Delhi High Court is due to hear the appeal on 5 December."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "OpenAI challenges Indian copyright ruling over AI training done abroad",
+      "date": "Nov 30, 2026",
+      "url": "https://thenextweb.com/news/openai-india-copyright-overseas-ai-training"
+    }
+  ],
+  "caption": "OpenAI has asked the Delhi High Court to rule that India's copyright law cannot reach AI training done on servers abroad, Reuters reports, via The Next Web.\n\nThe appeal challenges part of a July ruling in a case brought by ANI, India's largest news agency. It is not decided.\n\n→ The court found OpenAI's use of ANI's articles was covered by a fair-dealing exemption for research, but held Indian law applied because the content was accessed from India\n→ OpenAI says the training claim concerns acts \"entirely outside the territory of India\"\n→ The Delhi High Court is due to hear the appeal on 5 December\n\nShould an AI company's copyright duties depend on where its servers are?\n\nSource: The Next Web, \"OpenAI challenges Indian copyright ruling over AI training done abroad\", Nov 30, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#OpenAI",
+    "#AICopyright",
+    "#IndiaAI"
+  ],
+  "threads_caption": "OpenAI has asked the Delhi High Court to rule that India's copyright law cannot reach AI training done on servers abroad.\n\nIt challenges part of a July ruling in ANI's case. The hearing is 5 December.\n\nSource: The Next Web, \"OpenAI challenges Indian copyright ruling over AI training done abroad\". #OpenAI"
+}
