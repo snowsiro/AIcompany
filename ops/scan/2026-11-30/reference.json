@@ -1,0 +1,523 @@
+{
+ "fetched_at": "2026-11-30T04:47:43.977Z",
+ "hours": 48,
+ "accounts": [
+  {
+   "username": "ai.trend.kr",
+   "followers": 289287,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 507,
+    "median_comments": 77
+   },
+   "posts": [
+    {
+     "timestamp": "2026-11-30T04:46:54+0000",
+     "url": "https://www.instagram.com/p/DgWlHRXEuxF/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": null,
+     "comments": 0,
+     "multiple": 0,
+     "multiple_basis": "comments",
+     "caption_start": "수상 소감도, 앙코르 무대도 없는 1위였어요 🎤 지난 29일 SBS 인기가요 1위는 ‘꿈꾸던 어른이 되었나요?’였어요. 음악 생성 AI 수노로 멜로디와 보컬을 만든 프로젝트 ‘머무르’의 곡이죠. 기획과 작사는 프로듀싱팀 글로리웨이브가 맡았고요. 음반·SNS·실시간 투표는 0점이었지만, 음원 점수 4,883점으로 아일릿·투모로우바이투게더를 제쳤습니다. 숏폼에서 입소문이 나면서 멜론 톱100 1위까지 오른 곡이거든요. ”좋은 노래면 그만“이라는 반응과 ”실제 가수와 같은 기준으로 세는 게 맞나“라는"
+    },
+    {
+     "timestamp": "2026-11-30T02:57:14+0000",
+     "url": "https://www.instagram.com/p/DgWYj_tj5Hk/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 182,
+     "comments": 6,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "수능 점수만으로 대학 가는 길, 점점 좁아집니다 🎓 카이스트와 서울대가 2028학년도부터 입시를 바꿉니다. 카이스트는 수능 성적만으로 뽑던 15명 전형을 없애고 학교장 추천 전형으로 옮기는데요. 일반전형에선 대면 면접이 60%를 차지합니다. 서울대는 수시 지역균형 전형의 수능 최저학력기준을 없애고, 정시 일반전형에서도 수능에 더해 교과 이수 내용과 학업 역량을 함께 보죠. AI 시대, 점수보다 과정을 보겠다는 흐름이지만, 면접·교과 준비가 새 부담이 될 수 있다는 우려도 있어요. 두 대학 모두 "
+    },
+    {
+     "timestamp": "2026-11-30T00:59:58+0000",
+     "url": "https://www.instagram.com/p/DgWLJFxD98u/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 216,
+     "comments": 101,
+     "multiple": 0.6,
+     "multiple_basis": "likes+comments",
+     "caption_start": "매일 콘텐츠 만드는 30만 채널 에디터들은 어떤 AI를 켜 놓을까요?🎄 저희는 힉스필드 광고로 크레딧을 받기도 하지만, 여러 에디터가 함께 쓰려고 울트라를 따로 구독하고 있어요. 동시 생성이 늘어나 작업이 훨씬 편해지거든요. 모델마다 맡은 포지션도 있습니다. 인물의 첫 장은 소울, 디테일 수정은 시드림 5.5, 움직이는 썸네일은 클링 4.0, 긴 컨셉 영상은 시댄스 2.5가 맡아요. 크레딧이 빠듯할 땐 MAGI-2로 시안부터 뽑는 게 저희 순서죠. 이번 사이버먼데이에는 힉스필드를 최대 75% 할"
+    },
+    {
+     "timestamp": "2026-11-29T13:00:31+0000",
+     "url": "https://www.instagram.com/p/DgU4zzHDzwQ/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 515,
+     "comments": 312,
+     "multiple": 1.6,
+     "multiple_basis": "likes+comments",
+     "caption_start": "하루 4만 토큰, 인기 AI 다섯 개를 골라 쓰는 곳이 생겼어요. 🎁 EBS가 지난 11월 26일 새로 연 ’AI이솦‘인데요, 과학기술정보통신부 예산을 지원받아 운영하는 전 국민 무료 AI 교육 플랫폼입니다. 여기서 챗GPT·제미나이·클로드에 국산 AI 엑사원·솔라까지, 다섯 가지 AI를 한 화면에서 골라 쓸 수 있어요. 나이 제한 없이 누구나 가입할 수 있고, 처음 한 번 본인 인증만 하면 바로 시작이에요. 같은 질문을 여러 AI에 던져 답을 비교할 수 있고, 이미지는 제미나이를 통해 만들 수"
+    },
+    {
+     "timestamp": "2026-11-29T08:00:03+0000",
+     "url": "https://www.instagram.com/p/DgUWguyEW2e/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 1326,
+     "comments": 56,
+     "multiple": 2.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI가 인간이 167년 동안 못 푼 문제에 도전장을 내밀었어요 🧮 앤트로픽 수학자가 클로드와 함께 수학 최대 난제 ‘리만 가설’을 증명했다고 발표했고, 약 1,700만 줄짜리 증명 코드는 컴퓨터 검증까지 통과했어요. 이제 사람 수학자들의 최종 검토만 남았어요. 반대로 증시는 휘청였어요. AI 투자가 정말 돈이 되느냐는 걱정에 나스닥이 하루 5% 넘게 떨어졌고, 막 상장한 앤트로픽도 다음 날 약 9% 내렸어요. 한 주간의 AI 소식이 더 궁금하다면 댓글에 ‘에트’ 남겨주세요. 이번 주 핵심 소식과"
+    },
+    {
+     "timestamp": "2026-11-29T05:53:04+0000",
+     "url": "https://www.instagram.com/p/DgUH48bEbNu/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 199,
+     "comments": 77,
+     "multiple": 0.5,
+     "multiple_basis": "likes+comments",
+     "caption_start": "최신 AI 편집 기능들을 조합한 편집 툴이 나왔어요. 🎬 그냥 찍은 영상도 시네마틱하게, 찍어 둔 영상 하나만 올리면 컷이 자동으로 나뉘고 바꾸고 싶은 구간에만 효과를 얹을 수 있어요. 1️⃣ Swap person — 고른 구간의 인물만 교체 2️⃣ 장소 변경 — 구도는 그대로, 배경만 새 장소로 3️⃣ Change angle — 같은 순간을 다른 각도에서 4️⃣ Move camera — 고정 컷에 dolly·orbit 같은 무빙 5️⃣ Relight — 시간대·색·빛 방향을 다시 6️⃣ 프롬프"
+    },
+    {
+     "timestamp": "2026-11-29T01:16:53+0000",
+     "url": "https://www.instagram.com/reel/DgToL7AP_q2/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 37,
+     "multiple": 0.5,
+     "multiple_basis": "comments",
+     "caption_start": "좋아요 3개 받을 글, 올리기 전에 고치는 방법 ✍️ 콘텐츠 올리고 좋아요가 3개뿐이면 독자가 어디서 넘겼는지도 모른 채 다음 글을 쓰게 돼요. 데모 영상을 낸 뒤 24시간 안에 3,000만 위안(약 60억 원) 투자가 결정된 중국의 미로피쉬(MiroFish)가 있습니다. AI 여러 명에게 반응을 먼저 물어보는 프로그램이에요. 이 방식을 프롬프트 하나로 따라 해 봤어요. 유튜브에서 좋아요가 3개였던 에트의 예전 글 하나를 AI 독자 50명에게 보여 줬더니, 넘긴 이유 1위는 ”내 업무나 관심사와 "
+    },
+    {
+     "timestamp": "2026-11-28T09:49:29+0000",
+     "url": "https://www.instagram.com/reel/DgR-DFTy7NE/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 87,
+     "multiple": 1.1,
+     "multiple_basis": "comments",
+     "caption_start": "클로드 스킬, 깔기 전에 이 한마디만 더 물어보세요 🔍 좋다는 스킬은 많고, 설치 수가 많으면 믿고 깔게 되죠. 그런데 스킬은 클로드와 같은 권한으로 움직여서 사전 확인이 꼭 필요해요. 마음에 드는 스킬을 찾았다면, 깔기 전에 클로드에게 이렇게 말해 보세요. ”이 스킬 파일 끝까지 읽고, 위험한지 확인해 줘“ 클로드가 스킬 안을 읽고, 내 정보를 밖으로 보내거나 몰래 다른 일을 시키는 부분이 있는지 알려 줘요. 에디터가 PPT 스킬을 확인해 봤더니, 위험한지부터 원본 파일을 덮어쓸 수 있다는 주"
+    }
+   ]
+  },
+  {
+   "username": "sdk.kim.builds",
+   "followers": 70755,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 26,
+    "median_comments": 11
+   },
+   "posts": [
+    {
+     "timestamp": "2026-11-30T02:02:43+0000",
+     "url": "https://www.instagram.com/p/DgWSSouCvs1/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 186,
+     "comments": 56,
+     "multiple": 9.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "지피티, 제미나이, 클로드. 하나씩 구독하면 매달 3만 원 안팎, 여러 개 쓰면 10만 원 가까이 나갑니다. EBS가 11월 26일 'AI이솦'을 열었습니다. 과기부 예산으로 만든 전 국민 무료 AI 학습 사이트예요. → 지피티·제미나이·클로드에 LG 엑사원, 업스테이지 솔라까지 다섯 개를 한 화면에서 → 같은 질문을 다섯 AI에 돌려 답을 비교할 수 있고 → 제미나이를 고르면 그림도 만들어 줍니다 쓰는 법 1. 검색창에 'AI이솦' (주소 ebsai.co.kr) 2. 회원가입 또는 EBS 아이디"
+    },
+    {
+     "timestamp": "2026-11-30T01:02:40+0000",
+     "url": "https://www.instagram.com/reel/DgWLXEsBtxv/",
+     "type": "VIDEO",
+     "likes": 15,
+     "comments": 11,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 94년생 아저씨가 90년대 그 집으로 돌아가 봤어요 90년대 24평 복도식 아파트 평면도를 Claude에 넣고 ① Blender로 3D 집짓기 ② 평면도 위에 카메라 동선 긋기 ③ 방마다 사진 고정 (체리색 몰딩, 꽃무늬 벽지, 노란 장판, 형광등 불빛) ④ Higgsfield MCP로 Seedance 2.5 불러서 집들이 영상 완성 11월 30일 사이버먼데이 하루만 힉스필드 구독 최대 75% 할인이에요. 나중에 따라 해 보시려면 저장해 두세요. higgsfield.ai #Higgsfiel"
+    },
+    {
+     "timestamp": "2026-11-28T09:04:41+0000",
+     "url": "https://www.instagram.com/reel/DgR47gABk9O/",
+     "type": "VIDEO",
+     "likes": 18,
+     "comments": 1,
+     "multiple": 0.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 마케팅팀은 없고 예산은 커피 한 잔일 때 🐶 드리미나 마케팅 스튜디오로 수제 간식 광고 영상을 만들고, CapCut PC 에디트파일럿한테 말로 편집을 시켰어요. 세로 변환부터 블프 버전, A/B 버전까지 한 번에. CapCut + Dreamina, 커피 한 잔 값도 안 들어요. 데스크톱으로 가입하면 CapCut Pro 첫 달 2,000원. 👉 프로필 링크에서 Dreamina랑 CapCut PC 써 보세요 #CapCutDidThat #CapCutEditPilot #Dreamina #Sma"
+    },
+    {
+     "timestamp": "2026-11-28T06:02:20+0000",
+     "url": "https://www.instagram.com/reel/DgRkEcfBlF6/",
+     "type": "VIDEO",
+     "likes": 1,
+     "comments": 0,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "그록 봇이 50달러를 5천 달러로 만들었대요. 이거 보고 내 돈 넣을까 했다면 잠깐만요. 근거라고 걸린 건 조회 120만짜리 X 글 하나예요. 이걸로 터진 릴스까지 있어서 솔깃하죠. 그 릴스를 6초에서 멈춰 봤어요. ━━━━━━━━━━━━━━━━ ① 말로는 5천 달러 넘는대요 → 근데 화면 잔고는 57.47달러예요 ② 그 릴스 만든 사람이 같은 전략을 옛날 차트로 돌려 봤대요 → 50달러가 38.53달러로 줄었어요 ③ AI한테 진짜 돈을 맡긴 대회도 있었어요 → AI 6개에 1만 달러씩 줬더니 6"
+    }
+   ]
+  },
+  {
+   "username": "moodmode.ai",
+   "followers": 165400,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 885.5,
+    "median_comments": 16
+   },
+   "posts": [
+    {
+     "timestamp": "2026-11-30T03:57:53+0000",
+     "url": "https://www.instagram.com/reel/DgWfbDgRi0p/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 11,
+     "multiple": 0.7,
+     "multiple_basis": "comments",
+     "caption_start": "카메라 길은 제가 정하고, 장면은 AI가 찍게 해봤어요.. #광고 프롬프트만 넣으면 카메라가 마음대로 움직이잖아요. 빌딩 위에서 내려와 버스 밑을 지나고, 카페 문까지 통과하는 길을 말로 설명하면 매번 다른 데로 갑니다. 그래서 순서를 바꿨어요. 1. Claude에게 ”서울 대로변을 블렌더로 만들어줘“라고 하면 회색 빌딩, 도로, 버스, 카페까지 장면을 만들어줍니다. 블렌더를 몰라도 돼요. 2. 카메라가 지나갈 길을 한 줄로 정합니다. 눈높이, 속도, 회전까지 이 단계에서 끝나요. 3. 그 회색 "
+    },
+    {
+     "timestamp": "2026-11-29T23:10:05+0000",
+     "url": "https://www.instagram.com/reel/DgV-l0ZBe6Q/",
+     "type": "VIDEO",
+     "likes": 72,
+     "comments": 1,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "2025년 강연인데 지금 상황 그대로네요.. 2025년 박태웅 의장 강연이에요. AI 커닝 사태를 두고 학생들 양심 문제로만 보면 안 된다고 했어요. 시험은 원래 ’어디까지 이해했는지‘ 확인하려고 치는 건데, 한국에선 소고기 돼지고기처럼 등급 매겨서 파는 데 쓰고 있다고 말해요. 그래서 시험 하나가 깨지니까 대학 교육 전체가 무너진 것처럼 느껴진다는 거죠. AI 시대에 맞지 않는 교육을 해왔다는 증거라고요. 여러분은 AI 커닝 사태, 누구 책임이 더 크다고 보세요? Original by 세바시 ·"
+    },
+    {
+     "timestamp": "2026-11-29T12:05:25+0000",
+     "url": "https://www.instagram.com/reel/DgUycLBxLX-/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 5,
+     "multiple": 0.3,
+     "multiple_basis": "comments",
+     "caption_start": "배우도 촬영팀도 없이 30초 드라마 한 편 만드는 법. #광고 higgsfield.ai 에 새로 나온 MAGI-2로 만든 30초짜리예요. 대사, 빗소리, 음악까지 따로 붙인 거 하나 없이 한 번에 같이 나왔어요. 만드는 법은 간단해요. 1. 힉스필드 들어가서 모델을 MAGI-2로 고르고 2. 인물 사진이랑 분위기 영상을 레퍼런스로 넣어요. 이렇게 넣으면 30초 내내 얼굴이 안 바뀌어요. 3. 장면이랑 대사를 적고 길이를 30초로 맞춰서 생성하면 끝이에요. 영상 따로, 목소리 따로 만들어서 입 모양"
+    },
+    {
+     "timestamp": "2026-11-29T00:20:05+0000",
+     "url": "https://www.instagram.com/reel/DgTh2uOBn-9/",
+     "type": "VIDEO",
+     "likes": 50919,
+     "comments": 423,
+     "multiple": 58,
+     "multiple_basis": "likes+comments",
+     "caption_start": "아무도 몰랐던 탕구리의 비밀.. 쓰러진 엄마 리자몽 옆에서 파이리가 꼬리 불꽃 하나로 밤을 버텨요. 엄마 품에 기대 잠들었다가 눈을 떠 보니 곁에 남은 건 뼈뿐이에요. 그리고 파이리는 그 두개골을 머리에 써요. 탕구리의 뼈 가면이 사실 엄마 것이었다면, 하는 팬의 상상을 AI 영상으로 옮긴 작품이에요. 공식 설정은 아니에요. Original by virtualiteur Edited by moodmode.ai"
+    },
+    {
+     "timestamp": "2026-11-28T12:46:41+0000",
+     "url": "https://www.instagram.com/reel/DgSSXmxz6mU/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 7,
+     "multiple": 0.4,
+     "multiple_basis": "comments",
+     "caption_start": "내 사진 속 캐릭터가 직접 움직인다면 #광고 사진을 캐릭터 그림으로 바꾸고 트리포에서 3D로 만들었어요. 완성한 모델은 클로드 Opus로 만든 웹 화면에 넣었어요. 캐릭터를 바꾸고 동작을 눌러 재생할 수 있어요. Tripo Studio 초대 코드 TDXZKR로 가입하면 500 보너스 크레딧을 받을 수 있어요. 블랙프라이데이 기간은 11월 23일~12월 4일이에요. 공식 화면의 종료 시각은 한국시간 12월 4일 오후 3시예요. 가입 후 24시간 안에 Pro 또는 Max 요금제를 구매하면 최대 65%"
+    },
+    {
+     "timestamp": "2026-11-28T10:25:21+0000",
+     "url": "https://www.instagram.com/p/DgSCQVpkVe7/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 2428,
+     "comments": 3907,
+     "multiple": 7.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 공부에다가 0원으로 유료급 모델 사용까지 ㄷㄷ EBS가 정부 예산으로 만든 AI 학습 사이트를 이번 주에 열었어요. 챗GPT, 클로드, 제미나이에 국산 AI 두 개까지, 다섯 개를 한 화면에서 무료로 써 볼 수 있어요. 같은 질문을 여러 AI에 넣어 보면 어느 AI가 내 일에 맞는지 결제 전에 바로 보여요. 강의도 왕초보부터 고급까지 연말까지 400편이 올라와요. 처음 한 번 본인인증만 하면 되고, 하루에 쓸 수 있는 양은 정해져 있어요. 아무 댓글이나 남겨주시면 가입부터 AI 실습 여는 법"
+    },
+    {
+     "timestamp": "2026-11-28T05:32:57+0000",
+     "url": "https://www.instagram.com/p/DgRgy0IEa9d/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 251,
+     "comments": 610,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "요금제 올리기 전에 이 설정법부터 먼저 하세요 클로드 코드에 고성능 모델 하나로 다 시키면 파일 찾기 같은 잡일에도 제일 비싼 모델이 돌아요. 앤트로픽 공식 블로그에 일을 나눠 맡기는 방법이 나와 있어요. 평소엔 소넷이 코드를 쓰고, 잔심부름은 하이쿠가 하고, 진짜 막히는 순간에만 고성능 모델이 짧게 조언하고 빠져요. 아직 실험 기능이라 조언하는 동안은 그만큼 사용량이 들어요. 그래도 처음부터 끝까지 고성능 모델로 돌리는 것보다 훨씬 덜 닳고, 계획이 중요한 긴 작업일수록 차이가 커요. 아무 댓글"
+    },
+    {
+     "timestamp": "2026-11-28T04:47:48+0000",
+     "url": "https://www.instagram.com/reel/DgRbk2Gxe2c/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 13,
+     "multiple": 0.8,
+     "multiple_basis": "comments",
+     "caption_start": "AI 영상 구도, 이제 뽑기 운에 맡기지 마세요. #광고 아래 회색 화면이 제가 블렌더에 잡아둔 구조예요. 건물 몇 개, 길, 카메라 움직임만 있는 상태요. 블렌더를 몰라도 괜찮아요. AI한테 ”골목을 앞으로 걸어가는 카메라 만들어줘“라고 말로 시키면 장면을 같이 만들어줍니다. 이 영상을 higgsfield.ai 에 새로 나온 MAGI-2 레퍼런스로 넣으면 카메라 높이, 속도, 꺾이는 타이밍은 블렌더 그대로 따라가고 배경, 조명, 인물, 날씨는 MAGI-2가 채워요. 원하는 구도를 미리 짜놓고 시"
+    }
+   ]
+  },
+  {
+   "username": "trenddalkak.ai",
+   "followers": 67193,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 329,
+    "median_comments": 74
+   },
+   "posts": []
+  },
+  {
+   "username": "prompt_what",
+   "followers": 266703,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 162,
+    "median_comments": 44
+   },
+   "posts": [
+    {
+     "timestamp": "2026-11-30T04:28:31+0000",
+     "url": "https://www.instagram.com/p/DgWjAofowzp/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 82,
+     "comments": 4,
+     "multiple": 0.5,
+     "multiple_basis": "likes+comments",
+     "caption_start": "아이돌을 제친 인기가요 1위, 노래한 사람은 없었습니다 🎤 지난 일요일 SBS 인기가요 1위는 AI 음악 프로젝트 머무르의 곡이었는데 기획과 가사는 사람이 맡고 목소리는 음악 생성 AI 수노로 만들었어요. 4,997점 가운데 4,883점이 음원 점수였고 음반·SNS·실시간 투표는 0점이라 팬덤의 표 없이 노래를 들은 사람 수만으로 올라온 1위입니다. 진짜 1위는 무대 위 가수들이라는 쪽과 들은 사람이 고른 결과라는 쪽이 갈리는데 AI 곡의 음악방송 1위, 인정과 무효 중 여러분의 생각을 댓글로 "
+    },
+    {
+     "timestamp": "2026-11-30T04:06:28+0000",
+     "url": "https://www.instagram.com/reel/DgWgaOcsL9S/",
+     "type": "VIDEO",
+     "likes": 40,
+     "comments": 4,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "비에 젖은 폐허에 뼈 가면을 얹은 파이리 한 마리가 서 있습니다 🦴 virtualiteur가 탕구리의 뼈 가면이 어디서 왔을지 상상해 만든 AI 영상인데 쓰러진 리자몽 곁에서 꼬리 불로 밤을 지키던 파이리의 하룻밤을 담았어요. 원본만 950만 번 넘게 재생됐고 다시 올라온 영상까지 합치면 1000만 회를 넘겼습니다. 원작자의 계정 virtualiteur도 함께 확인해보세요! A lone Charmander in a skull mask stands in the rainy ruins 🦴 virtu"
+    },
+    {
+     "timestamp": "2026-11-30T04:02:59+0000",
+     "url": "https://www.instagram.com/reel/DgWgAVBhBUW/",
+     "type": "VIDEO",
+     "likes": 1,
+     "comments": 2,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "댓글 남겨주시면 만드는 법 보내드릴게요! 수줍게 털어놓는 인터뷰부터 빌라의 밤 테라스, 눈물 고인 마지막 고백까지 21초가 한 편으로 이어지는데 AI 영상 사이트 빠나나에서 Seedance 2.5에 얼굴 사진 두 장만 넣으면 옷과 장소는 프롬프트가 장면마다 새로 입혀서 누구든 출연자가 돼요. 얼굴 준비하는 법과 21초 프롬프트 전문까지 정리본에 그대로 담아 DM으로 보내드립니다. Leave a comment and I'll send you how to make it! From a shy inter"
+    },
+    {
+     "timestamp": "2026-11-30T01:44:34+0000",
+     "url": "https://www.instagram.com/reel/DgWQKM6JgJQ/",
+     "type": "VIDEO",
+     "likes": 26,
+     "comments": 13,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "따라 만든 모션그래픽이 자꾸 원본과 어긋난다면? 📏 리애니메이트는 사이트 주소나 화면 녹화만 주면 움직임이 언제 시작해 몇 초 걸리고 어디서 빨라지는지 재서 내 프로젝트 코드로 다시 만들어 주는 무료 클로드 코드 스킬이에요. 만든 걸 다시 찍어 원본과 한 장면씩 맞대 보고 다르면 알아서 고치는데 버셀 툴바를 따라 만든 예제에선 417장면이 모두 같았다고 합니다. 설치 명령어부터 첫 요청 문장까지 아무 댓글 남겨주시면 DM으로 전부 보내드릴게요! If the motion you copied kee"
+    },
+    {
+     "timestamp": "2026-11-29T13:08:31+0000",
+     "url": "https://www.instagram.com/p/DgU5uWUI14Y/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 256,
+     "comments": 28,
+     "multiple": 1.8,
+     "multiple_basis": "likes+comments",
+     "caption_start": "이제 사람 손이 필요없다는 말이 나온 한 주입니다 🔧 클로드는 자기 API 서버를 Rust로 직접 다시 짜서 요청당 CPU를 약 70% 줄였고, 코드 검토부터 병합 판단까지 맡는 Claude Ship도 베타로 나왔어요. 오픈AI의 GPT-6는 실험실에서 실제로 표적에 붙는 단백질을 설계했습니다. 엔비디아에는 젠슨 황이 돌아왔고, 비밀번호 관리 앱 1Password는 해킹 피해를 알렸어요. PC에 설치하는 클로드 앱, 힉스필드 독점 MAGI-2, 조회수 9,500만을 넘긴 두더지 아빠 AI 단편,"
+    },
+    {
+     "timestamp": "2026-11-29T09:20:36+0000",
+     "url": "https://www.instagram.com/p/DgUfpApoybu/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 8318,
+     "comments": 1284,
+     "multiple": 59.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "EBS가 유료 AI 5종을 전부 무료로 풀었습니다 🎓 지난 26일 문을 연 EBS의 AI 교육 사이트 AI이솦에는 챗GPT·제미나이·클로드에 국산 엑사원·솔라까지 들어 있는데 EBS 아이디로 가입해 본인인증만 한 번 거치면 바로 질문할 수 있고 강의 영상 옆 AI 학습창에서는 막힌 부분을 그 자리에서 물어 볼 수 있어요. 에디터가 회의록 요약법을 챗GPT와 제미나이에 똑같이 물어보니 챗GPT는 결정·실행·미결 세 줄부터, 제미나이는 작성 꿀팁까지 길게 답했고 가입 순서부터 비교용 첫 질문 3가지"
+    },
+    {
+     "timestamp": "2026-11-29T07:23:53+0000",
+     "url": "https://www.instagram.com/p/DgUSSOPkRGK/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 687,
+     "comments": 55,
+     "multiple": 4.6,
+     "multiple_basis": "likes+comments",
+     "caption_start": "GPT에서 갈아탈 만큼 좋아졌다는 Gemini 4 Neon, 활용 사례 7가지 🔥 AI 밈에선 늘 놀림감이던 Gemini였는데 구글이 이달 새 모델 Neon을 내놓자 직접 써 본 결과가 각종 커뮤니티에 연달아 올라오고 있어요. Rails를 만든 개발자 DHH는 자기 리눅스 부팅 시간을 절반으로 줄였다고 인증했고 구글은 실제 지도 데이터로 시부야를 달리는 3D 게임을 만들었습니다. 인생 꿀팁 답변 하나로 415만 뷰가 나온 글을 포함해 나머지 사례 다섯 개도 카드에 담았으니 Gemini Neon을"
+    },
+    {
+     "timestamp": "2026-11-29T06:02:35+0000",
+     "url": "https://www.instagram.com/reel/DgUI5c1BIeP/",
+     "type": "VIDEO",
+     "likes": 1387,
+     "comments": 156,
+     "multiple": 9.5,
+     "multiple_basis": "likes+comments",
+     "caption_start": "요양병원 병실에 저승사자 4명이 들이닥쳤습니다 💀 해외에서 수천만 조회수가 나온 할머니와 저승사자 영상을 한국 요양병원으로 옮겨 온 AI 숏드라마입니다. 할머니 사진과 병실 사진 두 장에 프롬프트 하나만 붙이고 영상 모델 Seedance 2.5로 생성하면 초보자도 이런 결과물을 한 번에 얻을 수 있어요. 4 grim reapers just burst into a nursing hospital room 💀 The grandma vs grim reaper video with tens of mill"
+    },
+    {
+     "timestamp": "2026-11-29T03:28:17+0000",
+     "url": "https://www.instagram.com/reel/DgT3RYPKYkV/",
+     "type": "VIDEO",
+     "likes": 20,
+     "comments": 2,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "요양병원 병실에 저승사자 4명이 들이닥쳤습니다 💀 해외에서 수천만 조회수가 나온 할머니와 저승사자 영상을 한국 요양병원으로 옮겨 온 AI 숏드라마입니다. 할머니 사진과 병실 사진 두 장에 프롬프트 하나만 붙이고 영상 모델 Seedance 2.5로 생성하면 초보자도 이런 결과물을 한 번에 얻을 수 있어요. 사진 넣는 순서부터 프롬프트 원문까지 댓글에 '바나나' 남겨주시면 DM으로 전부 보내드릴게요! 4 grim reapers just burst into a nursing hospital room "
+    },
+    {
+     "timestamp": "2026-11-29T02:50:45+0000",
+     "url": "https://www.instagram.com/p/DgTzBsfI_im/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 863,
+     "comments": 147,
+     "multiple": 6.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "가사 한 줄만 넣으면 노트북 자판이 노래하는 건반이 됩니다 🎹 오픈소스로 코드까지 공개된 키메라는 녹음된 목소리 없이 숨이 성대와 혀, 입술을 지나는 과정을 계산해서 노래하는 무료 합성기인데 내가 선택한 노래로, 내 노트북 자판을 누를 때마다 남자, 여자, 아이 목소리로 한 글자씩 불러요. 개발자의 첫 영상이 엑스에서 517만 조회를 넘기자 기차 좌석과 파티장에서 직접 연주한 영상부터 겨울왕국 노래까지 줄줄이 올라왔습니다. 한국어 가사 넣는 자리부터 원곡 멜로디 맞추는 법까지 아무 댓글 남겨주시"
+    },
+    {
+     "timestamp": "2026-11-29T01:49:10+0000",
+     "url": "https://www.instagram.com/reel/DgTr7vWhFLQ/",
+     "type": "VIDEO",
+     "likes": 1,
+     "comments": 0,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "요즘 손님들은 ChatGPT에게 근처 맛집을 묻습니다 🍜 오픈AI가 이달 베타로 공개한 비즈니스 허브에서 내 가게를 찾아 주인 확인을 받으면 파란 체크가 붙고 ChatGPT가 몇 번 소개했는지, 손님이 홈페이지를 몇 번 눌렀는지 숫자로 보여요. 등록이 추천 순위를 보장하진 않고, 업종과 지역에 따라 등록 조건이 달라집니다. 내 가게가 되는지 확인하는 법부터 등록 순서까지 아무 댓글 남겨주시면 DM으로 전부 보내드릴게요! These days, customers ask ChatGPT for near"
+    },
+    {
+     "timestamp": "2026-11-28T11:02:04+0000",
+     "url": "https://www.instagram.com/reel/DgSGZ3yTG3N/",
+     "type": "VIDEO",
+     "likes": 1,
+     "comments": 0,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "코기와 고양이까지 나오는 커플 브이로그, 전부 AI입니다 🐶 영상 AI에 정면 사진 한 장만 넣으면 옆구리 털 색, 꼬리, 등 쪽 무늬가 사진에 없어서 AI가 컷마다 그 부분을 새로 지어내요. 얼굴과 옆모습, 뒷모습을 흰 바탕 사진 한 장에 모아 넣었더니 코기 털 무늬도 고양이 줄무늬도 컷이 바뀌는 동안 거의 흔들리지 않았습니다. 그 사진 한 장을 만드는 프롬프트부터 사람 둘, 동물 둘을 한 영상에 넣는 법까지 댓글에 '리얼' 남겨주시면 DM으로 전부 보내드릴게요! A couple's vlog "
+    },
+    {
+     "timestamp": "2026-11-28T09:23:36+0000",
+     "url": "https://www.instagram.com/p/DgR7MFbI7nq/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 825,
+     "comments": 101,
+     "multiple": 5.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "요즘 SNS에서 이 포스터가 난리라구요? 🎰 일본 돈키호테 포장지처럼 금박 배지와 손글씨 메모로 폰 업데이트 화면을 빈틈없이 덮은 이미지인데 조회 58만 회를 넘기면서 댓글창엔 프롬프트를 묻는 말이 이어지고 있어요. 원작자 마메히님이 원본 프롬프트를 GitHub에 공개해 두셨고, 저희는 결과물을 뜯어보고 무엇이든 넣어 활용할 수 있는 프롬프트로 새로 작성했어요. 알람 화면이든 컵라면 포장지든 넣는 대로 같은 결이 나옵니다. 카드 속 프롬프트를 복사해 [주제]만 바꿔 넣어 보세요! So this "
+    },
+    {
+     "timestamp": "2026-11-28T08:32:01+0000",
+     "url": "https://www.instagram.com/p/DgR1SXDo8aF/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 196,
+     "comments": 210,
+     "multiple": 2.5,
+     "multiple_basis": "likes+comments",
+     "caption_start": "내 개인 비서 자비스가 아침 7시에 오늘 일정을 브리핑합니다🎩 스탠퍼드 연구실 두 곳이 무료로 공개한 OpenJarvis는 정해 둔 시각에 메일과 일정을 소리로 브리핑해 주는 개인 AI 비서인데 메일을 인터넷에 맡기지 않고 내 컴퓨터 안에서 읽어요. 영화 속 자비스처럼 영국식 남성 목소리도 고를 수 있어서 아침마다 앱 세 개를 열던 순서가 목소리 한 번으로 끝납니다. 클로드 코드(AI 코딩 도구)에 붙여 넣는 설치 프롬프트부터 소리가 안 날 때 해결법까지 아무 댓글 남겨주시면 DM으로 전부 보내"
+    },
+    {
+     "timestamp": "2026-11-28T08:02:27+0000",
+     "url": "https://www.instagram.com/reel/DgRx1s0v-QU/",
+     "type": "VIDEO",
+     "likes": 2015,
+     "comments": 547,
+     "multiple": 15.8,
+     "multiple_basis": "likes+comments",
+     "caption_start": "사진 보정할 때마다 얼굴이 바뀌었다면, 이 코드부터 붙여 보세요 📸 사진과 함께 바꿀 것 하나를 이름으로 짚은 슬래시 코드를 보내면 챗GPT가 그 부분만 손대고 나머지는 원본에 가깝게 두려고 해요. 조명, 장소, 노을빛을 한 번에 하나씩 차례로 얹을수록 같은 사람으로 남기 쉽고 정식 명령어는 아니라서 같은 코드라도 사진에 따라 결과가 바뀔 수 있습니다. 용도별로 바로 붙여 넣는 코드 130가지는 댓글에 '코드' 남겨주시면 DM으로 전부 보내드릴게요! If every photo edit chang"
+    },
+    {
+     "timestamp": "2026-11-28T05:03:44+0000",
+     "url": "https://www.instagram.com/reel/DgRdXwRRP4_/",
+     "type": "VIDEO",
+     "likes": 1,
+     "comments": 1,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 인물이 가짜 같다면 넣는 사진부터 바꿔 보세요 📸 영상 AI에 포즈 20개가 한 장에 담긴 사진을 넣으면 칸마다 얼굴이 조금씩 달라서 인물이 컷마다 다른 사람처럼 바뀌고 가짜처럼 보여요. 얼굴, 앞모습, 뒷모습만 같은 회색 배경에 담고 장소도 위에서 본 사진, 테이블, 소품 세 장으로 보여 주면 컷이 바뀌어도 사람과 배경이 그대로 이어집니다. 인물·장소 사진 만드는 프롬프트부터 렌즈와 빛 정하는 법까지 댓글에 '리얼' 남겨주시면 전부 보내드릴게요! If your AI characters l"
+    }
+   ]
+  },
+  {
+   "username": "ai_freaks.kr",
+   "followers": 134270,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 442,
+    "median_comments": 39
+   },
+   "posts": [
+    {
+     "timestamp": "2026-11-28T12:04:29+0000",
+     "url": "https://www.instagram.com/p/DgSNmdamg05/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 67,
+     "comments": 22,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "“AI 영상 크레딧이 항상 부족했다면” 👀 Sand AI의 새 영상 모델 ‘MAGI-2’가 힉스필드에 공개됐어요. API 기준 초당 0.08달러에 대사, 효과음, 음악까지 함께 생성하는 모델인데요. 힉스필드에서는 초당 2.5크레딧으로 이용할 수 있어요. 최대 30초의 1080p 영상을 만들고, 레퍼런스도 최대 20개까지 한 번에 넣을 수 있죠. 대사에 맞춰 입 모양을 생성하는 립싱크도 지원하고, 별도의 프레임 모드에서는 시작과 끝 이미지를 지정할 수도 있대요. 지금은 블랙프라이데이를 맞아 연간 "
+    }
+   ]
+  },
+  {
+   "username": "ai.brief.kr",
+   "followers": 31761,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 39,
+    "median_comments": 1
+   },
+   "posts": [
+    {
+     "timestamp": "2026-11-29T11:02:04+0000",
+     "url": "https://www.instagram.com/p/DgUrQK-E09c/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 15,
+     "comments": 0,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "🤯 2,100만 계정의 AI 채팅 기록이 경매에 나온다고? 11월 4주차, 상위 1%를 위한 가장 빠른 AI 테크 브리핑입니다. 이번 주는 AI가 내 데이터, 내 돈, 내 일자리까지 건드린 한 주였어요. 파산한 Character.AI가 미국 이용자 대화 기록 경매를 추진하자 42개 주 검찰총장이 저지에 나섰고, 해커가 맡긴 AI 에이전트는 사람 개입 거의 없이 제로데이를 찾아 서버를 장악했어요. 오픈AI는 57년 된 행렬 곱셈 문제를 풀었다고 밝힌 111쪽 논문을 공개했고요. 💡 [AI Bri"
+    },
+    {
+     "timestamp": "2026-11-28T10:22:23+0000",
+     "url": "https://www.instagram.com/p/DgSB6ptgT9b/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 15,
+     "comments": 1,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 작심삼일 전문 에디터가 월급 0원짜리 AI 코치한테 털린 썰 🏃‍♂️💨 상위 1%를 위한 가장 빠른 AI 테크 브리핑입니다. ChatGPT Dots로 만든 비서실장 브리한테 장난 반 진담 반으로 한 줄을 보냈어요. ”나 12월에 10km 뛰고 싶어“ 근데 얘가 핑계 댈 틈을 안 주더라고요. 시키지도 않은 것까지 챙겨와서 제대로 털렸습니다. 💡 AI Brief 인사이트 작심삼일은 의지박약이 아니라 틀어진 계획 다시 짜기가 귀찮아서 생기더라고요. 귀찮은 조율은 AI한테 맡기고 우리는 뛰기"
+    }
+   ]
+  },
+  {
+   "username": "ai.ainow",
+   "followers": 80411,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 370,
+    "median_comments": 223
+   },
+   "posts": []
+  },
+  {
+   "username": "mktg.with.ai",
+   "followers": 12790,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 24,
+    "median_comments": 2
+   },
+   "posts": [
+    {
+     "timestamp": "2026-11-29T13:31:38+0000",
+     "url": "https://www.instagram.com/reel/DgU7mxAB9ZQ/",
+     "type": "VIDEO",
+     "likes": 19,
+     "comments": 60,
+     "multiple": 3.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "릴스 B롤 찾느라 갤러리 끝까지 내려본 적 있죠? 📂 다운로드 폴더에 쌓인 사진·영상을 클로드가 한 장씩 보고, 얼굴·셀카, 음식·카페, 제품컷, 여행·풍경, 공간, 릴스 B롤, 스크린샷 폴더로 나눠줘요. 흔들린 컷이랑 똑같은 사본은 ’버릴 후보‘에 따로 모아주고요 ✨ 파일은 하나도 지우지 않아요. 옮기기 전에 분류표를 먼저 보여주고, 마음에 안 들면 ”되돌려줘“ 한 마디로 원래대로 돌아가요. 폴더 이름도 내 업종에 맞게 바꿀 수 있어요 ☕️ 📩 댓글에 ’정리‘라고 남겨주시면 이 클로드 스킬이"
+    }
+   ]
+  },
+  {
+   "username": "ddalkkak.mag",
+   "followers": 724,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 17,
+    "median_comments": 2
+   },
+   "posts": []
+  }
+ ]
+}
