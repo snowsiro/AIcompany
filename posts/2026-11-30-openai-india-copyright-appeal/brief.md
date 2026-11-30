@@ -1,0 +1,23 @@
+# Brief: 2026-11-30-openai-india-copyright-appeal (evening run, 20:57 post)
+
+- 결과: A 7-slide English carousel on OpenAI asking the Delhi High Court to rule that Indian copyright law cannot reach AI training done on servers abroad. Tag: `INDIA AI · LAW`. Angle: the next test of where AI training is "legally located", in one of ChatGPT's biggest markets, with the appeal hearing on Dec 5. Cover hook candidates: claim ("OPENAI SAYS INDIA'S LAW STOPS AT THE BORDER"), rivalry ("OPENAI VS INDIA'S ANI"), quote. Do not force a reader-impact hook. If the facts do not support one, write "No reader-impact hook:" in `hook_pick_reason`.
+- 맥락: Score 8 (global relevance 3, hard numbers/dates 2, Asia angle 3, not a repeat, no fresh bonus because the article is from 09:49Z, before the 12:15Z window, no reference-account data). Different company and lead outlet than the morning post (Japan cyberattacks, AI타임스). A reader anywhere cares because every AI maker trains in one country and sells in another, and this case asks whether the training location shields them from a market's copyright law. Facts that carry it:
+  - OpenAI asked the Delhi High Court to rule India's copyright law cannot reach AI training carried out on servers abroad (Reuters, as relayed by TNW).
+  - The filing is dated 21 November and challenges part of a July ruling in the case brought by Indian news agency ANI (filed Nov 2024).
+  - The court found OpenAI's use of ANI's articles for training was covered by a fair-dealing exemption for research, but held Indian law applied because the content was accessed from India.
+  - OpenAI's filing: "The training claim admittedly concerns acts occurring entirely outside the territory of India."
+  - ANI says the appeal will test "whether a corporation earning billions of dollars can shelter behind the fair dealing exception for private use and research".
+  - India is one of ChatGPT's biggest markets by user numbers. Book publishers, media groups and music labels (T-Series, Saregama) have sought to join. An Indian government panel has separately proposed charging AI firms for training on copyrighted work.
+  - Appeal hearing: 5 December.
+- 제약: Facts only from the article below.
+  - The Next Web, "OpenAI challenges Indian copyright ruling over AI training done abroad" (2026-11-30), https://thenextweb.com/news/openai-india-copyright-overseas-ai-training
+  - TNW summarizes Reuters and the Reuters original was not fetched. Credit TNW as the source on the last slide and in the caption, and write "Reuters reported" or "according to Reuters, via TNW" for the claims. Do not add anything from Reuters beyond what TNW reports.
+  - Explain non-household names on first mention: ANI (India's largest news agency), Delhi High Court, T-Series and Saregama (Indian music labels), fair dealing (India's copyright exemption, similar to fair use).
+  - No currency figures. No real-person photos and no real logos. Cover image is AI-generated with no text in the image (for example a scale of justice over a glowing server hall and an abstract Indian-style arch). Follow DESIGN.md for colors, fonts, the 7-slide structure and last-slide sources.
+- 질문 기준: Flag, don't guess:
+  - Outcome: the appeal is not decided. Do not predict a result or say OpenAI "won" or "lost" anything. The July ruling is the court's, and OpenAI is challenging part of it.
+  - Fair dealing: the court found the use covered by the research exemption, and OpenAI is appealing only the territory part. Do not write that OpenAI is appealing the whole ruling. If TNW's wording is unclear on which part ANI or OpenAI is challenging, flag it.
+  - Quotes: use the OpenAI and ANI quotes exactly as TNW gives them, and attribute them.
+  - "One of ChatGPT's biggest markets" has no number in the article. Do not add a user count or rank.
+  - Which parties are in the case (publishers, labels): "have sought to join". Do not say they have joined.
+  - Fact-check risk: single secondary source relaying Reuters. If any detail cannot be matched to the TNW text, cut it.
