@@ -2,6 +2,21 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-11-30
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(11-29) 도달 143 · 팔로워 2 · 링크 클릭 0 · 최고 도달 2026-11-29-google-belgium-farciennes-halt (108)
+결정할 일
+1. 게시물: `2026-11-30-japan-cyberattacks-surge` (JAPAN AI · INDUSTRY, 점수 약 8). 일본 신고 사이버 사고 10월 193건, 9월 대비 +138%; 인당 비율이 미국 추월(애널리스트 한 명의 추정, 11월은 잠정). 소스 AI타임스 단일(FT 인용 중계, 한국어 번역), AI는 "요인으로 거론"으로만 귀속, 통화 표기 없음. 독자 영향 훅 없음. 편집장이 원한 태그 SECURITY는 lint가 허용하지 않아 INDUSTRY 사용
+2. 검수: fact 1차 불합격(slide 5 "blamed" 과장, 출처 귀속 오류, "hacks"→"reported cyber incidents"), 2차 불합격("slow" vs "reluctance" 한 단어), 3차 통과. hook 7 통과(2차까지, 참고: 커버에 "월간" 표시 없음), brand 통과. 마지막 수정은 문구 몇 단어뿐이라 hook·brand 재검수는 생략
+3. 커버: Higgsfield cinematic_studio_2_5 1장, 2크레딧 (오늘 합계 2/6, 이달 합계 약 130/140, 재생성 없음). 사람·글자·로고 없음. designer 서브에이전트에 Higgsfield 도구가 없어 내가 직접 생성. 렌더는 CHROMIUM_PATH=/opt/pw-browsers/chromium (npm ci 필요)
+4. 인스타 토큰 없음: reference.json만 사용. 3x 이상은 팁·프롬프트 계정 위주, EBS "AI이솦"(59x)는 읽을 원문 없어 제외
+5. 아침 스캔이 main에 없어 morning-scan을 직접 실행, 약 2분 내 도착
+6. 읽기 불가: Yonhap·Verge 403, etnews·Korea Times·SCMP는 구글뉴스 리다이렉트만, Euractiv·Tech.eu·JoongAng·Meta·Mistral·DeepL·OpenAI/Google/Anthropic 뉴스룸 피드 0건
+7. 예비: `posts/_backlog/2026-11-30-morning-runners-up.md` (KT Mi:dm K 3.0 Pro, Samsung Recompose, Blackwell 상하이(최근 3건 후속), OpenAI v Apple, Anthropic 사보타주 부인, 미국 데이터센터 인력난 → 저녁 런 후보)
+8. 브랜치: 시스템 지침에 따라 `daily/2026-11-30` 대신 `claude/friendly-cori-gy9bm6`
+자세한 기록
+- 후보 7개 수집, 1순위 japan-cyberattacks-surge(ready), 넘어온 ready 글 없음
+
 ## [저녁 보고] 2026-11-29
 처리 1건 (ready 1) · 실패 0건
 결정할 일

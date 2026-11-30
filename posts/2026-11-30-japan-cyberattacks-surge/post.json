@@ -1,0 +1,118 @@
+{
+  "id": "2026-11-30-japan-cyberattacks-surge",
+  "date": "2026-11-30",
+  "category": "INDUSTRY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "JAPAN AI · INDUSTRY",
+    "headline": [
+      "JAPAN'S CYBER",
+      "INCIDENTS **+138%**"
+    ],
+    "hook_options": [
+      [
+        "JAPAN'S CYBER",
+        "INCIDENTS **+138%**"
+      ],
+      [
+        "JAPAN'S CYBER",
+        "RATE PASSES **US**"
+      ],
+      [
+        "JAPAN VS US:",
+        "**CYBER** RATE FLIPS"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "claim",
+      "rivalry"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "No reader-impact hook: the article reports incident counts and leaked-record estimates, but states no effect on what ordinary readers pay, use or risk. The number hook leads with the hardest figure (193 reported cyber incidents in October, up 138% from September, per MM Research Institute), fully covered by slide 3, and it says 'incidents', matching the article rather than 'hacks'. The 'rate passes US' options rest on one analyst's per-capita estimate, which the cover cannot carry, so the number wins.",
+    "image_prompt": "Cinematic wide night shot of an abstract Tokyo-style skyline of dark glass towers, a swarm of red digital storm clouds and crackling crimson data streaks sweeping down over the city, thin red lines of light breaking into the buildings, faint grid of blue light on wet streets, moody and tense, volumetric haze. Main subject in the upper half, lower third fading to near black. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The surge",
+      "title": "Japan is under a cyberattack wave",
+      "body": [
+        "The Financial Times reported on Nov 29 that cyberattacks on Japanese companies have **surged since September**. It says advances in AI are cited as a factor. Officials warned of an \"emergency in cyberspace.\""
+      ]
+    },
+    {
+      "kicker": "The numbers",
+      "title": "193 incidents in one month",
+      "body": [
+        "MM Research Institute, a Japanese research firm, counted **193** reported cyber incidents in October. That is **up 138%** from September and more than four times June."
+      ]
+    },
+    {
+      "kicker": "Past the US",
+      "title": "Per person, Japan now tops the US",
+      "body": [
+        "MST Financial analyst David Gibson calculates Japan's per-capita attack rate was half the US rate in Jan-Sep. He puts it **43% higher** in October and **47% higher** in preliminary November data."
+      ]
+    },
+    {
+      "kicker": "The damage",
+      "title": "Millions of customers exposed",
+      "body": [
+        "Mitsui Fudosan, a Japanese real-estate and mall operator, said a mall-app hack exposed about **3.1 million** customers. Peach Aviation, a low-cost airline, reported up to **9.4 million**. Rakuten Securities, an online broker, about 4.4 million records."
+      ]
+    },
+    {
+      "kicker": "The AI tool",
+      "title": "An AI testing tool was used in attacks",
+      "body": [
+        "The WSJ reported on Oct 21 that Artex, an AI security-testing tool built by a Chinese developer, was used in attacks on Japanese firms. AI Times cites security firm Blackpanda on heavy IT outsourcing and reluctance to apply security updates."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "The FT reported on Nov 29 that cyberattacks on Japanese companies have surged since September, with AI advances cited as a factor."
+    },
+    {
+      "source": 0,
+      "text": "Japan's MM Research Institute counted 193 reported cyber incidents in October, up 138% from September and more than four times June."
+    },
+    {
+      "source": 0,
+      "text": "MST Financial analyst David Gibson says Japan's per-capita attack rate was half the US rate in Jan-Sep, then 43% higher than the US in October and 47% higher in preliminary November data."
+    },
+    {
+      "source": 0,
+      "text": "Mitsui Fudosan said on Nov 26 a hack of its shopping-mall app exposed about 3.1 million customers; Peach Aviation reported up to 9.4 million customers and Rakuten Securities about 4.4 million records."
+    },
+    {
+      "source": 0,
+      "text": "WSJ reported on Oct 21 that an AI security-testing tool called Artex, built by a Chinese developer, was used in attacks on Japanese companies."
+    },
+    {
+      "source": 0,
+      "text": "Japanese officials warned of an 'emergency in cyberspace'; AI Times also cites security firm Blackpanda (director Hiraoka Masaki) pointing to heavy IT outsourcing and reluctance to apply security updates."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI Times, citing the Financial Times",
+      "title": "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월",
+      "title_en": "Japanese companies on alert as AI cyberattacks surge; per-capita attacks pass the US",
+      "language": "Korean",
+      "date": "Nov 30, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217933"
+    }
+  ],
+  "caption": "Japan's reported cyber incidents jumped 138% in a month, and one analyst says its per-person rate now tops the US.\n\nAI Times, citing the Financial Times, reports MM Research Institute counted 193 reported incidents in October. The FT says AI advances are cited as a factor.\n\n→ Reported incidents up 138% from September, more than 4x June\n→ Analyst David Gibson: per-capita rate 43% above the US in October, 47% in preliminary November data\n→ Mitsui Fudosan, Peach Aviation and Rakuten Securities all reported breaches\n\nIs your country ready for AI-assisted attacks?\n\nSource: AI Times (in Korean), citing the Financial Times, \"Japanese companies on alert as AI cyberattacks surge; per-capita attacks pass the US\", Nov 30, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Japan",
+    "#Cybersecurity",
+    "#JapanAI"
+  ],
+  "threads_caption": "Japan's reported cyber incidents jumped 138% in a month, and one analyst says its per-person rate now tops the US.\n\nThe FT says AI advances are cited as a factor.\n\nSource: AI Times (in Korean), citing the FT, \"Japanese companies on alert as AI cyberattacks surge; per-capita attacks pass the US\". #Cybersecurity"
+}

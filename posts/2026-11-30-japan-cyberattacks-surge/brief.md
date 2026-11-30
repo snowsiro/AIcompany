@@ -1,0 +1,23 @@
+# Brief: 2026-11-30-japan-cyberattacks-surge (morning run, 13:57 post)
+
+- 결과: A 7-slide English carousel on Japan's cyberattack surge, where the per-capita attack rate has passed the US as AI spreads. Tag: `JAPAN AI · SECURITY`. Angle: Japan went from half the US rate to above it in a few months. Cover hook candidates: number ("JAPAN'S HACKS JUMPED 138% IN A MONTH"), myth-flip or claim ("JAPAN NOW GETS HACKED MORE THAN THE US"). Do not use a reader-impact hook unless the facts support one. If none does, write "No reader-impact hook:" in `hook_pick_reason`.
+- 맥락: Score about 8 (global relevance 3, hard numbers 2, Asia angle 3, no reference-account data, not a repeat). A reader anywhere cares because AI-assisted attacks hit consumer apps and airlines, and a rich, well-run country has just become the most-attacked per person. Facts that carry it:
+  - MM Research Institute counted 193 reported incidents in October, up 138% from September and more than 4x June.
+  - Per-capita rate: half the US rate in Jan-Sep, then 43% above the US in October and 47% above in preliminary November data (analyst David Gibson, MST Financial).
+  - Potentially leaked records in October: about 185M in Japan vs 25M in the US.
+  - Named cases: Mitsui Fudosan (about 3.1M customers, Nov 26), Peach Aviation (up to 9.4M), Rakuten Securities (about 4.4M records).
+  - WSJ (Oct 21): a Chinese-built AI security-testing tool called Artex was used in attacks on Japanese firms.
+  - Officials warned of an "emergency in cyberspace".
+  - Heavy IT outsourcing and reluctance to apply security updates are noted as factors.
+- 제약: Facts only from the article below.
+  - AI Times (Korea), citing the Financial Times, "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월" (2026-11-30), https://www.aitimes.com/news/articleView.html?idxno=217933
+  - Credit AI Times and name the FT as its source on the last slide and in the caption. Do not add numbers from the WSJ or FT beyond what AI Times reports.
+  - Explain non-household names on first mention: MM Research Institute, MST Financial, Mitsui Fudosan (Japanese real-estate and mall operator), Peach Aviation (Japanese low-cost airline), Rakuten Securities (online brokerage).
+  - Convert the money in no place here (no currency figures).
+  - No real-person photos and no real logos. Cover image is AI-generated, with no text in the image (for example an abstract Tokyo-style skyline under a red digital storm). Follow DESIGN.md for colors, fonts, the 7-slide structure and the last-slide sources.
+- 질문 기준: Flag, don't guess:
+  - Cause: the article says AI advances are "cited as a factor". Do not write that AI caused the surge. Write "as AI spreads" or attribute it ("the FT says AI advances are a factor").
+  - Record counts are "potentially leaked" or "estimated". Keep that wording, and do not add the counts together unless the article does (38 major breaches = potential 617M records).
+  - Analyst numbers (Gibson) are one analyst's calculation. Attribute them.
+  - Artex: the WSJ claim is second-hand. Attribute it, and do not name or blame a state.
+  - Fact-check risk: the single source is a Korean secondary report. If a number cannot be matched to the article text, cut it. Also flag whether the November figure is "preliminary" everywhere you use it.
