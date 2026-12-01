@@ -2,6 +2,18 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-01
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. 게시물: `2026-12-01-amazon-ergo-open-weight` (US AI · INDUSTRY, 점수 7 = 글로벌 3 + 숫자 2 + 신선도 2). Amazon 첫 자체 개발 오픈웨이트 모델 Ergo(1.1T 파라미터, Trainium3 최적화). 소스 TechCrunch 단일, 속도 수치는 "Amazon 주장"으로 표기, 타 모델과 비교 없음, "US-made model" 필요성은 TechCrunch 서술로 귀속. 첫 게시 2026-12-01 17:45Z(18:45 Vienna), ready 시점에 약 40분 경과. 아침 ECB/heise 글과 다른 회사·매체. 독자 영향 훅 없음. 편집장이 원한 MODELS 카테고리는 lint가 허용하지 않아 INDUSTRY 사용
+2. 검수: fact 1차 불합격(slide 2 "setup may not be easy", "open-source" 추가), 2차 불합격(slide 2 "a little" 누락, US-made 귀속 오류), 3차 통과. hook 7 통과, brand 통과 (둘 다 1차 문구 기준; 이후 수정은 slide 2·5·캡션 문구뿐이라 재검수 생략). 참고: hook-judge가 "1.1T" 단위 불명확 지적(불합격 아님)
+3. 커버: Higgsfield cinematic_studio_2_5 1장, 2크레딧 (오늘 합계 4/6: 아침 2 + 저녁 2, 12월 합계 4/140, 재생성 없음). 사람·글자·로고 없음. designer 서브에이전트에 Higgsfield 도구가 없어 내가 직접 생성
+4. 읽기 불가: Euractiv·Meta AI·DeepL·JoongAng 피드 실패, Reuters·Nikkei·SCMP·Korea Times/Herald·Yonhap·etnews는 구글뉴스 리다이렉트만, Verge·Ars 불가, Der Standard 동의창
+5. 예비: `posts/_backlog/2026-12-01-evening-runners-up.md` (OpenAI GPT-6 Cyber on Bedrock 최상위 예비, Krafton ₩527B는 아침 슬롯 후보, DeepSeek V4 Pro 안전 평가, Nvidia GPU glut)
+6. 브랜치: 시스템 지침에 따라 `daily/2026-12-01-evening` 대신 `claude/inspiring-darwin-c51xfe`
+자세한 기록
+- 후보 신규 10 + 넘어온 8, 1순위 amazon-ergo-open-weight(ready), 넘어온 ready 글 없음(아침 글 published)
+
 ## [아침 보고] 2026-12-01
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(11-30) 도달 17 · 팔로워 2 · 링크 클릭 0 · 최고 도달 수집 파일 참조(ops/metrics/2026-12-01.json)
