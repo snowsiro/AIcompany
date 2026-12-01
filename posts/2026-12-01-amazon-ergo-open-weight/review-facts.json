@@ -3,13 +3,14 @@
   "issues": [
     {
       "where": "slide 2",
-      "problem": "\"so setup may not be easy at first\" overstates the article, which says it is \"a little unclear how easy that will be to do at first\" (unclear, not predicted to be hard).",
-      "fix": "Write: \"But it is optimized for Amazon's own chips and systems, and TechCrunch says it is a little unclear how easy running it elsewhere will be at first.\""
+      "problem": "Article says it is \"a little unclear how easy that will be to do at first\". The slide says \"it is unclear how easy that will be at first\", which drops the hedge \"a little\" and overstates the doubt.",
+      "fix": "Write: TechCrunch says it is \"a little unclear\" how easy that will be at first."
     },
     {
-      "where": "slide 2",
-      "problem": "\"popular open-source tools\" - the article says SGLang and vLLM are \"the most popular tools for running open-weight models\"; it never calls them open-source.",
-      "fix": "Write \"the most popular tools for running open-weight models\" (or just \"popular tools\")."
+      "where": "slide 5 and caption",
+      "problem": "\"Amazon says it built Ergo as a US-made model...\" and \"Amazon says it wants to give companies a US-made model\" attribute to Amazon what is TechCrunch's own framing (\"More importantly, Amazon designed its first open-weight model to address the need for a U.S.-made model...\"). Only Diamant's remark about customers wanting private prompts and cost control is attributed to Amazon.",
+      "fix": "Write \"TechCrunch reports Amazon designed Ergo to answer the need for a US-made model that lets companies protect their prompts and data\", and keep the Diamant sentence as his."
     }
-  ]
+  ],
+  "checked_ok": "Slides 1, 3, 4 and 6, the cover (1.1T), the source title and date, and the threads caption (all match the article). The Tuesday announcement date matches Dec 1, 2026."
 }

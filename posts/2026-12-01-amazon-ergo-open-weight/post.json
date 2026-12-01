@@ -51,7 +51,7 @@
       "kicker": "Open-weight",
       "title": "Download it, run it yourself",
       "body": [
-        "Open-weight means the model can be downloaded. Companies can run Ergo with SGLang or vLLM, the most popular tools for running open-weight models. But it is **optimized for Amazon's chips**, and TechCrunch says it is unclear how easy that will be at first."
+        "Open-weight means the model can be downloaded. Companies can run it with SGLang or vLLM, popular tools for open-weight models. But it is **optimized for Amazon's chips**, and TechCrunch says it is a little unclear how easy that will be at first."
       ]
     },
     {
@@ -72,7 +72,7 @@
       "kicker": "The privacy angle",
       "title": "Keeping prompts in-house",
       "body": [
-        "Amazon says it built Ergo as a **US-made model** that lets companies keep their prompts and data private, called \"context exhaust.\" Diamant says customers want private prompts and control over costs."
+        "TechCrunch reports Amazon built Ergo for the need for a **US-made model** that keeps prompts and data private, called \"context exhaust.\" Diamant says customers want private prompts and control over costs."
       ]
     },
     {
@@ -117,7 +117,7 @@
       "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
     }
   ],
-  "caption": "Amazon just released Ergo, its first internally developed open-weight AI model, with 1.1 trillion parameters.\n\nOpen-weight means companies can download the model and run it themselves. TechCrunch reports Ergo is built for long-running AI agent tasks and optimized for Amazon's own Trainium3 chips.\n\n→ Amazon says Ergo outputs 400+ tokens per second on Amazon Bedrock, and 2,000+ in a \"turbo mode\" (company claims)\n→ Pitched as a faster or lower cost-per-task option next to Claude and GPT, which Amazon's cloud also serves\n→ Amazon says it wants to give companies a US-made model that keeps their prompts and data private\n\nWould you run an open model from a cloud provider?\n\nSource: TechCrunch, \"Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'\", Dec 1, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "caption": "Amazon just released Ergo, its first internally developed open-weight AI model, with 1.1 trillion parameters.\n\nOpen-weight means companies can download the model and run it themselves. TechCrunch reports Ergo is built for long-running AI agent tasks and optimized for Amazon's own Trainium3 chips.\n\n→ Amazon says Ergo outputs 400+ tokens per second on Amazon Bedrock, and 2,000+ in a \"turbo mode\" (company claims)\n→ Pitched as a faster or lower cost-per-task option next to Claude and GPT, which Amazon's cloud also serves\n→ TechCrunch reports Amazon designed Ergo to meet the need for a US-made model that keeps prompts and data private\n\nWould you run an open model from a cloud provider?\n\nSource: TechCrunch, \"Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'\", Dec 1, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
   "hashtags": [
     "#AINews",
     "#Amazon",
