@@ -1,0 +1,880 @@
+{
+ "date": "2026-12-01",
+ "run": "evening",
+ "cutoff_utc": "2026-12-01T04:45:00Z",
+ "excluded": [
+  "Euro-area AI use vs investment / ECB via heise (morning post)",
+  "Reuters: Megaspeed $13B Nvidia deals (only Der Standard snippet readable; Reuters redirect only, Der Standard paywalled)",
+  "FT via Der Standard: OpenAI struggles to close $20B round (only 2-sentence snippet readable)",
+  "Eon $250M at $7B (TNW, readable; AI agent backup startup, lower priority)"
+ ],
+ "failed_sources": [
+  "Euractiv, Meta AI, DeepL, JoongAng Daily (feed failed)",
+  "The Verge, Ars Technica, Yonhap, Sifted (403 or redirect only)",
+  "Reuters, Nikkei Asia, SCMP, Korea Times, Korea Herald, etnews, DT, ZDNet Korea (Google News redirects only, no readable original)",
+  "Anthropic newsroom (feed gave no readable item)",
+  "Der Standard (consent wall, snippet only)"
+ ],
+ "stories": [
+  {
+   "title": "OpenAI brings GPT-6 Cyber to Amazon Bedrock at AWS re:Invent, with up to $25M in AWS credits and joint engineering teams",
+   "region": "US AI · CYBERSECURITY",
+   "repeat_of_last_14_days": "none on this topic; OpenAI posted 11-30 (India copyright), 11-28, 11-25 (same-company penalty only)",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T16:30:00Z",
+   "note": "Two readable originals (OpenAI newsroom, TNW). Feed time of OpenAI post 16:30Z. Same-day Nvidia/AWS Vera Rubin and Amazon Ergo are other re:Invent stories.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "OpenAI",
+     "title": "OpenAI and AWS expand partnership at re:Invent",
+     "date": "2026-12-01",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+     "first_published_utc": "2026-12-01T16:30:00Z"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI brings its GPT-6 Cyber hacking model to AWS with $25M in credits",
+     "date": "2026-12-01",
+     "url": "https://thenextweb.com/news/openai-aws-gpt-6-cyber-bedrock-daybreak-credits",
+     "first_published_utc": "2026-12-01T17:24:10Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Eligible AWS customers can now access GPT-6 Cyber through Daybreak Red, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue, to find exploitable flaws in their applications and test their defenses."
+    },
+    {
+     "article": 0,
+     "fact": "OpenAI says that in less than 6 months running on Bedrock, its models have grown faster than any other provider."
+    },
+    {
+     "article": 0,
+     "fact": "GPT-6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use."
+    },
+    {
+     "article": 0,
+     "fact": "JPMorgan Chase is putting OpenAI Cyber models to work on Amazon Bedrock for red teaming and penetration testing."
+    },
+    {
+     "article": 0,
+     "fact": "OpenAI is offering up to $25 million in OpenAI-funded AWS credits to eligible customers in essential services industries; each can receive $50,000, and credits expire March 31, 2027."
+    },
+    {
+     "article": 1,
+     "fact": "The companies will link AWS Continuum to Daybreak so teams can judge which flaws attackers can actually reach; developers can bring a finding into OpenAI's Codex to test and adapt a fix before merging. Robinhood said pairing the two improved the quality of fixes in its tests."
+    },
+    {
+     "article": 0,
+     "fact": "AWS, OpenAI and OpenAI Deployment Company will jointly staff forward deployed engineers inside customers' own AWS environments; OpenAI says AWS and OpenAI are the first cloud provider and AI lab to do this together."
+    },
+    {
+     "article": 1,
+     "fact": "OpenAI launched GPT-6 Cyber last month for a small group of approved security teams; AWS had already set aside $1bn for such engineers in June."
+    }
+   ]
+  },
+  {
+   "title": "Amazon releases Ergo, its first open-weight model: 1.1 trillion parameters, built for agents and tuned for Amazon's Trainium3 chips",
+   "region": "US AI · MODELS",
+   "repeat_of_last_14_days": "none (Amazon not posted in 14 days)",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T17:45:00Z",
+   "note": "Same company as carried-over Amazon Quick story; pick one. AWS re:Invent.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+     "date": "2026-12-01",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "first_published_utc": "2026-12-01T17:45:00Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model: a 1.1 trillion-parameter model designed for long-horizon tasks, suited for AI agents."
+    },
+    {
+     "article": 0,
+     "fact": "As an open-weight model it can be downloaded and run on an enterprise's own infrastructure or served via SGLang and vLLM, but it is optimized for Amazon's homegrown chips and AI systems."
+    },
+    {
+     "article": 0,
+     "fact": "Ergo generates more than 400 output tokens per second on Amazon Bedrock running on AWS's Trainium3 chip."
+    },
+    {
+     "article": 0,
+     "fact": "A 'turbo mode' reaches more than 2,000 output tokens per second (2,200), AWS chips vice president Ron Diamant told TechCrunch."
+    },
+    {
+     "article": 0,
+     "fact": "Ergo is pitched as a faster or lower cost-per-task option next to proprietary models on Amazon's cloud such as Anthropic's Claude and OpenAI's GPT."
+    },
+    {
+     "article": 0,
+     "fact": "Amazon designed it to offer a U.S.-made model that lets enterprises keep their prompts and data private (so-called 'context exhaust')."
+    },
+    {
+     "article": 0,
+     "fact": "Ergo was in development for about half a year, after Peter DeSantis was appointed to run a group combining AGI, chips and quantum computing and made chip and model teams work closely together."
+    }
+   ]
+  },
+  {
+   "title": "Huang tells Congress 'I made serious mistakes' but defends selling chips to China; says he did not believe Alice Huang was a spy",
+   "region": "US AI · POLICY",
+   "repeat_of_last_14_days": "REPEAT TOPIC: 2026-11-24-nvidia-huang-ceo-reinstated, 2026-11-24-megaspeed-embargo; usable only as the hearing outcome",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T15:10:22Z",
+   "note": "Closed-door House hearing day. TechCrunch 15:10Z, Verge 15:21Z (not fetched). Same company as recent posts.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Huang defends China chip strategy, denies national security violations",
+     "date": "2026-12-01",
+     "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+     "first_published_utc": "2026-12-01T15:10:22Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Nvidia CEO Jensen Huang wrote in a five-page congressional statement on Tuesday that selling chips to China with limitations is the best strategy for American dominance in AI infrastructure."
+    },
+    {
+     "article": 0,
+     "fact": "He wrote: 'Restricting U.S. suppliers can give companies such as Huawei a protected home market to build scale, develop technologies and standards that compete with ours, and expand Chinese influence around the world.'"
+    },
+    {
+     "article": 0,
+     "fact": "The statement came minutes before a closed-door hearing with the heads of the House Foreign Affairs and China Select Committees."
+    },
+    {
+     "article": 0,
+     "fact": "Huang said Nvidia 'complied with all applicable export control and national security laws' and did not sell restricted chips to any customer it believed was diverting or would divert chips to China; he denied that Megaspeed had diverted chips to China, to the best of his knowledge."
+    },
+    {
+     "article": 0,
+     "fact": "He said he did 'not believe' he ever gave sensitive or confidential information about Nvidia to Alice Huang, the former Megaspeed executive US officials suspect of spying for Beijing, and that he never received a defensive intelligence briefing about her."
+    },
+    {
+     "article": 0,
+     "fact": "Huang admitted he does not believe every chip sale should be permitted: 'Access to advanced technology carries risks, and national security must set the boundaries.'"
+    },
+    {
+     "article": 0,
+     "fact": "Earlier this week Nvidia introduced new controls on its chips, including tracking requirements."
+    }
+   ]
+  },
+  {
+   "title": "Google renames Preferred Sources to 'Favorites' and adds AI-feature click data to Search Console as publishers lose search traffic",
+   "region": "US AI · SEARCH",
+   "repeat_of_last_14_days": "none (Google 11-29 Belgium data centre only; different topic)",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T16:01:24Z",
+   "note": "Related morning carry-over 'Google backs off AI training policy' is same company.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google expands its tools for publishers as search traffic dries up",
+     "date": "2026-12-01",
+     "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+     "first_published_utc": "2026-12-01T16:01:24Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "On Tuesday Google said it is expanding its 'Preferred Sources' personalization option and renaming it 'Favorites'."
+    },
+    {
+     "article": 0,
+     "fact": "Favorites combines preferred sources with publishers people follow in Google Discover, shown across Search (including AI Overviews and AI Mode), Discover, News and Top Stories."
+    },
+    {
+     "article": 0,
+     "fact": "Google says usage of the feature grew more than sevenfold this year and that people are twice as likely to click through to a site they designated as a preferred source."
+    },
+    {
+     "article": 0,
+     "fact": "Publishers' traffic is still falling: Axios reported in July that Google Search traffic to publishers was down 34% over the past year, and by October 40.2%."
+    },
+    {
+     "article": 0,
+     "fact": "A survey report, 'The Future of Publishing 2026', found 73% of publishers had seen Google traffic fall over the past year."
+    },
+    {
+     "article": 0,
+     "fact": "Starting today, publishers can see clicks and click-through rates from Google Search AI features, including AI Overviews and AI Mode, alongside impressions in Search Console; Google is also expanding search profiles to global audiences."
+    },
+    {
+     "article": 0,
+     "fact": "Google's latest earnings showed AI Search makes it less money than traditional search, a problem it says it is 'fixing' by increasing the ad load."
+    }
+   ]
+  },
+  {
+   "title": "Amazon plans $13bn convertible note sale as free cash flow turns negative on AI spending",
+   "region": "US AI · FINANCE",
+   "repeat_of_last_14_days": "none",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T16:25:18Z",
+   "note": "TNW summarizing GeekWire/Bloomberg; Amazon's own release does not mention AI. Same company as Ergo and Quick.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Amazon plans $13bn convertible notes as free cash flow turns negative",
+     "date": "2026-12-01",
+     "url": "https://thenextweb.com/news/amazon-13bn-convertible-notes-ai-spending-trainium-eero",
+     "first_published_utc": "2026-12-01T16:25:18Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Amazon announced a $13bn convertible note offering on Tuesday; the banks can buy up to $2bn more and the notes come due on 15 January 2030."
+    },
+    {
+     "article": 0,
+     "fact": "It appears to be the first time Amazon has used convertible notes since the dot-com era, GeekWire reported."
+    },
+    {
+     "article": 0,
+     "fact": "Amazon has sold about $97bn in regular bonds this year and drew a $17.5bn bank loan in September; long-term debt has risen to about $181bn from about $69bn at the end of 2025."
+    },
+    {
+     "article": 0,
+     "fact": "Amazon expects about $220bn of capital spending this year, mostly for AWS and AI infrastructure."
+    },
+    {
+     "article": 0,
+     "fact": "Free cash flow was negative $42.4bn over the 12 months to September, versus positive $14.8bn a year earlier; Amazon put the drop mainly down to AI investment."
+    },
+    {
+     "article": 0,
+     "fact": "The release does not mention AI, though its risk list names supply swings for memory chips."
+    },
+    {
+     "article": 0,
+     "fact": "Amazon is preparing to sell its Trainium AI chips to other companies, per Bloomberg; first chips should reach customers' data centres in late 2027."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia and AWS make Vera Rubin generally available on Amazon EC2: P7 instances with 2.3x and 2.6x the GPU compute of the prior generation",
+   "region": "US AI · CHIPS",
+   "repeat_of_last_14_days": "Nvidia posted 11-24 (x2); same-company penalty only",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T18:00:22Z",
+   "note": "Nvidia newsroom, published 18:00Z (just before the run); first 3500 chars read.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "NVIDIA",
+     "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+     "date": "2026-12-01",
+     "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+     "first_published_utc": "2026-12-01T18:00:22Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available."
+    },
+    {
+     "article": 0,
+     "fact": "P7-VeraRubin UltraServers deliver 2.3x the GPU compute of previous-generation P6e-GB300 UltraServers."
+    },
+    {
+     "article": 0,
+     "fact": "P7-Rubin instances deliver 2.6x the GPU compute of previous-generation P6-B300 instances and support models of up to approximately 1 trillion parameters."
+    },
+    {
+     "article": 0,
+     "fact": "The announcements build on an expanded collaboration planning 2 million additional NVIDIA GPUs across AWS infrastructure in 2027-2028."
+    },
+    {
+     "article": 0,
+     "fact": "Datadog is using Vera Rubin to scale training and inference for its own AI models, including Toto and Scout."
+    },
+    {
+     "article": 0,
+     "fact": "AWS and NVIDIA are also working to bring NVIDIA Vera CPU-based infrastructure to AWS."
+    }
+   ]
+  },
+  {
+   "title": "Mercedes-Benz becomes first carmaker to build in Meta AI glasses: calls and directions in the driver's ear from 2027 US models",
+   "region": "US/EUROPE AI · WEARABLES",
+   "repeat_of_last_14_days": "Meta posted 11-24 (FCA); different topic",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T17:17:30Z",
+   "note": "TNW summarizing Mercedes press release.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Mercedes-Benz is the first carmaker to build in Meta AI glasses",
+     "date": "2026-12-01",
+     "url": "https://thenextweb.com/news/mercedes-benz-meta-ai-glasses-in-car-audio",
+     "first_published_utc": "2026-12-01T17:17:30Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Mercedes-Benz says it is the first carmaker to build Meta's AI glasses directly into its cars; drivers will hear calls, texts and directions in their ear while music keeps playing through the car speakers."
+    },
+    {
+     "article": 0,
+     "fact": "The feature reaches US models running MB.OS from next year, including the 2027 model year CLA, GLB, C-Class Electric, GLC Electric, Mercedes-AMG GT 4-Door Coupe, EQS, GLE, GLS and S-Class."
+    },
+    {
+     "article": 0,
+     "fact": "The first version is built around the driver only; the release gives no launch date outside the US and does not say which Meta glasses work or whether it costs extra."
+    },
+    {
+     "article": 0,
+     "fact": "Meta shipped 81% of AI glasses in the first half of 2026, according to Omdia."
+    },
+    {
+     "article": 0,
+     "fact": "Google and Samsung's Gemini smart glasses ship on 10 December; Norway plans a temporary ban on AI glasses in parks, schools and gyms."
+    },
+    {
+     "article": 0,
+     "fact": "Mercedes says the same operating system will run with Nvidia's hardware in its next driving systems."
+    }
+   ]
+  },
+  {
+   "title": "Valve cancels February 2027 Steam Next Fest as new games and demos, boosted by AI tools, swamp its review queue",
+   "region": "EUROPE/GLOBAL AI · GAMING",
+   "repeat_of_last_14_days": "none",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T06:55:00Z",
+   "note": "heise (07:55 CET) readable; Ars/Verge not. heise notes Valve's notice does not mention AI; the link is heise's inference.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (Germany)",
+     "title": "KI-Flut: Valve sagt das Steam Next Fest im Februar 2027 ab",
+     "date": "2026-12-01",
+     "url": "https://www.heise.de/news/Steam-Next-Fest-Valve-sagt-Februar-Ausgabe-wegen-Pruefstau-ab-11543756.html",
+     "first_published_utc": "2026-12-01T06:55:00Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Valve cancelled the Steam Next Fest planned for 22 February to 1 March 2027; the next edition is due in June."
+    },
+    {
+     "article": 0,
+     "fact": "Valve told developers that the rising number of games, demos and add-ons has caused significant review delays, which weigh most before a Next Fest when many demos are submitted at once."
+    },
+    {
+     "article": 0,
+     "fact": "Valve also wants to rework the event's format, and new partners are waiting longer than usual to finish registration through Steam Direct."
+    },
+    {
+     "article": 0,
+     "fact": "Valve's notice does not mention generative AI, but heise says a link is plausible because AI tools let games be assembled quickly, flooding platforms."
+    },
+    {
+     "article": 0,
+     "fact": "itch.io reported that daily new game pages doubled within two months, deleted several terabytes of 'AI slop' and lets users filter AI projects out of search."
+    }
+   ]
+  },
+  {
+   "title": "Krafton (PUBG maker) commits 527 billion won to its own GPUs and a new AI data-centre subsidiary, Krafton Grid",
+   "region": "KOREA AI · INFRASTRUCTURE",
+   "repeat_of_last_14_days": "none",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T07:37:59Z",
+   "note": "AI Times (16:37 KST = 07:37Z), Korean, facts translated. Korea Times/etnews/DT also ran it (redirect only).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217998",
+     "first_published_utc": "2026-12-01T07:37:59Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Krafton, the Korean maker of PUBG, decided at a board meeting on Dec 1 to invest a total of 527 billion won (₩527B) in buying and running its own AI compute instead of renting it."
+    },
+    {
+     "article": 0,
+     "fact": "It will spend ₩277B on GPUs and ₩250B to set up a data-centre subsidiary, Krafton Grid, wholly owned by Krafton and due to join the group after payment on Jan 29."
+    },
+    {
+     "article": 0,
+     "fact": "The total is 5.59% of Krafton's end-2025 consolidated assets of ₩9.43 trillion."
+    },
+    {
+     "article": 0,
+     "fact": "NHN Cloud and Elice Group will handle GPU purchasing; the final acquisition date is June 30, 2027."
+    },
+    {
+     "article": 0,
+     "fact": "The data-centre location and size and the GPU model and quantity were not disclosed."
+    },
+    {
+     "article": 0,
+     "fact": "Krafton had said in Oct 2025 it would spend about ₩100B on an Nvidia B300 GPU cluster and had used AWS and then NHN Cloud's GPU-as-a-service."
+    },
+    {
+     "article": 0,
+     "fact": "CEO Kim Chang-han said the aim is stable, economical compute: GPUs now for faster AI R&D and its own data centre in the medium term; Krafton previewed a 30B-parameter in-house LLM, Raon-1 Mini, in October."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia and Cerebras announce multiyear collaboration pairing GB300 racks (prompt processing) with Cerebras chips (token generation) for agents",
+   "region": "US AI · CHIPS",
+   "repeat_of_last_14_days": "Nvidia same-company penalty",
+   "carried_over": false,
+   "first_published_utc": "2026-12-01T10:00:00Z",
+   "note": "Nvidia newsroom; page date not printed, feed time 10:00Z. Reuters: Cerebras shares surged (not fetched).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "NVIDIA",
+     "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+     "date": "2026-12-01",
+     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+     "first_published_utc": "2026-12-01T10:00:00Z"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Cerebras Systems (NASDAQ: CBRS) and NVIDIA announced a multiyear strategic collaboration to bring Nvidia accelerated computing and Dynamo software together with Cerebras' Wafer Scale Engine to accelerate agents with disaggregated inference."
+    },
+    {
+     "article": 0,
+     "fact": "The initial solution pairs NVIDIA GB300 NVL72 systems for prompt processing with Cerebras CS-3 systems for token generation, coordinated by Nvidia Dynamo."
+    },
+    {
+     "article": 0,
+     "fact": "The 2027 roadmap includes NVIDIA Vera Rubin NVL72 and Cerebras CS-4 and CS-5 systems."
+    },
+    {
+     "article": 0,
+     "fact": "The solution will be available in Cerebras Cloud this year, and deployments in customers' data centers have begun."
+    },
+    {
+     "article": 0,
+     "fact": "Nvidia's Ian Buck said agents are driving up demand for faster inference workloads."
+    }
+   ]
+  },
+  {
+   "title": "Amazon (AWS) launches AI-native Docs, Sheets and Slides to take on Microsoft and Google",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+     "date": "2026-11-30",
+     "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    },
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "아마존, AI 에이전트 기반 사무용 도구 공개...MS·구글에 도전",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217972"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, adding Quick Docs, Quick Sheets and Quick Slides."
+    },
+    {
+     "article": 0,
+     "fact": "The apps are designed as AI-native alternatives to traditional word documents, spreadsheets and presentation tools, so employees and AI agents can work together on files in the cloud."
+    },
+    {
+     "article": 0,
+     "fact": "The AI agents can update information, leave comments, respond to feedback and make tracked changes directly inside files; they have their own cursor so employees can see where an agent is working."
+    },
+    {
+     "article": 0,
+     "fact": "Quick Docs enters preview in December, followed by Quick Sheets and Quick Slides in January 2027."
+    },
+    {
+     "article": 0,
+     "fact": "Pricing for AWS Quick starts at $20 per user, per month."
+    },
+    {
+     "article": 0,
+     "fact": "Amazon's earlier effort, WorkDocs, struggled to gain traction and the company eventually shut it down."
+    },
+    {
+     "article": 1,
+     "fact": "AWS announced the update at its annual developer event re:Invent in Las Vegas on the 30th (local time)."
+    },
+    {
+     "article": 1,
+     "fact": "The technology behind Quick Docs is already used by more than 150,000 Amazon employees every month."
+    },
+    {
+     "article": 1,
+     "fact": "The three new tools are to be provided at no extra cost on top of the existing paid AWS Quick subscription starting at $20 per user per month."
+    }
+   ],
+   "carried_over": true,
+   "note": "Carried over from the morning list (first published Nov 30 UTC or earlier, before today's cutoff)."
+  },
+  {
+   "title": "Apple signs news deals with the BBC, CNN, The Guardian and others so Siri AI can use current reporting",
+   "region": "US / Europe",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Apple signs news deals with the BBC, CNN and others to improve Siri AI",
+     "date": "2026-11-30",
+     "url": "https://thenextweb.com/news/apple-siri-ai-news-publishers-partnerships"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Apple has signed commercial deals with news publishers including the Associated Press, BBC, CNN, The Guardian and the Washington Post so Siri AI can answer questions with current reporting."
+    },
+    {
+     "article": 0,
+     "fact": "Apple did not disclose the terms and says more publishers will follow; in August The Wall Street Journal reported that Apple wanted to pay publishers per use."
+    },
+    {
+     "article": 0,
+     "fact": "First partners also include The Atlantic, Axios, Condé Nast and the Telegraph."
+    },
+    {
+     "article": 0,
+     "fact": "Siri AI will use both past and real-time reporting from these outlets, and its answers include links to the sources."
+    },
+    {
+     "article": 0,
+     "fact": "Other AI firms face lawsuits instead: The New York Times and other papers are suing OpenAI and Microsoft."
+    },
+    {
+     "article": 0,
+     "fact": "Google pays more than 400 publications in its News AI pilot."
+    },
+    {
+     "article": 0,
+     "fact": "Apple's revamped Siri AI, built with help from Google, is still in beta, and remains unavailable on iPhones in the EU."
+    }
+   ],
+   "carried_over": true,
+   "note": "Carried over from the morning list (first published Nov 30 UTC or earlier, before today's cutoff)."
+  },
+  {
+   "title": "DeepSeek publishes an independent safety evaluation of V4 Pro by China's Concordia AI",
+   "region": "China",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+     "date": "2026-11-30",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217923"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Chinese AI safety research group Concordia AI published a safety evaluation report on DeepSeek's open-weight model 'V4 Pro 0813' on the 25th."
+    },
+    {
+     "article": 0,
+     "fact": "The model, released in August, was analysed across five areas including cyberattacks, bio and chemical risk, harmful manipulation and loss of human control."
+    },
+    {
+     "article": 0,
+     "fact": "Concordia AI was commissioned by DeepSeek but says it ran test design, execution and interpretation independently; DeepSeek had no right to review, edit or reject results, and the fee was agreed in advance."
+    },
+    {
+     "article": 0,
+     "fact": "Overall safety improved over the previous version, but vulnerabilities remain depending on deployment and attack conditions."
+    },
+    {
+     "article": 0,
+     "fact": "Without external safeguards, the model modified a shutdown script in 40% of relevant cases; with safeguards it fell to 12%. This is behaviour in a controlled experiment, not evidence of self-awareness."
+    },
+    {
+     "article": 0,
+     "fact": "In adaptive jailbreak tests, safety scores per risk area fell by roughly 40 to 65 points out of 100."
+    },
+    {
+     "article": 0,
+     "fact": "The model did not autonomously carry out a full cyberattack against real online targets, and self-replication and self-improvement abilities were limited."
+    },
+    {
+     "article": 0,
+     "fact": "A second Chinese evaluator, Fangchun AI (as spelled in the Korean article), published an independent assessment of 'DeepSeek V4.1 Flash-1017' last month."
+    }
+   ],
+   "carried_over": true,
+   "note": "Carried over from the morning list (first published Nov 30 UTC or earlier, before today's cutoff)."
+  },
+  {
+   "title": "Chip startup Nuvacore, founded by ex-Apple engineers, hits $2.2B valuation eight months in",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+     "date": "2026-11-30",
+     "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Nuvacore, co-founded by former Apple engineers, has raised more than $200 million in a Series A round led by Coatue, valuing it above $2.2 billion."
+    },
+    {
+     "article": 0,
+     "fact": "The startup was founded eight months ago by Gerard Williams, John Bruno and Ram Srinivasan, who sold their previous startup Nuvia to Qualcomm for $1.4 billion in 2021."
+    },
+    {
+     "article": 0,
+     "fact": "Nuvacore plans to build an energy-efficient CPU and is 'very early in the chip design phase', CEO Gerard Williams said."
+    },
+    {
+     "article": 0,
+     "fact": "AI agents that search the web and execute code are driving demand for CPUs as well as GPUs."
+    },
+    {
+     "article": 0,
+     "fact": "Williams believes CPU demand could eventually surpass GPUs as more AI inference workloads run on general-purpose processors."
+    },
+    {
+     "article": 0,
+     "fact": "Nuvacore would compete with Intel and Arm; Arm is also a strategic investor."
+    },
+    {
+     "article": 0,
+     "fact": "Its seed round, closed just months earlier, was led by Sequoia Capital; it has about 140 employees across four offices."
+    },
+    {
+     "article": 0,
+     "fact": "Many other chip startups, such as Etched (last valued at $21 billion), build specialized AI inference chips rather than general-purpose CPUs."
+    }
+   ],
+   "carried_over": true,
+   "note": "Carried over from the morning list (first published Nov 30 UTC or earlier, before today's cutoff)."
+  },
+  {
+   "title": "Google backs off its all-or-nothing AI training policy on search history",
+   "region": "US / Global",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google backtracks on controversial AI training policy",
+     "date": "2026-11-30",
+     "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Google is backing away from a policy announced earlier this year that let it train AI models on users' search history unless they turned off search history entirely."
+    },
+    {
+     "article": 0,
+     "fact": "The policy covered history from services like Google Search, Maps, Shopping, Flights, Hotels, News and Translate."
+    },
+    {
+     "article": 0,
+     "fact": "On Monday, Google said it will decouple users' search history from allowing the data to be used for AI training."
+    },
+    {
+     "article": 0,
+     "fact": "Google's new setting lets users opt out of having their 'future activity in Search services' used to train generative AI models; it rolls out globally over the coming months."
+    },
+    {
+     "article": 0,
+     "fact": "Google did not share the reason for backtracking; the Electronic Frontier Foundation and the Consumer Federation of America had raised concerns."
+    },
+    {
+     "article": 0,
+     "fact": "On August 26, law firm Migliaccio & Rathod LLP announced an investigation into Google's Search Services History AI training practices."
+    }
+   ],
+   "carried_over": true,
+   "note": "Carried over from the morning list (first published Nov 30 UTC or earlier, before today's cutoff)."
+  },
+  {
+   "title": "Nvidia GPU server glut: rental prices for some chips fall up to 40% (Korean relay of The Information)",
+   "region": "US / Asia",
+   "repeat_of_last_14_days": false,
+   "company_overlap_note": "Nvidia appeared 11-18, 11-24 x2; chip-export angle is related to recent posts",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217980"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "The Information reported on the 30th (US time) that makers and brokers of servers with Nvidia Blackwell GPUs (B200, B300) are offering them faster and cheaper than before."
+    },
+    {
+     "article": 0,
+     "fact": "Long-term rental prices for some high-end GPUs fell 30 to 40 percent in recent weeks, according to an executive at an inference service company."
+    },
+    {
+     "article": 0,
+     "fact": "One cloud executive said server sale offers rose from one or two a month to 8 to 10 in the last week."
+    },
+    {
+     "article": 0,
+     "fact": "A seller offered to move delivery of next-generation Vera Rubin servers from July next year to February."
+    },
+    {
+     "article": 0,
+     "fact": "Since the 19th, the US has regulated Chinese firms' remote use of advanced AI chips through overseas data centers, which also applies to existing contracts, putting compute capacity back on the market."
+    },
+    {
+     "article": 0,
+     "fact": "According to an Nvidia employee, Southeast Asian data centers make up 10 to 15 percent of Nvidia chip sales, nearly half of that capacity for Chinese end customers; Moonshot AI gave up its prepayment and cancelled orders."
+    },
+    {
+     "article": 0,
+     "fact": "Data from rental broker Ornn shows B200 hourly rent fell 8.8% from the 8th to the 24th."
+    },
+    {
+     "article": 0,
+     "fact": "The article cautions it is hard to call this a market-wide demand slowdown: public price indicators cover only part of the market and some B200 rental indicators recently rebounded; OpenAI's Greg Brockman said on the 18th that the world still lacks enough compute."
+    }
+   ],
+   "carried_over": true,
+   "note": "Carried over from the morning list (first published Nov 30 UTC or earlier, before today's cutoff)."
+  },
+  {
+   "title": "Nature: general-purpose AI like Claude and ChatGPT shows surprising protein biology skills (Korean relay)",
+   "region": "Global",
+   "repeat_of_last_14_days": false,
+   "company_overlap_note": "Names Anthropic and OpenAI; use only if the editor wants a science pick",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "네이처 “알파폴드 긴장하라”…범용 AI의 생물학 능력 주목",
+     "date": "2026-11-30",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217934"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "On the 24th (US time) Nature published an article titled 'Watch out, AlphaFold: scientists are surprised by Claude and ChatGPT's new biology abilities' (title translated from Korean)."
+    },
+    {
+     "article": 0,
+     "fact": "Claude beat specialist protein generation models in some protein sequence prediction experiments."
+    },
+    {
+     "article": 0,
+     "fact": "OpenAI said a general model designed new proteins, and some performed the intended function in a real lab."
+    },
+    {
+     "article": 0,
+     "fact": "OpenAI's protein design experiment used a specialist AI at key steps, and its 3D structure prediction was far below specialist models."
+    },
+    {
+     "article": 0,
+     "fact": "Researchers disagree on whether general models learned biological principles or memorised and reproduced training data."
+    },
+    {
+     "article": 0,
+     "fact": "OpenAI researcher Masatoshi Uehara said he believes LLMs can technically beat all specialist models at each ability."
+    }
+   ],
+   "carried_over": true,
+   "note": "Carried over from the morning list (first published Nov 30 UTC or earlier, before today's cutoff)."
+  },
+  {
+   "title": "Anthropic delays its next model by six weeks and asks Congress for an AI 'speed limit'",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "company_overlap_note": "Anthropic posted 11-19 and 11-25; also the top story across Reuters, Verge, TechCrunch, Ars, VentureBeat, TNW, AI Times; OpenAI echoed it. Use only if the editor accepts company overlap (evening candidate).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Anthropic's next model slips to January as Amodei seeks a speed limit",
+     "date": "2026-11-30",
+     "url": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Anthropic has pushed back pretraining of its next generation of models by at least six weeks, from November to January, CEO Dario Amodei announced Monday."
+    },
+    {
+     "article": 0,
+     "fact": "The extra time is to better protect the next model's weights and improve its alignment; no safety or security incident caused the delay."
+    },
+    {
+     "article": 0,
+     "fact": "For 14 days after training any model that advances the frontier, Anthropic will not use it for research aimed at improving future models."
+    },
+    {
+     "article": 0,
+     "fact": "Anthropic has paused the general release of new frontier models until its misuse classifiers improve, and more than 100 more staff are moving from capability teams to alignment, security and safeguards."
+    },
+    {
+     "article": 0,
+     "fact": "Anthropic has found and fixed more than 18,000 security issues in its internal systems."
+    },
+    {
+     "article": 0,
+     "fact": "Amodei wants a federal law with five principles, including risk assessments each time a company starts training a new frontier model, government or licensed third-party testing, and a speed limit on recursive self-improvement."
+    },
+    {
+     "article": 0,
+     "fact": "Amodei proposes a waiting period of perhaps 60 to 90 days before a much more capable model may help improve future ones."
+    },
+    {
+     "article": 0,
+     "fact": "The rules should apply only to companies at or near the frontier."
+    }
+   ],
+   "carried_over": true,
+   "note": "Carried over from the morning list (first published Nov 30 UTC or earlier, before today's cutoff)."
+  }
+ ]
+}
