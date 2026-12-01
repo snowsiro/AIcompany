@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "issues": [
+    "Note (non-blocking): no rendered JPGs or downloaded cover were found in the post folder, so the cover image and the final colors and fonts were checked only from post.json (image_prompt specifies no text, no logos, no people) and DESIGN.md. Re-check the rendered cover for stray letters or faces after npm run render."
+  ]
+}
