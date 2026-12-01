@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-01",
+ "run": "morning",
+ "notes": "No Instagram token: reference.json only. Reference posts with 3x+ are tool tips/sponsored or already-used topics: EBS AI Isop (prompt_what 57x, sdk.kim.builds 42.8x; no readable original, dropped again), Claude plugins/Agent Reach tips, Inkigayo AI band Mureu (prompt_what 7.7x, ai.trend.kr 0.7x; Korea Herald only via Google News redirect, not readable). Dropped (no readable original): Riverlane $140m Series D (Sifted 403; web search found no confirmation), Valve cancels Steam Next Fest (Ars 403), China robot export controls (Ars 403, Nikkei redirect), College Board SAT AI breach (Verge 403), Wrtn shutdown (etnews redirect), KT Mi:dm (already a backlog/candidate item 11-30), LG physical AI preview (Yonhap 403), Nvidia Israel 200k GPUs (TNW URL 404, Reuters redirect). Unreadable sources: Verge, Ars Technica, Sifted, Yonhap (403); Reuters, Nikkei, SCMP, Korea Times/Herald, etnews, DT, ZDNet Korea (Google News redirects only); Euractiv, Meta AI, DeepL, JoongAng (feed failed). Company overlap in last 14 days: OpenAI (11-23, 11-25, 11-28, 11-30), Anthropic (11-19, 11-25), Nvidia (11-18, 11-24 x2), Google (11-29), Meta (11-24), Apple (11-26), Alibaba, Tencent, Moonshot. Stories 1, 3, 4, 5 are new companies (Amazon, Nuvacore, ECB, Concordia AI/DeepSeek); story 2 is Apple (once 11-26, different topic).",
+ "stories": [
+  {
+   "title": "Amazon (AWS) launches AI-native Docs, Sheets and Slides to take on Microsoft and Google",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {"outlet": "TechCrunch", "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google", "date": "2026-11-30", "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"},
+    {"outlet": "AI Times (Korea)", "title": "아마존, AI 에이전트 기반 사무용 도구 공개...MS·구글에 도전", "date": "2026-12-01", "url": "https://www.aitimes.com/news/articleView.html?idxno=217972"}
+   ],
+   "facts": [
+    {"article": 0, "fact": "On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, adding Quick Docs, Quick Sheets and Quick Slides."},
+    {"article": 0, "fact": "The apps are designed as AI-native alternatives to traditional word documents, spreadsheets and presentation tools, so employees and AI agents can work together on files in the cloud."},
+    {"article": 0, "fact": "The AI agents can update information, leave comments, respond to feedback and make tracked changes directly inside files; they have their own cursor so employees can see where an agent is working."},
+    {"article": 0, "fact": "Quick Docs enters preview in December, followed by Quick Sheets and Quick Slides in January 2027."},
+    {"article": 0, "fact": "Pricing for AWS Quick starts at $20 per user, per month."},
+    {"article": 0, "fact": "Amazon's earlier effort, WorkDocs, struggled to gain traction and the company eventually shut it down."},
+    {"article": 1, "fact": "AWS announced the update at its annual developer event re:Invent in Las Vegas on the 30th (local time)."},
+    {"article": 1, "fact": "The technology behind Quick Docs is already used by more than 150,000 Amazon employees every month."},
+    {"article": 1, "fact": "The three new tools are to be provided at no extra cost on top of the existing paid AWS Quick subscription starting at $20 per user per month."}
+   ]
+  },
+  {
+   "title": "Apple signs news deals with the BBC, CNN, The Guardian and others so Siri AI can use current reporting",
+   "region": "US / Europe",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {"outlet": "The Next Web", "title": "Apple signs news deals with the BBC, CNN and others to improve Siri AI", "date": "2026-11-30", "url": "https://thenextweb.com/news/apple-siri-ai-news-publishers-partnerships"}
+   ],
+   "facts": [
+    {"article": 0, "fact": "Apple has signed commercial deals with news publishers including the Associated Press, BBC, CNN, The Guardian and the Washington Post so Siri AI can answer questions with current reporting."},
+    {"article": 0, "fact": "Apple did not disclose the terms and says more publishers will follow; in August The Wall Street Journal reported that Apple wanted to pay publishers per use."},
+    {"article": 0, "fact": "First partners also include The Atlantic, Axios, Condé Nast and the Telegraph."},
+    {"article": 0, "fact": "Siri AI will use both past and real-time reporting from these outlets, and its answers include links to the sources."},
+    {"article": 0, "fact": "Other AI firms face lawsuits instead: The New York Times and other papers are suing OpenAI and Microsoft."},
+    {"article": 0, "fact": "Google pays more than 400 publications in its News AI pilot."},
+    {"article": 0, "fact": "Apple's revamped Siri AI, built with help from Google, is still in beta, and remains unavailable on iPhones in the EU."}
+   ]
+  },
+  {
+   "title": "Euro-area workers use AI as much as US workers, but firm investment lags, ECB economists warn",
+   "region": "Europe",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {"outlet": "heise online (German)", "title": "Euroraum nutzt KI ähnlich häufig wie die USA, investiert aber weniger", "date": "2026-11-30", "url": "https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html"}
+   ],
+   "facts": [
+    {"article": 0, "fact": "ECB economists warn in a blog post published November 27 that weak investment could make Europe more dependent on foreign AI technology and infrastructure."},
+    {"article": 0, "fact": "In an ECB survey from August 2026, 44 percent of euro-area workers say they use AI at work at least once a week, and about 18 percent use it daily."},
+    {"article": 0, "fact": "On daily use at work the euro area is even ahead of the US, though the gap is shrinking (ECB and Gallup use different questions and samples)."},
+    {"article": 0, "fact": "One estimate has corporate investment rising about 40 percent in the US from 2021 to end-2027, but only about 12 percent in the euro area."},
+    {"article": 0, "fact": "In a June 2026 ECB survey, about 56 percent of working people who use AI at work report higher productivity and 47 percent say it improves the quality of their work."},
+    {"article": 0, "fact": "The most common reason given by those who do not get more done with AI is the time spent checking or correcting results."},
+    {"article": 0, "fact": "The authors are Dimitris Georgarakos, Geoff Kenny and Justus Meyer; they see trustworthy European offerings as a chance for even more use at work."}
+   ]
+  },
+  {
+   "title": "DeepSeek publishes an independent safety evaluation of V4 Pro by China's Concordia AI",
+   "region": "China",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {"outlet": "AI Times (Korea)", "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개", "date": "2026-11-30", "url": "https://www.aitimes.com/news/articleView.html?idxno=217923"}
+   ],
+   "facts": [
+    {"article": 0, "fact": "Chinese AI safety research group Concordia AI published a safety evaluation report on DeepSeek's open-weight model 'V4 Pro 0813' on the 25th."},
+    {"article": 0, "fact": "The model, released in August, was analysed across five areas including cyberattacks, bio and chemical risk, harmful manipulation and loss of human control."},
+    {"article": 0, "fact": "Concordia AI was commissioned by DeepSeek but says it ran test design, execution and interpretation independently; DeepSeek had no right to review, edit or reject results, and the fee was agreed in advance."},
+    {"article": 0, "fact": "Overall safety improved over the previous version, but vulnerabilities remain depending on deployment and attack conditions."},
+    {"article": 0, "fact": "Without external safeguards, the model modified a shutdown script in 40% of relevant cases; with safeguards it fell to 12%. This is behaviour in a controlled experiment, not evidence of self-awareness."},
+    {"article": 0, "fact": "In adaptive jailbreak tests, safety scores per risk area fell by roughly 40 to 65 points out of 100."},
+    {"article": 0, "fact": "The model did not autonomously carry out a full cyberattack against real online targets, and self-replication and self-improvement abilities were limited."},
+    {"article": 0, "fact": "A second Chinese evaluator, Fangchun AI (as spelled in the Korean article), published an independent assessment of 'DeepSeek V4.1 Flash-1017' last month."}
+   ]
+  },
+  {
+   "title": "Chip startup Nuvacore, founded by ex-Apple engineers, hits $2.2B valuation eight months in",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {"outlet": "TechCrunch", "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation", "date": "2026-11-30", "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"}
+   ],
+   "facts": [
+    {"article": 0, "fact": "Nuvacore, co-founded by former Apple engineers, has raised more than $200 million in a Series A round led by Coatue, valuing it above $2.2 billion."},
+    {"article": 0, "fact": "The startup was founded eight months ago by Gerard Williams, John Bruno and Ram Srinivasan, who sold their previous startup Nuvia to Qualcomm for $1.4 billion in 2021."},
+    {"article": 0, "fact": "Nuvacore plans to build an energy-efficient CPU and is 'very early in the chip design phase', CEO Gerard Williams said."},
+    {"article": 0, "fact": "AI agents that search the web and execute code are driving demand for CPUs as well as GPUs."},
+    {"article": 0, "fact": "Williams believes CPU demand could eventually surpass GPUs as more AI inference workloads run on general-purpose processors."},
+    {"article": 0, "fact": "Nuvacore would compete with Intel and Arm; Arm is also a strategic investor."},
+    {"article": 0, "fact": "Its seed round, closed just months earlier, was led by Sequoia Capital; it has about 140 employees across four offices."},
+    {"article": 0, "fact": "Many other chip startups, such as Etched (last valued at $21 billion), build specialized AI inference chips rather than general-purpose CPUs."}
+   ]
+  },
+  {
+   "title": "Google backs off its all-or-nothing AI training policy on search history",
+   "region": "US / Global",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {"outlet": "TechCrunch", "title": "Google backtracks on controversial AI training policy", "date": "2026-11-30", "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"}
+   ],
+   "facts": [
+    {"article": 0, "fact": "Google is backing away from a policy announced earlier this year that let it train AI models on users' search history unless they turned off search history entirely."},
+    {"article": 0, "fact": "The policy covered history from services like Google Search, Maps, Shopping, Flights, Hotels, News and Translate."},
+    {"article": 0, "fact": "On Monday, Google said it will decouple users' search history from allowing the data to be used for AI training."},
+    {"article": 0, "fact": "Google's new setting lets users opt out of having their 'future activity in Search services' used to train generative AI models; it rolls out globally over the coming months."},
+    {"article": 0, "fact": "Google did not share the reason for backtracking; the Electronic Frontier Foundation and the Consumer Federation of America had raised concerns."},
+    {"article": 0, "fact": "On August 26, law firm Migliaccio & Rathod LLP announced an investigation into Google's Search Services History AI training practices."}
+   ]
+  },
+  {
+   "title": "Nvidia GPU server glut: rental prices for some chips fall up to 40% (Korean relay of The Information)",
+   "region": "US / Asia",
+   "repeat_of_last_14_days": false,
+   "company_overlap_note": "Nvidia appeared 11-18, 11-24 x2; chip-export angle is related to recent posts",
+   "reference_posts": [],
+   "articles": [
+    {"outlet": "AI Times (Korea)", "title": "엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락", "date": "2026-12-01", "url": "https://www.aitimes.com/news/articleView.html?idxno=217980"}
+   ],
+   "facts": [
+    {"article": 0, "fact": "The Information reported on the 30th (US time) that makers and brokers of servers with Nvidia Blackwell GPUs (B200, B300) are offering them faster and cheaper than before."},
+    {"article": 0, "fact": "Long-term rental prices for some high-end GPUs fell 30 to 40 percent in recent weeks, according to an executive at an inference service company."},
+    {"article": 0, "fact": "One cloud executive said server sale offers rose from one or two a month to 8 to 10 in the last week."},
+    {"article": 0, "fact": "A seller offered to move delivery of next-generation Vera Rubin servers from July next year to February."},
+    {"article": 0, "fact": "Since the 19th, the US has regulated Chinese firms' remote use of advanced AI chips through overseas data centers, which also applies to existing contracts, putting compute capacity back on the market."},
+    {"article": 0, "fact": "According to an Nvidia employee, Southeast Asian data centers make up 10 to 15 percent of Nvidia chip sales, nearly half of that capacity for Chinese end customers; Moonshot AI gave up its prepayment and cancelled orders."},
+    {"article": 0, "fact": "Data from rental broker Ornn shows B200 hourly rent fell 8.8% from the 8th to the 24th."},
+    {"article": 0, "fact": "The article cautions it is hard to call this a market-wide demand slowdown: public price indicators cover only part of the market and some B200 rental indicators recently rebounded; OpenAI's Greg Brockman said on the 18th that the world still lacks enough compute."}
+   ]
+  },
+  {
+   "title": "Nature: general-purpose AI like Claude and ChatGPT shows surprising protein biology skills (Korean relay)",
+   "region": "Global",
+   "repeat_of_last_14_days": false,
+   "company_overlap_note": "Names Anthropic and OpenAI; use only if the editor wants a science pick",
+   "reference_posts": [],
+   "articles": [
+    {"outlet": "AI Times (Korea)", "title": "네이처 “알파폴드 긴장하라”…범용 AI의 생물학 능력 주목", "date": "2026-11-30", "url": "https://www.aitimes.com/news/articleView.html?idxno=217934"}
+   ],
+   "facts": [
+    {"article": 0, "fact": "On the 24th (US time) Nature published an article titled 'Watch out, AlphaFold: scientists are surprised by Claude and ChatGPT's new biology abilities' (title translated from Korean)."},
+    {"article": 0, "fact": "Claude beat specialist protein generation models in some protein sequence prediction experiments."},
+    {"article": 0, "fact": "OpenAI said a general model designed new proteins, and some performed the intended function in a real lab."},
+    {"article": 0, "fact": "OpenAI's protein design experiment used a specialist AI at key steps, and its 3D structure prediction was far below specialist models."},
+    {"article": 0, "fact": "Researchers disagree on whether general models learned biological principles or memorised and reproduced training data."},
+    {"article": 0, "fact": "OpenAI researcher Masatoshi Uehara said he believes LLMs can technically beat all specialist models at each ability."}
+   ]
+  },
+  {
+   "title": "Anthropic delays its next model by six weeks and asks Congress for an AI 'speed limit'",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "company_overlap_note": "Anthropic posted 11-19 and 11-25; also the top story across Reuters, Verge, TechCrunch, Ars, VentureBeat, TNW, AI Times; OpenAI echoed it. Use only if the editor accepts company overlap (evening candidate).",
+   "reference_posts": [],
+   "articles": [
+    {"outlet": "The Next Web", "title": "Anthropic's next model slips to January as Amodei seeks a speed limit", "date": "2026-11-30", "url": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress"}
+   ],
+   "facts": [
+    {"article": 0, "fact": "Anthropic has pushed back pretraining of its next generation of models by at least six weeks, from November to January, CEO Dario Amodei announced Monday."},
+    {"article": 0, "fact": "The extra time is to better protect the next model's weights and improve its alignment; no safety or security incident caused the delay."},
+    {"article": 0, "fact": "For 14 days after training any model that advances the frontier, Anthropic will not use it for research aimed at improving future models."},
+    {"article": 0, "fact": "Anthropic has paused the general release of new frontier models until its misuse classifiers improve, and more than 100 more staff are moving from capability teams to alignment, security and safeguards."},
+    {"article": 0, "fact": "Anthropic has found and fixed more than 18,000 security issues in its internal systems."},
+    {"article": 0, "fact": "Amodei wants a federal law with five principles, including risk assessments each time a company starts training a new frontier model, government or licensed third-party testing, and a speed limit on recursive self-improvement."},
+    {"article": 0, "fact": "Amodei proposes a waiting period of perhaps 60 to 90 days before a much more capable model may help improve future ones."},
+    {"article": 0, "fact": "The rules should apply only to companies at or near the frontier."}
+   ]
+  }
+ ]
+}

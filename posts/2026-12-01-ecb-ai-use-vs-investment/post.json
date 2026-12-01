@@ -1,0 +1,134 @@
+{
+  "id": "2026-12-01-ecb-ai-use-vs-investment",
+  "date": "2026-12-01",
+  "category": "POLICY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "EUROPE AI · POLICY",
+    "headline": [
+      "EUROZONE USES AI",
+      "BUT **INVESTS** LESS"
+    ],
+    "hook_options": [
+      [
+        "EUROZONE USES AI",
+        "BUT **INVESTS** LESS"
+      ],
+      [
+        "EURO AI USE:",
+        "**44%** WEEKLY"
+      ],
+      [
+        "ECB ECONOMISTS",
+        "WARN OF AI **GAP**"
+      ],
+      [
+        "56% OF AI USERS",
+        "REPORT **GAINS**"
+      ]
+    ],
+    "hook_types": [
+      "myth-flip",
+      "number",
+      "claim",
+      "reader-impact"
+    ],
+    "hook_type": "myth-flip",
+    "hook_pick_reason": "Names the eurozone and carries the article's own two-part finding (heise's headline: uses AI about as often as the US, invests less). Slides 2 and 3 back 'uses AI' (44% weekly, daily use ahead of the US with the ECB-vs-Gallup caveat) and slide 4 backs 'invests less' (overall business investment, one estimate, 12% vs 40%). It flips the common assumption that Europe is behind on using AI. The number option is true but omits the investment half, which is the news. The ECB option is accurate (slide 5) but vague about what the gap is. The reader-impact option is stated by the article (slide 6: 56% of workers who use AI report higher productivity, in a June ECB survey) but is a self-report and a less surprising hook.",
+    "image_prompt": "Cinematic abstract scene: two parallel rivers of light flowing toward a dark horizon across a midnight-blue plain; the left river is wide, bright and dense with glowing particles, the right river is thin and faint, drifting apart in places, with a soft golden glow where they run side by side. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261201_045229_da1684d7-0e11-4017-9221-a11b667eda99.png"
+  },
+  "slides": [
+    {
+      "kicker": "The gap",
+      "title": "Euro workers use AI. Firms invest less.",
+      "body": [
+        "Economists at the **ECB**, the euro area's central bank, warn that workers in the euro area use AI at work about as often as US workers, yet overall business investment is growing much more slowly, heise reports."
+      ]
+    },
+    {
+      "kicker": "The usage",
+      "title": "44% use AI every week",
+      "body": [
+        "In an ECB survey from August 2026, **44%** of the euro-area workers surveyed said they use AI at work at least once a week. About **18%** use it every day."
+      ]
+    },
+    {
+      "kicker": "The comparison",
+      "title": "Ahead of the US on daily use",
+      "body": [
+        "Overall, AI use at work is similar to the US. On **daily use**, the euro area is even ahead, though the gap is shrinking. One caveat: the ECB and Gallup, a US polling firm, use different questions and samples."
+      ]
+    },
+    {
+      "kicker": "The money",
+      "title": "Investment tells a different story",
+      "body": [
+        "One estimate puts overall business investment growth from 2021 to the end of 2027 at about **40%** in the US but only about **12%** in the euro area. AI investment contributes strongly to the expected US growth, the article says."
+      ]
+    },
+    {
+      "kicker": "The warning",
+      "title": "A risk of foreign dependence",
+      "body": [
+        "If AI use keeps growing while home-grown investment stays weak, Europe could depend more on **foreign AI technology** and infrastructure, the authors warn. Broad productivity gains also need investment in data, computing power and staff training."
+      ]
+    },
+    {
+      "kicker": "What users report",
+      "title": "Gains, but checking takes time",
+      "body": [
+        "In a June 2026 ECB survey, about **56%** of workers who use AI at work reported higher productivity, and **47%** said it improved their work quality. The most common reason for no gain: time spent checking or correcting results."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Economists at the ECB warn in a blog post published November 27 that weaker investment could make Europe more dependent on foreign AI technology and infrastructure; euro-area workers use AI at work about as often as US workers, while overall corporate investment in the euro area is growing much more slowly."
+    },
+    {
+      "source": 0,
+      "text": "In an ECB survey from August 2026, 44 percent of the workers surveyed say they use AI at work at least once a week; around 18 percent use it daily."
+    },
+    {
+      "source": 0,
+      "text": "AI at work is about as common in the euro area as in the US; on daily use the euro area is even ahead, although the gap is shrinking. The ECB and the US polling institute Gallup use different questions and samples, but the trend is clear."
+    },
+    {
+      "source": 0,
+      "text": "According to one estimate (the article does not say whose), overall corporate investment rises about 40 percent in the US from 2021 to the end of 2027, but only about 12 percent in the euro area. AI investment contributes substantially to the expected US increase."
+    },
+    {
+      "source": 0,
+      "text": "According to the authors, for AI to raise productivity broadly, firms must also invest in data, computing power and employee training and adapt their workflows."
+    },
+    {
+      "source": 0,
+      "text": "If AI use keeps rising and domestic investment stays weak, Europe could become more dependent on foreign AI technology and infrastructure, warn authors Dimitris Georgarakos, Geoff Kenny and Justus Meyer. The article names no country or company."
+    },
+    {
+      "source": 0,
+      "text": "In an ECB survey from June 2026, around 56 percent of working people who use AI at work report higher productivity and 47 percent say AI improves the quality of their work. Among those who do not get more done with AI, the most common reason is the time spent checking or correcting the results."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "heise online",
+      "title": "Euroraum nutzt KI ähnlich häufig wie die USA, investiert aber weniger",
+      "title_en": "Euro area uses AI about as often as the US, but invests less",
+      "language": "German",
+      "date": "Nov 30, 2026",
+      "url": "https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html"
+    }
+  ],
+  "caption": "The eurozone uses AI about as much as the US, but its businesses invest far less, ECB economists warn.\n\nThe ECB is the euro area's central bank. Heise reports on its economists' blog post of Nov 27, based on ECB surveys of workers.\n\n→ 44% of euro-area workers surveyed use AI at work weekly and about 18% daily (August 2026 survey); on daily use the euro area is even ahead of the US, though ECB and Gallup questions and samples differ\n→ One estimate: overall business investment up about 40% in the US vs about 12% in the euro area, 2021 to end-2027\n→ Weak investment could make Europe more dependent on foreign AI technology and infrastructure, the authors warn\n\nDoes your workplace use AI more than it invests in it?\n\nSource: heise online, \"Euro area uses AI about as often as the US, but invests less\" (in German), Nov 30, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#ECB",
+    "#EuropeAI",
+    "#AIPolicy"
+  ],
+  "threads_caption": "The eurozone uses AI about as much as the US, but its businesses invest far less, ECB economists warn.\n\n44% of euro-area workers surveyed use AI weekly. One estimate: business investment up about 12% there vs about 40% in the US by end-2027.\n\nSource: heise online, \"Euro area uses AI about as often as the US, but invests less\" (in German). #ECB"
+}

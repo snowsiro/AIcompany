@@ -2,6 +2,21 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-01
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(11-30) 도달 17 · 팔로워 2 · 링크 클릭 0 · 최고 도달 수집 파일 참조(ops/metrics/2026-12-01.json)
+결정할 일
+1. 게시물: `2026-12-01-ecb-ai-use-vs-investment` (EUROPE AI · POLICY, 점수 8). 유로존 노동자 AI 사용은 미국 수준이나 기업 투자는 뒤처진다는 ECB 이코노미스트 블로그(heise 보도). 소스 heise 단일(독일어), "one estimate"(40% vs 12%)는 출처 불명 그대로 헤지, 투자는 AI 한정이 아닌 전체 기업 투자로 표기. 신규 회사 없음(반복 없음)
+2. 검수: fact 통과, hook 7 통과(참고: 커버 "INVESTS LESS"가 AI 투자로 읽힐 수 있음, hook_type "myth-flip"은 "contrast"가 더 정확하다는 지적), brand 통과. 재작업 0회
+3. 커버: Higgsfield cinematic_studio_2_5 1장, 2크레딧 (오늘 합계 2/6, 12월 합계 2/140, 재생성 없음). 사람·글자·로고 없음. designer 서브에이전트에 Higgsfield 도구가 없어 내가 직접 생성
+4. 인스타 토큰 없음: reference.json만 사용. 3x 이상 글은 팁·스폰서 위주, EBS "AI이솦" 무료 AI 사이트는 읽을 원문 없어 제외
+5. 아침 스캔이 main에 없어 morning-scan을 직접 실행, 약 2분 내 도착
+6. 읽기 불가: Verge·Ars·Sifted·Yonhap 403, Reuters·Nikkei·SCMP·Korea Times/Herald·etnews는 구글뉴스 리다이렉트만, Euractiv·Meta·DeepL·JoongAng 피드 실패
+7. 예비: `posts/_backlog/2026-12-01-deepseek-concordia-safety-eval.md`, `posts/_backlog/2026-12-01-aws-quick-docs-sheets-slides.md`; 저녁 후보 1순위 Anthropic 다음 모델 6주 지연 + 의회 요청(TNW), Apple 뉴스 계약, Google 검색기록 정책 변경(ops/candidates/2026-12-01.json)
+8. 브랜치: 시스템 지침에 따라 `daily/2026-12-01` 대신 `claude/friendly-cori-ajy4y6`
+자세한 기록
+- 후보 9개 수집, 1순위 ecb-ai-use-vs-investment(ready), 넘어온 ready 글 없음
+
 ## [저녁 보고] 2026-11-30
 처리 1건 (ready 1) · 실패 0건
 결정할 일
