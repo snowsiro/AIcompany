@@ -1,0 +1,15 @@
+{
+  "pass": false,
+  "issues": [
+    {
+      "where": "slide 2",
+      "problem": "\"so setup may not be easy at first\" overstates the article, which says it is \"a little unclear how easy that will be to do at first\" (unclear, not predicted to be hard).",
+      "fix": "Write: \"But it is optimized for Amazon's own chips and systems, and TechCrunch says it is a little unclear how easy running it elsewhere will be at first.\""
+    },
+    {
+      "where": "slide 2",
+      "problem": "\"popular open-source tools\" - the article says SGLang and vLLM are \"the most popular tools for running open-weight models\"; it never calls them open-source.",
+      "fix": "Write \"the most popular tools for running open-weight models\" (or just \"popular tools\")."
+    }
+  ]
+}

@@ -35,7 +35,7 @@
       "quote"
     ],
     "hook_type": "number",
-    "hook_pick_reason": "Names Amazon and carries the one hard number (1.1 trillion parameters) that slide 1 states, and 'open model' is backed by slide 2 (open-weight, downloadable). It makes no comparison with other models. The open-weight claim option is accurate but has no number. The tokens/s option is an Amazon claim (slide 3) and the cover cannot carry that attribution, so it is weaker. The quote option is accurate to Ron Diamant (slide 3) but the word 'insane' is promotional. No reader-impact hook: the article is about enterprise customers (prompts, data, cost per task) and states no effect on ordinary readers.",
+    "hook_pick_reason": "Names Amazon and carries the one hard number (1.1 trillion parameters) that slide 1 states, and 'open model' is backed by slide 2 (open-weight, downloadable). It makes no comparison with other models. The open-weight claim option is accurate but has no number. The tokens/s option is attributed to Amazon, but 2,000+ is only the turbo-mode figure (base is 400+), so it would overstate the speed. The quote option is accurate to Ron Diamant (slide 3) but the word 'insane' is promotional. No reader-impact hook: the article is about enterprise customers (prompts, data, cost per task) and states no effect on ordinary readers.",
     "image_prompt": "Cinematic abstract scene: a vast glowing computer chip seen from above like a night city, rows of server racks in the distance, streams of golden light particles flowing outward from the chip into a dark midnight-blue space, as if weights being released into the open. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
     "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261201_182209_6cc71fda-581e-4c2f-96de-3adcf538f61a.png"
   },
@@ -51,7 +51,7 @@
       "kicker": "Open-weight",
       "title": "Download it, run it yourself",
       "body": [
-        "Open-weight means the model can be downloaded. Companies can run Ergo on their own infrastructure or serve it with SGLang and vLLM, popular open-source tools. But it is **optimized for Amazon's own chips** and systems, so setup may not be easy at first."
+        "Open-weight means the model can be downloaded. Companies can run Ergo with SGLang or vLLM, the most popular tools for running open-weight models. But it is **optimized for Amazon's chips**, and TechCrunch says it is unclear how easy that will be at first."
       ]
     },
     {
