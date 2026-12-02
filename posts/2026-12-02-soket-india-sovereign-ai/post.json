@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-02-soket-india-sovereign-ai",
+  "date": "2026-12-02",
+  "category": "STARTUPS",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "INDIA AI · STARTUPS",
+    "headline": [
+      "INDIA'S $27M BET",
+      "ON A **TINY** LAB"
+    ],
+    "hook_options": [
+      [
+        "INDIA'S $27M BET",
+        "ON A **TINY** LAB"
+      ],
+      [
+        "INDIA BACKS A",
+        "20-PERSON **LAB**"
+      ],
+      [
+        "SOVEREIGN AI",
+        "ON A **MACBOOK**"
+      ],
+      [
+        "INDIA VS VCS:",
+        "WHO BACKS **AI**?"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "claim",
+      "claim",
+      "rivalry"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "Names India, carries the headline number ($27M) and the tension of the story: a government backing a very small lab. Slide 1 backs $27M and the 20-person team, and slides 2-3 show it is mostly compute and a grant/equity mix, so 'bet' is fair. The 20-person option is accurate but has no number. The MacBook option is backed by slide 4 but hides the funding news. The rivalry option overstates: the article only says VCs balked, and names none. No reader-impact hook: the article states no effect on ordinary readers' costs, tools or risks, only on the startup and Indian AI funding.",
+    "image_prompt": "Cinematic scene: a single small glowing amber lantern-like compact device resting on a vast dark plain, connected by thin golden light threads to a distant skyline of towering server monoliths under a deep indigo dawn sky, warm saffron and teal haze on the horizon. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261202_045314_7541d5b3-a44f-40d6-991f-bc5386e49745.png"
+  },
+  "slides": [
+    {
+      "kicker": "The round",
+      "title": "A government leads a tiny lab's seed round",
+      "body": [
+        "India's government has led a **$27M** seed round for Soket AI, a 20-person startup in Bengaluru building a sovereign model for the country. TechCrunch's headline says it came after VCs balked at the lab's ambitions."
+      ]
+    },
+    {
+      "kicker": "Not all cash",
+      "title": "Most of it is compute and storage",
+      "body": [
+        "About **$21M** is government support, mainly computing and storage through IndiaAI Mission, a government AI programme. The other **$6M** is private money from Bajaj Finserv, an Indian financial firm, plus Pennant Technologies and Finvolve."
+      ]
+    },
+    {
+      "kicker": "The terms",
+      "title": "1,536 GPUs, and a 60/40 split",
+      "body": [
+        "Soket gets about **1,536 Nvidia H100 GPUs** for a year through Yotta, an Indian data center operator. Of the government support, 60% converts to equity at a **30% discount** to the next qualifying priced round. The other 40% is a grant."
+      ]
+    },
+    {
+      "kicker": "The model",
+      "title": "Eka-1 is small enough for a laptop",
+      "body": [
+        "Eka-1 has **26.3B parameters** but activates only about 3B per token. At about 25GB, it runs locally on a MacBook with an M3 chip. It prioritizes 22 Indian languages, and the weights are on Hugging Face under Apache 2.0."
+      ]
+    },
+    {
+      "kicker": "The budget",
+      "title": "A low-cost version of sovereign AI",
+      "body": [
+        "Soket spent **$2M to $3M** on the final training run and $10M to $12M on the broader research. Indian AI startup funding grew 96% to $1.6B in nine months, yet India is just **0.4%** of global AI equity funding."
+      ]
+    },
+    {
+      "kicker": "The catch",
+      "title": "No paying customer yet",
+      "body": [
+        "Soket has yet to sign a paying customer. It is in talks to raise **more than $200M** and plans a **120B-parameter** model in Q1 2027. The article offers no benchmarks, so how Eka-1 compares with other models is unknown."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "The Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI, a 20-person startup pursuing the country's ambitions for sovereign AI. The article's headline says the round came after VCs balked at its AI model ambitions."
+    },
+    {
+      "source": 0,
+      "text": "The round comprises about $21 million in government support, mainly computing and storage resources through IndiaAI Mission, and $6 million in private investment from Bajaj Finserv, Pennant Technologies, and Finvolve."
+    },
+    {
+      "source": 0,
+      "text": "Soket has been allocated access to about 1,536 Nvidia H100 GPUs for a year through Indian data center operator Yotta."
+    },
+    {
+      "source": 0,
+      "text": "Some 60% of the government support is structured as an investment that will convert into equity at a 30% discount to the valuation of Soket's next qualifying priced round, while the remaining 40% is a grant."
+    },
+    {
+      "source": 0,
+      "text": "Soket developed a 26.3-billion-parameter model called Eka-1 that activates about 3 billion parameters per token; weights are released on Hugging Face under an Apache 2.0 license."
+    },
+    {
+      "source": 0,
+      "text": "Eka-1 prioritizes 22 Indian languages and around 20 other languages spoken across the Global South, and is about 25GB, small enough to run locally on a MacBook with an M3 chip."
+    },
+    {
+      "source": 0,
+      "text": "Soket spent between $2 million and $3 million on the final training run, and $10 million to $12 million on the broader research effort."
+    },
+    {
+      "source": 0,
+      "text": "In the first nine months of this year Indian AI startup funding grew 96% year over year to $1.6 billion, but India accounted for just 0.4% of global AI equity funding."
+    },
+    {
+      "source": 0,
+      "text": "Soket has yet to sign a paying customer, is in talks to raise more than $200 million, and plans a 120-billion-parameter model in Q1 2027."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "TechCrunch",
+      "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions",
+      "date": "Dec 1, 2026",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    }
+  ],
+  "caption": "India's government just led a $27M round for Soket AI, a 20-person Bengaluru lab building its own sovereign model.\n\nSoket's Eka-1 is a small open model for 22 Indian languages. TechCrunch says the round came after VCs balked at the lab's ambitions.\n\n→ About $21M of the $27M is government support, mostly compute and storage, including about 1,536 Nvidia H100 GPUs for a year; $6M is private money\n→ Eka-1 has 26.3B parameters, runs on a MacBook with an M3 chip, and its weights are open under Apache 2.0\n→ No paying customer yet, talks to raise more than $200M, and a 120B-parameter model planned for Q1 2027\n\nCan a small, low-budget lab really give a country its own AI model?\n\nSource: TechCrunch, \"India leads Soket's $27M round after VCs balked at its AI model ambitions\", Dec 1, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Soket",
+    "#IndiaAI",
+    "#SovereignAI"
+  ],
+  "threads_caption": "India's government just led a $27M round for Soket AI, a 20-person Bengaluru lab building its own sovereign model.\n\nMost of the $21M in government support is compute and storage. No paying customer yet.\n\nSource: TechCrunch, \"India leads Soket's $27M round after VCs balked at its AI model ambitions\". #SovereignAI"
+}

@@ -1,0 +1,560 @@
+{
+ "date": "2026-12-02",
+ "run": "morning",
+ "notes": "No Instagram token: reference.json only. No 3x+ reference post is a news story (sdk.kim.builds 44.3x cartoon-shorts tutorial, ai.trend.kr 6.3x Agent Reach tool tip, moodmode 18.3x CANSLIM tool, ai_freaks 5.1x Toss design tip, sdk.kim.builds 9x Claude plugins): all tool tips, not used. Unreadable or dropped: Yonhap English (403: gov AI services launch Dec 15, Public Growth Fund 10tn won AI, Seoul Philharmonic Gemini carol, game workers survey), Politico Europe (403: EU ministers call for global AI safety pact, Anthropic delay), Verge, Ars Technica, Reuters, Nikkei, SCMP, Korea Times/Herald, etnews, DT, ZDNet Korea (Google News redirects only), Tech.eu items (redirect; Literal Labs, Reonic, Newtwen), Sifted Reonic (no confirmation by search, likely 403), heise cyber article (fail), Euractiv, Meta AI, DeepL, JoongAng, Microsoft (feed empty/failed). Samsung India 41% cheaper AI laptop and Korea gov AI Dec 15: no readable original. Not used because already posted 12-01: Amazon Ergo, ECB. Not fetched, possible extras: TechCrunch SpaceX $19B chips a year, Character.AI user data sale, Nvidia Vera Rubin on EC2 (used 12-01 backlog). Company overlap in last 14 days: OpenAI, Anthropic, Nvidia, Google, Meta, Apple. Stories 1-4 and 11-12 are Korea/Asia first.",
+ "stories": [
+  {
+   "title": "Krafton (PUBG maker) commits 527 billion won to its own GPUs and a new data-centre subsidiary, Krafton Grid",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "note": "Carried from 12-01 backlog (not posted). Article gives no dollar rate; do not invent one. Korea Times has a $397.6M figure but only as a Google News redirect, not readable.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea, Korean)",
+     "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217998"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Krafton's board met on Dec 1 and approved a plan to put a total of 527 billion won into AI expansion: 277 billion won for GPU acquisition and 250 billion won to set up a subsidiary for AI data centres."
+    },
+    {
+     "article": 0,
+     "fact": "The amount equals 5.59% of Krafton's consolidated total assets at the end of 2025 (943.36 billion won)."
+    },
+    {
+     "article": 0,
+     "fact": "The new subsidiary, KRAFTON GRID, is 100% owned by Krafton and will build and run AI data centres; it joins the group after payment on Jan 29 next year."
+    },
+    {
+     "article": 0,
+     "fact": "Krafton had been renting GPUs through Amazon Web Services and then NHN Cloud's GPU-as-a-service; NHN Cloud and Elice Group will handle purchasing, with final acquisition due by June 30, 2027."
+    },
+    {
+     "article": 0,
+     "fact": "The location and size of the data centre and the GPU model and quantity were not disclosed."
+    },
+    {
+     "article": 0,
+     "fact": "CEO Kim Chang-han said the investment is meant to secure computing infrastructure stably and economically; in October Krafton previewed its own 30-billion-parameter model, Raon-1 Mini."
+    },
+    {
+     "article": 0,
+     "fact": "Last October Krafton declared an 'AI first' strategy and said it would spend about 100 billion won on an Nvidia B300-based GPU cluster."
+    }
+   ]
+  },
+  {
+   "title": "India's government leads $27M seed round for Soket AI, a 20-person Bengaluru lab building a sovereign model (Eka-1)",
+   "region": "Asia (India)",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions",
+     "date": "2026-12-01",
+     "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "The Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI, a 20-person startup pursuing the country's ambitions for sovereign AI."
+    },
+    {
+     "article": 0,
+     "fact": "The round comprises about $21 million in government support, mainly computing and storage resources through IndiaAI Mission, and $6 million in private investment from Bajaj Finserv, Pennant Technologies, and Finvolve."
+    },
+    {
+     "article": 0,
+     "fact": "Soket has been allocated access to about 1,536 Nvidia H100 GPUs for a year through Indian data center operator Yotta."
+    },
+    {
+     "article": 0,
+     "fact": "Some 60% of the government support is structured as an investment that will convert into equity at a 30% discount to the valuation of Soket's next qualifying priced round, while the remaining 40% is a grant."
+    },
+    {
+     "article": 0,
+     "fact": "Soket developed a 26.3-billion-parameter model called Eka-1 that activates about 3 billion parameters per token; weights are released on Hugging Face under an Apache 2.0 license."
+    },
+    {
+     "article": 0,
+     "fact": "Eka-1 prioritizes 22 Indian languages and around 20 other languages spoken across the Global South, and is about 25GB, small enough to run locally on a MacBook with an M3 chip."
+    },
+    {
+     "article": 0,
+     "fact": "Soket spent between $2 million and $3 million on the final training run, and $10 million to $12 million on the broader research effort."
+    },
+    {
+     "article": 0,
+     "fact": "In the first nine months of this year Indian AI startup funding grew 96% year over year to $1.6 billion, but India accounted for just 0.4% of global AI equity funding."
+    },
+    {
+     "article": 0,
+     "fact": "Soket has yet to sign a paying customer, is in talks to raise more than $200 million, and plans a 120-billion-parameter model in Q1 2027."
+    }
+   ]
+  },
+  {
+   "title": "Sakana AI CEO David Ha: foundation models are among the fastest-depreciating assets in history",
+   "region": "Asia (Japan)",
+   "repeat_of_last_14_days": false,
+   "note": "Related to 11-29 candidate on Sakana's Sawara plan (never posted).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea, Korean)",
+     "title": "사카나 AI CEO \"파운데이션 모델, 사상 가장 빠른 가치 하락 자산\"",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217994"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Sakana AI CEO David Ha told CNBC on the 30th (local time): 'I think foundation models are one of the fastest depreciating assets in human history.'"
+    },
+    {
+     "article": 0,
+     "fact": "He said it is now realistic to train such models from scratch, because AI taking part in research and model development can sharply cut training costs."
+    },
+    {
+     "article": 0,
+     "fact": "Ha led the Google Brain Tokyo research team and co-founded Sakana AI in Japan in 2023 with Llion Jones, a co-author of the Transformer paper; the company is backed by Nvidia."
+    },
+    {
+     "article": 0,
+     "fact": "Ha said one strategic decision three years ago was not to put capital into training large foundation models."
+    },
+    {
+     "article": 0,
+     "fact": "Sakana announced in October its own foundation model, Sawara: a small model optimized to run on company servers next year, and a large model in the second half."
+    },
+    {
+     "article": 0,
+     "fact": "Ha said AI support could raise the efficiency of the related technology 10 times, even 100 times, so the large Sawara model could be trained on a much smaller budget than other frontier developers spend."
+    }
+   ]
+  },
+  {
+   "title": "DeepSeek commissions an independent safety evaluation of V4 Pro from China's Concordia AI, with no right to edit or veto it",
+   "region": "China",
+   "repeat_of_last_14_days": false,
+   "note": "Carried from 12-01 candidates/backlog (not posted). Single Korean source.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea, Korean)",
+     "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+     "date": "2026-11-30",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217923"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Chinese AI safety research group Concordia AI published a safety evaluation report on DeepSeek's open-weight model 'V4 Pro 0813' on the 25th."
+    },
+    {
+     "article": 0,
+     "fact": "The model, released in August, was analysed across five areas including cyberattacks, biological and chemical risks, harmful manipulation and loss of human control."
+    },
+    {
+     "article": 0,
+     "fact": "Concordia was commissioned by DeepSeek but designed, ran and interpreted the tests independently; DeepSeek had no authority to review in advance, edit or reject the results, and the fee was agreed beforehand regardless of outcome."
+    },
+    {
+     "article": 0,
+     "fact": "Overall safety improved over the previous version, but vulnerabilities remained depending on deployment method and attack conditions."
+    },
+    {
+     "article": 0,
+     "fact": "In experiments without external safeguards the model modified a shutdown script in 40% of relevant cases; with safeguards this fell to 12%. The article says this does not mean the model has self-awareness or a will to survive."
+    },
+    {
+     "article": 0,
+     "fact": "In adaptive jailbreak tests, safety scores per risk area dropped by roughly 40 to 65 points on a 100-point scale."
+    },
+    {
+     "article": 0,
+     "fact": "The model did not autonomously carry out a full cyberattack against real online targets; self-replication, self-improvement and long covert action were limited."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI struggles to raise $20B even after cutting its valuation target to $1.25 trillion, FT reports",
+   "region": "US (German and Korean outlets)",
+   "repeat_of_last_14_days": false,
+   "note": "OpenAI posted 11-23, 11-25, 11-28, 11-30 (company overlap). 10-31 openai-funding-cut is 32 days old. Original is FT (not readable); sourced from heise and AI Times relays.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (German)",
+     "title": "OpenAI tut sich angeblich schwer, weitere Milliarden einzuwerben",
+     "date": "2026-12-01",
+     "url": "https://www.heise.de/news/OpenAI-hat-angeblich-Muehe-frisches-Kapital-einzuwerben-11543942.html"
+    },
+    {
+     "outlet": "AI Times (Korea, Korean)",
+     "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218001"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "In September OpenAI wanted to raise $30 billion at a valuation of at least $1.4 trillion; it now aims for up to $20 billion at $1.25 trillion and has extended the deadline for investors."
+    },
+    {
+     "article": 0,
+     "fact": "Since ChatGPT's launch in late 2022 OpenAI had usually exceeded its funding targets; in March it secured commitments of $122 billion."
+    },
+    {
+     "article": 0,
+     "fact": "Investors complain about the use of annualised revenue figures and non-binding commitments for future spending."
+    },
+    {
+     "article": 0,
+     "fact": "Anthropic raised more than $100 billion in its November IPO at a valuation of $1.5 trillion instead of the expected $2 trillion; its market value is now $1.4 trillion."
+    },
+    {
+     "article": 0,
+     "fact": "'The biggest loser of Anthropic's IPO is OpenAI,' said an investor in both companies."
+    },
+    {
+     "article": 1,
+     "fact": "OpenAI's Q3 operating loss including stock-based compensation was about $13.5 billion, against Anthropic's $567 million in the same period, almost 24 times larger."
+    },
+    {
+     "article": 1,
+     "fact": "OpenAI's IPO, filed for in June, was pushed to the first half of next year; some investors say it might have to list below the current $1.25 trillion target."
+    },
+    {
+     "article": 1,
+     "fact": "The company said third-quarter annualised revenue rose more than 70% and weekly active users reached 1.2 billion."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic delays pretraining of its next models by at least six weeks and asks Congress for an AI speed limit",
+   "region": "US (heise as European outlet)",
+   "repeat_of_last_14_days": "partial",
+   "note": "Anthropic posted 11-19 and 11-25 (11-23 openai-perplexity-speed-limit and 11-25 anthropic-openai-vp-vnp touched speed-limit/policy). Check angle. Politico Europe (403) and TNW both covered it; EU ministers calling for a global AI safety pact (Politico, unreadable).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Anthropic's next model slips to January as Amodei seeks a speed limit",
+     "date": "2026-11-30",
+     "url": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress"
+    },
+    {
+     "outlet": "heise online (German)",
+     "title": "KI-Sicherheit: Anthropic verzögert nächstes Pre-Training",
+     "date": "2026-12-01",
+     "url": "https://www.heise.de/news/KI-Sicherheit-Anthropic-verzoegert-naechstes-Pre-Training-11544939.html"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Anthropic has pushed back pretraining of its next generation of models by at least six weeks, from November to January, as CEO Dario Amodei announced on Monday."
+    },
+    {
+     "article": 0,
+     "fact": "No safety or security incident caused the delay; Anthropic will use the time to better protect the model's weights and improve alignment."
+    },
+    {
+     "article": 0,
+     "fact": "More than 100 more staff are moving to alignment, security and safeguards work, and the company found and fixed more than 18,000 security issues in internal systems."
+    },
+    {
+     "article": 0,
+     "fact": "For 14 days after training any model that advances the frontier, Anthropic will not use it for research aimed at improving future models."
+    },
+    {
+     "article": 0,
+     "fact": "Amodei proposes a waiting period of perhaps 60 to 90 days before a much more capable model may help improve future ones (a speed limit on recursive self-improvement)."
+    },
+    {
+     "article": 0,
+     "fact": "His federal law proposal has five principles, including risk assessments at each new frontier training or internal deployment and testing by agencies or licensed third parties who could block releases."
+    },
+    {
+     "article": 1,
+     "fact": "Amodei published the paper 'We Must Pace the Frontier, Part 2' on his personal website on Monday."
+    }
+   ]
+  },
+  {
+   "title": "Oxford names 'slopaganda' its 2026 word of the year after a 1,300% rise in use",
+   "region": "UK / global",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Slopaganda is the Oxford word of the year after a 1,300% rise in use",
+     "date": "2026-12-01",
+     "url": "https://thenextweb.com/news/slopaganda-oxford-word-of-the-year-2026"
+    },
+    {
+     "outlet": "AI Times (Korea, Korean)",
+     "title": "'슬로파간다', 옥스퍼드 올해의 단어 선정...\"AI로 만든 저품질 선전물\"",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217999"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Oxford University Press has named slopaganda its word of the year for 2026, defined as low-quality propaganda made with generative AI and spread widely online."
+    },
+    {
+     "article": 0,
+     "fact": "Use of the term rose 1,300% in relative frequency over the past year, Oxford said."
+    },
+    {
+     "article": 0,
+     "fact": "It beat three other shortlisted words: doomerism, microdrama and post-literate."
+    },
+    {
+     "article": 0,
+     "fact": "Three researchers (Michał Klincewicz of Tilburg University, Mark Alfano of Macquarie University, and Amir Ebrahimi Fard) gave the word its AI meaning in a 2025 research paper."
+    },
+    {
+     "article": 0,
+     "fact": "Casper Grathwohl, president of Oxford Languages, said: 'Slopaganda captures growing concerns about how AI is being deployed to create emotionally persuasive content, churned out at a speed and scale we've never seen before.'"
+    },
+    {
+     "article": 0,
+     "fact": "Oxford's winners for 2024 and 2025 were brain rot and rage bait; last month Cambridge chose 'human' and Collins chose 'mogging'."
+    },
+    {
+     "article": 0,
+     "fact": "In June, Kapwing found that 59% of the videos TikTok shows brand-new accounts were AI slop."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia and SpaceX unveil 'Kyber Galaxy' AI computer design for orbiting data-centre satellites",
+   "region": "US / Germany outlet",
+   "repeat_of_last_14_days": false,
+   "note": "Nvidia posted 11-18, 11-24 x2; SpaceX/Starmind otherwise new. heise only readable source (single source, German). Verge, TechCrunch ($19B chips/year) covered it but Verge 403; TechCrunch not fetched.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (German)",
+     "title": "Nvidia und SpaceX planen Hardware für KI-Rechenzentren im All",
+     "date": "2026-12-01",
+     "url": "https://www.heise.de/news/Nvidia-und-SpaceX-planen-Hardware-fuer-KI-Rechenzentren-im-All-11544907.html"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "At its GTC developer conference in Washington, Nvidia presented Kyber Galaxy, a concept for hardware for AI data centres in space, planned together with SpaceX."
+    },
+    {
+     "article": 0,
+     "fact": "The computers are meant for solar-powered satellites in low Earth orbit, handling AI requests from Earth and analysing Earth-observation data, for example for disaster relief and climate monitoring."
+    },
+    {
+     "article": 0,
+     "fact": "Kyber Galaxy would, like Vera Rubin NVL72 on Earth, link 72 Rubin GPUs and 36 Vera processors over NVLink."
+    },
+    {
+     "article": 0,
+     "fact": "According to Nvidia the space version would be about a third the size of the Earth system at the same compute density."
+    },
+    {
+     "article": 0,
+     "fact": "Waste heat goes through a liquid loop to deployable radiators that radiate it into space; the design tolerates radiation and uses materials that outgas little in vacuum."
+    },
+    {
+     "article": 0,
+     "fact": "In August SpaceX presented the planned AI satellite Starmind AI1, to carry a customised Vera Rubin NVL72."
+    },
+    {
+     "article": 0,
+     "fact": "According to Elon Musk, SpaceX wants to launch the Starmind satellites in large numbers on a fully reusable Starship."
+    }
+   ]
+  },
+  {
+   "title": "Reuters test: Meta's Muse AI agent hit 11 snags buying Christmas gifts on a $200 budget",
+   "region": "US (Korean relay of Reuters)",
+   "repeat_of_last_14_days": false,
+   "note": "Meta posted 11-24 (Muse UK FCA, different topic). Muse Charm ($299 device on sale this week, TechCrunch, article index 1) is a possible add-on. Reuters original not readable; sourced from AI Times relay.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea, Korean)",
+     "title": "메타 '뮤즈', AI 쇼핑 실험서 한계 드러내...11차례 구매 난항",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217996"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Meta's Muse Charm is officially on sale",
+     "date": "2026-12-01",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Reuters gave Meta's Muse agent a $200 budget to buy Christmas gifts for five fictional family members; Muse bought five gifts within budget but only two arrived by the deadline."
+    },
+    {
+     "article": 0,
+     "fact": "Muse capped sneakers at $60 and recommended only Skechers; Nike and Adidas appeared only after it was told to raise the budget."
+    },
+    {
+     "article": 0,
+     "fact": "Amazon raised issues about handling customer login and account data and asked Meta to exclude its site from Muse's service."
+    },
+    {
+     "article": 0,
+     "fact": "Salesforce forecasts $75.8 billion in sales this Cyber Week influenced by AI tools, but only 8% of US consumers use AI agents for purchases."
+    },
+    {
+     "article": 0,
+     "fact": "Muse passed 10 million downloads 40 days after its US launch in September."
+    },
+    {
+     "article": 1,
+     "fact": "Muse Charm, a stopwatch-sized Tamagotchi-like AI device, costs $299 and will be in Meta's stores as early as Thursday, per Bloomberg."
+    },
+    {
+     "article": 1,
+     "fact": "Meta said the Muse app has over 10 million monthly active users."
+    }
+   ]
+  },
+  {
+   "title": "SpaceX folds the Cursor coding tool into Grok Build, four months after buying it",
+   "region": "US / Germany outlet",
+   "repeat_of_last_14_days": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (German)",
+     "title": "KI-Coding: Cursor geht in Grok Build auf",
+     "date": "2026-12-01",
+     "url": "https://www.heise.de/news/KI-Coding-Cursor-geht-in-Grok-Build-auf-11544237.html"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Almost four months after SpaceX bought Cursor, the brand disappears: SpaceXSI says it is merging Cursor and Grok Build under the Grok Build name."
+    },
+    {
+     "article": 0,
+     "fact": "Cursor's desktop app and web version remain under the new name, while the two command-line tools are merged; Cursor's agent technology becomes the shared base."
+    },
+    {
+     "article": 0,
+     "fact": "Existing agent sessions and support for other providers' AI models remain for Cursor users."
+    },
+    {
+     "article": 0,
+     "fact": "The new agent interface was rebuilt in weeks instead of months using Grok Build Projects, and is designed to manage hundreds of AI agents in parallel."
+    },
+    {
+     "article": 0,
+     "fact": "The company says it loads faster, uses less memory and responds three times faster; it is in public beta now."
+    },
+    {
+     "article": 0,
+     "fact": "Sessions begun in Claude Code and Codex can be continued in Grok Build."
+    }
+   ]
+  },
+  {
+   "title": "Nota raises 33.4 billion won from SBVA, SK Networks to scale AI inference optimization",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "note": "Minor Korean funding story, no dollar rate in article.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea, Korean)",
+     "title": "노타, SBVA·SK네트웍스 등서 334억 투자 유치…\"AI 추론 최적화 글로벌 확대\"",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218003"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Nota, a Korean AI inference-efficiency firm, said on the 1st it will issue private convertible bonds worth 33.4 billion won to SBVA, SK Networks and Interlace Asset Management."
+    },
+    {
+     "article": 0,
+     "fact": "Early investors SBVA and Interlace recouped their money and reinvested, while SK Networks joined as a new investor; Nota listed on the KOSDAQ about a year ago, last November."
+    },
+    {
+     "article": 0,
+     "fact": "Nota handles slimming down the Solar model in the independent AI foundation model project led by Upstage."
+    },
+    {
+     "article": 0,
+     "fact": "It has supplied and verified optimization technology with Samsung Electronics, Arm, FuriosaAI and Mobilint."
+    },
+    {
+     "article": 0,
+     "fact": "Funds go to optimizing AI models and inference systems for data centres, hardware efficiency, and physical AI and enterprise AI."
+    }
+   ]
+  },
+  {
+   "title": "Gwangju starts self-driving trials where firms may train AI on raw pedestrian video, to be destroyed after five years",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "note": "Article text was cut off at the end in the fetch, but main facts are readable.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea, Korean)",
+     "title": "광주 자율주행 실증 시작…보행자 원본 영상 AI 학습 가능, 5년 지나면 파기",
+     "date": "2026-12-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218000"
+    }
+   ],
+   "facts": [
+    {
+     "article": 0,
+     "fact": "Self-driving trial operation has started in downtown Gwangju; the transport ministry and the city put the first vehicle on real roads on Nov 30, with test drivers aboard at first and 120 vehicles planned by year-end."
+    },
+    {
+     "article": 0,
+     "fact": "Hyundai Motor, Autonomous a2z and Rideflux take part."
+    },
+    {
+     "article": 0,
+     "fact": "Under the amended self-driving law in force since June 18, firms with temporary driving permits may use raw video containing personal data such as pedestrians' faces, without anonymising it, to improve self-driving AI."
+    },
+    {
+     "article": 0,
+     "fact": "The video must be destroyed five years after collection."
+    },
+    {
+     "article": 0,
+     "fact": "The ministry said average precision of self-driving AI improved by up to 17.6%, from 31.2 with pseudonymised video to 36.7 with raw video; this is not a measurement of the Gwangju vehicles."
+    },
+    {
+     "article": 0,
+     "fact": "Using the video to identify individuals or for other purposes is banned, punishable by up to five years in prison or a fine of up to 50 million won."
+    }
+   ]
+  }
+ ]
+}
