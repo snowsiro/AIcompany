@@ -28,8 +28,8 @@
         "**TALKS** FASTER"
       ],
       [
-        "GOOGLE VOICE AI",
-        "KNOWS **WHEN** TO SPEAK"
+        "GEMINI 4 LIVE",
+        "SPEAKS **UP** UNASKED"
       ]
     ],
     "hook_types": [
@@ -40,7 +40,7 @@
       "claim"
     ],
     "hook_type": "number",
-    "hook_pick_reason": "Names Gemini 4 Live and carries the headline number (0.39 seconds to start speaking, per Google), which slide 2 states with the previous generation's 'more than a second'. It makes no comparison with other companies' models. The 3x option is a Google claim too but is less concrete. The translation option covers only half the story. The reader-impact option is supported (rolling out in the Gemini app, Search, Translate and Meet) but vague, with no number. The last option overstates: 'knows when to speak' is Aira's CTO opinion about proactive video, a preview feature.",
+    "hook_pick_reason": "Names Gemini 4 Live and carries the headline number (0.39 seconds to start speaking, per Google), which slide 2 states with the previous generation's 'more than a second'. It makes no comparison with other companies' models. The 3x option is a Google claim too but is less concrete. The translation option covers only half the story. The reader-impact option is supported (rolling out in the Gemini app, Search, Translate and Meet) but vague, with no number. The last option covers only proactive video, a preview feature, so it would overstate it.",
     "image_prompt": "Cinematic abstract scene: a glowing sound wave made of golden light ribbons rising from a dark midnight-blue horizon, rippling outward in concentric rings above a calm reflective surface, tiny sparks of light trailing the fastest ripple as if a voice arrives instantly. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
     "image_url": ""
   },
