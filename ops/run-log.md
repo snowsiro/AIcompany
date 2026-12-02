@@ -2,6 +2,21 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-02
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-01) 도달 37 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
+결정할 일
+1. 게시물: `2026-12-02-soket-india-sovereign-ai` (INDIA AI · STARTUPS, 점수 8). 인도 정부가 주도한 $27M 시드(정부 약 $21M은 주로 컴퓨트·스토리지, 민간 $6M)로 20명 규모 Soket AI가 Eka-1 개발. 소스 TechCrunch 단일, 벤치마크 비교·VC 실명 없음, 아직 유료 고객 없음 명시. 편집장이 원한 FUNDING 카테고리는 lint가 허용하지 않아 STARTUPS 사용
+2. 검수: fact 통과(Bajaj Finserv 한 줄 설명은 기사에 없는 상식 배경, 허용), hook 8 통과(커버에 Soket 이름 없음, 독자 영향 훅 없음), brand 통과. 재작업 0회
+3. 커버: Higgsfield cinematic_studio_2_5 1장, 2크레딧 (오늘 합계 2/6, 12월 합계 2/140, 재생성 없음). 사람·글자·로고 없음. designer 서브에이전트에 Higgsfield 도구가 없어 내가 직접 생성. 렌더는 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요 (기본 Playwright 브라우저 경로 불일치)
+4. 인스타 토큰 없음: reference.json만 사용, 3x 이상 글은 모두 도구 팁이라 뉴스 후보 없음
+5. 아침 스캔이 main에 없어 morning-scan을 직접 실행, 약 30초 내 도착
+6. 읽기 불가: Yonhap·Politico Europe 403, Reuters·Nikkei·SCMP·Korea Times/Herald·etnews 구글뉴스 리다이렉트만, Euractiv·Meta·DeepL·JoongAng·Microsoft 피드 실패
+7. 예비: `posts/_backlog/2026-12-02-krafton-grid.md`, `posts/_backlog/2026-12-02-deepseek-concordia-safety-eval.md`; 저녁 후보는 ops/candidates/2026-12-02.json (Sakana, OpenAI 투자 유치, Anthropic 지연 등)
+8. 브랜치: 시스템 지침에 따라 `daily/2026-12-02` 대신 `claude/friendly-cori-dgyp69`
+자세한 기록
+- 후보 12개 수집, 1순위 soket-india-sovereign-ai(ready), 넘어온 ready 글 없음
+
 ## [저녁 보고] 2026-12-01
 처리 1건 (ready 1) · 실패 0건
 결정할 일
