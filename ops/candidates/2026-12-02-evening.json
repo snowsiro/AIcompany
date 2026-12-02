@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-02",
+ "run": "evening",
+ "notes": "Evening scan: no Instagram token, no new scan file; own scan of feeds at 19:16 Vienna. TechCrunch and VentureBeat feeds blocked (403/429), Verge article pages 403 (headline only). Morning post used Soket AI (TechCrunch), so TechCrunch and Soket are excluded. Carried over from the morning file: Krafton Grid, Sakana CEO, DeepSeek/Concordia, Nota, Gwangju (not re-scored).",
+ "stories": [
+  {"id": "google-gemini-4-live", "title": "Google releases Gemini 4 Live voice model (3x faster) and Gemini 4 Live Translate (70+ languages)", "first_published_utc": "2026-12-02T17:53:04Z", "region": "Global", "outlet": "The Next Web", "url": "https://thenextweb.com/news/gemini-4-live-translate-google-voice-models", "score": 8, "score_detail": "global 3 + numbers 2 + fresh 2 + Korea/Hindi/India angle 1"},
+  {"id": "openai-45bn-burn", "title": "OpenAI expects to burn $45bn in 2026, about 80% above forecast (The Information via TNW, FT)", "first_published_utc": "2026-12-02T17:43:21Z", "region": "US", "outlet": "The Next Web", "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information", "score": 7, "note": "unverified by TNW, second-hand reports; also AI Times 17:08 KST"},
+  {"id": "google-17b-georgia", "title": "Google to spend $17B on a Georgia data centre campus", "first_published_utc": "2026-12-02T17:45:50Z", "region": "US", "outlet": "The Next Web", "url": "https://thenextweb.com/news/google-17b-georgia-data-centre-columbia-county", "score": 7, "note": "same company as Gemini story"},
+  {"id": "instagram-unlabeled-ai", "title": "Instagram bans unlabeled realistic AI content from recommendations", "first_published_utc": "2026-12-02T16:00:00Z", "region": "Global", "outlet": "The Verge", "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked", "score": 6, "note": "article page unreadable (403), cannot fact-check"},
+  {"id": "krafton-grid", "carried_over": true, "title": "Krafton 527bn won GPU + data centre subsidiary", "score": 6}
+ ]
+}
