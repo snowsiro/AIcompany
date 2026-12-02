@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-02-google-gemini-4-live",
+  "date": "2026-12-02",
+  "category": "TOOLS",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "GLOBAL AI · TOOLS",
+    "headline": [
+      "GEMINI 4 LIVE",
+      "SPEAKS IN **0.39S**"
+    ],
+    "hook_options": [
+      [
+        "GEMINI 4 LIVE",
+        "SPEAKS IN **0.39S**"
+      ],
+      [
+        "GOOGLE SAYS 3X",
+        "FASTER **VOICE** AI"
+      ],
+      [
+        "GOOGLE TRANSLATE",
+        "NOW UNDER **2S**"
+      ],
+      [
+        "GOOGLE'S VOICE AI",
+        "**TALKS** FASTER"
+      ],
+      [
+        "GEMINI 4 LIVE",
+        "SPEAKS **UP** UNASKED"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "number",
+      "number",
+      "claim",
+      "claim"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "Names Gemini 4 Live and carries the headline number (0.39 seconds to start speaking, per Google), which slide 3 states with the previous generation's 'more than a second'. It makes no comparison with other companies' models. The 3x option is a Google claim too but is less concrete. The translation option covers only half the story. The 'talks faster' option is vague, with no number. The last option covers only proactive video, a preview feature, so it would overstate it. No reader-impact hook: the article states no effect on ordinary readers beyond the rollout in Google apps.",
+    "image_prompt": "Cinematic abstract scene: a glowing sound wave made of golden light ribbons rising from a dark midnight-blue horizon, rippling outward in concentric rings above a calm reflective surface, tiny sparks of light trailing the fastest ripple as if a voice arrives instantly. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The launch",
+      "title": "Google ships two voice models",
+      "body": [
+        "Google released **Gemini 4 Live**, a voice model it says answers more than **three times faster** than Gemini 3.8 Live. A second model, Gemini 4 Live Translate, covers more than 70 languages. Google announced both on Wednesday."
+      ]
+    },
+    {
+      "kicker": "The speed",
+      "title": "0.39 seconds to start talking",
+      "body": [
+        "Gemini 4 Live takes **0.39 seconds** to start speaking, Google said. The previous generation took more than a second. At high thinking it scored **79.6%** on the Tau Voice v2 benchmark, against 65.1% for Gemini 3.8 Live. Google ran these tests itself."
+      ]
+    },
+    {
+      "kicker": "Live translation",
+      "title": "Translation in under two seconds",
+      "body": [
+        "Gemini 4 Live Translate cuts the wait before a translation starts from over three seconds to **under two**, Google said. It is also better with very different word order, such as English and Hindi, and no longer re-translates its own audio."
+      ]
+    },
+    {
+      "kicker": "Where to find it",
+      "title": "Search, Translate, Meet and glasses",
+      "body": [
+        "Both models are rolling out in the **Gemini app, Search, Google Translate and Google Meet**. In Meet, eligible Google AI subscribers get faster translation first. Gemini smart glasses Google makes with Samsung go on sale **10 December**."
+      ]
+    },
+    {
+      "kicker": "Speaking up",
+      "title": "A model that speaks up unprompted",
+      "body": [
+        "Proactive video lets Gemini 4 Live watch a camera or screen feed and speak when the scene changes. It is in preview. **Aira**, an app connecting blind and low-vision people with human visual interpreters, is testing a prototype."
+      ]
+    },
+    {
+      "kicker": "Voices and safety",
+      "title": "New accents, and a watermark",
+      "body": [
+        "Developers get **2,000+ preset voices**. In the Gemini app, new voices carry local accents from the US, UK, India, Indonesia, South Korea and Brazil. Every audio stream carries an imperceptible **SynthID watermark** so tools can detect AI speech."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Google has released Gemini 4 Live, a voice model it says answers more than three times faster than Gemini 3.8 Live. A second model, Gemini 4 Live Translate, nearly halves the wait before a spoken translation begins. It covers more than 70 languages, Google said in a blog post on Wednesday."
+    },
+    {
+      "source": 0,
+      "text": "Gemini 4 Live takes 0.39 seconds to start speaking, Google said. The previous generation took more than a second. At high thinking, it scored 79.6% on the Tau Voice v2 benchmark, against 65.1% for Gemini 3.8 Live. Google ran these tests itself."
+    },
+    {
+      "source": 0,
+      "text": "Gemini 4 Live Translate cuts the wait before a translation starts from over three seconds to under two, Google said. It also translates more accurately, including between languages with very different word order, such as English and Hindi. It no longer picks up and re-translates what it just played through a speaker."
+    },
+    {
+      "source": 0,
+      "text": "Both models are rolling out in the Gemini app, Search, Google Translate and Google Meet. They will also run on the Gemini smart glasses Google makes with Samsung. Those go on sale on 10 December. In Meet, faster translation reaches eligible Google AI subscribers first, with Workspace customers to follow. On the glasses, translation launches first in the US and South Korea."
+    },
+    {
+      "source": 0,
+      "text": "A feature called proactive video lets Gemini 4 Live watch a camera or screen feed. It speaks up when the scene changes. It is in preview in the Live API. Aira, whose app connects blind and low-vision people with human visual interpreters, is testing a prototype with trusted testers."
+    },
+    {
+      "source": 0,
+      "text": "Developers get more than 2,000 preset voices in Google AI Studio and the Gemini Live API. In the Gemini app, new voices carry local accents from the US, the UK, India, Indonesia, South Korea, and Brazil. Every audio stream from both models carries an imperceptible SynthID watermark, so detection tools can still spot the AI-generated speech."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "Gemini 4 Live ‘gets that timing right’ on when to speak, says Aira",
+      "date": "Dec 2, 2026",
+      "url": "https://thenextweb.com/news/gemini-4-live-translate-google-voice-models"
+    }
+  ],
+  "caption": "Google just released Gemini 4 Live, a voice model it says answers more than three times faster than Gemini 3.8 Live.\n\nA second model, Gemini 4 Live Translate, covers more than 70 languages. Both are rolling out in the Gemini app, Search, Google Translate and Google Meet, The Next Web reports.\n\n→ Gemini 4 Live starts speaking in 0.39 seconds, versus more than a second before (Google's figures)\n→ Live Translate cuts the wait before a translation starts from over three seconds to under two, Google says\n→ Gemini smart glasses Google makes with Samsung go on sale 10 December\n\nWould you use live translation in your everyday calls?\n\nSource: The Next Web, \"Gemini 4 Live 'gets that timing right' on when to speak, says Aira\" (Dec 2, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Google",
+    "#Gemini",
+    "#VoiceAI"
+  ],
+  "threads_caption": "Google just released Gemini 4 Live, a voice model it says answers more than three times faster than Gemini 3.8 Live.\n\nGoogle says it starts speaking in 0.39 seconds, and its Live Translate model now starts translating in under two seconds.\n\nSource: The Next Web, \"Gemini 4 Live 'gets that timing right' on when to speak, says Aira\". #Gemini"
+}
