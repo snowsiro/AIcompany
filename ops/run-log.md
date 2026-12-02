@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-02
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 워크스페이스 크레딧 소진("Out of credits")으로 생성 못 함. `cover.image_url` 비워 두고 템플릿 그래픽 배경으로 렌더. 크레딧 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 합계는 2/6(아침 2, 저녁 0)
+2. 게시물: `2026-12-02-google-gemini-4-live` (GLOBAL AI · TOOLS, 점수 8 = 글로벌 3 + 숫자 2 + 신선도 2 + 아시아 각도 1). Google Gemini 4 Live(첫 소리까지 0.39초, Google 주장)와 Live Translate(70개+ 언어, 대기 3초+→2초 미만). 소스 The Next Web 단일, 모든 속도·벤치마크 수치는 "Google 주장"으로 표기. 첫 게시 2026-12-02 17:53Z(18:53 Vienna), 런 시작 시점에 약 20분 경과. 아침 Soket(TechCrunch)과 다른 회사·매체. 편집장이 원한 카테고리 MODELS는 lint가 허용하지 않아 TOOLS 사용
+3. 검수: fact 통과, hook 7 통과(옵션 3 라벨을 claim으로, pick reason 슬라이드 번호·"No reader-impact hook" 문구 수정 반영), brand 통과. 재작업 0회
+4. 인스타 토큰·새 스캔 없음: 자체 피드 스캔. TechCrunch·VentureBeat 피드 차단, Verge 기사 페이지 403(헤드라인만)이라 Instagram AI 라벨 금지 건은 검증 불가로 제외
+5. 예비 후보: OpenAI 현금 소진 $45bn(TNW, 2차 보도·미검증), Google $17B 조지아 데이터센터(같은 회사), Krafton Grid(넘어옴)
+6. 렌더는 `npm ci` 후 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+7. 브랜치: 시스템 지침에 따라 `daily/2026-12-02-evening` 대신 `claude/inspiring-darwin-l6jdt0`
+자세한 기록
+- 후보 신규 4 + 넘어온 1, 1순위 google-gemini-4-live(ready), 넘어온 ready 글 없음(아침 글 published)
+
 ## [아침 보고] 2026-12-02
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-01) 도달 37 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)

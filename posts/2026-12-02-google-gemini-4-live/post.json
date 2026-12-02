@@ -2,7 +2,7 @@
   "id": "2026-12-02-google-gemini-4-live",
   "date": "2026-12-02",
   "category": "TOOLS",
-  "status": "draft",
+  "status": "ready",
   "korean_refs": [],
   "cover": {
     "tag": "GLOBAL AI · TOOLS",
@@ -36,11 +36,11 @@
       "number",
       "number",
       "number",
-      "reader-impact",
+      "claim",
       "claim"
     ],
     "hook_type": "number",
-    "hook_pick_reason": "Names Gemini 4 Live and carries the headline number (0.39 seconds to start speaking, per Google), which slide 2 states with the previous generation's 'more than a second'. It makes no comparison with other companies' models. The 3x option is a Google claim too but is less concrete. The translation option covers only half the story. The reader-impact option is supported (rolling out in the Gemini app, Search, Translate and Meet) but vague, with no number. The last option covers only proactive video, a preview feature, so it would overstate it.",
+    "hook_pick_reason": "Names Gemini 4 Live and carries the headline number (0.39 seconds to start speaking, per Google), which slide 3 states with the previous generation's 'more than a second'. It makes no comparison with other companies' models. The 3x option is a Google claim too but is less concrete. The translation option covers only half the story. The 'talks faster' option is vague, with no number. The last option covers only proactive video, a preview feature, so it would overstate it. No reader-impact hook: the article states no effect on ordinary readers beyond the rollout in Google apps.",
     "image_prompt": "Cinematic abstract scene: a glowing sound wave made of golden light ribbons rising from a dark midnight-blue horizon, rippling outward in concentric rings above a calm reflective surface, tiny sparks of light trailing the fastest ripple as if a voice arrives instantly. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
     "image_url": ""
   },
