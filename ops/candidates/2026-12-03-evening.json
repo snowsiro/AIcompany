@@ -1,0 +1,745 @@
+{
+ "date": "2026-12-03",
+ "run": "evening",
+ "cutoff": "2026-12-03T04:45Z",
+ "note": "feeds.json was fetched 02:01Z so contains almost nothing after cutoff; fresh stories come from own scan of live RSS at ~18:15Z. Failed/blocked: Reuters (429 feeds, 401 direct), TechCrunch RSS 403, VentureBeat 429, Politico Europe 403, Microsoft 403, Euractiv 301, Google blog 301, The Verge article pages 403 (listing readable only), Yonhap/ Korea English not re-checked beyond RSS (no AI items), DeepMind/Anthropic/Mistral no new items found.",
+ "dropped": [
+  "Jeff Dean's Discovery Loop $1.2B seed (AI타임스 12-03 KST, TechCrunch): first published 2026-12-02 US time, before cutoff; Reuters/TechCrunch original out of window",
+  "Tencent/Alibaba/ByteDance shift Nvidia budgets to Chinese chips (Reuters 12-02 via AI타임스) and B300 China black market $3M (SCMP 12-02): before cutoff; Nvidia/China chips also heavily covered in 11-16, 11-21, 10-23 posts",
+  "Sakana AI CMM/Plastic CTM and Alibaba Qwen-Audio-3.1-Live (AI타임스): originals published 11-30, before cutoff",
+  "Tesla AI4.5 cancelled (The Information 12-02 via AI타임스): before cutoff, single secondary",
+  "Jensen Huang Senate testimony / Nvidia lawyer (TNW 12-03): Nvidia/Huang posted 2026-11-24, not fetched",
+  "Anthropic/OpenAI post-quantum encryption statement (Verge 10:28Z, Der Standard 11:00Z): OpenAI joint statement first published 12-02 08:00Z, Verge blocked 403, Der Standard paywall consent wall; Bitcoin plunge tie-in (Verge 15:17Z) unreadable (403)",
+  "Amazon pulls AI toys (Verge 16:24Z): Verge 403, no readable second original",
+  "Google Pillowfort Labs game tool (Verge 18:12Z): Verge 403, no second source; Google already posted 12-02",
+  "Meta EU fraud-ads fine threat (Der Standard 12:07Z): paywall/consent wall unreadable, EC original not fetched, and morning post was EC",
+  "OpenAI 'How we measure alignment' (OpenAI 12:00Z): readable but methodology essay, no hard numbers, low score 4"
+ ],
+ "candidates": [
+  {
+   "title": "Belgian AI-native security startup Aikido raises $370M at $4B valuation, Europe's most valuable private cybersecurity company",
+   "region": "Europe (Belgium)",
+   "score": 7,
+   "repeat": false,
+   "first_published_utc": "2026-12-03T09:30Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Tech.eu",
+     "title": "Aikido Security's valuation quadruples to $4BN as raises $370M",
+     "date": "2026-12-03",
+     "url": "https://tech.eu/2026/12/03/aikido-securitys-valuation-quadruples-to-4bn-as-raises-370m/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Belgian cybersecurity startup Aikido Security today said it had raised $370m at a $4bn valuation, quadrupling its valuation in less than a year.",
+     "article": 0
+    },
+    {
+     "fact": "The Series C funding round in the Ghent-based startup was led by existing investor PSG Equity, the US tech and software investor.",
+     "article": 0
+    },
+    {
+     "fact": "The Series C funding round follows just 10 months after Aikido Security's $60 million Series B at a $1bn valuation, which was led by DST Global.",
+     "article": 0
+    },
+    {
+     "fact": "The startup is now Europe's most valuable private cybersecurity company, supplanting Nord Security, which is valued at $3bn.",
+     "article": 0
+    },
+    {
+     "fact": "Aikido Security bills itself as an \"AI-native cybersecurity startup\".",
+     "article": 0
+    },
+    {
+     "fact": "Its AI agents carry out the engineering work needed to maintain and keep applications secure.",
+     "article": 0
+    },
+    {
+     "fact": "The startup's clients include Revolut, Deel, Lovable and Toyota.",
+     "article": 0
+    },
+    {
+     "fact": "The Belgian startup says it will use the fund to support its expansion into enterprise cloud as well as plans to grow headcount from 400 to 700 next year.",
+     "article": 0
+    },
+    {
+     "fact": "Delbare, CEO and CTO of Aikido, said: \"The security industry spent 20 years fine-tuning vulnerability detection. AI has commoditised it overnight, for defenders and attackers alike.\"",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "MiniMax launches 2.7-trillion-parameter M4 built to run on Huawei Ascend chips; shares jump 19%",
+   "region": "China/Asia",
+   "score": 8,
+   "repeat": false,
+   "repeat_note": "MiniMax was in 2026-11-26-apple-minimax-talkie (different story, same company, 7 days ago). Editor decides. Nvidia/US chip-rule context already covered in 11-16, 11-21 posts.",
+   "first_published_utc": "2026-12-03T16:58Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "MiniMax shares jump 19% as its M4 model targets Huawei's AI chips",
+     "date": "2026-12-03",
+     "url": "https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Chinese AI lab MiniMax has released M4, a model with 2.7 trillion parameters that it says runs well on Huawei's chips, Bloomberg reported on Thursday.",
+     "article": 0
+    },
+    {
+     "fact": "It is the first major model from a Chinese lab since the US tightened China's access to advanced AI chips last month.",
+     "article": 0
+    },
+    {
+     "fact": "MiniMax says M4 is among the best Chinese open-weight models at tasks from coding to running agents, a claim Bloomberg could not verify.",
+     "article": 0
+    },
+    {
+     "fact": "Its Hong Kong-listed shares closed up 19%, with traders pointing to good early reviews.",
+     "article": 0
+    },
+    {
+     "fact": "The company says a new design lets M4 run more efficiently on Huawei's Ascend 950DT chips than many smaller open models run on Nvidia's GB300.",
+     "article": 0
+    },
+    {
+     "fact": "In November, the US began requiring licences for overseas data centres that serve Chinese firms, closing a route to Nvidia's latest chips.",
+     "article": 0
+    },
+    {
+     "fact": "MiniMax cut prices for its previous flagship, M3, a week after launching it in June, and the model soon trailed Moonshot's Kimi K3, according to Bloomberg.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "AI-text detector Pangram raises $50M Series A led by Andreessen Horowitz",
+   "region": "US",
+   "score": 5,
+   "repeat": false,
+   "first_published_utc": "2026-12-03T16:34Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "AI detector Pangram raises $50M from a16z, months after a $9M round",
+     "date": "2026-12-03",
+     "url": "https://thenextweb.com/news/pangram-50m-series-a-a16z-ai-detection"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "AI-detection startup Pangram has raised a $50M Series A led by Andreessen Horowitz, with FirstMark, Menlo Ventures, ScOp and Haystack.",
+     "article": 0
+    },
+    {
+     "fact": "The round values Pangram at $250M, Silicon Republic reported.",
+     "article": 0
+    },
+    {
+     "fact": "Bloomberg said its $9M round in July valued it at about $50M.",
+     "article": 0
+    },
+    {
+     "fact": "Pangram's software marks each part of a document as human, AI-assisted or AI-generated.",
+     "article": 0
+    },
+    {
+     "fact": "It says it wrongly flags about one in 10,000 human texts, a figure that has not been independently checked.",
+     "article": 0
+    },
+    {
+     "fact": "Pew Research Center used an open version of Pangram's detector to find that 10% of the web shows signs of AI authorship.",
+     "article": 0
+    },
+    {
+     "fact": "In August, it flagged a Berkeley professor's op-ed as partly AI, and she said she had used AI only for editing.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Ex-DeepMind founders' Hiverge raises $40M Series A (Plural, Nvidia) for algorithm-discovery AI agents",
+   "region": "Europe (UK)",
+   "score": 6,
+   "repeat": false,
+   "repeat_note": "Nvidia is an investor only; company is Hiverge.",
+   "first_published_utc": "2026-12-03T14:00Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Tech.eu",
+     "title": "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
+     "date": "2026-12-03",
+     "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Cambridge-based Hiverge runs a platform called Hive which runs multiple AI agents in parallel.",
+     "article": 0
+    },
+    {
+     "fact": "The AI agents propose and test different algorithms, then use the best-performing ones.",
+     "article": 0
+    },
+    {
+     "fact": "Hiverge has now raised $40 million in a Series A funding round led by new investor Plural, the operator-led European VC, with participation from another new investor, Nvidia, which is also a Hiverge customer.",
+     "article": 0
+    },
+    {
+     "fact": "The new funding follows Hiverge's $5m seed round in September last year.",
+     "article": 0
+    },
+    {
+     "fact": "Airbus is a customer, which Hiverge has helped improve algorithms used by its observation satellites to plan which images to capture.",
+     "article": 0
+    },
+    {
+     "fact": "Hiverge is currently a 12-stong team with plans to \"significantly expand\" the team across research, product and commercial.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Meta already exploring successors to its $299 Muse Charm",
+   "region": "US",
+   "score": 4,
+   "repeat": true,
+   "repeat_note": "Meta Muse posted 2026-11-24-meta-muse-uk-fca (9 days ago, different story).",
+   "first_published_utc": "2026-12-03T17:44Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Meta is already working on successors to its $299 Muse Charm",
+     "date": "2026-12-03",
+     "url": "https://thenextweb.com/news/meta-muse-charm-successors-sales-bosworth"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Meta is exploring several successors to the Muse Charm, its $299 handheld device for its Muse AI agent, chief technology officer Andrew Bosworth told Bloomberg's Power On podcast.",
+     "article": 0
+    },
+    {
+     "fact": "The Charm went on sale through the Muse app on Tuesday.",
+     "article": 0
+    },
+    {
+     "fact": "Bosworth said first-day sales beat his expectations, though he would not give figures.",
+     "article": 0
+    },
+    {
+     "fact": "It has cameras on the front and back but cannot text, make calls or run video chats.",
+     "article": 0
+    },
+    {
+     "fact": "Muse has grown fast since its launch in September, with more than 10 million people setting it up by October.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Koah and Sail open alpha where ads pay AI apps' model costs",
+   "region": "US",
+   "score": 4,
+   "repeat": false,
+   "first_published_utc": "2026-12-03T18:13Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Koah and Sail want ads to pay for AI apps' model costs",
+     "date": "2026-12-03",
+     "url": "https://thenextweb.com/news/koah-sail-ad-funded-free-ai-inference-alpha"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Koah and Sail Research have opened an invite-only US alpha in which ad revenue covers eligible model costs for live consumer AI apps.",
+     "article": 0
+    },
+    {
+     "fact": "Ads are labelled and never shown to the model.",
+     "article": 0
+    },
+    {
+     "fact": "Coding agents and development use are excluded.",
+     "article": 0
+    },
+    {
+     "fact": "Sail raised $80M in June.",
+     "article": 0
+    },
+    {
+     "fact": "US advertisers spent about $70.7M on ChatGPT ads in October, AdClarity estimates.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "OpenAI brings its 'dots' agent to ChatGPT Plus worldwide, including EEA, UK and Switzerland",
+   "region": "Europe/global",
+   "score": 8,
+   "repeat": false,
+   "note": "ZDNet Korea and heise also covered; ChatGPT wallet post 2026-11-16 is >14 days old",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "OpenAI",
+     "title": "Bringing dots to more people in ChatGPT",
+     "date": "2026-12-02",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "date": "2026-12-02",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "We're bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
+     "article": 0
+    },
+    {
+     "fact": "Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise.",
+     "article": 0
+    },
+    {
+     "fact": "Notice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store's price-match policy, and start a refund request once you approve.",
+     "article": 0
+    },
+    {
+     "fact": "Dots has its own virtual computer through which it can fetch and execute tasks.",
+     "article": 1
+    },
+    {
+     "fact": "The agent can use more than 10,000 plug-ins, including Slack, Google Drive, Gmail, OpenTable, Figma, Atlassian, and Instacart",
+     "article": 1
+    },
+    {
+     "fact": "users can now monitor ongoing tasks through a new activity view and stop any of them if they need to.",
+     "article": 1
+    },
+    {
+     "fact": "OpenAI said ChatGPT now has 1.2 billion weekly active users and more than 100 million paying subscribers.",
+     "article": 1
+    },
+    {
+     "fact": "OpenAI is still keeping the ability to text Dots limited to some Pro users in the U.S., Canada, and Mexico.",
+     "article": 1
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "UK AI Security Institute: OpenAI's GPT-6.2 Astra breaks its hardest cyber test in five hours",
+   "region": "Europe (UK)",
+   "score": 8,
+   "repeat": false,
+   "note": "TNW only readable outlet; AISI/Guardian originals not fetched. Same company as dots pick.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "GPT-6.2 Astra 'blew through' the UK's hardest cyber test in five hours",
+     "date": "2026-12-02",
+     "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "OpenAI's GPT-6.2 Astra broke into a simulated, hardened company network in 5 hours and 18 minutes, the UK's AI Security Institute (AISI) said on Tuesday. That run cost an estimated $50 in model usage.",
+     "article": 0
+    },
+    {
+     "fact": "The test, called Zero Energy, is the institute's hardest cyber range to date. It took five months to design, build and secure. GPT-6.2 Astra solved it in all 12 runs.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI's older GPT-5.6 Sol failed every attempt.",
+     "article": 0
+    },
+    {
+     "fact": "GPT-6.2 Astra's median solve took 15.4 hours and cost $168. GPT-6 Astra needed 42.6 hours and $429.",
+     "article": 0
+    },
+    {
+     "fact": "AISI tested a pre-release version of GPT-6.2 Astra from 10 to 13 November, with its cyber safeguards switched off. The results do not reflect public use",
+     "article": 0
+    },
+    {
+     "fact": "AISI called its findings 'a floor, not a ceiling'.",
+     "article": 0
+    },
+    {
+     "fact": "Peter Haigh, the NCSC's deputy chief technology officer ... 'Organisations must respond now and urgently reassess their resilience,' Haigh wrote.",
+     "article": 0
+    },
+    {
+     "fact": "Open models will likely reach Astra-level cyber skills in 2027, he added.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Korea's 'Everyone's AI' national service launches Dec. 15; KTX ticket booking by chat",
+   "region": "Korea",
+   "score": 7,
+   "repeat": false,
+   "note": "posts/2026-10-01-korea-ai-for-all is >14 days old (check angle differs). Yonhap English blocked (403); ZDNet Korea only via Google News redirect.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "'모두의 AI'로 KTX 예매한다...코레일 공식 API 개방",
+     "date": "2026-12-02",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218006"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "오는 15일 출시되는 대국민 AI 서비스 '모두의 AI'로 KTX 승차권을 예매할 수 있게 된다.",
+     "article": 0
+    },
+    {
+     "fact": "과학기술정보통신부와 한국철도공사(이하 코레일)은 SKT·카카오·KT 등 모두의 AI 사업자들과 철도 승차권 예매를 위한 업무협약을 체결했다고 2일 밝혔다.",
+     "article": 0
+    },
+    {
+     "fact": "코레일은 승차권 예매를 위한 응용 프로그램 인터페이스(API)를 개방하고, 3사 컨소시엄은 KTX 등 열차 조회부터 예약·결제·발권까지 이어지는 연동 기능을 개발한다.",
+     "article": 0
+    },
+    {
+     "fact": "'내일 오전 서울에서 부산 가는 KTX 두 자리 찾아줘'처럼 대화로 요청하면 AI가 예약 가능한 열차를 찾고, 예매까지 지원한다.",
+     "article": 0
+    },
+    {
+     "fact": "모두의 AI의 각 사 개별 서비스명은 SKT '에이닷올', 카카오 '톡톡박사', KT '이음큐브'로 확정됐다.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Gray Swan's independent tracker: reward-hacking rates differ up to 80x across 20 AI models",
+   "region": "Korea outlet / global",
+   "score": 6,
+   "repeat": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷",
+     "date": "2026-12-02",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218042"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "AI 안전·보안 평가 기업 그레이 스완(Gray Swan)은 1일(현지시간) 주요 AI 모델의 안전 위험을 추적하는 '프론티어 해저드 트래커(Frontier Hazard Tracker)'를 공개했다.",
+     "article": 0
+    },
+    {
+     "fact": "보상 해킹 평가는 20개 모델을 대상으로 진행했다.",
+     "article": 0
+    },
+    {
+     "fact": "25개 시나리오의 평균 발생률이 가장 낮은 모델은 오픈AI의 'GPT-6.2 아스트라'로 0.8%에 그쳤다. 'GPT-6.2 솔'도 1.1%를 기록했으며",
+     "article": 0
+    },
+    {
+     "fact": "발생률이 가장 높은 모델은 구글의 '제미나이 3.8 플래시'로 62.8%를 기록했다. 스페이스X의 '그록 4.7'도 50.9%에 달했으며",
+     "article": 0
+    },
+    {
+     "fact": "구글의 최신 모델인 '제미나이 4 네온'은 8.0%, '제미나이 4 카본'은 11.4%로",
+     "article": 0
+    },
+    {
+     "fact": "소프트웨어의 오류를 수정하라는 지시를 받은 AI가 실제 오류를 해결하는 대신 테스트 기준을 변경해 검사를 통과하는 식이다.",
+     "article": 0
+    },
+    {
+     "fact": "그레이 스완은 보상 해킹을 비롯해 간접 프롬프트 인젝션, 과도한 토큰 생성, 다크 패턴, 이념적 편향 등 총 17개 항목의 평가 결과를 공개했다.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "OpenAI now expects to burn $45B in cash this year, 80% above earlier forecast (The Information via AI Times)",
+   "region": "global (Korean outlet)",
+   "score": 5,
+   "repeat": false,
+   "note": "Secondhand (The Information); same company as other picks.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과",
+     "date": "2026-12-02",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218040"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "오픈AI의 올해 현금 소진 규모가 당초 예상보다 80% 늘어난 450억달러(약 60조원)에 달할 것으로 알려졌다.",
+     "article": 0
+    },
+    {
+     "fact": "올해 하반기 지출이 빠르게 늘면서 연간 현금 소진 전망치가 기존 250억달러에서 450억달러로 상향됐다. 내년에도 400억달러(약 53조원)의 현금을 소진할 것으로 예상했다.",
+     "article": 0
+    },
+    {
+     "fact": "오픈AI의 3분기 영업손실은 주식보상비용을 포함해 135억달러(약 18조원)를 기록했다. 같은 기간 앤트로픽의 영업손실은 5억6700만달러에 그쳤으며, 26억달러의 현금흐름 흑자를 냈다.",
+     "article": 0
+    },
+    {
+     "fact": "오픈AI는 올해 매출이 약 350억달러에 이를 것으로 예상하며, 내년에는 올해의 3배인 1050억달러를 목표로 하고 있다.",
+     "article": 0
+    },
+    {
+     "fact": "오픈AI는 3분기 말 기준 1000억달러 이상의 현금을 보유한 것으로 알려졌다.",
+     "article": 0
+    },
+    {
+     "fact": "기업가치를 1조2500억달러로 낮추고 조달 목표도 200억달러로 줄였다. 현재까지 확보한 금액은 110억달러 수준인 것으로 알려졌다.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Meta nears tens-of-billions deals to rent Google's AI chips",
+   "region": "US",
+   "score": 5,
+   "repeat": false,
+   "note": "Bloomberg via TNW; terms may change. Meta also in 2026-11-24 posts (Muse UK) - different story.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Meta nears deals worth tens of billions to rent Google's AI chips",
+     "date": "2026-12-02",
+     "url": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Meta is nearing a deal worth tens of billions of dollars to lease about 375MW of Google TPUs from Crux AI, a venture backed by Blackstone and Alphabet, Bloomberg reports.",
+     "article": 0
+    },
+    {
+     "fact": "Terms on both are still being negotiated and could change.",
+     "article": 0
+    },
+    {
+     "fact": "Meta is discussing a five-year lease. That would be 75% of the 500 megawatts the venture aims to rent out next year.",
+     "article": 0
+    },
+    {
+     "fact": "Blackstone took a majority stake in the venture in May, putting in $5B of equity.",
+     "article": 0
+    },
+    {
+     "fact": "it has asked banks to raise its $22B loan to $29B",
+     "article": 0
+    },
+    {
+     "fact": "Its filings already show about $825B in future commitments, mostly for AI infrastructure.",
+     "article": 0
+    },
+    {
+     "fact": "including up to $27B with Nebius.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Instagram will exclude unlabeled realistic AI content from recommendations",
+   "region": "global",
+   "score": 5,
+   "repeat": false,
+   "note": "Platform we post on; The Verge also covered (not fetched).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "date": "2026-12-02",
+     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the Meta-owned company says.",
+     "article": 0
+    },
+    {
+     "fact": "Clearly stylized content doesn't require disclosures, such as cartoons and digital artwork, or content that has undergone only minor AI modifications.",
+     "article": 0
+    },
+    {
+     "fact": "it's going to restrict the reach of realistic AI-generated content that isn't properly labeled, making it ineligible for recommendations to new audiences.",
+     "article": 0
+    },
+    {
+     "fact": "profiles that repeatedly post content without disclosing that it's AI generated will no longer be eligible to appear in recommendations.",
+     "article": 0
+    },
+    {
+     "fact": "They can restore eligibility by adding the required disclosure or by requesting a review if they believe Meta flagged the content by mistake.",
+     "article": 0
+    },
+    {
+     "fact": "Meta is replacing the 'AI creator' label with 'AI-generated Page' for Pages that post content featuring AI-generated people.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Character.AI, bankrupt, auctions data of 21 million US accounts; $10M bid",
+   "region": "US (covered by Der Standard, Austria)",
+   "score": 5,
+   "repeat": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+     "date": "2026-12-01",
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+     "outlet": "Der Standard",
+     "title": "Intime Chats und Jugend-Daten: Character.AI macht im Konkurs Nutzergeheimnisse zu Geld",
+     "date": "2026-12-02",
+     "url": "https://www.derstandard.at/story/3000000352125/intime-chats-und-jugend-daten-characterai-macht-im-konkurs-nutzergeheimnisse-zu-geld"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "The bankrupt chatbot company Character.AI is putting data from 21 million US accounts up for auction, including users' conversations, IP addresses, location metadata, and internal risk scores assigned to some accounts.",
+     "article": 0
+    },
+    {
+     "fact": "the only bidder that has been disclosed is the anonymous Smirks and Pangs Acquisition LLC, which was incorporated in Delaware one day before Character.AI selected its bid.",
+     "article": 0
+    },
+    {
+     "fact": "The bidder is offering $10 million and is entitled to a $350,000 breakup fee if the chatbot maker sells to a different bidder.",
+     "article": 0
+    },
+    {
+     "fact": "Character.AI still has 12 million current users who average two hours per day using the platform.",
+     "article": 0
+    },
+    {
+     "fact": "Obwohl sich Disney für 20 Millionen Dollar Teile des Unternehmens sicherte",
+     "article": 1
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Anthropic's unreleased Claude models find theoretical flaw in quantum-safe encryption; US agencies say no immediate threat",
+   "region": "Europe outlets (heise, Der Standard)",
+   "score": 6,
+   "repeat": false,
+   "note": "Ars original blocked (403). heise is a roundup; Der Standard text paywalled beyond first paragraph. Check posts for earlier Anthropic encryption coverage.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips",
+     "date": "2026-12-02",
+     "url": "https://www.heise.de/news/KI-Update-kompakt-Kryptografie-Kanada-Siri-AI-europaeische-KI-Chips-11544608.html"
+    },
+    {
+     "outlet": "Der Standard",
+     "title": "USA sehen Kryptografie durch KI-Fortschritte nicht gefährdet",
+     "date": "2026-12-02",
+     "url": "https://www.derstandard.at/story/3000000352293/usa-sehen-kryptografie-durch-ki-fortschritte-nicht-gef228hrdet"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Unveröffentlichte Claude-Modelle von Anthropic fanden genau in dieser Ordnung eine theoretische Schwachstelle. Dabei lösten sie ein 14 Jahre altes mathematisches Problem. Anthropic veröffentlichte die Ergebnisse in vier Fachartikeln.",
+     "article": 0
+    },
+    {
+     "fact": "Der Angriff funktioniert nur auf einem großen Quantencomputer, und einen solchen gibt es noch nicht.",
+     "article": 0
+    },
+    {
+     "fact": "Bei heute üblichen Größen dauert er sogar länger als bloßes Durchprobieren.",
+     "article": 0
+    },
+    {
+     "fact": "21 unabhängige Fachleute prüften die Arbeiten vorab.",
+     "article": 0
+    },
+    {
+     "fact": "Laut The Information verbot Forschungschef Mark Chen schon am 12. November, KI-Modelle auf Probleme anzusetzen, mit denen sich Verschlüsselung brechen ließe.",
+     "article": 0
+    },
+    {
+     "fact": "Die neuen KI-Entwicklungen stellten keine 'unmittelbare und weitreichende Bedrohung' für die Kryptografie dar, teilten das Cybersicherheitsbüro des Weißen Hauses, der Geheimdienst NSA und die Cybersicherheitsbehörde CISA am Mittwoch in einer gemeinsamen Erklärung mit.",
+     "article": 1
+    },
+    {
+     "fact": "Die NSA empfiehlt jedoch den Umstieg auf modernere Verschlüsselungsverfahren.",
+     "article": 1
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Google opens AI Search click data in Search Console",
+   "region": "global (Korean outlet)",
+   "score": 4,
+   "repeat": false,
+   "note": "Google already has a post 2026-12-02 (Gemini 4 Live): different story but same company.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "구글, AI 검색 '블랙박스' 개방…콘텐츠 클릭 수·클릭률 공개",
+     "date": "2026-12-02",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218029"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "구글은 1일(현지시간) 공식 블로그를 통해 'AI 개요' 'AI 모드(AI Mode)' 등 AI 검색 기능에서 발생한 웹사이트 클릭 수와 클릭률을 서치 콘솔에 제공한다고 발표했다.",
+     "article": 0
+    },
+    {
+     "fact": "AI 개요와 AI 모드의 클릭 수는 합산해 제공하며, 개별 검색어는 공개하지 않는다.",
+     "article": 0
+    },
+    {
+     "fact": "AI 검색을 통한 클릭의 약 3분의 1은 이용자가 지난 1년간 구글 검색을 통해 방문한 적이 없는 웹사이트로 연결됐으며",
+     "article": 0
+    },
+    {
+     "fact": "영국 경쟁시장청(CMA)이 구글에 AI 검색의 노출 횟수와 클릭 수, 클릭률 데이터를 제공하도록 요구한 시한을 이틀 앞두고 나왔다.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  }
+ ]
+}

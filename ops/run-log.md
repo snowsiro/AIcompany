@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-03
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 그래픽 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. 게시물: `2026-12-03-minimax-m4-huawei` (CHINA AI · INDUSTRY, 점수 10 = 글로벌 3 + 숫자 2 + 아시아 각도 3 + 신선도 2). MiniMax가 2.7조 파라미터 M4를 공개, Huawei Ascend 칩 최적화(MiniMax 주장), 홍콩 상장 주가 19% 상승. 소스 The Next Web 단일(Bloomberg 인용), 성능·효율은 모두 "MiniMax says"로 표기. 첫 게시 2026-12-03 16:58Z(17:58 Vienna), 런 시작 시점에 약 1시간 20분 경과. 아침 EU 집행위 글과 다른 회사·매체. 독자 영향 훅 없음. 11-26 MiniMax(Apple/Talkie) 글과 다른 이야기
+3. 검수: fact 1차 불합격(Tencent 한정어 누락, Bloomberg 미확인 범위, 슬라이드 3 과장), 2차 불합격(기사에 없는 "like-for-like", "not independently tested" 삭제), 3차 통과. hook 1차 6점 불합격(2.7T 스펙만), 커버를 "MINIMAX AIMS M4 AT HUAWEI CHIPS"로 교체해 2차 7점 통과. brand 통과. 재작업 2회
+4. 읽기 불가: Reuters 429/401, TechCrunch 피드 403, VentureBeat 429, Politico Europe 403, Microsoft 403, Verge 기사 403, Der Standard 동의창. 참고 계정·새 스캔 없음(feeds.json은 02:01Z라 신선 기사 없음, 직접 RSS 수집)
+5. 예비: `posts/_backlog/2026-12-03-aikido-370m.md` (Aikido $370M, Tech.eu, EUROPE), OpenAI dots, UK AISI GPT-6.2 Astra
+6. 렌더는 `npm ci` 후 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+7. 브랜치: 시스템 지침에 따라 `daily/2026-12-03-evening` 대신 `claude/inspiring-darwin-5kgavc`
+자세한 기록
+- 후보 신규 6 + 넘어온 10, 1순위 minimax-m4-huawei(ready), 넘어온 ready 글 없음(아침 글 published)
+
 ## [아침 보고] 2026-12-03
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-02) 도달 4 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
