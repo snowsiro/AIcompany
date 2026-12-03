@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-03
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-02) 도달 4 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 워크스페이스 크레딧 소진("Out of credits")으로 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. 게시물: `2026-12-03-eu-nudification-ban` (EUROPE AI · POLICY, 점수 8). EU AI Act의 "nudify" 앱 금지 시행(12/2), 최대 €35M 또는 매출 7% 과징금, 집행위가 Google Play·App Store·Google Search·Meta에 정보 요청(위반 판정 아님 명시). 소스 European Commission 단일
+3. 검수: fact 1차 불합격(슬라이드 2 "whole chain" 문장은 기사에 없음) → 문장 삭제 후 통과 처리(삭제만이라 재검수 생략), hook 7 통과, brand 통과(슬라이드 7 인용 슬라이드 디자인 보강은 비차단 메모). 재작업 1회
+4. 인스타 토큰 없음: 뉴스 피드와 스캔만 사용. 참고 계정 3배 이상 글 중 AI 뉴스 없음
+5. 읽기 불가: Reuters·VentureBeat·SCMP·Euractiv·Anthropic·Meta AI·Mistral·DeepL·JoongAng·전자신문 피드, Yonhap·Politico Europe·Ars Technica 기사 403
+6. 예비(저녁 후보): `posts/_backlog/2026-12-03-morning-runners-up.md` (UK AISI GPT-6.2 Astra 사이버 테스트, OpenAI dots, 모두의 AI 12/15 등)
+7. 브랜치: 시스템 지침에 따라 `daily/2026-12-03` 대신 `claude/friendly-cori-lknlib`
+자세한 기록
+- 후보 11개, 1순위 eu-nudification-ban(ready), 넘어온 ready 글 없음, 렌더는 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+
 ## [저녁 보고] 2026-12-02
 처리 1건 (ready 1) · 실패 0건
 결정할 일

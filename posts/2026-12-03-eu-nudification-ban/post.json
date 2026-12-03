@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-03-eu-nudification-ban",
+  "date": "2026-12-03",
+  "category": "POLICY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "EUROPE AI · POLICY",
+    "headline": [
+      "EU BANS **NUDIFY**",
+      "APPS, UP TO €35M"
+    ],
+    "hook_options": [
+      [
+        "EU BANS **NUDIFY**",
+        "APPS, UP TO €35M"
+      ],
+      [
+        "EU NUDIFY APPS?",
+        "YOU CAN **REPORT**"
+      ],
+      [
+        "NUDIFY APPS",
+        "**BANNED** IN EU"
+      ],
+      [
+        "EU VS GOOGLE,",
+        "META ON **NUDIFY**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "reader-impact",
+      "claim",
+      "rivalry"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "Names the EU and the ban and carries the stake (fines up to €35M, keeping 'up to'). Slides 1-3 back the ban, its scope and the fine. The reader-impact option is backed by slide 5 (complaints to authorities, court action) but that right is the weaker headline and 'report' undersells the court route. The claim option has no number. The rivalry option overstates: the Commission only sent information requests to Google and Meta, and slide 4 says that is not a finding of violation.",
+    "image_prompt": "Cinematic scene: a vast translucent golden shield hovering over a dark geometric grid of glowing blue squares, a heavy luminous padlock at its center, thin beams of light deflecting off the shield and scattering into the dark. Deep navy and ink-black atmosphere with faint EU-blue haze, main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people."
+    ,"image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The ban",
+      "title": "The EU's AI Act now covers nudify apps",
+      "body": [
+        "On Dec 2, the European Commission says, the EU's AI Act began to apply to AI systems that generate non-consensual sexual content, including **'nudification' apps**, and child sexual abuse material."
+      ]
+    },
+    {
+      "kicker": "What it means",
+      "title": "No launch, no service, no use",
+      "body": [
+        "Such AI systems **cannot be placed on the EU market, put into service, or used** in the EU."
+      ]
+    },
+    {
+      "kicker": "The penalty",
+      "title": "Fines up to €35 million",
+      "body": [
+        "Violations can be fined up to **€35 million** or, for a company, up to **7%** of its total worldwide annual turnover. The Commission's announcement gives no dollar figure."
+      ]
+    },
+    {
+      "kicker": "Who enforces",
+      "title": "National regulators and the AI Office",
+      "body": [
+        "Member States' national authorities and the AI Office, the Commission's AI body, will enforce it. The Commission also sent information requests to **Google Play, Apple's App Store, Google Search and Meta** about nudification apps. A request is not a finding of violation."
+      ]
+    },
+    {
+      "kicker": "Your options",
+      "title": "Individuals can go to court",
+      "body": [
+        "Under the AI Act, individuals and organisations can **submit a complaint** to the competent authorities or **enforce the ban directly in court**."
+      ]
+    },
+    {
+      "kicker": "The view",
+      "title": "Brussels calls it gender-based violence",
+      "body": [
+        "Henna Virkkunen, the Commission's Executive Vice-President for tech sovereignty, said non-consensual deepfake nudes are \"a form of gender-based violence, mainly targeting women and girls.\" Draft guidelines are open for feedback until **Jan 8, 2027**."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Starting today (Dec 2, 2026), the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including 'nudification' apps, and child sexual abuse material."
+    },
+    {
+      "source": 0,
+      "text": "Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU."
+    },
+    {
+      "source": 0,
+      "text": "Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover."
+    },
+    {
+      "source": 0,
+      "text": "Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office."
+    },
+    {
+      "source": 0,
+      "text": "The Commission has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of 'nudification' apps on their services."
+    },
+    {
+      "source": 0,
+      "text": "Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court."
+    },
+    {
+      "source": 0,
+      "text": "Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: 'Non-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls.'"
+    },
+    {
+      "source": 0,
+      "text": "The Commission has also published draft guidelines for stakeholder feedback until 8 January 2027."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "European Commission (digital policy news)",
+      "title": "EU ban on AI 'nudification' apps starts to apply",
+      "date": "Dec 2, 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+    }
+  ],
+  "caption": "The EU's ban on AI 'nudification' apps began to apply on Dec 2, the European Commission says.\n\nAI systems that generate non-consensual sexual images and child sexual abuse material can no longer be placed on the EU market, put into service, or used there.\n\n→ Fines can reach up to €35M or up to 7% of a company's worldwide annual turnover\n→ National authorities and the AI Office enforce it; the Commission sent information requests to Google Play, Apple's App Store, Google Search and Meta\n→ Individuals and organisations can complain to authorities or go to court\n\nIs a ban enough to stop deepfake nudes?\n\nSource: European Commission (digital policy news), \"EU ban on AI 'nudification' apps starts to apply\", Dec 2, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#EUAIAct",
+    "#Nudification",
+    "#AIPolicy"
+  ],
+  "threads_caption": "The EU's ban on AI 'nudification' apps began to apply on Dec 2, the European Commission says. Fines can reach up to €35M or 7% of worldwide turnover.\n\nPeople can complain to authorities or sue directly.\n\nSource: European Commission, \"EU ban on AI 'nudification' apps starts to apply\". #EUAIAct"
+}
