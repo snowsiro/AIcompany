@@ -1,17 +1,13 @@
-# Brand safety review: 2026-12-04-pickle-agents
+# Brand safety review: 2026-12-04-pickle-agents (round 2)
 
 Verdict: PASS
 
-Checks
-- Cover image: none (image_url is empty). The template's graphic fallback is used, with a glow and grid. No person, logo or readable text in the image.
-- Reference accounts: no wording or layout copied. The text paraphrases the two cited articles.
-- Outlet credit: caption and threads_caption both name The Korea Times with the article title. The caption also credits The Herald Business. Slide 7 lists both sources.
-- Affiliate or tracking links: none in slides, caption or threads_caption. No "tool we use" or sponsor mentions.
-- Colors and fonts: only ink, paper, muted, accent and line. Anton on the cover and Inter Tight elsewhere. Accent use is within limits (one word on the cover, at most 2 per body slide).
-- Tone and hook: neutral and factual. The hook "PICKLE VS NAVER, KAKAO, KORAIL" is backed by slide 4 (Korail blocked it, Kakao ended the link, Naver won't answer agent calls). Nothing mocks a person, company or country.
+- Cover: graphic fallback (grid, accent glow). No person, logo or readable image text.
+- Reference accounts: no sign of copied wording, layout or image. The text is original and sourced from the two articles.
+- Outlet credit: the caption and `threads_caption` both name The Korea Times and give its article title. The caption and slide 7 also credit The Herald Business.
+- Affiliate: no links, referral or tracking, and no "tool we use" mention in the slides, caption or threads caption.
+- Design: only ink, paper, muted, accent and line colors. Anton on the cover, Inter Tight elsewhere. Accent use is at most 2 spots per body slide, and 1 word on the cover.
+- Tone: no mocking. Claims are attributed (Choi "says"; Korail "citing fairness"). The caption ends on a neutral question.
+- Hook: the slides support each name. Korail blocked Pickle (slide 4). The KakaoTalk integration was discontinued (slide 4). Naver won't answer agent-placed calls (slide 4). Kakao-led consortia are building rival agents (slide 6).
 
-Minor notes (not blocking)
-- Slide 5 says Naver banned a user's account "after Pickle posted blog entries every two hours". The wording is temporal, not causal, which matches the source. Keep it that way.
-- The Choi quote comes from The Herald Business. The Korea Times is the only outlet named in threads_caption. That is allowed, but it is worth keeping in mind.
-
-Issues: none
+Note (non-blocking): the sources do not say Kakao itself ended the integration, and slide 4 correctly stays neutral. Do not strengthen that wording.

@@ -1,23 +1,19 @@
-# Hook review: 2026-12-04-pickle-agents
+# Hook review: 2026-12-04-pickle-agents (round 2)
 
-Verdict: PASS. Score 7/10. better_option: none.
+Verdict: PASS, score 7/10, better_option: null
 
-Chosen hook (index 1): "PICKLE VS NAVER, KAKAO, KORAIL"
+Chosen hook: "PICKLE VS NAVER, KAKAO, KORAIL" (rivalry)
 
-- Clear in under 2 seconds: 7. Readable, but "Pickle" is not explained on the cover, and the tag says only KOREA AI.
-- Curiosity: 8. A named fight raises the question of who is blocking what and why.
-- Concrete number or name: 8. Four names, with KORAIL highlighted. There is no number.
-- Promise the slides keep: 8. Slide 3 backs Korail's block, the KakaoTalk link ending and Naver not answering agent calls. Slide 4 adds the carriers.
-- Reader stake: 3. Not reader-impact. This is a plus only, not required.
+- Clear in under 2 seconds: 6. It reads fast, but Pickle is unexplained on the cover.
+- Curiosity: 8. One name against three big names.
+- Concrete number or name: 8. Four names, no number.
+- Promise kept: 7. Korail, Naver and Kakao all appear on the pushback slide. The Kakao link is soft: the source says the integration was discontinued, not that Kakao blocked it. Kakao does lead a rival consortium, so "vs" is defensible. Slide 2 is about growth, so the conflict pays off one slide later.
+- Reader stake: 3. Nothing changes for the reader, which the reason states honestly.
 
-Compared with the other options:
-- Option 0 ("PICKLE HIT 400K IN 40 DAYS") has a number that slide 2 delivers, but it has no conflict and also leaves Pickle unexplained.
-- Options 2 and 3 are vaguer about who is blocking Pickle.
-- The chosen hook is the best option.
+Comparison:
+- Option 0 (400K in 40 days) is the safest on number and promise, and slide 2 delivers it directly. It has no conflict, so it is weaker at stopping the scroll.
+- Option 1 is the strongest at stopping the scroll.
+- Options 2 and 3 are vaguer about who is involved. Option 3 covers only Korail.
 
-hook_types: honest (number, rivalry, claim, claim). hook_pick_reason: has an honest "No reader-impact hook:" reason.
-
-Issues (minor):
-- Naver's conflict is a refusal to answer agent calls, not a flat block. "VS" covers it.
-- The cover has no image yet (image_url is empty, only a glow), so the hook text carries the cover alone.
-- Consider a tag such as "KOREA AI · AGENTS" so the cover signals that Pickle is an AI agent.
+Labels: hook_types are honest (number, rivalry, claim, claim). None is reader-impact.
+hook_pick_reason has a proper "No reader-impact hook:" reason that notes the cause of the Naver ban is not established.

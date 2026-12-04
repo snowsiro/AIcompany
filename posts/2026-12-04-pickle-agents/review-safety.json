@@ -1,1 +1,7 @@
-{ "pass": true, "issues": [] }
+{
+  "pass": true,
+  "issues": [
+    "Non-blocking: cover hook 'PICKLE VS NAVER, KAKAO, KORAIL' names Kakao as an opponent, but the sources only say Pickle's KakaoTalk integration was discontinued, not that Kakao blocked it. Slide 6 shows Kakao-led consortia building rival agents, so the rivalry framing is supported. Slide 4 keeps the neutral wording 'was discontinued'. Keep it that way.",
+    "Non-blocking: cover uses the template graphic fallback (image_url is empty). It has no person, logo or readable text, which is within the rules."
+  ]
+}
