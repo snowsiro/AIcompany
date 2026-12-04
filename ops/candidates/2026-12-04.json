@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-04",
+ "run": "morning",
+ "dropped": [
+  "Amazon bans/tightens rules on AI toys (Verge, Ars, heise): Verge/Ars 403, heise URL not found, web search only older NBC/PIRG coverage",
+  "Cognition valued at $78B (Reuters): Reuters via Google News only, no readable original; web search found nothing",
+  "DoorDash AI-powered attack (Reuters): no readable original",
+  "Rapidus postpones AI chip mass production (Nikkei): Nikkei via Google News unreadable; same drop as 12-03",
+  "Yonhap 'AI agents controversy / Pickle' (Dec 4): Yonhap 403 (covered via Korea Times instead)",
+  "Mistral physics AI for Korean automakers (Korea Herald): original not found",
+  "MiniMax M4 / Huawei, Gemini 4 Live, EU nudification ban: already posted within 14 days",
+  "Reference accounts: no 3x+ post tied to a news story (top: ai_freaks Google overtakes GPT/Claude on OpenRouter 5.9x; prompt_what ChatGPT dot to Plus 3.6x, ai_freaks same dot story 1x); not fetched/verified as originals"
+ ],
+ "candidates": [
+  {
+   "title": "Anthropic says its AI found a theoretical weakness in post-quantum encryption standards; Big Tech urges faster upgrades",
+   "region": "Global",
+   "score": 11,
+   "repeat": false,
+   "repeat_note": "Anthropic's IPO debut was posted 2026-11-19; different topic. Reuters/Verge/Politico/Korea Herald/Korea Times/Nikkei/SCMP all cover the follow-up; bitcoin fell to a 2-year low (SCMP, AI타임스).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "CTV News (Reuters report)",
+     "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+     "date": "2026-12-01",
+     "url": "https://www.ctvnews.ca/sci-tech/article/anthropic-says-mathematical-find-raises-questions-about-some-forms-of-post-quantum-encryption/"
+    },
+    {
+     "outlet": "Fox Business",
+     "title": "Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgrades",
+     "date": "2026-12-01",
+     "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ai-tests-future-encryption-limits-experts-urge-companies-delay-cybersecurity-upgrades"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "The AI company Anthropic said on Monday an algorithm it developed had lowered its “long-term confidence” in two major post-quantum encryption standards",
+     "article": 0
+    },
+    {
+     "fact": "The finding poses no practical threat to current security systems, both Anthropic and independent cryptographers said, and even future quantum computers would need extraordinary amounts of resources to exploit it.",
+     "article": 0
+    },
+    {
+     "fact": "“It is a big theoretical result,” said Bart Preneel, a professor at KU Leuven in Belgium and the former president of the International Association for Cryptologic Research.",
+     "article": 0
+    },
+    {
+     "fact": "The findings, detailed across four research papers published by Anthropic, examine \"lattice cryptography,\" a complex mathematical approach designed to protect sensitive financial, corporate and government data from future quantum computers.",
+     "article": 1
+    },
+    {
+     "fact": "one of Anthropic’s papers outlines an algorithm that could theoretically solve mathematical problems underlying two major federal post-quantum standards — ML-KEM and ML-DSA — faster than previously known methods",
+     "article": 1
+    },
+    {
+     "fact": "The Cryptography Incident Review Group (CIRG), a newly formed panel of independent cryptographers that reviewed Anthropic’s findings prior to publication",
+     "article": 1
+    },
+    {
+     "fact": "\"Delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires,\" CIRG said in its assessment",
+     "article": 1
+    },
+    {
+     "fact": "Anthropic similarly recommended that enterprises adopt \"hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\"",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "DeepSeek sets a risk policy that lets it withhold open weights from its most dangerous models",
+   "region": "China/Asia",
+   "score": 10,
+   "repeat": false,
+   "repeat_note": "DeepSeek posted 2026-11-09 (deepseek-harness) on a different topic. Reuters headline: 'China's DeepSeek sets limits on open-source models as global AI safety fears mount' (Google News link only, not read).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea)",
+     "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
+     "date": "2026-12-04",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218098"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "딥시크는 3일 공식 웹사이트에 공개한 AI 위험 관리 정책을 통해 모델의 위험 수준을 세 단계로 구분하고, 일정 수준 이상의 위험이 확인되면 가중치를 공개하지 않을 수 있다고 밝혔다.",
+     "article": 0
+    },
+    {
+     "fact": "평가 대상은 사이버 공격, 화학·생물학적 위협, 인간에 대한 유해한 조작, AI에 대한 인간의 통제력 상실 등 네 가지 영역이다.",
+     "article": 0
+    },
+    {
+     "fact": "기존 최고 성능 오픈웨이트 모델을 따라잡거나 능가하는 모델은 추가 위험 분석과 내부 위원회의 승인을 받아야 한다.",
+     "article": 0
+    },
+    {
+     "fact": "가중치 공개가 제한되더라도 별도의 안전 기준을 충족하면 온라인 서비스를 통해 모델을 제공할 수 있다는 의미다.",
+     "article": 0
+    },
+    {
+     "fact": "가중치를 공개할 모델은 온라인 서비스에 적용하는 추가 안전 필터를 제거한 상태에서 시험한다.",
+     "article": 0
+    },
+    {
+     "fact": "핀란드 탐페레대학교와 중국 시안교통리버풀대학교 연구진은 중국 AI 모델을 활용해 새로운 데이터 보안 표준 후보에서 63건의 취약점을 발견했다. 이 중 25건은 심각한 수준으로 평가됐으며, Z.ai의 모델은 56건의 발견에 기여했다.",
+     "article": 0
+    },
+    {
+     "fact": "중국에서도 Z.ai가 지난 8월 사이버 공격 악용 가능성을 이유로 'GLM-5.3'의 가중치 공개를 연기했으며",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Korea's AI agent Pickle hits 400,000 users while Naver, Kakao, Korail and carriers push back",
+   "region": "Korea",
+   "score": 11,
+   "repeat": false,
+   "repeat_note": "Yonhap 'Controversy surrounding AI agents grows' (Dec 4) and Korea Herald piece blocked/unreadable; Korea Times and Herald Business used instead.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Korea Times",
+     "title": "Korea to debut gov't-backed AI agents, heating up competition with Pickle",
+     "date": "2026-11-30",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261130/korea-to-debut-govt-backed-ai-agents-heating-up-competition-with-pickle"
+    },
+    {
+     "outlet": "The Herald Business (Korea Herald group)",
+     "title": "Users hit with permanent bans after letting AI agents post on Naver, KakaoTalk",
+     "date": "2026-11-25",
+     "url": "https://biz.heraldcorp.com/article/10949306"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Pickle had more than 400,000 monthly active users just over 40 days after launch and ranked first among free apps on Apple’s App Store in Korea as of Sunday.",
+     "article": 0
+    },
+    {
+     "fact": "Through conversations with users, Pickle connects to email, e-commerce platforms and other external services, carrying out tasks on their behalf. For instance, it arranges transportation, makes restaurant reservations and calls corporate customer service centers to make inquiries.",
+     "article": 0
+    },
+    {
+     "fact": "Korea Railroad Corp. recently blocked Pickle’s access to ensure fairness and reliability in ticket reservations, while Pickle’s KakaoTalk integration was discontinued just a day after its introduction.",
+     "article": 0
+    },
+    {
+     "fact": "Korea’s three mobile carriers have also restricted AI agents from making inquiries on behalf of customers, citing identity verification and personal data protection concerns.",
+     "article": 0
+    },
+    {
+     "fact": "three consortia led by SK Telecom, KT and Kakao, respectively, have filed trademark applications for their AI agent brands and are conducting beta tests ahead of their launch next month.",
+     "article": 0
+    },
+    {
+     "fact": "The government is providing the consortia with computing power equivalent to 512 Nvidia B200 graphics processing units",
+     "article": 0
+    },
+    {
+     "fact": "Naver has decided not to respond to customer service calls placed by AI agents acting on behalf of users.",
+     "article": 1
+    },
+    {
+     "fact": "Another user, surnamed Choi, 29, said they received a permanent Naver account ban after instructing Pickle to upload blog posts every two hours.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Belgian AI-security startup Aikido raises $370M at $4B, Europe's most valuable cybersecurity startup",
+   "region": "Europe",
+   "score": 8,
+   "repeat": false,
+   "repeat_note": "Also Tech.eu/Sifted coverage; only TechCrunch read.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+     "date": "2026-12-03",
+     "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Aikido Security, a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup.",
+     "article": 0
+    },
+    {
+     "fact": "Led by existing investor PSG Equity, a U.S. private equity firm, the Series C round brought in new investors, including a subsidiary of the Abu Dhabi Investment Authority, Teachers’ Venture Growth, Headline, and Macquarie Capital Venture Capital.",
+     "article": 0
+    },
+    {
+     "fact": "The latest investment quadruples Aikido’s valuation from $1 billion in January.",
+     "article": 0
+    },
+    {
+     "fact": "Aikido says its platform is used by more than 200,000 teams globally, up from 100,000 in January, and counts Toyota, Revolut, Deel, Lovable, and Niantic among its customers.",
+     "article": 0
+    },
+    {
+     "fact": "Its revenue has surged 400% since January to nearly $100 million, as reported by the Financial Times.",
+     "article": 0
+    },
+    {
+     "fact": "The startup also intends to increase its headcount from more than 400 to over 700 next year",
+     "article": 0
+    },
+    {
+     "fact": "“As detection becomes commoditized, the only metric that matters is speed to remediate,” Madeline Lawrence",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Nvidia's Huang admits chip smuggling to China at Senate hearing; general counsel contradicts him in House",
+   "region": "US/China",
+   "score": 6,
+   "repeat": true,
+   "repeat_note": "SAME COMPANY as posts 2026-11-24-nvidia-huang-ceo-reinstated, 2026-11-24-megaspeed-embargo, 2026-11-18-nvidia-q3-china-exit (within 14 days). New event (Dec 2-3 hearings) so a follow-up, but -10 repeat penalty applies if editor treats it as same story. Covered by Korea Times, Nikkei, heise, ZDNet Korea, Politico Europe.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "date": "2026-12-04",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "Mast says Teter testimony shows checks fit for ‘a video game company’",
+     "date": "2026-12-03",
+     "url": "https://thenextweb.com/news/tim-teter-testimony-contradicts-jensen-huang-nvidia-compliance"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Huang appeared visibly rattled during three hours of scathing questioning.",
+     "article": 0
+    },
+    {
+     "fact": "This was Huang’s second appearance in front of Congress this week. On Tuesday, he was grilled by key members of the House Foreign Affairs Committee and the House Select Committee on China for nearly 12 hours.",
+     "article": 0
+    },
+    {
+     "fact": "Under questioning, Huang acknowledged that chip smuggling to China occurs, but he disputed that Nvidia knowingly sold to customers it believed would divert chips.",
+     "article": 0
+    },
+    {
+     "fact": "Huang said that Nvidia would strengthen controls, pointing to new compliance and intelligence roles at the company, a board oversight committee, enhanced physical and cybersecurity measures, and its new Fleet Intelligence technology to track chips.",
+     "article": 0
+    },
+    {
+     "fact": "“Only if the U.S. government determines that it is policy,” Huang said.",
+     "article": 0
+    },
+    {
+     "fact": "Nvidia’s general counsel, Tim Teter, told House lawmakers on Wednesday that he was not in charge of the company’s export control compliance. A day earlier, CEO Jensen Huang had named him as the executive responsible for it.",
+     "article": 1
+    },
+    {
+     "fact": "Teter faced House lawmakers behind closed doors for nearly 10 hours.",
+     "article": 1
+    },
+    {
+     "fact": "“It was probably checks that were sufficient for a video game company making chips, not a company selling chips that are at the level of affecting national security,” Mast said.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Greenpeace rates two-thirds of 33 planned German AI data centres as poor; industry and AWS push back",
+   "region": "Europe",
+   "score": 7,
+   "repeat": false,
+   "repeat_note": "Google Belgium data-centre halt posted 2026-11-29 (different story).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (German)",
+     "title": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
+     "date": "2026-12-03",
+     "url": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“.",
+     "article": 0
+    },
+    {
+     "fact": "Nur zwei der geplanten oder bereits im Bau befindlichen Rechenzentren mit meist über 100 Megawatt Anschlussleistung halten die Autoren der Greenpeace-Studie für „vertretbar“. Neun weiteren bescheinigen sie „erhebliche Defizite“.",
+     "article": 0
+    },
+    {
+     "fact": "Auch AWS wies den Bericht als „unzutreffend“ zurück.",
+     "article": 0
+    },
+    {
+     "fact": "Die eco Allianz kritisiert „erhebliche methodische Mängel der Untersuchung“",
+     "article": 0
+    },
+    {
+     "fact": "Günter Eggers, Vorstandsvorsitzender der GDA, räumt aber auch ein: „Greenpeace spricht wichtige Fragen an, die auch unsere Branche beschäftigen.“",
+     "article": 0
+    },
+    {
+     "fact": "Doch Recherchen des SWR ergaben kürzlich, dass viele Betreiber von Rechenzentren selbst Daten nicht veröffentlichen, bei denen das eigentlich vorgeschrieben ist.",
+     "article": 0
+    },
+    {
+     "fact": "„Wer bauen will, muss vorher Kapazität, Effizienzkennzahlen, Strombedarf und Wasserverbrauch offenlegen.“",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google lets developers change Gemini agents' rules mid-conversation",
+   "region": "US",
+   "score": 5,
+   "repeat": false,
+   "repeat_note": "Gemini 4 Live posted 2026-12-02 (same company, different feature). Google blog post exists (blog.google .../gemini-api-mid-conversation-updates/), not read.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Google lets developers change Gemini agents’ rules mid-conversation",
+     "date": "2026-12-03",
+     "url": "https://thenextweb.com/news/google-gemini-api-mid-conversation-instructions-agents"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Google has released a preview in the Gemini API that lets developers add system instructions and switch tools on or off during a conversation while earlier turns stay cached.",
+     "article": 0
+    },
+    {
+     "fact": "Agents can run for hundreds of turns, and their rules often change along the way, such as a new spending limit or permission.",
+     "article": 0
+    },
+    {
+     "fact": "Until now, changing the main instructions forced the model to reprocess the whole conversation, adding cost and delay.",
+     "article": 0
+    },
+    {
+     "fact": "The new option adds an instruction as its own step, with the same authority as the original system prompt.",
+     "article": 0
+    },
+    {
+     "fact": "Old instructions are not deleted, and the model follows the newest one when rules clash.",
+     "article": 0
+    },
+    {
+     "fact": "Google says the feature only steers the model, so apps should still check every action on their own servers before it runs.",
+     "article": 0
+    },
+    {
+     "fact": "It works with Gemini 4 models, including the recently launched Gemini 4 Neon, and costs nothing beyond normal token prices.",
+     "article": 0
+    }
+   ]
+  }
+ ]
+}
