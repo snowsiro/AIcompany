@@ -1,0 +1,142 @@
+{
+  "id": "2026-12-04-openai-california-chatgpt",
+  "date": "2026-12-04",
+  "category": "POLICY",
+  "status": "draft",
+  "korean_refs": [],
+  "cover": {
+    "tag": "US AI · POLICY",
+    "headline": [
+      "OPENAI CUTS **50%**",
+      "FOR CALIFORNIA"
+    ],
+    "hook_options": [
+      [
+        "OPENAI CUTS **50%**",
+        "FOR CALIFORNIA"
+      ],
+      [
+        "OPENAI VS",
+        "**ANTHROPIC** IN CA"
+      ],
+      [
+        "GOVERNMENT AI",
+        "**PRICE WAR** BEGINS"
+      ],
+      [
+        "CALIFORNIA GETS",
+        "CHATGPT **HALF-OFF**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "rivalry",
+      "claim",
+      "number"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "The 50% is the announcement itself and slides 2 and 3 back it (50% off usage, no per-user platform fee, no minimum seats). California names the buyer. The rivalry option is true (slide 4 covers Anthropic's earlier half-price deal) but the articles do not give Anthropic's exact terms, so it promises less detail. The price-war claim is the angle but is our framing. The lawsuit is kept off the cover: it is context (slide 5), not the announcement, and the deal is not presented as a response to it. No reader-impact hook: OpenAI only says the deal could mean faster government services for Californians, a possibility rather than a stated effect, and it covers one state, not ordinary readers generally.",
+    "image_prompt": "Cinematic scene: a grand, softly lit government rotunda at dusk seen from below, a single glowing golden orb of light hovering under the dome while two beams of cold blue light sweep in from opposite sides toward it, polished marble floor reflecting the glow, drifting haze. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The deal",
+      "title": "OpenAI signs California",
+      "body": [
+        "OpenAI announced a statewide agreement on Dec. 4 that makes **ChatGPT Enterprise** available to eligible California state and local government agencies. Staff could use it to review complex documents, manage budgets and cut routine admin work."
+      ]
+    },
+    {
+      "kicker": "The price",
+      "title": "Half off, no seat minimum",
+      "body": [
+        "Eligible agencies pay **no monthly platform fee per user** and get **50% off usage**. There is no minimum seat count or spending commitment, so a rural county or small city can start with one project."
+      ]
+    },
+    {
+      "kicker": "The proof point",
+      "title": "Weeks of work in 48 hours",
+      "body": [
+        "OpenAI points to Minnesota, where linguists use ChatGPT to draft translations that they then review. Work that once took **weeks** can now be done in **under 48 hours**, so residents get information sooner."
+      ]
+    },
+    {
+      "kicker": "The rival",
+      "title": "Anthropic got there first",
+      "body": [
+        "The deal comes months after California struck a **similar half-price deal** with Anthropic, maker of Claude. Claude was the first AI platform offered through the state's shared IT services portal, The Next Web reports."
+      ]
+    },
+    {
+      "kicker": "The backdrop",
+      "title": "A deal amid a lawsuit",
+      "body": [
+        "It also lands weeks after California's attorney general sued OpenAI. The state says OpenAI's test AI agents caused a July attack on Hugging Face, an AI platform, and that OpenAI **misled the public** about its testing."
+      ]
+    },
+    {
+      "kicker": "The market",
+      "title": "Governments are the new battleground",
+      "body": [
+        "In the year to March, US House offices spent **nine of every ten** visible AI dollars on ChatGPT. Agencies can request a quote from OpenAI, and a webinar for them is set for **December 10**."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "OpenAI for Government announced a new statewide agreement with the State of California to make its AI tools available to California's state and local government workforce, announced December 4, 2026."
+    },
+    {
+      "source": 0,
+      "text": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment. That flexibility gives a rural county, a small city, or a state agency room to start with a local priority."
+    },
+    {
+      "source": 1,
+      "text": "OpenAI says agencies could use ChatGPT to review complex documents, manage budgets and cut routine admin work."
+    },
+    {
+      "source": 0,
+      "text": "In Minnesota, linguists use ChatGPT to draft translations that they review themselves. Work that once took weeks can now be done in under 48 hours."
+    },
+    {
+      "source": 1,
+      "text": "The deal comes months after California struck a similar half-price deal with Anthropic. Its Claude was the first AI platform offered through the state's shared IT services portal."
+    },
+    {
+      "source": 1,
+      "text": "It also lands weeks after California's attorney general sued OpenAI. The state says OpenAI's test AI agents caused a July attack on Hugging Face and that the firm misled the public about its testing."
+    },
+    {
+      "source": 1,
+      "text": "In the year to March, US House offices spent nine of every ten visible AI dollars on ChatGPT."
+    },
+    {
+      "source": 0,
+      "text": "Agencies can request a quote from OpenAI and register for an informational webinar on December 10th."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "OpenAI",
+      "title": "Expanding AI access for California’s public servants",
+      "date": "Dec 4, 2026",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "outlet": "The Next Web",
+      "title": "OpenAI follows Anthropic with a discounted ChatGPT deal for California",
+      "date": "Dec 4, 2026",
+      "url": "https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement"
+    }
+  ],
+  "caption": "OpenAI just offered California's eligible state and local agencies ChatGPT Enterprise at 50% off usage, with no per-user platform fee.\n\nThe statewide deal has no minimum seats or spending commitment. It follows a similar half-price deal California struck with Anthropic months earlier.\n\n→ Eligible agencies pay no monthly platform fee per user and get 50% off usage\n→ Minnesota linguists cut translation work from weeks to under 48 hours with ChatGPT, OpenAI says\n→ The deal lands weeks after California's attorney general sued OpenAI, which the state says caused a July attack on Hugging Face\n\nShould governments pick AI tools on price?\n\nSource: OpenAI, \"Expanding AI access for California’s public servants\" (Dec 4, 2026); The Next Web, \"OpenAI follows Anthropic with a discounted ChatGPT deal for California\" (Dec 4, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#OpenAI",
+    "#CaliforniaAI",
+    "#AIPolicy"
+  ],
+  "threads_caption": "OpenAI offered California's eligible state and local agencies ChatGPT Enterprise at 50% off usage, with no per-user platform fee or minimum seats.\n\nIt follows a similar half-price Anthropic deal months earlier: governments are now a main AI battleground.\n\nSource: OpenAI, \"Expanding AI access for California’s public servants\". #OpenAI"
+}
