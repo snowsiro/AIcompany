@@ -1,0 +1,7 @@
+{"pass":false,"issues":[
+{"where":"slide 3 / caption","problem":"Says KakaoTalk ended the Pickle link; Korea Times only says the integration was discontinued a day after introduction (no actor); Herald says Kakao is reviewing it.","fix":"Use passive: Pickle's KakaoTalk integration was discontinued a day after launch."},
+{"where":"threads_caption / slide 3 title","problem":"'shut it out' overstates: Naver only won't answer agent calls and will review access; Kakao cause not stated.","fix":"Use 'restrict' / 'push back on'."},
+{"where":"slide 4","problem":"'after Pickle posted blog entries every two hours' - source says user instructed Pickle to upload every two hours; Naver cites abnormal patterns.","fix":"after they told Pickle to post blog entries every two hours."},
+{"where":"slide 1 / caption / threads_caption","problem":"'Korean'/'Korea's' AI agent app; sources say Silicon Valley-based/U.S.-based Korean startup.","fix":"Korean-founded app from a Silicon Valley startup, or drop 'Korea's'."},
+{"where":"caption","problem":"'books trips' vs source 'arranges transportation'.","fix":"arranges transport."}
+]}
