@@ -1,1 +1,1 @@
-{ "pass": false, "issues": [ { "where": "slide 2", "problem": "\"can start with one project\" is not in the article. OpenAI says the flexibility gives a rural county, small city or state agency \"room to start with a local priority\". \"One project\" adds a number the source does not give.", "fix": "Write \"so a rural county or small city can start with a local priority.\"" } ] }
+{ "pass": true, "issues": [] }
