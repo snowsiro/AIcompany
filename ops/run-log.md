@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-04
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-03) 도달 11 · 팔로워 2 · 링크 클릭 0 · 최고 도달 minimax-m4-huawei (10, 릴스 기준 당일 게시분)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. 게시물: `2026-12-04-pickle-agents` (KOREA AI · INDUSTRY, 점수 11). 한국계 창업 AI 에이전트 앱 Pickle이 출시 약 40일 만에 월 40만+ 사용자, Naver·Kakao·Korail·통신 3사는 제한, SKT·KT·Kakao 컨소시엄은 정부 지원 에이전트를 다음 달 출시. 소스 Korea Times(11-30), Herald Business(11-25). 독자 영향 훅 없음(사유는 post.json)
+3. 검수: fact 1차 불합격(KakaoTalk 주체 단정, "shut out" 과장, Naver 차단 인과, "Korea's" 국적, "books trips") → 수정 후 2차 통과, hook 7 통과, brand 통과. 재작업 1회
+4. 인스타 토큰 없음: 뉴스 피드와 스캔만 사용. 참고 계정 고배수 글은 모두 사용법·광고 글이라 주제로 안 씀
+5. 읽기 불가: Verge, Ars Technica, Yonhap, Politico Europe 403. Euractiv, JoongAng, Meta AI, DeepL 피드 실패. Reuters·Nikkei·SCMP·VentureBeat는 원문 못 찾음(Cognition $78B, Rapidus 등 제외)
+6. 저녁 후보(ops/candidates/2026-12-04.json): Anthropic 양자내성암호 평가(11), DeepSeek 위험 정책(10, AI타임스 단일), Aikido $370M, Greenpeace 독일 데이터센터, Nvidia 청문회(반복), Google Gemini 지침
+7. 렌더는 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요. 브랜치는 시스템 지침에 따라 `daily/2026-12-04` 대신 `claude/friendly-cori-u0g6sz`
+자세한 기록
+- 후보 7개, 1순위 pickle-agents(ready), 넘어온 ready 글 없음, 스캔 폴더 main에 있음(워크플로 재실행 불필요)
+
 ## [저녁 보고] 2026-12-03
 처리 1건 (ready 1) · 실패 0건
 결정할 일

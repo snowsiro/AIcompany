@@ -1,0 +1,135 @@
+{
+  "id": "2026-12-04-pickle-agents",
+  "date": "2026-12-04",
+  "category": "INDUSTRY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · INDUSTRY",
+    "headline": [
+      "PICKLE VS NAVER,",
+      "KAKAO, **KORAIL**"
+    ],
+    "hook_options": [
+      [
+        "PICKLE HIT 400K",
+        "IN **40** DAYS"
+      ],
+      [
+        "PICKLE VS NAVER,",
+        "KAKAO, **KORAIL**"
+      ],
+      [
+        "KOREA'S PLATFORMS",
+        "RESIST **PICKLE**"
+      ],
+      [
+        "PICKLE'S AI AGENT",
+        "GOT **BLOCKED**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "rivalry",
+      "claim",
+      "claim"
+    ],
+    "hook_type": "rivalry",
+    "hook_pick_reason": "Names Pickle and three Korean platforms and puts the fight up front, which is the angle: an AI agent that acts for users versus the platforms pushing back. Slides 3 and 4 back each name: Korail blocked it, Pickle's KakaoTalk integration was discontinued, Naver won't answer agent calls. The number option is strong but has no conflict. The 'resist' and 'blocked' options are vaguer about who. No reader-impact hook: the articles state one user's permanent Naver ban, but no effect on ordinary readers in general (what they pay or can do), and the cause of that ban is not established.",
+    "image_prompt": "Cinematic scene: a small glowing golden orb of light drifting along a dark futuristic rail platform at night, passing a row of tall closed steel gates that glow cold blue, some gates shut and one slightly open, soft haze and light trails stretching into the distance. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The breakout",
+      "title": "Pickle hits 400,000 users fast",
+      "body": [
+        "**Pickle**, a Korean-founded AI agent app, had **400,000+** monthly active users just over 40 days after launch. As of Sunday, Nov. 29, it ranked first among free apps on Apple's App Store in Korea, The Korea Times reports."
+      ]
+    },
+    {
+      "kicker": "What it does",
+      "title": "An agent that acts for you",
+      "body": [
+        "Users chat with Pickle, and it connects to email, e-commerce platforms and other services to do tasks for them. It **arranges transport**, books restaurants and **phones corporate service centers** to ask questions."
+      ]
+    },
+    {
+      "kicker": "The pushback",
+      "title": "Big platforms push back",
+      "body": [
+        "**Korail** (Korea Railroad Corp.) blocked Pickle, citing fairness in ticket booking. Pickle's KakaoTalk integration (Kakao's messaging app) was discontinued a day after launch. **Naver**, a Korean internet company, won't answer agent-placed service calls."
+      ]
+    },
+    {
+      "kicker": "Carriers too",
+      "title": "Phone companies restrict agents",
+      "body": [
+        "Korea's three mobile carriers restrict AI agents from making inquiries for customers, citing identity checks and data protection. A 29-year-old user, surnamed Choi, says Naver **permanently banned** their account after they told Pickle to post blog entries every two hours."
+      ]
+    },
+    {
+      "kicker": "Korea's reply",
+      "title": "Government-backed agents arrive next month",
+      "body": [
+        "Three consortia led by **SK Telecom** and KT (Korean carriers) and Kakao have filed trademarks for their own agents and are beta testing them ahead of a launch next month. The government supplies computing power equal to 512 Nvidia B200 chips."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Pickle had more than 400,000 monthly active users just over 40 days after launch and ranked first among free apps on Apple's App Store in Korea as of Sunday."
+    },
+    {
+      "source": 0,
+      "text": "Through conversations with users, Pickle connects to email, e-commerce platforms and other external services, carrying out tasks on their behalf. For instance, it arranges transportation, makes restaurant reservations and calls corporate customer service centers to make inquiries."
+    },
+    {
+      "source": 0,
+      "text": "Korea Railroad Corp. recently blocked Pickle's access to ensure fairness and reliability in ticket reservations, while Pickle's KakaoTalk integration was discontinued just a day after its introduction."
+    },
+    {
+      "source": 1,
+      "text": "Naver has decided not to respond to customer service calls placed by AI agents acting on behalf of users."
+    },
+    {
+      "source": 0,
+      "text": "Korea's three mobile carriers have also restricted AI agents from making inquiries on behalf of customers, citing identity verification and personal data protection concerns."
+    },
+    {
+      "source": 1,
+      "text": "Another user, surnamed Choi, 29, said they received a permanent Naver account ban after instructing Pickle to upload blog posts every two hours."
+    },
+    {
+      "source": 0,
+      "text": "Three consortia led by SK Telecom, KT and Kakao, respectively, have filed trademark applications for their AI agent brands and are conducting beta tests ahead of their launch next month. The government is providing the consortia with computing power equivalent to 512 Nvidia B200 graphics processing units."
+    },
+    {
+      "source": 0,
+      "text": "Pickle was developed by a U.S.-based Korean startup (Silicon Valley-based per the Herald Business)."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Korea Times",
+      "title": "Korea to debut gov't-backed AI agents, heating up competition with Pickle",
+      "date": "Nov 30, 2026",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261130/korea-to-debut-govt-backed-ai-agents-heating-up-competition-with-pickle"
+    },
+    {
+      "outlet": "The Herald Business",
+      "title": "Users hit with permanent bans after letting AI agents post on Naver, KakaoTalk",
+      "date": "Nov 25, 2026",
+      "url": "https://biz.heraldcorp.com/article/10949306"
+    }
+  ],
+  "caption": "Pickle, a Korean-founded AI agent app, hit 400,000+ monthly users in about 40 days, The Korea Times reports.\n\nIt arranges transport and restaurants and phones service centers for users. Big Korean platforms are pushing back.\n\n→ Korail blocked Pickle, and Pickle's KakaoTalk integration was discontinued a day after launch\n→ Naver won't answer agent-placed calls, and the three mobile carriers restrict agent inquiries\n→ Consortia led by SK Telecom, KT and Kakao plan to launch government-backed agents next month\n\nShould a company be allowed to block an AI that acts for its customers?\n\nSource: The Korea Times, \"Korea to debut gov't-backed AI agents, heating up competition with Pickle\" (Nov 30, 2026); The Herald Business, \"Users hit with permanent bans after letting AI agents post on Naver, KakaoTalk\" (Nov 25, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Pickle",
+    "#AIAgents",
+    "#KoreaAI"
+  ],
+  "threads_caption": "Korean-founded AI agent app Pickle hit 400,000+ monthly users in about 40 days, while Korail, Naver and the carriers restrict AI agents.\n\nKorea is an early test of whether a company can block an AI acting for its customers.\n\nSource: The Korea Times, \"Korea to debut gov't-backed AI agents, heating up competition with Pickle\". #Pickle"
+}
