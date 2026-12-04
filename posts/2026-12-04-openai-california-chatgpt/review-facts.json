@@ -1,0 +1,20 @@
+{
+  "pass": false,
+  "issues": [
+    {
+      "where": "threads_caption",
+      "problem": "Says governments are 'now a main AI battleground'. The Next Web only says 'Governments are becoming a big market for AI firms'. 'Main battleground' overstates it.",
+      "fix": "Write: 'governments are becoming a big market for AI firms.'"
+    },
+    {
+      "where": "slide 6 title",
+      "problem": "'Governments are the new battleground' is stronger than the article's 'becoming a big market for AI firms'.",
+      "fix": "Use 'Governments are a growing AI market'."
+    },
+    {
+      "where": "caption bullet 3",
+      "problem": "'sued OpenAI, which the state says caused a July attack on Hugging Face': 'which' is ambiguous. The article says the state says OpenAI's test AI agents caused the attack, and that OpenAI misled the public about its testing.",
+      "fix": "Write: 'the state says OpenAI's test AI agents caused a July attack on Hugging Face'."
+    }
+  ]
+}
