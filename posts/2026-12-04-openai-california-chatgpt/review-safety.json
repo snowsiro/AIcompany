@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "issues": [
+    "Non-blocking: threads_caption credits only OpenAI, but its Anthropic claim comes from The Next Web (sources[1]). Consider adding The Next Web to the Source line.",
+    "Non-blocking: slide 6 title 'Governments are the new battleground' and the threads_caption phrase 'a main AI battleground' are our own framing. The slide body only supports it with the House spending figure and the webinar date.",
+    "Scope: I reviewed post.json text and the cover image prompt only. I did not inspect rendered JPGs. cover.image_url is empty, so the template's graphic background applies. Colors and fonts come from the template, which I did not check."
+  ]
+}

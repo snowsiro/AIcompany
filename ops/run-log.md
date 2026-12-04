@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-04
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. 게시물: `2026-12-04-openai-california-chatgpt` (US AI · POLICY, 훅 "OPENAI CUTS 50% FOR CALIFORNIA"). OpenAI가 캘리포니아 주·지방 정부 기관에 ChatGPT Enterprise를 사용자당 플랫폼 요금 없이, 사용량 50% 할인으로 제공. 소스 OpenAI 공지(첫 게시 16:00Z = 17:00 Vienna, 런 시작 시점에 약 2시간 15분 경과), The Next Web(17:37Z). 아침 Pickle 글과 다른 회사·매체. 독자 영향 훅 없음(사유는 post.json)
+3. 검수: fact 1차 불합격(과장 표현 "battleground" 등 3건), 2차 불합격(슬라이드 2 "one project" 미확인 수치), 3차 통과. hook 7 통과, brand 통과(비차단 메모 반영). 재작업 2회
+4. 예비: `posts/_backlog/2026-12-04-multiverse-ash-robot-model.md` (Multiverse 로봇 모델, Alibaba Qwen4 오픈웨이트, DeepSeek 위험 정책)
+5. 읽기 불가: TechCrunch 403, VentureBeat 429, Verge 기사 403. feeds.json은 04:08Z라 신선 기사 없음, 직접 RSS 수집
+6. 렌더는 `npm ci` 후 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+7. 브랜치: 시스템 지침에 따라 `daily/2026-12-04-evening` 대신 `claude/inspiring-darwin-so0jug`
+자세한 기록
+- 후보 신규 3 + 넘어온 6, 1순위 openai-california-chatgpt(ready), 넘어온 ready 글 없음(아침 글 published)
+
 ## [아침 보고] 2026-12-04
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-03) 도달 11 · 팔로워 2 · 링크 클릭 0 · 최고 도달 minimax-m4-huawei (10, 릴스 기준 당일 게시분)
