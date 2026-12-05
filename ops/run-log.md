@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-05
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-04) 도달 5 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. 게시물: `2026-12-05-samsung-export-tower` (KOREA AI · INDUSTRY, 훅 "SAMSUNG $200B / VS HYNIX $70B"). 삼성이 한국 기업 최초로 $200B 수출의 탑 수상(2025.7~2026.6 수출 $200.9B, KITA가 HBM4 등 AI 서버 메모리 언급), SK hynix는 $70B 탑. 소스 Korea Herald(Yonhap), Korea Times (12-04). 독자 영향 훅 없음(사유는 post.json)
+3. 검수: fact 통과, hook 7 통과(커버에 "$200B"가 무엇인지 안 나옴, "VS"가 경쟁처럼 읽힐 수 있다는 메모), brand 통과. 재작업 0회
+4. 인스타 토큰 없음: 뉴스 피드와 스캔만 사용. 참고 계정 고배수 글은 모두 사용법 글이라 주제로 안 씀
+5. 점수 11 후보(Solidigm 뉴욕 공장 철회, EU의 OpenAI·Anthropic 조사)는 익명·단일 2차 소스라 제외, `posts/_backlog/`에 보관(주의 메모 포함). Mistral Crashtral도 보관
+6. 읽기 불가: Verge, Ars Technica, SCMP, Politico Europe, Sifted, Yonhap, Reuters, Nikkei, Bloomberg. Euractiv, JoongAng, DeepL 피드 실패
+7. 아침 스캔 05:07이 main에 없어 워크플로를 수동 실행해 도착 확인. 렌더는 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요. 브랜치는 시스템 지침에 따라 `daily/2026-12-05` 대신 `claude/friendly-cori-xf1u5r`
+자세한 기록
+- 후보 17개(신규 11, 넘어온 6), 1순위 samsung-export-tower(ready), 넘어온 ready 글 없음, 일요일 아님이라 주간 모음 없음
+
 ## [저녁 보고] 2026-12-04
 처리 1건 (ready 1) · 실패 0건
 결정할 일

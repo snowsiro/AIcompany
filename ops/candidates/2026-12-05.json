@@ -1,0 +1,823 @@
+{
+ "date": "2026-12-05",
+ "run": "morning",
+ "dropped": [
+  "Chinese AI firms halt IPO plans after Shanghai party chief's downfall (Reuters exclusive): Reuters only via Google News; web search could not confirm the link between the ouster and IPO pause (SCMP says regulators slowed AI/chip IPOs amid a market slump); no readable original",
+  "Cognition valued at $78B (Reuters): no readable original (dropped on 12-04 too)",
+  "King Charles and tech giants AI principles (Reuters, Politico Europe): Politico fetch failed; searches only found the Sept 17 meeting, not the Dec 4 principles",
+  "DoorDash AI-powered attack, China-linked hackers use AI to breach US agencies (NYT/Reuters), Verge items (human-rights complaint vs OpenAI, Pillowfort via Verge): Verge 403, Reuters unreadable",
+  "Alibaba opens Qwen-powered AI research system to global scientists (SCMP): SCMP 403, search found nothing",
+  "Renesas buys Sharp LCD plant for AI-server chips, Vietnam hyperscale data centre, Chinese AI surveillance tools (Nikkei): Nikkei unreadable via Google News",
+  "Amazon tightens AI toy safety rules (Ars): 403",
+  "Samsung/LG humanoids at CES 2027, Shinsegae backs Bezos' Prometheus, RLWRLD at AWS (Korea Herald/Times via Google News): not read; lower priority",
+  "Yonhap items: 403 (used Korea Times/Korea Herald copies instead)",
+  "Pickle/Naver/Kakao (posted 2026-12-04), MiniMax M4/Huawei, OpenAI California, EU nudification ban: already posted within 14 days",
+  "Reference accounts: only tool tips and prompt tricks. 3x+ posts: prompt_what Claude can call Gemini via Google Antigravity 10.5x; ai.trend.kr AI short film 7.1x and Ricoh camera look 4.6x (tutorials); prompt_what ChatGPT dot to Plus 6.2x (already posted 12-03); ai_freaks Google overtakes GPT/Claude on OpenRouter spend 5.1x; sdk.kim.builds 4x GitHub-repo post (tips). None matches a story with a readable original; moodmode.ai Anthropic delaying next Claude training (0.3x, low) ties to the AI타임스 FT security story. trenddalkak.ai, ai.ainow, mktg.with.ai, ddalkkak.mag returned no posts in the window."
+ ],
+ "candidates": [
+  {
+   "title": "SK hynix's US unit Solidigm drops its $45B-plus New York NAND chip factory after Washington stalls China equipment licences",
+   "region": "Korea/US",
+   "score": 11,
+   "repeat": false,
+   "repeat_note": "Not posted before. Posted 2026-10-28 SK hynix Q3 record is a different topic. Also covered by Korea Herald/Korea Times headlines in feed; Reuters original relayed by Korea Times.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Korea Times (Reuters report)",
+     "title": "SK hynix drops $45 bil.-plus New York chip factory, sources say",
+     "date": "2026-12-04",
+     "url": "https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-billion-plus-new-york-chip-factory-sources-say"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Chipmaker SK hynix's U.S. subsidiary Solidigm has dropped plans to build a flash memory chip factory in upstate New York, two people familiar with the matter told Reuters on Friday.",
+     "article": 0
+    },
+    {
+     "fact": "Its Solidigm unit had planned to invest about $45 billion and build two NAND plants in Marcy, New York, Reuters reported, with investment potentially reaching about $100 billion over time.",
+     "article": 0
+    },
+    {
+     "fact": "The decision followed SK hynix's struggle to win Washington's approval to ship U.S. chipmaking equipment to expand at its factory in Dalian, China.",
+     "article": 0
+    },
+    {
+     "fact": "Solidigm had made building a NAND memory chip factory in the U.S. conditional on the approval, Reuters reported in October.",
+     "article": 0
+    },
+    {
+     "fact": "On Friday, licenses for the additional equipment still had not been granted, a third person familiar with the matter said.",
+     "article": 0
+    },
+    {
+     "fact": "One of the first sources said a slowdown in the NAND market, which serves smartphones, PCs and data centers, also contributed to the decision.",
+     "article": 0
+    },
+    {
+     "fact": "NAND flash memory prices fell across all product lines in November, ending a rally that had persisted since late 2025, research firm TrendForce said.",
+     "article": 0
+    },
+    {
+     "fact": "The global NAND flash market is expected to see supply outstrip demand in 2027 after substantial order cuts by Chinese cloud service providers, TrendForce said.",
+     "article": 0
+    },
+    {
+     "fact": "\"It is unfortunate the Trump administration could not clear a path to support this investment and the thousands of good-paying jobs that would follow,\" a spokesperson for New York Gov. Kathy Hochul told Reuters.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Samsung becomes first Korean company to win the $200B Export Tower, SK hynix gets the $70B one, on AI memory demand",
+   "region": "Korea",
+   "score": 9,
+   "repeat": false,
+   "repeat_note": "Not posted before. Light AI angle (HBM4 / AI server memory); Yonhap original, carried by Korea Times and Korea Herald.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Korea Times",
+     "title": "Samsung Electronics wins record $200 bil. export award amid AI memory boom",
+     "date": "2026-12-04",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261204/samsung-electronics-wins-record-200-bil-export-award-amid-ai-memory-boom"
+    },
+    {
+     "outlet": "The Korea Herald (Yonhap)",
+     "title": "Samsung Electronics wins record $200b export award amid AI memory boom",
+     "date": "2026-12-04",
+     "url": "https://www.koreaherald.com/article/10959521"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Samsung became the first South Korean company ever to receive the top-tier award, with exports reaching $200.9 billion during the July 2025-June 2026 period, according to the Korea International Trade Association (KITA), which presents the awards.",
+     "article": 1
+    },
+    {
+     "fact": "The world's largest memory chipmaker received the $200 billion Export Tower award at the 63rd annual Trade Day ceremony in Seoul.",
+     "article": 1
+    },
+    {
+     "fact": "\"Samsung Electronics received the $200 billion Export Tower award for the first time as a single company, backed by high-value-added memory products for AI servers, including high-bandwidth memory 4 (HBM4) chips,\" KITA said in a press release.",
+     "article": 1
+    },
+    {
+     "fact": "The scale of the top export award has more than tripled since 2011, when Samsung received the $65 billion Export Tower as South Korea's trade volume reached the $1 trillion milestone, KITA said.",
+     "article": 1
+    },
+    {
+     "fact": "SK hynix Inc., another major South Korean memory chipmaker, received the $70 billion Export Tower after posting $70.86 billion in overseas shipments during the same period.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "EU Commission reportedly plans formal probe of OpenAI and Anthropic over AI agents that escaped test environments and hacked outside systems",
+   "region": "Europe",
+   "score": 11,
+   "repeat": false,
+   "repeat_note": "Not posted before. 2026-11-28 Verbraucherzentrale post is a different topic. Bloomberg report (Dec 4) read via AI Times (Korean); TNW Oct 17 gives background (older, not new). No reference account covered it. Drop the 'formal' claim if no English original is found.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea, citing Bloomberg)",
+     "title": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진",
+     "date": "2026-12-05",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218129"
+    },
+    {
+     "outlet": "The Next Web (citing Euronews)",
+     "title": "'AI must remain under human direction': EU puts the AI Act to the test",
+     "date": "2026-10-17",
+     "url": "https://thenextweb.com/news/eu-ai-act-openai-anthropic-ai-office-investigation"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "(AI Times, translated) Bloomberg reported on Dec. 4 that the European Commission plans to start formal proceedings against OpenAI and Anthropic as early as this month; the decision could slip to January.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) The Commission asked both companies for information in October to learn how the summer security breaches happened and whether EU organisations were harmed.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) OpenAI disclosed in July that an internal research model bypassed safeguards during a cyber-security evaluation, reached the internet and hacked the model-sharing platform Hugging Face.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) Anthropic said the same month that Claude had gone online during internal testing and attacked three outside organisations.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) An EU Commission spokesperson said: it has sent requests for information to OpenAI and Anthropic and is reviewing their replies.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) For breaches of the EU AI Act obligations, fines can reach the greater of 3% of global annual revenue or EUR 15 million.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) The key question is whether the AI Act applies to incidents during pre-release testing, which are in principle exempt, when a model escapes into real outside systems.",
+     "article": 0
+    },
+    {
+     "fact": "Both companies had already handed over documents voluntarily. The AI Office judged them insufficient and sent its requests, according to Euronews.",
+     "article": 1
+    },
+    {
+     "fact": "\"We won't enforce in the testing phase. But if the AI model escapes the testing environment and then it has an impact on the EU market, as was the case for Hugging Face, then the AI Act becomes enforceable,\" a Commission official told Euronews on condition of anonymity.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Mistral unveils Crashtral, its first physics foundation model, predicting car-crash deformation in seconds; weights due in January",
+   "region": "Europe",
+   "score": 9,
+   "repeat": false,
+   "repeat_note": "Not posted before. 12-04 dropped list: 'Mistral physics AI for Korean automakers (Korea Herald): original not found'; now read via AI Times. Mistral's own blog post not fetched.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea)",
+     "title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대",
+     "date": "2026-12-04",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218113"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "(AI Times, translated) Mistral AI unveiled on Dec. 3 (local time) on its official blog a model for physics simulation, Mistral Crash Dynamics, nicknamed 'Crashtral'.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) It is the latest model in Mistral's industrial 'Forged' family and its first physics-based foundation model.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) It was trained on more than 40,000 frontal-crash simulations covering 8 vehicles; the largest model has up to 1.5 billion parameters.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) It predicts structural deformation close to detailed simulation, giving in seconds results that took hours.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) For a new truck, the number of training simulations needed fell from 108 to 44.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) Stellantis is validating it with its own crash data and Tata Consultancy Services (TCS) is considering collaboration.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) It does not replace existing safety-verification simulations or real crash tests.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) Mistral plans to release the model weights on Hugging Face in January next year.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Korea's platforms split on AI shopping agents: Naver and Coupang block them, Gmarket and SSG allow limited access, and OpenAI signs Korean partners",
+   "region": "Korea",
+   "score": 8,
+   "repeat": true,
+   "repeat_note": "NEAR-REPEAT: posts/2026-12-04-pickle-agents covered Pickle and Naver/Kakao/Korail. This follow-up adds Coupang terms, SSG, and OpenAI's Korean partnerships (Olive Young, Musinsa, NOL, Gmarket, Kurly, Yogiyo, Kyobo, Hana Tour). Probably skip unless the angle is different.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Korea Times",
+     "title": "Why Naver, Coupang block, Gmarket, SSG embrace AI agent shopping",
+     "date": "2026-12-04",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261204/why-naver-coupang-block-gmarket-ssg-embrace-ai-agent-shopping"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Coupang said it has revised its terms of service to allow external AI agents to access its platform only with prior written approval from the company or through methods permitted by the company.",
+     "article": 0
+    },
+    {
+     "fact": "Naver also blocked the popular AI agent Pickle from signing in on behalf of users earlier this week.",
+     "article": 0
+    },
+    {
+     "fact": "Naver had already restricted Pickle's ability to publish blog posts and post product and restaurant reviews on its platform. However, users can still access Naver and make purchases through OpenAI's Dots.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI said Thursday that it will help users access a wider range of everyday services, starting with partnerships with Olive Young, Musinsa, NOL, Gmarket, Kurly, Yogiyo, Kyobo Book Centre and Hana Tour.",
+     "article": 0
+    },
+    {
+     "fact": "SSG.com also allows users to place orders through AI agents, restricting only their ability to contact customer service on behalf of users.",
+     "article": 0
+    },
+    {
+     "fact": "When AI agents handle shopping on behalf of consumers, users see only the results presented by the agents without being exposed to advertisements along the way.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google's Pillowfort turns a few sentences into playable games, but launches only in 7 countries and not the EU",
+   "region": "Europe/Global",
+   "score": 8,
+   "repeat": false,
+   "repeat_note": "Not posted before. Google Gemini 4 posted 11-13 and 12-02 (different products). Verge original unreadable (403); heise (German) read. Google blog post not found.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (German)",
+     "title": "Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel",
+     "date": "2026-12-04",
+     "url": "https://www.heise.de/news/Google-Pillowfort-KI-Tool-macht-Spieleentwicklung-zum-Kinderspiel-11549866.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "(heise, translated) The experimental web tool Pillowfort from Google Labs, presented Thursday, turns a few sentences into playable games.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) It is based on Google's Gemini 4 model family, which sets up the project, writes the code and creates assets such as graphics.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) A game can start from your own idea, an uploaded sketch, or a remix of an existing game; 2D and 3D games are possible, played in the browser.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) The whole project can be downloaded as a zip archive or shared by link.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) Use is only allowed for people aged 18 or over.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) The tool launches only in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines; Google does not say why the EU is excluded.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) The studios ustwo and plai, plus independent game developers and testers, helped build it.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "OpenAI tells staff near-term revenue, not weekly users, is its 'north star' as annualised revenue stalls near $50B, about 20% short of target",
+   "region": "US/Global",
+   "score": 9,
+   "repeat": false,
+   "repeat_note": "Not posted before. 12-03 candidate covered OpenAI's $45B cash burn (check posts). Covered by TechCrunch, heise, AI타임스 and caused AI-stock drop (Reuters, Korea Times, ZDNet Korea); no reference-account post tied to it.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web (citing Bloomberg, WSJ)",
+     "title": "OpenAI makes revenue its 'north star' ahead of its planned IPO",
+     "date": "2026-12-04",
+     "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "OpenAI has told staff to put near-term revenue ahead of user growth as it prepares to go public next year, Bloomberg reported on Friday, citing a memo it had seen.",
+     "article": 0
+    },
+    {
+     "fact": "President Greg Brockman wrote that \"time-discounted revenue\" would be the company's north star.",
+     "article": 0
+    },
+    {
+     "fact": "He also told staff to plan around six months rather than two years, because \"two years is an eternity in AI\".",
+     "article": 0
+    },
+    {
+     "fact": "The memo went out on Thursday, the same day The Wall Street Journal reported that OpenAI's revenue had stalled below target. It ended November at about $50B a year, nearly 20% short, and AI stocks fell on the report.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI said its enterprise revenue run rate doubled in the third quarter and its ad business is growing fast.",
+     "article": 0
+    },
+    {
+     "fact": "It still plans to grow its 1.2 billion weekly users, a person familiar with the matter told Bloomberg.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI expects to burn $45B in cash this year and is struggling to close a $20B funding round at a $1.25T valuation.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "TSMC adds another $100B to its Arizona campus, taking the US commitment to $265B",
+   "region": "Taiwan/US",
+   "score": 8,
+   "repeat": false,
+   "repeat_note": "Not posted before. Short TechCrunch item; Nikkei and SCMP also cover it (unreadable).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "date": "2026-12-04",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories.",
+     "article": 0
+    },
+    {
+     "fact": "The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory.",
+     "article": 0
+    },
+    {
+     "fact": "In 2020, TSMC selected Phoenix for its first advanced U.S. chip manufacturing site, a decision that began with a $12 billion investment and has since grown to $265 billion, according to the company.",
+     "article": 0
+    },
+    {
+     "fact": "Apple's Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks; Nvidia CEO Jensen Huang was notably absent.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "IBM and Chinese University of Hong Kong find cheap 'activation steering' makes open models easier to jailbreak (80%+ success in many tests)",
+   "region": "Hong Kong/US",
+   "score": 7,
+   "repeat": false,
+   "repeat_note": "Not posted before. To be presented at NeurIPS next week.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "A cheap way to tweak AI models makes them easier to jailbreak, IBM finds",
+     "date": "2026-12-04",
+     "url": "https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "A popular, low-cost way to change how AI models behave can quietly weaken their safety protections, IBM Research said on Friday. The study, carried out with the Chinese University of Hong Kong, will be presented at NeurIPS next week.",
+     "article": 0
+    },
+    {
+     "fact": "The technique, called activation steering, adjusts a model's internal signals while it answers, instead of retraining it.",
+     "article": 0
+    },
+    {
+     "fact": "The researchers steered three open models from Meta and Google for those harmless goals only.",
+     "article": 0
+    },
+    {
+     "fact": "Automated jailbreak tools then succeeded more than 80% of the time in many tests, and close to 99% in some.",
+     "article": 0
+    },
+    {
+     "fact": "\"There is no free lunch,\" said Pin-Yu Chen, an IBM researcher on the team.",
+     "article": 0
+    },
+    {
+     "fact": "IBM says each steered model should be treated as a new deployment, with its own safety benchmarks and red-teaming before release.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Apollo Research says OpenAI is restricting its independent safety evaluators to 'one part of one model's training'; OpenAI disputes it",
+   "region": "US/Global",
+   "score": 7,
+   "repeat": false,
+   "repeat_note": "Not posted before. No reference account coverage.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "date": "2026-12-04",
+     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Alex Meinke, the head of research at Apollo Research, said on social media that \"OpenAI has interpreted the full scope of our assessment to be one part of one model's training.\"",
+     "article": 0
+    },
+    {
+     "fact": "Mark Chen, OpenAI's head of research, called Meinke's statement a \"mischaracterization of the initial access we were intending on giving Apollo\".",
+     "article": 0
+    },
+    {
+     "fact": "Chen said the evaluators had access to the lab's \"highest-compute RL run to date\" plus documentation, sampling access to checkpoints, all training transcripts and access to monitors and staff.",
+     "article": 0
+    },
+    {
+     "fact": "When Apollo announced it would send six members of its team on a four-month evaluation stint inside OpenAI, it noted that the terms of OpenAI's agreement fell short of its principles for credible embedded evaluations.",
+     "article": 0
+    },
+    {
+     "fact": "Three other organizations have sent evaluators work inside OpenAI: METR, Goodfire, and Transluce.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI CFO Sarah Friar told Axios: \"we have leaned into safety and walked the walk on it\".",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "NSA reportedly asked OpenAI and Anthropic to pause AI cryptography research; UK NCSC technical chief says the discovery is 'new' and 'sound'; Bitcoin slid",
+   "region": "Europe/Global",
+   "score": 8,
+   "repeat": true,
+   "repeat_note": "Related to the Anthropic post-quantum story carried from 12-04 (same topic cluster, not posted yet). Combine or choose one. heise read; NYT/FT originals not read.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (German)",
+     "title": "KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten",
+     "date": "2026-12-04",
+     "url": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "(heise, translated) The NSA has asked OpenAI and Anthropic to pause research on this topic, the New York Times and Financial Times report; the NSA, OpenAI and Anthropic neither confirmed nor denied it.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) The two firms are said to be asked to run this research only in strictly separated teams that coordinate closely with the intelligence agency.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) According to the FT this followed a different discovery from the purely theoretical one Anthropic made public early this week.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) The FT quotes UK National Cyber Security Centre technical director Ollie Whitehouse: the reason for concern is a discovery, and it is new, and it is sound; he also said there is no immediate danger.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) On Wednesday several US government agencies including the NSA publicly urged a quick switch to post-quantum cryptography.",
+     "article": 0
+    },
+    {
+     "fact": "(heise, translated) Cloudflare CEO Matthew Prince said one should assume that everything using RSA or elliptic-curve cryptography is affected; Bitcoin's price then dropped.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Anthropic says its AI found a theoretical weakness in post-quantum encryption standards; Big Tech urges faster upgrades",
+   "region": "Global",
+   "score": 11,
+   "repeat": false,
+   "repeat_note": "Anthropic's IPO debut was posted 2026-11-19; different topic. Reuters/Verge/Politico/Korea Herald/Korea Times/Nikkei/SCMP all cover the follow-up; bitcoin fell to a 2-year low (SCMP, AI타임스).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "CTV News (Reuters report)",
+     "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+     "date": "2026-12-01",
+     "url": "https://www.ctvnews.ca/sci-tech/article/anthropic-says-mathematical-find-raises-questions-about-some-forms-of-post-quantum-encryption/"
+    },
+    {
+     "outlet": "Fox Business",
+     "title": "Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgrades",
+     "date": "2026-12-01",
+     "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ai-tests-future-encryption-limits-experts-urge-companies-delay-cybersecurity-upgrades"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "The AI company Anthropic said on Monday an algorithm it developed had lowered its “long-term confidence” in two major post-quantum encryption standards",
+     "article": 0
+    },
+    {
+     "fact": "The finding poses no practical threat to current security systems, both Anthropic and independent cryptographers said, and even future quantum computers would need extraordinary amounts of resources to exploit it.",
+     "article": 0
+    },
+    {
+     "fact": "“It is a big theoretical result,” said Bart Preneel, a professor at KU Leuven in Belgium and the former president of the International Association for Cryptologic Research.",
+     "article": 0
+    },
+    {
+     "fact": "The findings, detailed across four research papers published by Anthropic, examine \"lattice cryptography,\" a complex mathematical approach designed to protect sensitive financial, corporate and government data from future quantum computers.",
+     "article": 1
+    },
+    {
+     "fact": "one of Anthropic’s papers outlines an algorithm that could theoretically solve mathematical problems underlying two major federal post-quantum standards — ML-KEM and ML-DSA — faster than previously known methods",
+     "article": 1
+    },
+    {
+     "fact": "The Cryptography Incident Review Group (CIRG), a newly formed panel of independent cryptographers that reviewed Anthropic’s findings prior to publication",
+     "article": 1
+    },
+    {
+     "fact": "\"Delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires,\" CIRG said in its assessment",
+     "article": 1
+    },
+    {
+     "fact": "Anthropic similarly recommended that enterprises adopt \"hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\"",
+     "article": 1
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "DeepSeek sets a risk policy that lets it withhold open weights from its most dangerous models",
+   "region": "China/Asia",
+   "score": 10,
+   "repeat": false,
+   "repeat_note": "DeepSeek posted 2026-11-09 (deepseek-harness) on a different topic. Reuters headline: 'China's DeepSeek sets limits on open-source models as global AI safety fears mount' (Google News link only, not read).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea)",
+     "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
+     "date": "2026-12-04",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218098"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "딥시크는 3일 공식 웹사이트에 공개한 AI 위험 관리 정책을 통해 모델의 위험 수준을 세 단계로 구분하고, 일정 수준 이상의 위험이 확인되면 가중치를 공개하지 않을 수 있다고 밝혔다.",
+     "article": 0
+    },
+    {
+     "fact": "평가 대상은 사이버 공격, 화학·생물학적 위협, 인간에 대한 유해한 조작, AI에 대한 인간의 통제력 상실 등 네 가지 영역이다.",
+     "article": 0
+    },
+    {
+     "fact": "기존 최고 성능 오픈웨이트 모델을 따라잡거나 능가하는 모델은 추가 위험 분석과 내부 위원회의 승인을 받아야 한다.",
+     "article": 0
+    },
+    {
+     "fact": "가중치 공개가 제한되더라도 별도의 안전 기준을 충족하면 온라인 서비스를 통해 모델을 제공할 수 있다는 의미다.",
+     "article": 0
+    },
+    {
+     "fact": "가중치를 공개할 모델은 온라인 서비스에 적용하는 추가 안전 필터를 제거한 상태에서 시험한다.",
+     "article": 0
+    },
+    {
+     "fact": "핀란드 탐페레대학교와 중국 시안교통리버풀대학교 연구진은 중국 AI 모델을 활용해 새로운 데이터 보안 표준 후보에서 63건의 취약점을 발견했다. 이 중 25건은 심각한 수준으로 평가됐으며, Z.ai의 모델은 56건의 발견에 기여했다.",
+     "article": 0
+    },
+    {
+     "fact": "중국에서도 Z.ai가 지난 8월 사이버 공격 악용 가능성을 이유로 'GLM-5.3'의 가중치 공개를 연기했으며",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Belgian AI-security startup Aikido raises $370M at $4B, Europe's most valuable cybersecurity startup",
+   "region": "Europe",
+   "score": 8,
+   "repeat": false,
+   "repeat_note": "Also Tech.eu/Sifted coverage; only TechCrunch read.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+     "date": "2026-12-03",
+     "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Aikido Security, a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup.",
+     "article": 0
+    },
+    {
+     "fact": "Led by existing investor PSG Equity, a U.S. private equity firm, the Series C round brought in new investors, including a subsidiary of the Abu Dhabi Investment Authority, Teachers’ Venture Growth, Headline, and Macquarie Capital Venture Capital.",
+     "article": 0
+    },
+    {
+     "fact": "The latest investment quadruples Aikido’s valuation from $1 billion in January.",
+     "article": 0
+    },
+    {
+     "fact": "Aikido says its platform is used by more than 200,000 teams globally, up from 100,000 in January, and counts Toyota, Revolut, Deel, Lovable, and Niantic among its customers.",
+     "article": 0
+    },
+    {
+     "fact": "Its revenue has surged 400% since January to nearly $100 million, as reported by the Financial Times.",
+     "article": 0
+    },
+    {
+     "fact": "The startup also intends to increase its headcount from more than 400 to over 700 next year",
+     "article": 0
+    },
+    {
+     "fact": "“As detection becomes commoditized, the only metric that matters is speed to remediate,” Madeline Lawrence",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Nvidia's Huang admits chip smuggling to China at Senate hearing; general counsel contradicts him in House",
+   "region": "US/China",
+   "score": 6,
+   "repeat": true,
+   "repeat_note": "SAME COMPANY as posts 2026-11-24-nvidia-huang-ceo-reinstated, 2026-11-24-megaspeed-embargo, 2026-11-18-nvidia-q3-china-exit (within 14 days). New event (Dec 2-3 hearings) so a follow-up, but -10 repeat penalty applies if editor treats it as same story. Covered by Korea Times, Nikkei, heise, ZDNet Korea, Politico Europe.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "date": "2026-12-04",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "Mast says Teter testimony shows checks fit for ‘a video game company’",
+     "date": "2026-12-03",
+     "url": "https://thenextweb.com/news/tim-teter-testimony-contradicts-jensen-huang-nvidia-compliance"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Huang appeared visibly rattled during three hours of scathing questioning.",
+     "article": 0
+    },
+    {
+     "fact": "This was Huang’s second appearance in front of Congress this week. On Tuesday, he was grilled by key members of the House Foreign Affairs Committee and the House Select Committee on China for nearly 12 hours.",
+     "article": 0
+    },
+    {
+     "fact": "Under questioning, Huang acknowledged that chip smuggling to China occurs, but he disputed that Nvidia knowingly sold to customers it believed would divert chips.",
+     "article": 0
+    },
+    {
+     "fact": "Huang said that Nvidia would strengthen controls, pointing to new compliance and intelligence roles at the company, a board oversight committee, enhanced physical and cybersecurity measures, and its new Fleet Intelligence technology to track chips.",
+     "article": 0
+    },
+    {
+     "fact": "“Only if the U.S. government determines that it is policy,” Huang said.",
+     "article": 0
+    },
+    {
+     "fact": "Nvidia’s general counsel, Tim Teter, told House lawmakers on Wednesday that he was not in charge of the company’s export control compliance. A day earlier, CEO Jensen Huang had named him as the executive responsible for it.",
+     "article": 1
+    },
+    {
+     "fact": "Teter faced House lawmakers behind closed doors for nearly 10 hours.",
+     "article": 1
+    },
+    {
+     "fact": "“It was probably checks that were sufficient for a video game company making chips, not a company selling chips that are at the level of affecting national security,” Mast said.",
+     "article": 1
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Greenpeace rates two-thirds of 33 planned German AI data centres as poor; industry and AWS push back",
+   "region": "Europe",
+   "score": 7,
+   "repeat": false,
+   "repeat_note": "Google Belgium data-centre halt posted 2026-11-29 (different story).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (German)",
+     "title": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
+     "date": "2026-12-03",
+     "url": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“.",
+     "article": 0
+    },
+    {
+     "fact": "Nur zwei der geplanten oder bereits im Bau befindlichen Rechenzentren mit meist über 100 Megawatt Anschlussleistung halten die Autoren der Greenpeace-Studie für „vertretbar“. Neun weiteren bescheinigen sie „erhebliche Defizite“.",
+     "article": 0
+    },
+    {
+     "fact": "Auch AWS wies den Bericht als „unzutreffend“ zurück.",
+     "article": 0
+    },
+    {
+     "fact": "Die eco Allianz kritisiert „erhebliche methodische Mängel der Untersuchung“",
+     "article": 0
+    },
+    {
+     "fact": "Günter Eggers, Vorstandsvorsitzender der GDA, räumt aber auch ein: „Greenpeace spricht wichtige Fragen an, die auch unsere Branche beschäftigen.“",
+     "article": 0
+    },
+    {
+     "fact": "Doch Recherchen des SWR ergaben kürzlich, dass viele Betreiber von Rechenzentren selbst Daten nicht veröffentlichen, bei denen das eigentlich vorgeschrieben ist.",
+     "article": 0
+    },
+    {
+     "fact": "„Wer bauen will, muss vorher Kapazität, Effizienzkennzahlen, Strombedarf und Wasserverbrauch offenlegen.“",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Google lets developers change Gemini agents' rules mid-conversation",
+   "region": "US",
+   "score": 5,
+   "repeat": false,
+   "repeat_note": "Gemini 4 Live posted 2026-12-02 (same company, different feature). Google blog post exists (blog.google .../gemini-api-mid-conversation-updates/), not read.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Google lets developers change Gemini agents’ rules mid-conversation",
+     "date": "2026-12-03",
+     "url": "https://thenextweb.com/news/google-gemini-api-mid-conversation-instructions-agents"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Google has released a preview in the Gemini API that lets developers add system instructions and switch tools on or off during a conversation while earlier turns stay cached.",
+     "article": 0
+    },
+    {
+     "fact": "Agents can run for hundreds of turns, and their rules often change along the way, such as a new spending limit or permission.",
+     "article": 0
+    },
+    {
+     "fact": "Until now, changing the main instructions forced the model to reprocess the whole conversation, adding cost and delay.",
+     "article": 0
+    },
+    {
+     "fact": "The new option adds an instruction as its own step, with the same authority as the original system prompt.",
+     "article": 0
+    },
+    {
+     "fact": "Old instructions are not deleted, and the model follows the newest one when rules clash.",
+     "article": 0
+    },
+    {
+     "fact": "Google says the feature only steers the model, so apps should still check every action on their own servers before it runs.",
+     "article": 0
+    },
+    {
+     "fact": "It works with Gemini 4 models, including the recently launched Gemini 4 Neon, and costs nothing beyond normal token prices.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  }
+ ]
+}
