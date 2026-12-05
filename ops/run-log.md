@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-05
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. 게시물: `2026-12-05-nvidia-china-desktop-gpus` (CHINA AI · INDUSTRY, 훅 "CHINA REPORTEDLY ORDERS 10M GPUS", 점수 8 = 글로벌 3 + 숫자 2 + 아시아 각도 3). 중국 AI 기업이 Nvidia 데스크톱(워크스테이션) GPU RTX Pro 5500을 1000만 개 이상 주문했다는 보도(The Information 인용), Nvidia는 600만 개 생산 계획(약 $66B), 서버 랙 프로젝트는 일시 중단. 소스 AI타임스 단일(The Information 인용), 모든 주장 "reportedly"로 표기. 첫 게시 2026-12-05 06:57Z(07:57 Vienna), 런 시작 시점에 약 11시간 경과(신선도 보너스 없음). 아침 Samsung 글과 다른 회사·매체. 독자 영향 훅 없음(사유는 post.json)
+3. 검수: fact 1차 불합격("Nvidia has not confirmed" 기사에 없음, 슬라이드 2 과장) → 수정 후 2차 통과, hook 7 통과(커버에 Nvidia 이름 없음 메모), brand 통과. 재작업 1회
+4. 후보 신규 3 + 넘어온 16. 예비: `posts/_backlog/2026-12-05-evening-runners-up.md` (Suleyman 자기개선, Huang 청문회 등. 청문회 건은 brand 주의)
+5. 읽기 불가: Reuters(MI6, Binance, Italy), SCMP, etnews, Verge/Ars/TechCrunch/Yonhap 기사, Der Standard 유료벽. Euractiv, JoongAng 피드 0건. feeds.json은 11:47Z라 미국 오후 뉴스 없음
+6. 렌더는 `npm ci` 후 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+7. 브랜치: `daily/2026-12-05-evening`. 병합 전 기사 재확인은 fact-checker가 원문으로 완료
+자세한 기록
+- 넘어온 ready 글 없음(아침 글 published), 일요일 아님
+
 ## [아침 보고] 2026-12-05
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-04) 도달 5 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
