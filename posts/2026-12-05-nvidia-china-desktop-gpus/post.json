@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-05-nvidia-china-desktop-gpus",
+  "date": "2026-12-05",
+  "category": "INDUSTRY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "CHINA AI · INDUSTRY",
+    "headline": [
+      "CHINA REPORTEDLY",
+      "ORDERS **10M** GPUS"
+    ],
+    "hook_options": [
+      [
+        "CHINA REPORTEDLY",
+        "ORDERS **10M** GPUS"
+      ],
+      [
+        "A **$66B** MARKET",
+        "FOR DESKTOP GPUS"
+      ],
+      [
+        "NVIDIA PAUSES",
+        "ITS **$6M** RACK"
+      ],
+      [
+        "RTX PRO 5500,",
+        "CHINA'S **PLAN B**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "number",
+      "claim",
+      "claim"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "Leads with the biggest hard number (10 million-plus orders) and the word 'reportedly', which keeps the single-source claim honest. Slides 2 to 6 back it: orders, the RTX Pro 5500, the $66B estimate, the rack pause and the Chinese alternatives. The $66B option rests on an industry price estimate and a production plan, not on sales. The rack option is narrower. The RTX Pro 5500 'Plan B' option is vaguer and leans on the article's own framing of an alternative. No reader-impact hook: the article covers company orders and export rules, with no stated effect on what ordinary readers pay, use or can do.",
+    "image_prompt": "Cinematic scene: a vast dark data hall at night where thousands of slim workstation graphics cards glow amber in endless rows, linked by thin streams of golden light that converge into one huge luminous cluster at the center, a faint red-lit horizon line beyond a glass wall, soft haze. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The orders",
+      "title": "10 million desktop GPUs",
+      "body": [
+        "Chinese AI firms have **reportedly ordered more than 10 million** Nvidia desktop GPUs, to get computing power that US export limits made scarce. The Information, a US tech news outlet, cited three sources."
+      ]
+    },
+    {
+      "kicker": "The chip",
+      "title": "A workstation GPU that follows the rules",
+      "body": [
+        "The product is the **RTX Pro 5500**, a workstation GPU that reportedly complies with US export rules. ByteDance, TikTok's parent company, and other Chinese AI firms reportedly confirmed they can link many together to pretrain small AI models."
+      ]
+    },
+    {
+      "kicker": "The money",
+      "title": "A reported $66B market",
+      "body": [
+        "Nvidia reportedly plans to make 6 million of them over one to two years. At an industry-estimated **$11,000** each, that is about **$66 billion** (about 87 trillion won), against orders already above 10 million."
+      ]
+    },
+    {
+      "kicker": "The rack",
+      "title": "Nvidia pauses its $6M rack",
+      "body": [
+        "Nvidia had reportedly developed a server rack holding 256 of the GPUs, priced at **$6 million**, with volume supply planned from mid-2027. It reportedly told partners it was pausing to await US and Chinese government guidance."
+      ]
+    },
+    {
+      "kicker": "The workaround",
+      "title": "Chinese makers can build their own",
+      "body": [
+        "At least four Chinese server makers, including **BYD**, the Chinese automaker, have reportedly pursued their own racks. Even with Nvidia's pause, Chinese firms can build servers themselves. Beijing's approval of bulk buying is still a question."
+      ]
+    },
+    {
+      "kicker": "The limit",
+      "title": "Domestic chips still fall short",
+      "body": [
+        "Alibaba plans to train on its own chips, and DeepSeek is **pretraining its next model on Huawei chips**. But a lack of advanced manufacturing equipment limits Chinese chip supply, so firms reportedly cannot cut Nvidia reliance soon."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Chinese AI companies reportedly ordered more than 10 million Nvidia desktop GPUs to secure computing resources made scarce by US export controls, according to the article."
+    },
+    {
+      "source": 0,
+      "text": "The Information, citing three sources on the 2nd (US time), reported that Chinese AI firms including ByteDance confirmed they can connect desktop GPUs in bulk to pretrain small AI models."
+    },
+    {
+      "source": 0,
+      "text": "The product is the RTX Pro 5500, a workstation GPU that complies with US export rules; the US last month restricted remote access to advanced AI chips via overseas data centers. Nvidia plans to supply it to Chinese customers as early as the end of this year."
+    },
+    {
+      "source": 0,
+      "text": "Orders already exceed 10 million, while Nvidia plans to produce 6 million over the next one to two years. The industry-expected price is about $11,000 each, so the planned volume alone is a market of $66 billion (about 87 trillion won)."
+    },
+    {
+      "source": 0,
+      "text": "Nvidia developed a dedicated server rack holding 256 RTX Pro 5500 GPUs, priced at $6 million (about 8 billion won), with server makers planning volume supply from mid-2027."
+    },
+    {
+      "source": 0,
+      "text": "After CEO Huang returned, Nvidia told partners it was pausing rack development to await additional guidance from the US and Chinese governments."
+    },
+    {
+      "source": 0,
+      "text": "At least four Chinese server makers, including BYD, have pursued dedicated racks designed to work with Chinese AI chips; even if Nvidia pauses, Chinese firms can build servers themselves. Whether the Chinese government allows bulk purchases is a variable."
+    },
+    {
+      "source": 0,
+      "text": "Alibaba plans to train models on its own chips, and DeepSeek is pretraining its next model on Huawei chips, but a lack of advanced production equipment limits Chinese AI chip supply. The large desktop GPU orders show Chinese AI firms cannot easily cut Nvidia reliance."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI Times (citing The Information)",
+      "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
+      "title_en": "Chinese AI firms order 10 million Nvidia desktop GPUs to break through regulation",
+      "language": "Korean",
+      "date": "Dec 5, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218136"
+    }
+  ],
+  "caption": "Chinese AI firms have reportedly ordered more than 10 million Nvidia desktop GPUs, The Information reports, as US export limits squeeze computing power.\n\nThe chip is the RTX Pro 5500, a workstation GPU that reportedly complies with US export rules.\n\n→ Nvidia reportedly plans 6M units at about $11,000 each, roughly $66B\n→ Its $6M, 256-GPU server rack is reportedly paused pending US and Chinese guidance\n→ At least four Chinese server makers, including BYD, have reportedly pursued their own racks\n\nCan desktop chips close China's compute gap?\n\nSource: AI Times (citing The Information), \"Chinese AI firms order 10 million Nvidia desktop GPUs to break through regulation\" (in Korean) (Dec 5, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Nvidia",
+    "#ChinaAI",
+    "#ExportControls"
+  ],
+  "threads_caption": "Chinese AI firms have reportedly ordered 10M+ Nvidia desktop GPUs, per The Information.\n\nThe RTX Pro 5500 reportedly follows US export rules; Nvidia's $6M server rack is reportedly paused.\n\nSource: AI Times, \"Chinese AI firms order 10 million Nvidia desktop GPUs to break through regulation\" (in Korean). #Nvidia"
+}
