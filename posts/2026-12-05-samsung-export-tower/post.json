@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-05-samsung-export-tower",
+  "date": "2026-12-05",
+  "category": "INDUSTRY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · INDUSTRY",
+    "headline": [
+      "SAMSUNG $200B",
+      "VS HYNIX **$70B**"
+    ],
+    "hook_options": [
+      [
+        "SAMSUNG SHIPPED",
+        "**$200.9B** ABROAD"
+      ],
+      [
+        "SAMSUNG $200B",
+        "VS HYNIX **$70B**"
+      ],
+      [
+        "SAMSUNG'S RECORD",
+        "RIDES **AI** MEMORY"
+      ],
+      [
+        "\"HBM4\" BACKS",
+        "SAMSUNG'S **TOWER**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "rivalry",
+      "claim",
+      "quote"
+    ],
+    "hook_type": "rivalry",
+    "hook_pick_reason": "Puts both Korean memory makers and both award sizes up front, and slides 2 to 4 back each figure ($200.9B exports, $200B tower; $70.86B exports, $70B tower). The number option is clean but has no contest. The claim option is vaguer: KITA credits AI-server memory, but the articles give no AI share of exports, so the slides only say 'backed by'. The quote option names HBM4 but is obscure to a global reader. No reader-impact hook: the articles describe an export award and company trade figures, with no stated effect on what ordinary readers pay, use or can do.",
+    "image_prompt": "Cinematic scene: two towering monoliths of stacked glowing memory-chip layers rising from a dark plain at night, one enormous and golden-lit, the other about a third of its height with cold blue light, streams of light flowing from their bases toward a distant harbor of shipping containers and a faint city skyline, soft haze. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The record",
+      "title": "Samsung wins the $200B tower",
+      "body": [
+        "Samsung Electronics became the first Korean company to win the **$200 billion Export Tower**, a top export award. Its exports hit **$200.9 billion** between July 2025 and June 2026, according to KITA, the Korea International Trade Association."
+      ]
+    },
+    {
+      "kicker": "The ceremony",
+      "title": "Seoul's 63rd Trade Day",
+      "body": [
+        "The award was handed out Friday at the 63rd annual Trade Day ceremony in Seoul. The Korea Herald, citing Yonhap, calls Samsung **the world's largest memory chipmaker**. KITA presents the awards for the preceding 12-month period."
+      ]
+    },
+    {
+      "kicker": "The driver",
+      "title": "KITA credits AI server memory",
+      "body": [
+        "KITA said the award was \"backed by high-value-added memory products for AI servers, including **high-bandwidth memory 4 (HBM4)** chips.\" HBM is fast memory stacked next to AI chips. The articles give no AI share of Samsung's exports."
+      ]
+    },
+    {
+      "kicker": "The runner-up",
+      "title": "SK hynix gets the $70B tower",
+      "body": [
+        "**SK hynix**, another major Korean memory chipmaker, received the **$70 billion Export Tower** after posting $70.86 billion in overseas shipments over the same period. That is about a third of Samsung's total."
+      ]
+    },
+    {
+      "kicker": "The scale",
+      "title": "The top prize has tripled",
+      "body": [
+        "KITA says the top award has **more than tripled** in scale since 2011. Samsung then received the **$65 billion** Export Tower, when Korea's trade volume reached the $1 trillion milestone."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 1,
+      "text": "Samsung became the first South Korean company ever to receive the top-tier award, with exports reaching $200.9 billion during the July 2025-June 2026 period, according to the Korea International Trade Association (KITA), which presents the awards."
+    },
+    {
+      "source": 0,
+      "text": "Samsung became the first Korean company ever to receive the top-tier award, with exports reaching $200.9 billion during the July 2025-June 2026 period, according to KITA (same figures as the Korea Herald copy)."
+    },
+    {
+      "source": 1,
+      "text": "The world's largest memory chipmaker received the $200 billion Export Tower award at the 63rd annual Trade Day ceremony in Seoul."
+    },
+    {
+      "source": 1,
+      "text": "The awards recognize companies for their export performance during the preceding 12-month assessment period."
+    },
+    {
+      "source": 1,
+      "text": "\"Samsung Electronics received the $200 billion Export Tower award for the first time as a single company, backed by high-value-added memory products for AI servers, including high-bandwidth memory 4 (HBM4) chips,\" KITA said in a press release."
+    },
+    {
+      "source": 1,
+      "text": "SK hynix Inc., another major South Korean memory chipmaker, received the $70 billion Export Tower after posting $70.86 billion in overseas shipments during the same period."
+    },
+    {
+      "source": 0,
+      "text": "SK hynix received the $70 billion Export Tower after recording $70.86 billion in overseas shipments during the same period."
+    },
+    {
+      "source": 1,
+      "text": "The scale of the top export award has more than tripled since 2011, when Samsung received the $65 billion Export Tower as South Korea's trade volume reached the $1 trillion milestone, KITA said."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Korea Herald (Yonhap)",
+      "title": "Samsung Electronics wins record $200b export award amid AI memory boom",
+      "date": "Dec 4, 2026",
+      "url": "https://www.koreaherald.com/article/10959521"
+    },
+    {
+      "outlet": "The Korea Times",
+      "title": "Samsung Electronics wins record $200 bil. export award amid AI memory boom",
+      "date": "Dec 4, 2026",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261204/samsung-electronics-wins-record-200-bil-export-award-amid-ai-memory-boom"
+    }
+  ],
+  "caption": "Samsung Electronics just became the first Korean company to win the $200 billion Export Tower, with exports of $200.9 billion from July 2025 to June 2026.\n\nKITA, the Korea International Trade Association, credits memory for AI servers, including HBM4 chips. SK hynix, another major Korean memory chipmaker, took the $70 billion tower.\n\n→ Samsung exported $200.9B in 12 months, per KITA\n→ SK hynix posted $70.86B in overseas shipments\n→ The top award has more than tripled since 2011, when Samsung won the $65B tower\n\nIs AI memory becoming a pillar of national trade?\n\nSource: The Korea Herald (Yonhap), \"Samsung Electronics wins record $200b export award amid AI memory boom\" (Dec 4, 2026); The Korea Times, \"Samsung Electronics wins record $200 bil. export award amid AI memory boom\" (Dec 4, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Samsung",
+    "#SKhynix",
+    "#HBM4",
+    "#KoreaAI"
+  ],
+  "threads_caption": "Samsung just became the first Korean company to win the $200B Export Tower: $200.9B in exports, July 2025 to June 2026.\n\nKITA credits AI server memory incl. HBM4. SK hynix got the $70B tower.\n\nSource: The Korea Herald (Yonhap), \"Samsung Electronics wins record $200b export award amid AI memory boom\". #Samsung"
+}
