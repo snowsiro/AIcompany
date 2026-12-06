@@ -39,14 +39,14 @@
       "kicker": "The launch",
       "title": "An AI researcher, open worldwide",
       "body": [
-        "Alibaba, China's largest e-commerce and cloud company, has opened **BermudaScope** to researchers worldwide. It is a science research system built on Qwen, Alibaba's AI model family."
+        "Alibaba has opened **BermudaScope** to researchers worldwide. It is a science research system built on Qwen, Alibaba's AI model family."
       ]
     },
     {
       "kicker": "How it works",
       "title": "It runs research on its own",
       "body": [
-        "Alibaba says it works **autonomously for long periods**, while researchers can inspect its reasoning and intermediate results and adjust direction. It ran a pilot of about two months with scholars in mainland China and Hong Kong."
+        "Reports say it is designed to work **autonomously for long periods**, while researchers can inspect its reasoning and intermediate results and adjust direction. It ran a pilot of about two months with scholars in mainland China and Hong Kong."
       ]
     },
     {
@@ -67,14 +67,14 @@
       "kicker": "In the lab",
       "title": "Literature work in days",
       "body": [
-        "Researchers at Westlake University, a research university in China, used **2,000+ AI agents** to survey drug-delivery literature and assess how reliable the results were. Work that can take years was cut to days, according to the report."
+        "Researchers at Westlake University, a Chinese university, used **2,000+ AI agents** to survey drug-delivery literature and assess how reliable the results were. Work that can take years was cut to days, according to the report."
       ]
     },
     {
       "kicker": "The catch",
       "title": "Peer review is unconfirmed",
       "body": [
-        "Whether results such as the counterexample have **passed peer review** is unconfirmed. Most figures are Alibaba's own claims, so treat them as claims. Source: AI Times, \"Alibaba unveils AI that refuted a 20-year-old math conjecture, heating up US-China AI research race\" (in Korean)."
+        "Whether results such as the counterexample have **passed peer review** is unconfirmed. Many figures are Alibaba's own claims, so treat them as claims. Source: AI Times, \"Alibaba unveils AI that refuted a 20-year-old math conjecture, heating up US-China AI research race\" (in Korean)."
       ]
     }
   ],
@@ -118,7 +118,7 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218150"
     }
   ],
-  "caption": "Alibaba has opened BermudaScope, an autonomous AI research system built on its Qwen models, to researchers worldwide.\n\nAlibaba is China's largest e-commerce and cloud company. Most results below are its own claims, and peer review is unconfirmed.\n\n→ Alibaba says it gave a counterexample to a roughly 20-year-old conjecture tied to the Majda problem\n→ It says it improved the best known solution on 106 of 212 unsolved MIPLIB problems, at least 5x the number improved by overseas models plus commercial software\n→ Westlake University researchers used 2,000+ agents on drug-delivery literature work that can take years, cut to days\n\nWould you trust an AI's research results before peer review?\n\nSource: AI Times, \"Alibaba unveils AI that refuted a 20-year-old math conjecture, heating up US-China AI research race\" (in Korean) (Dec 6, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "caption": "Alibaba has opened BermudaScope, an autonomous AI research system built on its Qwen models, to researchers worldwide.\n\nMany results below are Alibaba's own claims, and peer review is unconfirmed.\n\n→ Alibaba says it gave a counterexample to a roughly 20-year-old conjecture tied to the Majda problem\n→ It says it improved the best known solution on 106 of 212 unsolved MIPLIB problems, at least 5x the number improved by overseas models plus commercial software\n→ Westlake University researchers used 2,000+ agents on drug-delivery literature work that can take years, cut to days\n\nWould you trust an AI's research results before peer review?\n\nSource: AI Times, \"Alibaba unveils AI that refuted a 20-year-old math conjecture, heating up US-China AI research race\" (in Korean) (Dec 6, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
   "hashtags": [
     "#AINews",
     "#Alibaba",
