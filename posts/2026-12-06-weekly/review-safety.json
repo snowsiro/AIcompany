@@ -1,0 +1,10 @@
+{
+  "pass": false,
+  "issues": [
+    "threads_caption does not credit several original outlets. It names The Next Web, AI Times, The Korea Times, The Herald Business, heise online, FT and the European Commission, but never Reuters (story 1), The Information (story 2), Bloomberg (story 3) or the ECB (story 5). Add the original outlets, for example 'Reuters via The Next Web' and 'The Information via AI Times'.",
+    "Card 4 title 'PICKLE VS NAVER, KAKAO, KORAIL' promises a rivalry that the card body does not support. The body only says Pickle reached 400,000+ monthly users in about 40 days, and Naver, Kakao and Korail never appear on the card. The weekly format reuses the original cover title and the caption's first line, so the title is now disconnected from its text. Use a title the body supports, or add the pushback line to the body.",
+    "Card 3 title 'MINIMAX AIMS M4 AT HUAWEI CHIPS' is not supported by its body. The body covers the M4 release and 2.7T parameters and does not mention Huawei or chips. Use a supported title or add the Huawei line, labeled as MiniMax's own claim.",
+    "Card 7 title 'UP TO €35M' is not backed by the body, which never mentions a fine. This is minor. It also gives a euro figure with no dollar equivalent, which conflicts with the currency rule. The source gives no dollar figure, so either drop the euro figure from the title or state in the body that no dollar figure is given.",
+    "Checked and fine: the cover image prompt has no people, logos or text. I could not view the final cover or slide JPGs because posts/2026-12-06-weekly has no rendered files yet, so the colors, fonts, logos and readable-text checks need a re-check after rendering. No affiliate, referral or tracking links or sponsorship mentions. No mocking tone. The slides and caption do not copy a reference account. Each card has a source index. The caption lists all sources, and the last-slide text is left to the template."
+  ]
+}
