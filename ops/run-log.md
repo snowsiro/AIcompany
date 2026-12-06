@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-06
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. **아침 PR #130 미병합**: 아침 글 `2026-12-06-dumfries-house-principles`는 ready 상태로 draft PR #130에 열려 있고 main에 없음(13:57 슬롯 게시 안 됨, 확인 필요). 이 PR은 이 런이 병합하지 않음. 같은 PR의 주간 모음은 brand 불합격으로 draft 유지(아침 보고 참고)
+3. 게시물: `2026-12-06-evening-alibaba-bermudascope` (CHINA AI · RESEARCH, 훅 "ALIBABA OPENS AN AI SCIENTIST", 점수 8 = 글로벌 3 + 숫자 2 + 아시아 각도 3). 알리바바가 Qwen 기반 자율 연구 시스템 BermudaScope를 전 세계 연구자에게 개방. 모든 성과는 "Alibaba says", 동료 검토 미확인 명시. 소스 AI타임스 단일(12-06 08:30Z, 한국어), 신선도 보너스 없음. 아침 Dumfries 글과 다른 회사·매체. 독자 영향 훅 없음(사유는 post.json)
+4. 검수: fact 1차 불합격("more than 5x solved" 과장 등), 2차 불합격("Western"은 기사상 "overseas", "5X MORE"), hook 2차 불합격(6, MIPLIB 불명확) → 훅을 "AI SCIENTIST"로 교체, 3차 fact·hook 7·brand 모두 통과. 재작업 2회
+5. 주의: 소스가 AI타임스 한 곳(Xinhua·SCMP 원문 읽기 불가)이라 알리바바 자체 주장을 전달하는 글임. OpenAI·Anthropic 암호 취약점 공동 성명(점수 14)은 아침 글과 회사 겹침·OpenAI 12-04 글 때문에 감점되어 제외, 백업은 TSMC(TechCrunch 12-04)
+6. 후보 신규 3 + 넘어온 14. 읽기 불가: Reuters, SCMP, Yonhap, Xinhua, Bloomberg. feeds.json은 11:44Z라 미국 오후 뉴스 없음
+7. 렌더는 `npm ci` 후 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요. 브랜치는 시스템 지침에 따라 `daily/2026-12-06-evening` 대신 `claude/inspiring-darwin-3w7rjt`
+자세한 기록
+- 넘어온 ready 글 없음(main 기준), 일요일이라 주간 모음은 아침 런 담당
+
 ## [저녁 보고] 2026-12-05
 처리 1건 (ready 1) · 실패 0건
 결정할 일
