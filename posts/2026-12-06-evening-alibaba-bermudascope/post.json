@@ -1,0 +1,129 @@
+{
+  "id": "2026-12-06-evening-alibaba-bermudascope",
+  "date": "2026-12-06",
+  "category": "RESEARCH",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "CHINA AI · RESEARCH",
+    "headline": [
+      "ALIBABA OPENS AN",
+      "AI **SCIENTIST**"
+    ],
+    "hook_options": [
+      [
+        "ALIBABA OPENS AN",
+        "AI **SCIENTIST**"
+      ],
+      [
+        "ALIBABA SAYS AI",
+        "BEAT **106** OF 212"
+      ],
+      [
+        "ALIBABA'S AI RUNS",
+        "**RESEARCH** ALONE"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "number",
+      "claim"
+    ],
+    "hook_type": "claim",
+    "hook_pick_reason": "Clearest in two seconds and names Alibaba. Slide 1 and slide 2 deliver it directly: BermudaScope is a science research system opened to researchers worldwide that works autonomously for long periods. The 5x MIPLIB option was dropped because the cover cannot carry its comparison (overseas frontier AI models plus commercial software) or explain MIPLIB. The 106 of 212 option is accurate but vaguer on its own, and the autonomy option is broader than the evidence. The peer-review caveat on slide 6 applies to all of them. No reader-impact hook: the article describes a research tool opened to scientists, with no stated effect on what ordinary readers pay, use or can do.",
+    "image_prompt": "Cinematic scene: a vast dark observatory-like laboratory at night where a luminous lattice of golden light nodes self-assembles into branching equations of flowing fluid streams above a glass floor, thin beams linking distant glowing orbs like a web of ideas, soft haze, deep blue shadows. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The launch",
+      "title": "An AI researcher, open worldwide",
+      "body": [
+        "Alibaba has opened **BermudaScope** to researchers worldwide. It is a science research system built on Qwen, Alibaba's AI model family."
+      ]
+    },
+    {
+      "kicker": "How it works",
+      "title": "It runs research on its own",
+      "body": [
+        "Reports say it is designed to work **autonomously for long periods**, while researchers can inspect its reasoning and intermediate results and adjust direction. It ran a pilot of about two months with scholars in mainland China and Hong Kong."
+      ]
+    },
+    {
+      "kicker": "The math claim",
+      "title": "A 20-year-old conjecture",
+      "body": [
+        "Alibaba says BermudaScope gave a **counterexample** to a roughly 20-year-old mathematical conjecture tied to the Majda problem, a question in fluid dynamics. Peer review of that result is unconfirmed."
+      ]
+    },
+    {
+      "kicker": "The big number",
+      "title": "106 of 212 unsolved problems",
+      "body": [
+        "Alibaba says it improved the best known solution on **106 of 212** unsolved problems in MIPLIB, a collection of hard optimization problems. It says that is at least **5x** the number improved by overseas frontier AI models paired with commercial optimization software."
+      ]
+    },
+    {
+      "kicker": "In the lab",
+      "title": "Literature work in days",
+      "body": [
+        "Researchers at Westlake University, a Chinese university, used **2,000+ AI agents** to survey drug-delivery literature and assess how reliable the results were. Work that can take years was cut to days, according to the report."
+      ]
+    },
+    {
+      "kicker": "The catch",
+      "title": "Peer review is unconfirmed",
+      "body": [
+        "Whether results such as the counterexample have **passed peer review** is unconfirmed. Many figures are Alibaba's own claims, so treat them as claims. Source: AI Times, \"Alibaba unveils AI that refuted a 20-year-old math conjecture, heating up US-China AI research race\" (in Korean)."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Alibaba opened BermudaScope, a science research system built on its Qwen AI model, to researchers worldwide."
+    },
+    {
+      "source": 0,
+      "text": "BermudaScope runs research autonomously for long periods while letting researchers inspect its reasoning and intermediate results and adjust direction."
+    },
+    {
+      "source": 0,
+      "text": "Alibaba ran a pilot of about two months with scholars in mainland China and Hong Kong."
+    },
+    {
+      "source": 0,
+      "text": "Alibaba says BermudaScope gave a counterexample to an about 20-year-old mathematical conjecture tied to the Majda problem in fluid dynamics."
+    },
+    {
+      "source": 0,
+      "text": "Alibaba says it improved the best known solution on 106 of 212 unsolved problems in MIPLIB, a collection of hard optimization problems, at least 5x the number improved by combining overseas frontier AI models with commercial optimization software."
+    },
+    {
+      "source": 0,
+      "text": "Westlake University researchers used more than 2,000 AI agents to survey drug-delivery literature and assess the reliability of results, work that can take years, cutting it to days according to the report."
+    },
+    {
+      "source": 0,
+      "text": "Whether results such as the counterexample passed peer review has not been confirmed."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI Times",
+      "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
+      "title_en": "Alibaba unveils AI that refuted a 20-year-old math conjecture, heating up US-China AI research race",
+      "language": "Korean",
+      "date": "Dec 6, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218150"
+    }
+  ],
+  "caption": "Alibaba has opened BermudaScope, an autonomous AI research system built on its Qwen models, to researchers worldwide.\n\nMany results below are Alibaba's own claims, and peer review is unconfirmed.\n\n→ Alibaba says it gave a counterexample to a roughly 20-year-old conjecture tied to the Majda problem\n→ It says it improved the best known solution on 106 of 212 unsolved MIPLIB problems, at least 5x the number improved by overseas models plus commercial software\n→ Westlake University researchers used 2,000+ agents on drug-delivery literature work that can take years, cut to days\n\nWould you trust an AI's research results before peer review?\n\nSource: AI Times, \"Alibaba unveils AI that refuted a 20-year-old math conjecture, heating up US-China AI research race\" (in Korean) (Dec 6, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Alibaba",
+    "#Qwen",
+    "#ChinaAI"
+  ],
+  "threads_caption": "Alibaba has opened BermudaScope, an autonomous AI research system, to researchers worldwide.\n\nAlibaba says it improved the best known solution on 106 of 212 unsolved MIPLIB problems, at least 5x the number improved by overseas AI plus commercial software. Peer review is unconfirmed.\n\nSource: AI Times, \"Alibaba unveils AI that refuted a 20-year-old math conjecture, heating up US-China AI research race\" (in Korean). #Alibaba"
+}
