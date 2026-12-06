@@ -1,12 +1,21 @@
 {
   "pass": false,
   "issues": [
-    {"where": "slide 4, caption, facts[4]", "problem": "Article says the number of problems where Alibaba improved the best known solution was 5x or more than the Western model + commercial solver approach (개선에 성공한 문제 수). Post says 'more than 5x the number solved', which changes 'improved' into 'solved'. The article says 5배 이상 (5x or more), 'more than' is slightly stronger.", "fix": "Write 'at least 5x the number of problems improved by Western frontier AI models combined with commercial optimization software'."},
-    {"where": "slide 5 (body and title), facts[5]", "problem": "Article says the analysis 'could take years' (수년이 걸릴 수 있는) and Alibaba/report says it was cut to days. Post says 'would take years', stated as certain.", "fix": "Use 'work that can take years was cut to days, according to the report'. Also say the task was surveying literature and results and assessing their reliability."},
-    {"where": "cover headline 'ALIBABA SAYS 5X OVER WESTERN AI'", "problem": "Hook generalizes one MIPLIB comparison (improved-problem count vs Western model plus commercial software) into 5x over Western AI. Slide 4 supports only that narrow comparison, and the hook drops the 'improved problems' qualifier.", "fix": "Narrow it, for example 'ALIBABA CLAIMS 106 OF 212' or '5X MORE MIPLIB WINS' with a 'says' framing."},
-    {"where": "slide 6 'a Korean tech outlet'", "problem": "Not stated in the article. It is plain background (AI Times is a Korean-language outlet, byline 박찬 기자), so it is acceptable under the who-is-this exception. The article also says the facts come from Xinhua and SCMP reports, so 'relayed by AI Times' is a fair paraphrase.", "fix": "No change required. Optionally say 'Korean-language outlet, citing Xinhua and SCMP'."},
-    {"where": "MIPLIB", "problem": "post.json slides and caption never define MIPLIB. Article calls it a collection of hard math optimization problems (수리 최적화 난제 모음). Any definition added must match that wording and be limited to it.", "fix": "If defined, write 'MIPLIB, a collection of hard optimization problems'. Do not add anything beyond that."},
-    {"where": "slide 6 / last slide", "problem": "CLAUDE.md requires the outlet name and article title on the last slide. Slide 6 names AI Times but not the article title.", "fix": "Add the article title to the last slide."},
-    {"where": "Westlake University", "problem": "Article says 서호대학교 (China's Westlake University). The translation is correct and the claim (2,000+ agents, drug delivery) is supported. Westlake is lesser-known and has no one-line description, which is fine if kept as is but would need one if the slides are edited.", "fix": "Optional: 'Westlake University, a research university in China'."}
-  ]
+    {
+      "where": "slide 4, facts[4], caption, threads_caption, cover hook_pick_reason",
+      "problem": "Article says 해외 최첨단 AI 모델 (overseas / foreign frontier AI models) combined with commercial optimization software. It never says 'Western'. 'Western' adds a characterization the article does not support.",
+      "fix": "Replace 'Western frontier AI models' with 'overseas frontier AI models' (or 'foreign'), and 'Western models/Western AI' in caption and threads_caption likewise."
+    },
+    {
+      "where": "cover headline 'ALIBABA SAYS 5X MORE MIPLIB WINS'",
+      "problem": "Article says 5배 이상 (5x or more) the number of problems improved. 'MORE' with 5X reads as 5x more (about 6x) and drops 'at least'; the comparator (overseas AI plus commercial software) is also missing. Mildly overstated.",
+      "fix": "Use e.g. 'ALIBABA SAYS 5X+ / MIPLIB WINS' or 'ALIBABA CLAIMS AI / BEAT **106** OF 212' (hook option 2 is exact)."
+    },
+    {
+      "where": "slide 1 title 'An AI researcher, open to all'",
+      "problem": "Article says it was opened to researchers worldwide (전 세계 연구자들), not to everyone. 'All' is a slight overstatement.",
+      "fix": "Use 'An AI researcher, open worldwide' or 'open to researchers'."
+    }
+  ],
+  "verified_ok": "106 of 212 unsolved MIPLIB problems; 'at least 5x' (5배 이상); about two-month pilot, mainland China and Hong Kong; roughly 20-year-old conjecture tied to Majda problem (fluid dynamics) counterexample; Westlake (서호대학교) 2,000+ agents, drug-delivery, literature and reliability, 'can take years' cut to days; peer review unconfirmed; source title and title_en faithful; last slide title OK. Westlake and Alibaba one-line descriptions are plain background and accepted."
 }
