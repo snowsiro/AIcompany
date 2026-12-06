@@ -1,0 +1,223 @@
+{
+  "id": "2026-12-06-weekly",
+  "date": "2026-12-06",
+  "kind": "weekly",
+  "category": "WEEKLY",
+  "status": "draft",
+  "cover": {
+    "tag": "GLOBAL AI · WEEKLY",
+    "headline": [
+      "OPENAI SAYS LAW",
+      "STOPS **ABROAD**"
+    ],
+    "hook_options": [
+      [
+        "OPENAI SAYS LAW",
+        "STOPS **ABROAD**"
+      ],
+      [
+        "OPENAI APPEALS",
+        "INDIA'S **RULING**"
+      ],
+      [
+        "OPENAI VS INDIAN",
+        "NEWS **AGENCY**"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "claim",
+      "rivalry"
+    ],
+    "hook_type": "claim",
+    "image_prompt": "Cinematic wide shot of a golden scale of justice standing over a glowing server hall, rows of illuminated server racks stretching into the distance, an abstract Indian-style sandstone arch framing the scene, warm amber light and soft haze, deep blue shadows. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261130_182004_110e6541-e47c-4f6e-97f6-258414fc4dc1.png",
+    "hook_pick_reason": "Lead is OpenAI's Delhi High Court appeal (Nov 30), the week's biggest story by a household name and the only one with a legal fight over how AI is trained. The headline attributes the position to OpenAI ('says') and matches the lead's facts: it argues India's copyright law does not reach training done on servers abroad. It does not claim OpenAI has won or that the court has ruled. The appeal option is safe but vaguer; the rivalry option names ANI only as 'Indian news agency'. No reader-impact hook: the article states effects only on Indian publishers and the parties, not on ordinary readers."
+  },
+  "slides": [
+    {
+      "kicker": "Story 1",
+      "from": "2026-11-30-openai-india-copyright-appeal",
+      "tag": "INDIA AI · POLICY",
+      "title": "OPENAI SAYS LAW STOPS **ABROAD**",
+      "body": [
+        "OpenAI has asked the Delhi High Court to rule that India's copyright law cannot reach AI training done on servers abroad, Reuters reports, via The Next Web."
+      ],
+      "sources": [
+        0
+      ]
+    },
+    {
+      "kicker": "Story 2",
+      "from": "2026-12-05-nvidia-china-desktop-gpus",
+      "tag": "CHINA AI · INDUSTRY",
+      "title": "CHINA REPORTEDLY ORDERS **10M** GPUS",
+      "body": [
+        "Chinese AI firms have reportedly ordered more than 10 million Nvidia desktop GPUs, The Information reports, as US export limits squeeze computing power."
+      ],
+      "sources": [
+        1
+      ]
+    },
+    {
+      "kicker": "Story 3",
+      "from": "2026-12-03-minimax-m4-huawei",
+      "tag": "CHINA AI · INDUSTRY",
+      "title": "MINIMAX AIMS M4 AT **HUAWEI** CHIPS",
+      "body": [
+        "MiniMax just released M4, a 2.7-trillion-parameter AI model, Bloomberg reported on Thursday."
+      ],
+      "sources": [
+        2
+      ]
+    },
+    {
+      "kicker": "Story 4",
+      "from": "2026-12-04-pickle-agents",
+      "tag": "KOREA AI · INDUSTRY",
+      "title": "PICKLE VS NAVER, KAKAO, **KORAIL**",
+      "body": [
+        "Pickle, a Korean-founded AI agent app, hit 400,000+ monthly users in about 40 days, The Korea Times reports."
+      ],
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "kicker": "Story 5",
+      "from": "2026-12-01-ecb-ai-use-vs-investment",
+      "tag": "EUROPE AI · POLICY",
+      "title": "EUROZONE USES AI BUT **INVESTS** LESS",
+      "body": [
+        "The eurozone uses AI about as much as the US, but its businesses invest far less, ECB economists warn."
+      ],
+      "sources": [
+        5
+      ]
+    },
+    {
+      "kicker": "Story 6",
+      "from": "2026-11-30-japan-cyberattacks-surge",
+      "tag": "JAPAN AI · INDUSTRY",
+      "title": "JAPAN'S CYBER INCIDENTS **+138%**",
+      "body": [
+        "Japan's reported cyber incidents jumped 138% in a month, and one analyst says its per-person rate now tops the US."
+      ],
+      "sources": [
+        6
+      ]
+    },
+    {
+      "kicker": "Story 7",
+      "from": "2026-12-03-eu-nudification-ban",
+      "tag": "EUROPE AI · POLICY",
+      "title": "EU BANS **NUDIFY** APPS, UP TO €35M",
+      "body": [
+        "The EU's ban on AI 'nudification' apps began to apply on Dec 2, the European Commission says."
+      ],
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "OpenAI has asked the Delhi High Court to rule that India's copyright law cannot reach AI model training carried out on servers abroad, Reuters reports. The filing, dated from 21 November, challenges part of a July ruling in the copyright case brought by Indian news agency ANI."
+    },
+    {
+      "source": 0,
+      "text": "The court found OpenAI's use of ANI's articles to train ChatGPT was covered by a fair-dealing exemption for research. At the same time, it held that Indian law applied because the content was accessed from India."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI now wants the second part overturned, as simply accessing content does not breach copyright, the company argues, and the law does not stretch to training that happens overseas."
+    },
+    {
+      "source": 0,
+      "text": "'The training claim admittedly concerns acts occurring entirely outside the territory of India,' OpenAI said in the filing, according to Reuters."
+    },
+    {
+      "source": 0,
+      "text": "The appeal will test 'whether a corporation earning billions of dollars can shelter behind the fair dealing exception for private use and research', ANI told Reuters."
+    },
+    {
+      "source": 0,
+      "text": "India is one of ChatGPT's biggest markets by user numbers, and a win for OpenAI would leave Indian publishers with little room to challenge offshore training in their own courts."
+    },
+    {
+      "source": 0,
+      "text": "ANI filed the original lawsuit in November 2024. Book publishers, media groups, and Bollywood music labels including T-Series and Saregama have sought to join the proceedings. An Indian government panel has separately proposed charging AI firms for training on copyrighted work."
+    },
+    {
+      "source": 0,
+      "text": "The Delhi High Court is due to hear the appeal on 5 December."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "OpenAI challenges Indian copyright ruling over AI training done abroad",
+      "date": "Nov 30, 2026",
+      "url": "https://thenextweb.com/news/openai-india-copyright-overseas-ai-training"
+    },
+    {
+      "outlet": "AI Times (citing The Information)",
+      "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
+      "title_en": "Chinese AI firms order 10 million Nvidia desktop GPUs to break through regulation",
+      "language": "Korean",
+      "date": "Dec 5, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218136"
+    },
+    {
+      "outlet": "The Next Web",
+      "title": "MiniMax shares jump 19% as its M4 model targets Huawei's AI chips",
+      "date": "Dec 3, 2026",
+      "url": "https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips"
+    },
+    {
+      "outlet": "The Korea Times",
+      "title": "Korea to debut gov't-backed AI agents, heating up competition with Pickle",
+      "date": "Nov 30, 2026",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261130/korea-to-debut-govt-backed-ai-agents-heating-up-competition-with-pickle"
+    },
+    {
+      "outlet": "The Herald Business",
+      "title": "Users hit with permanent bans after letting AI agents post on Naver, KakaoTalk",
+      "date": "Nov 25, 2026",
+      "url": "https://biz.heraldcorp.com/article/10949306"
+    },
+    {
+      "outlet": "heise online",
+      "title": "Euroraum nutzt KI ähnlich häufig wie die USA, investiert aber weniger",
+      "title_en": "Euro area uses AI about as often as the US, but invests less",
+      "language": "German",
+      "date": "Nov 30, 2026",
+      "url": "https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html"
+    },
+    {
+      "outlet": "AI Times, citing the Financial Times",
+      "title": "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월",
+      "title_en": "Japanese companies on alert as AI cyberattacks surge; per-capita attacks pass the US",
+      "language": "Korean",
+      "date": "Nov 30, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217933"
+    },
+    {
+      "outlet": "European Commission (digital policy news)",
+      "title": "EU ban on AI 'nudification' apps starts to apply",
+      "date": "Dec 2, 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+    }
+  ],
+  "caption": "This week in AI: OpenAI has asked the Delhi High Court to rule that India's copyright law cannot reach AI training done on servers abroad, Reuters reports, via The Next Web.\n\n→ Chinese AI firms have reportedly ordered more than 10 million Nvidia desktop GPUs, The Information reports, as US export limits squeeze computing power.\n→ MiniMax just released M4, a 2.7-trillion-parameter AI model, Bloomberg reported on Thursday.\n→ Pickle, a Korean-founded AI agent app, hit 400,000+ monthly users in about 40 days, The Korea Times reports.\n→ The eurozone uses AI about as much as the US, but its businesses invest far less, ECB economists warn.\n→ Japan's reported cyber incidents jumped 138% in a month, and one analyst says its per-person rate now tops the US.\n→ The EU's ban on AI 'nudification' apps began to apply on Dec 2, the European Commission says.\n\nSources:\n1. The Next Web, \"OpenAI challenges Indian copyright ruling over AI training done abroad\"\n2. AI Times (citing The Information), \"Chinese AI firms order 10 million Nvidia desktop GPUs to break through regulation\" (in Korean)\n3. The Next Web, \"MiniMax shares jump 19% as its M4 model targets Huawei's AI chips\"\n4. The Korea Times, \"Korea to debut gov't-backed AI agents, heating up competition with Pickle\"; The Herald Business, \"Users hit with permanent bans after letting AI agents post on Naver, KakaoTalk\"\n5. heise online, \"Euro area uses AI about as often as the US, but invests less\" (in German)\n6. AI Times, citing the Financial Times, \"Japanese companies on alert as AI cyberattacks surge; per-capita attacks pass the US\" (in Korean)\n7. European Commission (digital policy news), \"EU ban on AI 'nudification' apps starts to apply\"\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#OpenAI",
+    "#Nvidia",
+    "#MiniMax",
+    "#Pickle"
+  ],
+  "threads_caption": "This week in AI: 7 stories from around the world. Sources: The Next Web, AI Times, The Korea Times, The Herald Business, heise online, AI Times, citing the Financial Times, European Commission. Details on each card."
+}

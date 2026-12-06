@@ -2,6 +2,22 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-06
+처리 1건 (ready 1) · 주간 모음 보류(draft) · 실패 0건
+성과: 어제(12-05) 도달 23 · 팔로워 2 · 링크 클릭 0 · 지난 월~토 게시물 중 최고 도달 openai-india-copyright-appeal (47)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. **주간 모음 `2026-12-06-weekly` 보류**: fact 통과(커버), hook 통과(7), brand 불합격. (a) threads_caption에 Reuters·The Information·Bloomberg·ECB 원 출처 누락(우리가 읽은 2차 매체만 표기), (b) 카드 3·4·7 제목("MINIMAX AIMS M4 AT HUAWEI CHIPS", "PICKLE VS NAVER, KAKAO, KORAIL", "UP TO €35M")이 본문이 뒷받침하지 않음, 카드 7은 달러 병기 없음. 이 문구는 검수 통과한 각 글의 문장 그대로라 규칙상 수정하지 않았고 status는 draft로 둠(게시 안 됨). 원하면 weekly.mjs의 threads_caption 출처 로직과 해당 글 제목을 손봐야 함
+3. 게시물: `2026-12-06-dumfries-house-principles` (EUROPE AI · POLICY, 훅 "KING'S AI CODE / HAS NO LAW"). 찰스 3세 초청으로 Google·Microsoft·Nvidia·OpenAI·Anthropic 등이 "Dumfries House Principles" 10개 가이드라인을 발표, 법적 구속력 없음, 사람에게 이의 제기할 권리. 소스 heise online, The Next Web (12-05). AI타임스 단독 주장(레드라인, Anthropic/METR, "Manchester Accord")은 제외. 독자 영향 훅은 코드가 비구속이라 쓰지 않음
+4. 검수: 1차 fact 불합격(5개사로 단정, MI6 국장 발언 연결, TNW 제목 오기) → 수정 후 2차 fact·hook 7·brand 모두 통과. 재작업 1회
+5. 인스타 토큰 없음: 뉴스 피드와 스캔만 사용, 참고 계정 10/10 성공이나 3배 이상 글은 튜토리얼·광고라 주제 아님
+6. 예비로 남긴 후보(저녁 런용): OpenAI·Anthropic 암호 취약점 공동 성명(점수 14, 저녁 1순위 후보), EU의 OpenAI·Anthropic 조사, Artex 해킹(NYT 단독), DeepSeek 위험 정책, Mistral Crashtral. editor-in-chief는 shell이 없어 `posts/_backlog/`에 못 씀
+7. 읽기 불가: Reuters, SCMP, Nikkei, Verge(403), Sifted, etnews, Euractiv·JoongAng 피드
+8. 아침 스캔 05:07이 main에 없어 워크플로를 수동 실행, 약 2분 안에 도착. 렌더는 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요. 브랜치는 playbook대로 `daily/2026-12-06`
+9. writer가 config/site.json 전체를 열어 제휴 목록을 봤음(newsletter_url만 필요했음). 문구에는 영향 없음
+자세한 기록
+- 넘어온 ready 글 없음, 일요일이라 주간 모음 시도
+
 ## [저녁 보고] 2026-12-05
 처리 1건 (ready 1) · 실패 0건
 결정할 일
