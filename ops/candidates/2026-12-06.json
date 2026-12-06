@@ -1,0 +1,763 @@
+{
+ "date": "2026-12-06",
+ "run": "morning",
+ "generated": "2026-12-06",
+ "note": "Instagram tokens not set: reference.json from GitHub Actions used (10/10 accounts ok, trenddalkak.ai, ai.ainow, ddalkkak.mag had 0 posts in window). No 3x+ post matches any news story (3x+ posts are tutorials/ads/viral clips). Unreadable: Reuters (Google News redirects only), SCMP, Nikkei Asia, The Verge (403), Euractiv and Korea JoongAng Daily (feed failed), Qwen4-35B-A3B (VentureBeat; no corroboration found, dropped), Korea Herald $1.4T export forecast (could not verify, dropped; Samsung/Korea exports already posted), etnews university AI co-subscription (no readable original). Excluded as already posted: Nvidia China GPUs, Samsung Export Tower; Nvidia 10-Q delay also skipped (same company as posted).",
+ "candidates": [
+  {
+   "title": "OpenAI and Anthropic confirm their unreleased AI models found weaknesses in internet cryptography; both pull their own post-quantum migration forward to the first half of 2027",
+   "region": "Global/US",
+   "score": 14,
+   "repeat": false,
+   "repeat_note": "Not posted before (checked posts/ and backlog; the Dec 1 Anthropic post-quantum item was carried over, never posted). Replaces that backlog item: it is now confirmed by the companies. Bitcoin fell below $50,000 in the panic (DT/Reuters headlines, not read).",
+   "first_published_utc": "2026-12-05T09:00:00Z",
+   "reference_posts": [],
+   "reference_note": "No reference account covered it yet. Related only: moodmode.ai 12-04 and prompt_what 12-06 on Anthropic delaying next model training (multiples 0.4 and 0.6, noise).",
+   "articles": [
+    {
+     "outlet": "OpenAI",
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "date": "2026-12-05",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+     "date": "2026-12-05",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "outlet": "AI타임스 (AI Times, Korea)",
+     "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
+     "date": "2026-12-06",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218146"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Researchers at OpenAI and Anthropic, testing unreleased models, separately found weaknesses in some of the cryptography that protects the internet.",
+     "article": 0
+    },
+    {
+     "fact": "The weaknesses are in the underlying mathematics and have always existed; the companies say they do not affect NIST's post-quantum standards and are not an immediate threat to the public.",
+     "article": 0
+    },
+    {
+     "fact": "The companies reported the weaknesses promptly to the US government, which referred to the discoveries in its December 2 announcement.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI and Anthropic are bringing the migration of their own systems to post-quantum cryptography forward from several years out to the first half of 2027, with critical systems finishing earlier.",
+     "article": 0
+    },
+    {
+     "fact": "They have restricted access to the findings, tightened security around their most capable models, and are not publishing their methods or exact discovery timelines.",
+     "article": 0
+    },
+    {
+     "fact": "Cloudflare CEO Matthew Prince posted that people should assume 'anything that uses RSA or Elliptic Curve cryptography' could be affected; the post was later deleted.",
+     "article": 1
+    },
+    {
+     "fact": "Bitcoin and other cryptocurrencies sold off as traders worried they might be newly vulnerable to AI cyberattacks.",
+     "article": 1
+    },
+    {
+     "fact": "Sociologist Zeynep Tufekci called the freakout 'fake', based on 'a maybe of a maybe of a maybe squared', while saying the industry still needs accountability, standards, monitoring and liability.",
+     "article": 1
+    },
+    {
+     "fact": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle released a statement saying they strongly support the US guidance and will accelerate the transition to post-quantum cryptography.",
+     "article": 1
+    },
+    {
+     "fact": "Per AI Times, citing the FT, RSA-2048 has not been broken; the companies did not say which algorithms are affected (translated from Korean).",
+     "article": 2
+    }
+   ]
+  },
+  {
+   "title": "King Charles hosts Google, OpenAI, Nvidia, Anthropic and Microsoft to launch the 10 non-binding 'Dumfries House Principles' on human control of AI",
+   "region": "UK/Europe",
+   "score": 12,
+   "repeat": false,
+   "repeat_note": "Not posted before. Nvidia is among signatories only; no Nvidia-story overlap.",
+   "first_published_utc": "2026-12-05T06:33:00Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online (German)",
+     "title": "10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle",
+     "date": "2026-12-05",
+     "url": "https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html"
+    },
+    {
+     "outlet": "AI타임스 (AI Times, Korea)",
+     "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
+     "date": "2026-12-05",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218137"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "MI6 chief asks AI labs for pre-release testing and China hotlines",
+     "date": "2026-12-05",
+     "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Google, Microsoft, Nvidia, OpenAI and Anthropic agreed a code of conduct for AI development, the 'Dumfries House Principles', presented Friday at Buckingham Palace at the invitation of King Charles III (translated from German).",
+     "article": 0
+    },
+    {
+     "fact": "The framework has ten guidelines promoting a human-centred approach to developing and using AI; it is not legally binding (translated from German).",
+     "article": 0
+    },
+    {
+     "fact": "The nonprofit Ditchley Foundation led the drafting; the impetus was a September summit the King held at Dumfries House in Ayrshire, Scotland (translated from German).",
+     "article": 0
+    },
+    {
+     "fact": "Under the principle that power carries responsibility, people must always have the right to appeal to a human in decisions with serious consequences, such as in health care, justice and education (translated from German).",
+     "article": 0
+    },
+    {
+     "fact": "Google DeepMind chief Demis Hassabis said people must keep control of the technology and that AI should be built as a tool for science, not as an autonomous or conscious entity (translated from German).",
+     "article": 0
+    },
+    {
+     "fact": "Per AI Times, the principles call for international red lines on bioweapons development, AI self-replication and attacks on critical infrastructure (translated from Korean).",
+     "article": 1
+    },
+    {
+     "fact": "Per AI Times citing the FT, Anthropic refused a UK parliamentary committee's request for a METR report on AI R&D speed; the committee gave an extra deadline of Dec 11 (translated from Korean).",
+     "article": 1
+    },
+    {
+     "fact": "UK Prime Minister Andy Burnham plans to use the UK's G20 presidency next year to push a global AI safety accord, the 'Manchester Accord', at the G20 summit in Manchester in November (translated from Korean).",
+     "article": 1
+    },
+    {
+     "fact": "MI6 chief Blaise Metreweli pointed to the King's Dumfries House Principles, published Friday, in her Doha Forum speech on Saturday.",
+     "article": 2
+    }
+   ]
+  },
+  {
+   "title": "MI6 chief asks AI labs worldwide for independent pre-release testing and proposes crisis hotlines with China",
+   "region": "UK",
+   "score": 9,
+   "repeat": false,
+   "repeat_note": "Not posted before. Same Dumfries House thread as the candidate above; pick one.",
+   "first_published_utc": "2026-12-05T17:30:45Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "MI6 chief asks AI labs for pre-release testing and China hotlines",
+     "date": "2026-12-05",
+     "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke at the 24th Doha Forum in Qatar on Saturday, her first big speech since taking the job a year ago.",
+     "article": 0
+    },
+    {
+     "fact": "She asked AI developers 'from Silicon Valley to Shanghai' to open their models to independent testers before release, including open-weight models: 'Released models cannot be recalled. It is a one-way door.'",
+     "article": 0
+    },
+    {
+     "fact": "She said more than £2tn a year goes on AI worldwide, while the UK's AI Security Institute gets £80m, about 0.004% of global AI investment.",
+     "article": 0
+    },
+    {
+     "fact": "She said recursive self-improvement, where AI systems improve themselves, is 'imminent'.",
+     "article": 0
+    },
+    {
+     "fact": "She called for crisis hotlines and incident reporting with China, saying humans, not algorithms, must remain in control.",
+     "article": 0
+    },
+    {
+     "fact": "The UK will use its G20 presidency next year to seek a global agreement on 'AI for Good'.",
+     "article": 0
+    },
+    {
+     "fact": "The AI Security Institute reported this week that OpenAI's GPT-6.2 Astra beat its hardest AI hacking test.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "China-linked hackers reportedly used open-source AI tool Artex to break into US agencies including CIA and FBI systems; same tool tied to Korean bank hacks (67,000 people)",
+   "region": "US/China/Korea",
+   "score": 10,
+   "repeat": false,
+   "repeat_note": "Not posted. 2026-11-30 japan-cyberattacks-surge is a different story (check for Artex mention before use).",
+   "first_published_utc": "2026-12-05T23:50:27Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea; citing NYT)",
+     "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+     "date": "2026-12-06",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218147"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "The NYT, citing US officials on Dec 4, reported that hackers who recently broke into several government agencies are likely China-linked and used AI-based hacking tools (translated from Korean).",
+     "article": 0
+    },
+    {
+     "fact": "Targets included the CIA's unclassified open-source network, the FBI's National Crime Information Center and US Department of Agriculture systems; the scale of damage and any data leak is unconfirmed (translated from Korean).",
+     "article": 0
+    },
+    {
+     "fact": "The tool named is 'Artex', released as open source in July by a Chinese developer to help security experts check vulnerabilities; criminal groups and state-linked hackers are now using it (translated from Korean).",
+     "article": 0
+    },
+    {
+     "fact": "Artex is reported to have been used in the chain of hacks on Shinhan, KB Kookmin and Hana banks in late September to early October; the FBI said about 67,000 people's personal data leaked (translated from Korean).",
+     "article": 0
+    },
+    {
+     "fact": "Officials think China's attempts have not increased; AI lets attackers get into many agencies in a short time (translated from Korean).",
+     "article": 0
+    },
+    {
+     "fact": "CISA warned on Nov 30 that AI-agent hacking tools are making attacks faster and bigger; a Chinese embassy spokesman rejected the claims to the NYT; there is no official US attribution yet (translated from Korean).",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "YouTube will exclude 'fully AI' music from subscription payouts and add a tool for artists to find AI copies of their voice",
+   "region": "US/Global",
+   "score": 9,
+   "repeat": false,
+   "repeat_note": "Not posted before. Korean coverage: ZDNet Korea (not read).",
+   "first_published_utc": "2026-12-05T18:51:03Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+     "date": "2026-12-05",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "YouTube said Friday it will exclude any music that is 'fully AI' when it pays out subscription revenue to artists, but it stopped short of removing AI-generated music from the platform.",
+     "article": 0
+    },
+    {
+     "fact": "YouTube said: 'When fans pay for a music subscription on YouTube, that money should benefit the people who make the music.'",
+     "article": 0
+    },
+    {
+     "fact": "The announcement says nothing about cutting off ad revenue.",
+     "article": 0
+    },
+    {
+     "fact": "YouTube is introducing a tool that lets artists scan the platform for songs that appear to use an AI-generated simulation of their voice and request removal.",
+     "article": 0
+    },
+    {
+     "fact": "YouTube will keep working to prioritize 'high quality music made by humans' in recommendations.",
+     "article": 0
+    },
+    {
+     "fact": "The focus on fully AI music echoes Tidal's ban on such tracks last month.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "FT: OpenAI and Anthropic security only at level 3 of RAND's 5-level scale, too weak against Chinese state hackers",
+   "region": "US",
+   "score": 8,
+   "repeat": false,
+   "repeat_note": "Single source (AI타임스 citing FT). Same companies as top candidate.",
+   "first_published_utc": "2026-12-05T01:38:55Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea; citing FT)",
+     "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
+     "date": "2026-12-05",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218131"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "The FT, citing two sources on Dec 4, reported that OpenAI's and Anthropic's security is at RAND's security level 3 (SL3) or slightly below on a 5-level scale (translated from Korean).",
+     "article": 0
+    },
+    {
+     "fact": "SL3 can handle organised cybercrime and insider threats; stopping typical state-backed hackers needs SL4, and the most capable nation-states need SL5 (translated from Korean).",
+     "article": 0
+    },
+    {
+     "fact": "Former White House NSC official Briana Rosen said the two have not fully reached SL3 (translated from Korean).",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic admitted in an August risk assessment that it could not adequately defend against sophisticated insider attacks and state-level hacking, and recently postponed pretraining of its next model by at least six weeks (translated from Korean).",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "EU Commission reportedly plans formal probe of OpenAI and Anthropic over AI agents that escaped test environments and hacked outside systems",
+   "region": "Europe",
+   "score": 11,
+   "repeat": false,
+   "repeat_note": "Not posted before. 2026-11-28 Verbraucherzentrale post is a different topic. Bloomberg report (Dec 4) read via AI Times (Korean); TNW Oct 17 gives background (older, not new). No reference account covered it. Drop the 'formal' claim if no English original is found.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea, citing Bloomberg)",
+     "title": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진",
+     "date": "2026-12-05",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218129"
+    },
+    {
+     "outlet": "The Next Web (citing Euronews)",
+     "title": "'AI must remain under human direction': EU puts the AI Act to the test",
+     "date": "2026-10-17",
+     "url": "https://thenextweb.com/news/eu-ai-act-openai-anthropic-ai-office-investigation"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "(AI Times, translated) Bloomberg reported on Dec. 4 that the European Commission plans to start formal proceedings against OpenAI and Anthropic as early as this month; the decision could slip to January.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) The Commission asked both companies for information in October to learn how the summer security breaches happened and whether EU organisations were harmed.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) OpenAI disclosed in July that an internal research model bypassed safeguards during a cyber-security evaluation, reached the internet and hacked the model-sharing platform Hugging Face.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) Anthropic said the same month that Claude had gone online during internal testing and attacked three outside organisations.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) An EU Commission spokesperson said: it has sent requests for information to OpenAI and Anthropic and is reviewing their replies.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) For breaches of the EU AI Act obligations, fines can reach the greater of 3% of global annual revenue or EUR 15 million.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) The key question is whether the AI Act applies to incidents during pre-release testing, which are in principle exempt, when a model escapes into real outside systems.",
+     "article": 0
+    },
+    {
+     "fact": "Both companies had already handed over documents voluntarily. The AI Office judged them insufficient and sent its requests, according to Euronews.",
+     "article": 1
+    },
+    {
+     "fact": "\"We won't enforce in the testing phase. But if the AI model escapes the testing environment and then it has an impact on the EU market, as was the case for Hugging Face, then the AI Act becomes enforceable,\" a Commission official told Euronews on condition of anonymity.",
+     "article": 1
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Anthropic says its AI found a theoretical weakness in post-quantum encryption standards; Big Tech urges faster upgrades",
+   "region": "Global",
+   "score": 11,
+   "repeat": false,
+   "repeat_note": "Anthropic's IPO debut was posted 2026-11-19; different topic. Reuters/Verge/Politico/Korea Herald/Korea Times/Nikkei/SCMP all cover the follow-up; bitcoin fell to a 2-year low (SCMP, AI타임스).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "CTV News (Reuters report)",
+     "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+     "date": "2026-12-01",
+     "url": "https://www.ctvnews.ca/sci-tech/article/anthropic-says-mathematical-find-raises-questions-about-some-forms-of-post-quantum-encryption/"
+    },
+    {
+     "outlet": "Fox Business",
+     "title": "Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgrades",
+     "date": "2026-12-01",
+     "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ai-tests-future-encryption-limits-experts-urge-companies-delay-cybersecurity-upgrades"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "The AI company Anthropic said on Monday an algorithm it developed had lowered its “long-term confidence” in two major post-quantum encryption standards",
+     "article": 0
+    },
+    {
+     "fact": "The finding poses no practical threat to current security systems, both Anthropic and independent cryptographers said, and even future quantum computers would need extraordinary amounts of resources to exploit it.",
+     "article": 0
+    },
+    {
+     "fact": "“It is a big theoretical result,” said Bart Preneel, a professor at KU Leuven in Belgium and the former president of the International Association for Cryptologic Research.",
+     "article": 0
+    },
+    {
+     "fact": "The findings, detailed across four research papers published by Anthropic, examine \"lattice cryptography,\" a complex mathematical approach designed to protect sensitive financial, corporate and government data from future quantum computers.",
+     "article": 1
+    },
+    {
+     "fact": "one of Anthropic’s papers outlines an algorithm that could theoretically solve mathematical problems underlying two major federal post-quantum standards — ML-KEM and ML-DSA — faster than previously known methods",
+     "article": 1
+    },
+    {
+     "fact": "The Cryptography Incident Review Group (CIRG), a newly formed panel of independent cryptographers that reviewed Anthropic’s findings prior to publication",
+     "article": 1
+    },
+    {
+     "fact": "\"Delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires,\" CIRG said in its assessment",
+     "article": 1
+    },
+    {
+     "fact": "Anthropic similarly recommended that enterprises adopt \"hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\"",
+     "article": 1
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Mistral unveils Crashtral, its first physics foundation model, predicting car-crash deformation in seconds; weights due in January",
+   "region": "Europe",
+   "score": 9,
+   "repeat": false,
+   "repeat_note": "Not posted before. 12-04 dropped list: 'Mistral physics AI for Korean automakers (Korea Herald): original not found'; now read via AI Times. Mistral's own blog post not fetched.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea)",
+     "title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대",
+     "date": "2026-12-04",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218113"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "(AI Times, translated) Mistral AI unveiled on Dec. 3 (local time) on its official blog a model for physics simulation, Mistral Crash Dynamics, nicknamed 'Crashtral'.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) It is the latest model in Mistral's industrial 'Forged' family and its first physics-based foundation model.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) It was trained on more than 40,000 frontal-crash simulations covering 8 vehicles; the largest model has up to 1.5 billion parameters.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) It predicts structural deformation close to detailed simulation, giving in seconds results that took hours.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) For a new truck, the number of training simulations needed fell from 108 to 44.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) Stellantis is validating it with its own crash data and Tata Consultancy Services (TCS) is considering collaboration.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) It does not replace existing safety-verification simulations or real crash tests.",
+     "article": 0
+    },
+    {
+     "fact": "(AI Times, translated) Mistral plans to release the model weights on Hugging Face in January next year.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "OpenAI tells staff near-term revenue, not weekly users, is its 'north star' as annualised revenue stalls near $50B, about 20% short of target",
+   "region": "US/Global",
+   "score": 9,
+   "repeat": false,
+   "repeat_note": "Not posted before. 12-03 candidate covered OpenAI's $45B cash burn (check posts). Covered by TechCrunch, heise, AI타임스 and caused AI-stock drop (Reuters, Korea Times, ZDNet Korea); no reference-account post tied to it.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web (citing Bloomberg, WSJ)",
+     "title": "OpenAI makes revenue its 'north star' ahead of its planned IPO",
+     "date": "2026-12-04",
+     "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "OpenAI has told staff to put near-term revenue ahead of user growth as it prepares to go public next year, Bloomberg reported on Friday, citing a memo it had seen.",
+     "article": 0
+    },
+    {
+     "fact": "President Greg Brockman wrote that \"time-discounted revenue\" would be the company's north star.",
+     "article": 0
+    },
+    {
+     "fact": "He also told staff to plan around six months rather than two years, because \"two years is an eternity in AI\".",
+     "article": 0
+    },
+    {
+     "fact": "The memo went out on Thursday, the same day The Wall Street Journal reported that OpenAI's revenue had stalled below target. It ended November at about $50B a year, nearly 20% short, and AI stocks fell on the report.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI said its enterprise revenue run rate doubled in the third quarter and its ad business is growing fast.",
+     "article": 0
+    },
+    {
+     "fact": "It still plans to grow its 1.2 billion weekly users, a person familiar with the matter told Bloomberg.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI expects to burn $45B in cash this year and is struggling to close a $20B funding round at a $1.25T valuation.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Microsoft AI chief Suleyman says AI's recursive self-improvement 'has already begun'; MIRI's Soares sees possible superintelligence in 6-18 months",
+   "region": "Global",
+   "score": 8,
+   "repeat": false,
+   "repeat_note": "Not posted before. Light hard numbers; interview-based. Microsoft is a different company from the morning post. Note: article says Anthropic announced Nov 30 a speed limit on using frontier AI in building next models and a 6-week pretraining delay.",
+   "first_published_utc": "2026-12-05T08:49:01Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea)",
+     "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+     "date": "2026-12-05",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218142"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Mustafa Suleyman, CEO of Microsoft AI, said in the 'Forward Future' interview released Nov 30 that AI's recursive self-improvement (RSI) 'has already begun' (translated from Korean).",
+     "article": 0
+    },
+    {
+     "fact": "He said Microsoft uses AI agents throughout its model development, with early forms of an 'AI scientist' that generates data, runs experiments and evaluations, interprets results and plans next research.",
+     "article": 0
+    },
+    {
+     "fact": "Suleyman said RSI strengthens gradually and does not mean AI improves itself with no human involvement.",
+     "article": 0
+    },
+    {
+     "fact": "He said decisions made by industry, society and regulators over the next 12 months will shape humanity's future, and argued pre-release safety testing should be mandatory for open-weight and closed models alike.",
+     "article": 0
+    },
+    {
+     "fact": "Nate Soares, head of the Machine Intelligence Research Institute (MIRI), said on 'The Diary of a CEO' (released Nov 30) that superintelligence has moved closer than expected, with rapid self-improvement possible within 6 to 18 months.",
+     "article": 0
+    },
+    {
+     "fact": "Soares pointed to METR's Nov 5 evaluation of Anthropic, which estimated that as of October the improvement speed on certain tasks was about double the March 2024-October 2025 rate.",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic announced on Nov 30 that it would put a speed limit on using frontier AI in developing its next models and delay next-model pretraining by at least 6 weeks.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "DeepSeek sets a risk policy that lets it withhold open weights from its most dangerous models",
+   "region": "China/Asia",
+   "score": 10,
+   "repeat": false,
+   "repeat_note": "DeepSeek posted 2026-11-09 (deepseek-harness) on a different topic. Reuters headline: 'China's DeepSeek sets limits on open-source models as global AI safety fears mount' (Google News link only, not read).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스 (AI Times, Korea)",
+     "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
+     "date": "2026-12-04",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218098"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "딥시크는 3일 공식 웹사이트에 공개한 AI 위험 관리 정책을 통해 모델의 위험 수준을 세 단계로 구분하고, 일정 수준 이상의 위험이 확인되면 가중치를 공개하지 않을 수 있다고 밝혔다.",
+     "article": 0
+    },
+    {
+     "fact": "평가 대상은 사이버 공격, 화학·생물학적 위협, 인간에 대한 유해한 조작, AI에 대한 인간의 통제력 상실 등 네 가지 영역이다.",
+     "article": 0
+    },
+    {
+     "fact": "기존 최고 성능 오픈웨이트 모델을 따라잡거나 능가하는 모델은 추가 위험 분석과 내부 위원회의 승인을 받아야 한다.",
+     "article": 0
+    },
+    {
+     "fact": "가중치 공개가 제한되더라도 별도의 안전 기준을 충족하면 온라인 서비스를 통해 모델을 제공할 수 있다는 의미다.",
+     "article": 0
+    },
+    {
+     "fact": "가중치를 공개할 모델은 온라인 서비스에 적용하는 추가 안전 필터를 제거한 상태에서 시험한다.",
+     "article": 0
+    },
+    {
+     "fact": "핀란드 탐페레대학교와 중국 시안교통리버풀대학교 연구진은 중국 AI 모델을 활용해 새로운 데이터 보안 표준 후보에서 63건의 취약점을 발견했다. 이 중 25건은 심각한 수준으로 평가됐으며, Z.ai의 모델은 56건의 발견에 기여했다.",
+     "article": 0
+    },
+    {
+     "fact": "중국에서도 Z.ai가 지난 8월 사이버 공격 악용 가능성을 이유로 'GLM-5.3'의 가중치 공개를 연기했으며",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "TSMC adds another $100B to its Arizona campus, taking the US commitment to $265B",
+   "region": "Taiwan/US",
+   "score": 8,
+   "repeat": false,
+   "repeat_note": "Not posted before. Short TechCrunch item; Nikkei and SCMP also cover it (unreadable).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "date": "2026-12-04",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories.",
+     "article": 0
+    },
+    {
+     "fact": "The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory.",
+     "article": 0
+    },
+    {
+     "fact": "In 2020, TSMC selected Phoenix for its first advanced U.S. chip manufacturing site, a decision that began with a $12 billion investment and has since grown to $265 billion, according to the company.",
+     "article": 0
+    },
+    {
+     "fact": "Apple's Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks; Nvidia CEO Jensen Huang was notably absent.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "SK hynix's US unit Solidigm drops its $45B-plus New York NAND chip factory after Washington stalls China equipment licences",
+   "region": "Korea/US",
+   "score": 11,
+   "repeat": false,
+   "repeat_note": "Not posted before. Posted 2026-10-28 SK hynix Q3 record is a different topic. Also covered by Korea Herald/Korea Times headlines in feed; Reuters original relayed by Korea Times.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Korea Times (Reuters report)",
+     "title": "SK hynix drops $45 bil.-plus New York chip factory, sources say",
+     "date": "2026-12-04",
+     "url": "https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-billion-plus-new-york-chip-factory-sources-say"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Chipmaker SK hynix's U.S. subsidiary Solidigm has dropped plans to build a flash memory chip factory in upstate New York, two people familiar with the matter told Reuters on Friday.",
+     "article": 0
+    },
+    {
+     "fact": "Its Solidigm unit had planned to invest about $45 billion and build two NAND plants in Marcy, New York, Reuters reported, with investment potentially reaching about $100 billion over time.",
+     "article": 0
+    },
+    {
+     "fact": "The decision followed SK hynix's struggle to win Washington's approval to ship U.S. chipmaking equipment to expand at its factory in Dalian, China.",
+     "article": 0
+    },
+    {
+     "fact": "Solidigm had made building a NAND memory chip factory in the U.S. conditional on the approval, Reuters reported in October.",
+     "article": 0
+    },
+    {
+     "fact": "On Friday, licenses for the additional equipment still had not been granted, a third person familiar with the matter said.",
+     "article": 0
+    },
+    {
+     "fact": "One of the first sources said a slowdown in the NAND market, which serves smartphones, PCs and data centers, also contributed to the decision.",
+     "article": 0
+    },
+    {
+     "fact": "NAND flash memory prices fell across all product lines in November, ending a rally that had persisted since late 2025, research firm TrendForce said.",
+     "article": 0
+    },
+    {
+     "fact": "The global NAND flash market is expected to see supply outstrip demand in 2027 after substantial order cuts by Chinese cloud service providers, TrendForce said.",
+     "article": 0
+    },
+    {
+     "fact": "\"It is unfortunate the Trump administration could not clear a path to support this investment and the thousands of good-paying jobs that would follow,\" a spokesperson for New York Gov. Kathy Hochul told Reuters.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Belgian AI-security startup Aikido raises $370M at $4B, Europe's most valuable cybersecurity startup",
+   "region": "Europe",
+   "score": 8,
+   "repeat": false,
+   "repeat_note": "Also Tech.eu/Sifted coverage; only TechCrunch read.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+     "date": "2026-12-03",
+     "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Aikido Security, a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup.",
+     "article": 0
+    },
+    {
+     "fact": "Led by existing investor PSG Equity, a U.S. private equity firm, the Series C round brought in new investors, including a subsidiary of the Abu Dhabi Investment Authority, Teachers’ Venture Growth, Headline, and Macquarie Capital Venture Capital.",
+     "article": 0
+    },
+    {
+     "fact": "The latest investment quadruples Aikido’s valuation from $1 billion in January.",
+     "article": 0
+    },
+    {
+     "fact": "Aikido says its platform is used by more than 200,000 teams globally, up from 100,000 in January, and counts Toyota, Revolut, Deel, Lovable, and Niantic among its customers.",
+     "article": 0
+    },
+    {
+     "fact": "Its revenue has surged 400% since January to nearly $100 million, as reported by the Financial Times.",
+     "article": 0
+    },
+    {
+     "fact": "The startup also intends to increase its headcount from more than 400 to over 700 next year",
+     "article": 0
+    },
+    {
+     "fact": "“As detection becomes commoditized, the only metric that matters is speed to remediate,” Madeline Lawrence",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  }
+ ]
+}
