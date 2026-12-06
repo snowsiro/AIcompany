@@ -1,0 +1,21 @@
+{
+  "pass": false,
+  "issues": [
+    {
+      "where": "slide 1 title, caption line 1",
+      "problem": "heise says 'Fuehrende Tech-Konzerne wie Google, Microsoft, Nvidia, OpenAI und Anthropic' (leading tech companies SUCH AS these). The list is examples, not an exhaustive five. 'Five AI giants back...' states a count the article does not give. Caption 'hosted Google, Microsoft, Nvidia, OpenAI and Anthropic' also implies exactly these five. Slide 1 body says 'Google... agreed', which is fine.",
+      "fix": "Slide 1 title: 'Leading AI firms back a human-control code'. Body: 'Tech firms including Google, Microsoft, Nvidia, OpenAI and Anthropic...'. Caption: 'King Charles III just hosted AI leaders including Google, Microsoft, Nvidia, OpenAI and Anthropic...'. Also drop the '5 AI GIANTS' hook option and fix hook_pick_reason ('five biggest labs')."
+    },
+    {
+      "where": "slide 5 body, caption bullet 3",
+      "problem": "TNW says 'The frontier labs' pledge to keep human supervision needs to be made concrete'. It does not say she meant the Dumfries House Principles. She mentions the Principles in a separate sentence. Calling it 'the pledge on human oversight' under a Dumfries slide, with the heading 'Praise, with a push for more', links the two more tightly than the article does.",
+      "fix": "Quote it as said: 'MI6 chief Blaise Metreweli said the frontier labs' pledge to keep human supervision \"needs to be made concrete.\"' Optionally add that she also pointed to the Dumfries House Principles. Name her and give a one-line description of MI6 in the caption bullet too."
+    },
+    {
+      "where": "sources[1].title",
+      "problem": "The post lists the TNW title as 'MI6 chief wants crisis hotlines with China and AI testing before release'. The article's own title is 'MI6 chief asks AI labs for pre-release testing and China hotlines'. The listed title matches only the URL slug. It is used in the caption and the last slide's source line.",
+      "fix": "Use the published title 'MI6 chief asks AI labs for pre-release testing and China hotlines' in sources, the caption and the last slide."
+    }
+  ],
+  "confirmed": "Both URLs opened with scripts/article.mjs. The following match the heise text: Friday, Buckingham Palace, King Charles III's invitation, ten guidelines, Ditchley Foundation (British-American relations), September summit at Dumfries House in Ayrshire, not legally binding, EU AI Act, right to appeal to a human (health care, justice, education), Hassabis quote. The following match TNW: Doha Forum, Saturday, Metreweli as MI6 chief, the 'needs to be made concrete' quote. The heise title and title_en are faithful."
+}

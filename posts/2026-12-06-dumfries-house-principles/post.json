@@ -16,10 +16,6 @@
         "HAS NO **LAW**"
       ],
       [
-        "5 AI GIANTS BACK",
-        "KING'S **CODE**"
-      ],
-      [
         "AI LABS PLEDGE:",
         "A **HUMAN** APPEAL"
       ],
@@ -29,22 +25,21 @@
       ]
     ],
     "hook_types": [
-      "myth-flip",
-      "number",
+      "claim",
       "reader-impact",
       "claim"
     ],
-    "hook_type": "myth-flip",
-    "hook_pick_reason": "Names the King and the code, and carries the stake: the five biggest labs are behind it but heise says it is not legally binding. Slide 3 backs that fully. The number option is accurate (five companies, slide 1) but has less tension. The reader-impact option is backed by slide 4 (right to appeal to a human), but because the code is non-binding it promises more than it delivers as a headline. The last option has no stake.",
+    "hook_type": "claim",
+    "hook_pick_reason": "Names the King and the code, and carries the stake: leading AI firms are behind it but heise says it is not legally binding. Slide 3 backs that fully. It is a claim hook, not a myth-flip, since no myth is stated. The reader-impact option is backed by slide 4 (right to appeal to a human), but because the code is non-binding it promises more than it delivers as a headline. The last option has no stake.",
     "image_prompt": "Cinematic scene: a vast empty palace state room at dusk, a long polished table with five identical glowing golden orbs resting in a row, a tall arched window behind casting cold blue light across a marble floor, faint dust in the beams, a single heavy unsealed scroll shape lying at the table's center. Deep navy and ink-black atmosphere with warm gold accents, main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
     "image_url": ""
   },
   "slides": [
     {
       "kicker": "The pledge",
-      "title": "Five AI giants back a human-control code",
+      "title": "Leading AI firms back a human-control code",
       "body": [
-        "Google, Microsoft, Nvidia, OpenAI and Anthropic agreed a code of conduct, the **Dumfries House Principles**. They presented it Friday at Buckingham Palace, at the invitation of King Charles III. It has ten guidelines."
+        "Tech firms including Google, Microsoft, Nvidia, OpenAI and Anthropic agreed a code of conduct, the **Dumfries House Principles**. They presented it Friday at Buckingham Palace, at the invitation of King Charles III. It has ten guidelines."
       ]
     },
     {
@@ -70,9 +65,9 @@
     },
     {
       "kicker": "The reaction",
-      "title": "Praise, with a push for more",
+      "title": "Praise, then a push",
       "body": [
-        "Google DeepMind's Demis Hassabis said people must keep control and AI should be a tool for science, not an autonomous entity. MI6's chief said the pledge on human oversight \"needs to be made **concrete**.\""
+        "Google DeepMind's Demis Hassabis said people must keep control and AI should be a tool for science, not an autonomous entity. MI6 chief Blaise Metreweli said the frontier labs' pledge to keep human supervision \"needs to be made **concrete**.\""
       ]
     }
   ],
@@ -99,7 +94,7 @@
     },
     {
       "source": 1,
-      "text": "Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke at the Doha Forum on Saturday. She said the frontier labs' pledge to keep human supervision 'needs to be made concrete'."
+      "text": "Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke at the Doha Forum on Saturday. TNW: 'The frontier labs' pledge to keep human supervision \"needs to be made concrete\".' In a separate passage she pointed to the King's Dumfries House Principles, published on Friday."
     }
   ],
   "sources": [
@@ -113,17 +108,17 @@
     },
     {
       "outlet": "The Next Web",
-      "title": "MI6 chief wants crisis hotlines with China and AI testing before release",
+      "title": "MI6 chief asks AI labs for pre-release testing and China hotlines",
       "date": "Dec 5, 2026",
       "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release"
     }
   ],
-  "caption": "King Charles III just hosted Google, Microsoft, Nvidia, OpenAI and Anthropic at Buckingham Palace for the Dumfries House Principles, a ten-point AI code.\n\nThe code is about keeping humans in control of AI. But heise online reports it is not legally binding.\n\n→ Presented Friday; drafted by the nonprofit Ditchley Foundation after the King's September summit at Dumfries House in Scotland\n→ People should always be able to appeal to a human on serious decisions, such as in health care, justice and education\n→ MI6's chief says the pledge on human oversight \"needs to be made concrete\"\n\nIs a pledge enough without a law behind it?\n\nSource: heise online, \"10 AI principles: Tech companies pledge human control at King Charles's event\" (in German), Dec 5, 2026; The Next Web, \"MI6 chief wants crisis hotlines with China and AI testing before release\", Dec 5, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "caption": "King Charles III just hosted AI leaders including Google, Microsoft, Nvidia, OpenAI and Anthropic at Buckingham Palace for the Dumfries House Principles, a ten-point AI code.\n\nThe code is about keeping humans in control of AI. But heise online reports it is not legally binding.\n\n→ Presented Friday; drafted by the nonprofit Ditchley Foundation after the King's September summit at Dumfries House in Scotland\n→ People should always be able to appeal to a human on serious decisions, such as in health care, justice and education\n→ Blaise Metreweli, chief of Britain's spy agency MI6, says the frontier labs' pledge to keep human supervision \"needs to be made concrete\"\n\nIs a pledge enough without a law behind it?\n\nSource: heise online, \"10 AI principles: Tech companies pledge human control at King Charles's event\" (in German), Dec 5, 2026; The Next Web, \"MI6 chief asks AI labs for pre-release testing and China hotlines\", Dec 5, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
   "hashtags": [
     "#AINews",
     "#OpenAI",
     "#DumfriesHousePrinciples",
     "#AIPolicy"
   ],
-  "threads_caption": "King Charles III hosted Google, Microsoft, Nvidia, OpenAI and Anthropic at Buckingham Palace for the ten Dumfries House Principles on keeping humans in control of AI.\n\nHeise says it is not legally binding.\n\nSource: heise online, \"10 AI principles: Tech companies pledge human control at King Charles's event\" (in German). #AIPolicy"
+  "threads_caption": "King Charles III hosted AI leaders including Google, Microsoft, Nvidia, OpenAI and Anthropic at Buckingham Palace for the ten Dumfries House Principles on keeping humans in control of AI.\n\nHeise says it is not legally binding.\n\nSource: heise online, \"10 AI principles: Tech companies pledge human control at King Charles's event\" (in German). #AIPolicy"
 }
