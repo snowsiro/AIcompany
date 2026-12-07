@@ -1,0 +1,142 @@
+{
+  "id": "2026-12-07-evening-openeurollm-prelude",
+  "date": "2026-12-07",
+  "category": "RESEARCH",
+  "status": "draft",
+  "korean_refs": [],
+  "cover": {
+    "tag": "EUROPE AI · RESEARCH",
+    "headline": [
+      "OPEN AI IS MORE",
+      "THAN **WEIGHTS**"
+    ],
+    "hook_options": [
+      [
+        "OPEN AI IS MORE",
+        "THAN **WEIGHTS**"
+      ],
+      [
+        "EUROPE'S **OPEN** AI",
+        "SHOWS ITS WORK"
+      ],
+      [
+        "EUROPE SHARES",
+        "ITS **9B** AI MODEL"
+      ],
+      [
+        "**1,024** GPUS BUILT",
+        "EUROPE'S OPEN AI"
+      ]
+    ],
+    "hook_types": [
+      "myth-flip",
+      "claim",
+      "number",
+      "number"
+    ],
+    "hook_type": "myth-flip",
+    "hook_pick_reason": "The myth-flip is fully backed by slides 1-2: heise says that unlike many open models, OpenEuroLLM publishes training code and logs next to the weights, and training data too, though not yet in full. Slide 2 states that limit. The claim option is similar but 'shows its work' promises more than the incomplete data release. The number options are supported (9 billion parameters, 1,024 GPUs) but weaker. No hook says 'first fully open European model': heise's article does not say that, it calls Prelude 9B the project's first language model. No reader-impact hook: the article describes a base model for research and developers, not a chatbot, and states no effect on ordinary readers.",
+    "image_prompt": "Cinematic wide shot of a glass-walled European supercomputer hall at dusk, endless rows of server racks with an open hatch on the central rack revealing a glowing golden core and spools of light threads unwinding across the floor, cool blue haze, volumetric light, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The release",
+      "title": "Europe's open AI project ships its first model",
+      "body": [
+        "OpenEuroLLM, a European project building open multilingual AI models, has released **Prelude 9B**, its first language model. It has 9 billion parameters and was trained on data in 35 languages, heise online reports."
+      ]
+    },
+    {
+      "kicker": "What is open",
+      "title": "More than the weights are public",
+      "body": [
+        "Unlike many open models, OpenEuroLLM publishes the **training code and logs** along with the weights, plus intermediate checkpoints. Training data is shared too, but **not yet in full**. The licence is Apache 2.0, which allows commercial use."
+      ]
+    },
+    {
+      "kicker": "The build",
+      "title": "1,024 GPUs on an Italian supercomputer",
+      "body": [
+        "Training ran on **1,024 GPUs** of Leonardo, a supercomputer run by CINECA, an Italian computing centre in Bologna. Prelude saw about 10 trillion tokens, and its context window grew from 4,096 to roughly 262,000 tokens."
+      ]
+    },
+    {
+      "kicker": "The mix",
+      "title": "Mostly English, maths and code",
+      "body": [
+        "Despite its European focus, **80%** of the training data is English text, maths and code. The other 20% covers the remaining languages. In its own benchmarks, the consortium rates Prelude among the strongest open models on multilingual tasks."
+      ]
+    },
+    {
+      "kicker": "The money",
+      "title": "EU money behind it, and a goal",
+      "body": [
+        "At its February 2025 launch, the project had 20 partners and a budget of **EUR 37.4M**, of which EUR 20.6M came from the EU's Digital Europe programme. The aim: make Europe less dependent on non-European AI providers."
+      ]
+    },
+    {
+      "kicker": "The catch",
+      "title": "A base model, not a chatbot",
+      "body": [
+        "Prelude is a **base model**: it only predicts the likely next token of a text. It is not yet trained to follow instructions, and the consortium advises against using it as a chatbot. A post-trained version is due **in the coming weeks**."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "OpenEuroLLM released its first language model, Prelude 9B, with nine billion parameters, trained on data from 35 languages (heise online)."
+    },
+    {
+      "source": 0,
+      "text": "Unlike many other open language models, OpenEuroLLM publishes training code and training logs in addition to the model weights, and also provides training data, though not yet completely."
+    },
+    {
+      "source": 0,
+      "text": "It also publishes intermediate training checkpoints. The release is under the Apache 2.0 licence, which also allows commercial use. Training data from the final phase is still being prepared and is to follow."
+    },
+    {
+      "source": 0,
+      "text": "Training used 1,024 GPUs of the Leonardo supercomputer, operated by CINECA in Bologna. Prelude was trained on about ten trillion (10 trillion) tokens. The context window was extended from 4,096 to about 262,000 tokens."
+    },
+    {
+      "source": 0,
+      "text": "English text, maths and code make up 80 percent of the training data; the other 20 percent is spread over the other languages."
+    },
+    {
+      "source": 0,
+      "text": "In its own benchmarks, the consortium counts Prelude among the strongest tested open models on multilingual tasks (consortium claim, per heise; not independently checked)."
+    },
+    {
+      "source": 0,
+      "text": "At the project's presentation in February 2025, the consortium initially had 20 European research institutions, companies and supercomputing centres. Total budget was EUR 37.4 million, of which EUR 20.6 million came from the EU's Digital Europe programme. The article gives no dollar rate, so the cards show euro only."
+    },
+    {
+      "source": 0,
+      "text": "The consortium's goal is a family of open multilingual AI models and making Europe less dependent on non-European AI providers."
+    },
+    {
+      "source": 0,
+      "text": "Prelude 9B is a pure base model trained to predict the most likely next token. Post-training for following instructions and safety is still pending, and the consortium advises against using it as a chatbot in its current form. A post-trained version is planned in the coming weeks."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "heise online",
+      "title": "OpenEuroLLM veröffentlicht erstes offenes KI-Sprachmodell",
+      "title_en": "OpenEuroLLM releases first open AI language model",
+      "language": "German",
+      "date": "Dec 7, 2026",
+      "url": "https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html"
+    }
+  ],
+  "caption": "OpenEuroLLM just released Prelude 9B, its first AI language model, and published more than the weights, heise online reports.\n\nThe European project, partly funded by the EU, also shares training code and logs. Training data is shared too, but not yet in full. Prelude is a base model, not a chatbot, and a post-trained version is due in the coming weeks.\n\n→ 9 billion parameters, trained on data in 35 languages\n→ Trained on 1,024 GPUs of the Leonardo supercomputer in Bologna\n→ Apache 2.0 licence allows commercial use\n\nIs publishing the training process what makes an AI model truly open?\n\nSource: heise online, \"OpenEuroLLM releases first open AI language model\" (in German), Dec 7, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#OpenEuroLLM",
+    "#OpenSourceAI",
+    "#EuropeAI"
+  ],
+  "threads_caption": "OpenEuroLLM released Prelude 9B, its first language model, and shares training code and logs along with the weights. Training data is shared too, but not yet in full.\n\nIt is a base model, not a chatbot; a post-trained version is due in the coming weeks.\n\nSource: heise online, \"OpenEuroLLM releases first open AI language model\" (in German). #OpenEuroLLM"
+}
