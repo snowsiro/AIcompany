@@ -7,8 +7,8 @@
   "cover": {
     "tag": "EUROPE AI · RESEARCH",
     "headline": [
-      "OPEN AI IS MORE",
-      "THAN **WEIGHTS**"
+      "EUROPE SHARES",
+      "ITS **9B** AI MODEL"
     ],
     "hook_options": [
       [
@@ -34,8 +34,8 @@
       "number",
       "number"
     ],
-    "hook_type": "myth-flip",
-    "hook_pick_reason": "The myth-flip is fully backed by slides 1-2: heise says that unlike many open models, OpenEuroLLM publishes training code and logs next to the weights, and training data too, though not yet in full. Slide 2 states that limit. The claim option is similar but 'shows its work' promises more than the incomplete data release. The number options are supported (9 billion parameters, 1,024 GPUs) but weaker. No hook says 'first fully open European model': heise's article does not say that, it calls Prelude 9B the project's first language model. No reader-impact hook: the article describes a base model for research and developers, not a chatbot, and states no effect on ordinary readers.",
+    "hook_type": "number",
+    "hook_pick_reason": "The number hook is the clearest for a global reader: it names Europe and a number (9B) and avoids the jargon 'weights' and the 'OPEN AI' misread as OpenAI. It is fully backed by slides 1-2: OpenEuroLLM released Prelude 9B (9 billion parameters) and shares code, logs and checkpoints, with data not yet in full. It does not claim 'first fully open' (heise's article does not say that) or 'shows its work' (data is incomplete). The myth-flip option is distinctive but uses jargon and can be misread as OpenAI. No reader-impact hook: the article describes a base model for research and developers, not a chatbot, and states no effect on ordinary readers.",
     "image_prompt": "Cinematic wide shot of a glass-walled European supercomputer hall at dusk, endless rows of server racks with an open hatch on the central rack revealing a glowing golden core and spools of light threads unwinding across the floor, cool blue haze, volumetric light, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
     "image_url": ""
   },
@@ -65,7 +65,7 @@
       "kicker": "The mix",
       "title": "Mostly English, maths and code",
       "body": [
-        "Despite its European focus, **80%** of the training data is English text, maths and code. The other 20% covers the remaining languages. In its own benchmarks, the consortium rates Prelude among the strongest open models on multilingual tasks."
+        "Despite its European focus, **80%** of the training data is English text, maths and code. The other 20% covers the remaining languages. In its own benchmarks, the consortium rates Prelude among the strongest open models it tested on multilingual tasks."
       ]
     },
     {
