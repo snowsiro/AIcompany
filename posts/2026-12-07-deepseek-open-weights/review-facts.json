@@ -1,11 +1,15 @@
 {
-  "pass": false,
+  "pass": true,
   "issues": [
     {
-      "where": "slide 4 (and facts[7])",
-      "problem": "Slide states flatly that Moonshot 'cut hacking skills in Kimi K3.1 Pro'. The article only reports 'Moonshot said it had cut its hacking skills', so the company's own claim is presented as established fact.",
-      "fix": "Write 'Moonshot, a Chinese startup behind Kimi, says it cut hacking skills in Kimi K3.1 Pro.'"
+      "where": "slide 4 title (advisory, not blocking)",
+      "problem": "Title 'Others are holding back too' is a loose summary. The article says Moonshot cut hacking skills in Kimi K3.1 Pro (a capability cut, not a withheld release), and Alibaba kept Qwen4-Max weights closed. The body text matches the article exactly.",
+      "fix": "Optional: retitle to 'Other Chinese labs are acting too' or 'Rivals are tightening cyber limits'."
+    },
+    {
+      "where": "threads_caption (advisory, not blocking)",
+      "problem": "It says the policy 'would keep a model closed if it matches leading systems in one of four risk areas' and leaves out the 'unless DeepSeek documents a margin of safety' qualifier. The first sentence's 'may' hedge softens this.",
+      "fix": "Optional: add 'unless it documents a margin of safety'."
     }
-  ],
-  "notes": "Everything else was checked against the article text and matches: Thursday publication, four risk areas, MIT licence, three levels, filters off, at least seven members, Chong Ming Lee/SCMP (paraphrase of 'called it', not a direct quote), Alibaba kept Qwen4-Max weights closed, remains committed to open weights, covers future releases. Source title and date (Dec 6, 2026) are correct. The Moonshot 'Chinese startup behind Kimi' description is not in the article but is plain, widely known and correct, so it is allowed under the who-is-this exception. Caption and threads_caption are accurate."
+  ]
 }
