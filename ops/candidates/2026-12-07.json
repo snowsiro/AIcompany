@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-07",
+ "run": "morning",
+ "candidates": [
+  {
+   "title": "OpenAI and Anthropic say the weaknesses their AI found in internet cryptography are no immediate threat",
+   "repeat_of_recent_posts": false,
+   "note": "OpenAI posted 12-04 (California deal) and Anthropic 12-04 mention; different topic. Bitcoin fell to ~3-year low per Reuters headline (not fetched). Also covered by Reuters, The Verge, Nikkei Asia, ZDNet Korea, Der Standard, AI Times (headlines only, originals blocked or not fetched).",
+   "reference_posts": [
+    {
+     "username": "prompt_what",
+     "url": "https://www.instagram.com/p/Dgmy6mzkSAJ/",
+     "multiple": 4.2,
+     "note": "weekly roundup, covers crypto + AI music"
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+     "date": "2026-12-05",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "Labs told NSA they could plausibly break encryption with more compute",
+     "date": "2026-12-06",
+     "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "OpenAI and Anthropic released a joint statement saying researchers at both companies had 'separately found weaknesses in some of the cryptography that protects the internet.'",
+     "article": 0
+    },
+    {
+     "fact": "They said the weaknesses 'are in the underlying mathematics and have always existed' and 'aren't an immediate threat to the public.'",
+     "article": 0
+    },
+    {
+     "fact": "They said they have 'restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.'",
+     "article": 0
+    },
+    {
+     "fact": "They support the government's call to speed up the move to post-quantum cryptography, whose new standards 'rely on different math principles that do not share the same weaknesses.'",
+     "article": 0
+    },
+    {
+     "fact": "Cloudflare CEO Matthew Prince's since-deleted post fueled speculation, followed by a widespread sell-off of Bitcoin and other cryptocurrencies.",
+     "article": 0
+    },
+    {
+     "fact": "The NSA, with other security agencies, said recent advancements 'do not present an immediate and widespread threat' to existing cryptography.",
+     "article": 0
+    },
+    {
+     "fact": "Axios reported the labs told the US government their AI was making far faster progress than expected on the maths that could help break encryption; the labs have not cracked encryption, they believe they plausibly could with enough computing power (TNW has not independently verified the report).",
+     "article": 1
+    },
+    {
+     "fact": "The NSA told national security systems on 2 December to adopt post-quantum encryption immediately.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "YouTube stops paying subscription royalties to fully AI-made music",
+   "repeat_of_recent_posts": false,
+   "note": "Also Verge, heise, Der Standard (Verge blocked). Google-owned; Google posted Gemini 4 on 12-02 (different topic).",
+   "reference_posts": [
+    {
+     "username": "prompt_what",
+     "url": "https://www.instagram.com/p/DgmjNJtEb45/",
+     "multiple": 2.1
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "YouTube says AI music was 'pulling money away from human artists'",
+     "date": "2026-12-06",
+     "url": "https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+     "date": "2026-12-05",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "YouTube has stopped paying subscription royalties for music made entirely by AI; fully AI songs can still earn advertising money.",
+     "article": 0
+    },
+    {
+     "fact": "The change was announced Friday in a blog post by Waleed Diab, YouTube's global head of recorded music business development.",
+     "article": 0
+    },
+    {
+     "fact": "Diab told the FT: 'We noticed a huge influx of . . . low-effort music coming into the platform. It was pulling market share and money away from human artists.'",
+     "article": 0
+    },
+    {
+     "fact": "Musicians who use AI to help write or produce songs can still earn subscription royalties.",
+     "article": 0
+    },
+    {
+     "fact": "A new tool scans YouTube for AI-generated content that copies the voice of a participating artist; the artist can request removal or leave it up.",
+     "article": 0
+    },
+    {
+     "fact": "YouTube paid the music industry more than $8bn in royalties in the year to June 2025, per the FT.",
+     "article": 0
+    },
+    {
+     "fact": "Tidal stopped paying royalties for fully AI tracks in July and will ban them from 9 December.",
+     "article": 0
+    },
+    {
+     "fact": "YouTube is not removing AI songs; Diab: 'Our philosophy is not to de-platform or remove content entirely, but to provide guardrails.'",
+     "article": 0
+    },
+    {
+     "fact": "YouTube said in October it has more than 150 million Music and Premium subscribers, Variety noted.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "DeepSeek may stop open-sourcing its most powerful models under a new safety policy",
+   "repeat_of_recent_posts": false,
+   "note": "DeepSeek posted 2026-11-09 (harness) - different topic, 28 days ago. China angle. Bloomberg and SCMP originals not fetched.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "DeepSeek may stop sharing open weights for its most powerful models",
+     "date": "2026-12-06",
+     "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "DeepSeek's new safety policy, published Thursday, holds back any model that matches the world's leading systems in one of four risk areas; it stays closed unless DeepSeek documents a margin of safety.",
+     "article": 0
+    },
+    {
+     "fact": "The four areas are cyberattacks, chemical and biological threats, harmful manipulation of people, and AI escaping human control.",
+     "article": 0
+    },
+    {
+     "fact": "Until now DeepSeek has published model weights and inference code under the MIT licence.",
+     "article": 0
+    },
+    {
+     "fact": "The policy sorts each new model into three levels, judged separately in each risk area.",
+     "article": 0
+    },
+    {
+     "fact": "DeepSeek will test every open-weight candidate with its online safety filters switched off.",
+     "article": 0
+    },
+    {
+     "fact": "Its AI Technology Ethics Committee needs at least seven members.",
+     "article": 0
+    },
+    {
+     "fact": "SCMP's Chong Ming Lee called it the first formal framework of its kind from a Chinese AI developer.",
+     "article": 0
+    },
+    {
+     "fact": "DeepSeek says it remains committed to open weights; the policy covers future releases and does not say it will pull existing models.",
+     "article": 0
+    },
+    {
+     "fact": "Moonshot said it had cut hacking skills in Kimi K3.1 Pro, and Alibaba kept Qwen4-Max weights closed.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "OpenAI claims its model disproved the smooth 4D Poincare conjecture",
+   "repeat_of_recent_posts": false,
+   "note": "Source Korean (AI Times) quoting Nature; Nature original not fetched. Claim is unverified by mathematicians; OpenAI itself flags possible errors.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI Times (Korea)",
+     "title": "OpenAI claims disproof of the '4D Poincare conjecture'; Nature calls it a top math result (Korean)",
+     "date": "2026-12-07",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218169"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "OpenAI says an unreleased AI model disproved the smooth 4D Poincare conjecture, a maths problem unsolved for over 60 years.",
+     "article": 0
+    },
+    {
+     "fact": "On the 4th (US time) OpenAI added six papers and proof materials to its public maths repository, OpenAI/math.",
+     "article": 0
+    },
+    {
+     "fact": "The model gave counterexamples via two approaches, knot theory and gauge theory, showing infinitely many spaces topologically like the standard 4D sphere but with different smooth structure ('exotic four-spheres').",
+     "article": 0
+    },
+    {
+     "fact": "Nature listed it with the Riemann hypothesis and Navier-Stokes among the most important AI maths results this year.",
+     "article": 0
+    },
+    {
+     "fact": "Materials include a Lean 4 formalization, but it covers only the core disproof, and OpenAI states the public materials may contain errors; independent verification has only begun.",
+     "article": 0
+    },
+    {
+     "fact": "Per Nature, Anthropic obtained similar results on the same problem but did not publish them.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI has used an unnamed internal reasoning model on about 4,000 open maths problems, about 3 hours of ChatGPT Pro-level compute per result on average, with 736 papers released so far.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Six AI labs agree to hire external safety auditors by 31 December",
+   "repeat_of_recent_posts": false,
+   "note": "Mentions Nvidia, OpenAI, Anthropic among six; Nvidia posted 12-05 (different topic). US-focused, policy.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "White House says AI labs will hire auditors to 'monitor model safety'",
+     "date": "2026-12-06",
+     "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "The six companies that signed the White House's AI accord agreed to hire external safety auditors by 31 December: SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic.",
+     "article": 0
+    },
+    {
+     "fact": "They also set deadlines for safety teams, internal controls and board reviews.",
+     "article": 0
+    },
+    {
+     "fact": "Semafor reported the deadlines Thursday; the White House then published the commitments on X.",
+     "article": 0
+    },
+    {
+     "fact": "The September accord set out four commitments but gave no dates.",
+     "article": 0
+    },
+    {
+     "fact": "The accord is still voluntary; Semafor reported there are no clear repercussions for a company that misses a date.",
+     "article": 0
+    },
+    {
+     "fact": "Bloomberg reported no date was set for any audit to be completed.",
+     "article": 0
+    },
+    {
+     "fact": "Miles Brundage of AVERI: 'Besides audits not being required under US law, there's nothing to really audit companies against.'",
+     "article": 0
+    },
+    {
+     "fact": "Companies will coordinate compliance through the Frontier Model Forum, an industry group.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Bill Gates asks Congress for seven AI steps in its first 100 days",
+   "repeat_of_recent_posts": false,
+   "note": "US policy; Microsoft co-founder (named person, no photo).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Bill Gates wants Congress to vet AI models and favour hiring people",
+     "date": "2026-12-06",
+     "url": "https://thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "In an open letter published Friday, Gates set out seven steps for the incoming US Congress's first 100 days, starting in January.",
+     "article": 0
+    },
+    {
+     "fact": "His list includes tax rules that favour hiring people over automation and safety checks on the most advanced models before release.",
+     "article": 0
+    },
+    {
+     "fact": "He also wants a single federal office for AI policy and rules for AI companions used by children.",
+     "article": 0
+    },
+    {
+     "fact": "'With AI, my feelings are different,' Gates wrote about wanting technology to go fast.",
+     "article": 0
+    },
+    {
+     "fact": "Frontier developers would share evaluations with the government before releasing their most advanced models; Gates does not want a ban on free or customisable models.",
+     "article": 0
+    },
+    {
+     "fact": "He wants an international framework, including some cooperation with China, by the time Trump hosts next year's G7.",
+     "article": 0
+    },
+    {
+     "fact": "At the Axios AI+ Summit Gates said: 'This is a replacement for human cognition.'",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Nadella: AI is already good enough for much office work, so match model to task value",
+   "repeat_of_recent_posts": false,
+   "note": "Weaker; essay-based.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Satya Nadella's two frontiers of intelligence essay turns to AI costs",
+     "date": "2026-12-06",
+     "url": "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Nadella published the essay 'The Two Frontiers of Intelligence' on LinkedIn on Sunday.",
+     "article": 0
+    },
+    {
+     "fact": "'The question is not how much intelligence we can bring to a task, but how much intelligence the task is worth.'",
+     "article": 0
+    },
+    {
+     "fact": "Unilever built a trade claims system on a frontier model, then tuned open-weight models that matched those results at a fraction of the cost.",
+     "article": 0
+    },
+    {
+     "fact": "GitHub's Copilot Fusion, which combines several models, was ranked first by Artificial Analysis on its coding agent index last week, Nadella wrote.",
+     "article": 0
+    },
+    {
+     "fact": "'The last time I picked a model was never.'",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft is not one of the six companies that signed the September White House accord.",
+     "article": 0
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "unreadable": [
+   "Reuters, The Verge, Yonhap (HTTP 403)",
+   "Korea gov't free paid AI for university students (Yonhap only, dropped)",
+   "Anthropic Scion/git story (AI Times) dropped: based on Anthropic's 13 Oct blog, not new"
+  ],
+  "ig": "no IG token; reference.json used"
+ }
+}

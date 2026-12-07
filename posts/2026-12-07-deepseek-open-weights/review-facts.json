@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "issues": [
+    {
+      "where": "slide 4 title (advisory, not blocking)",
+      "problem": "Title 'Others are holding back too' is a loose summary. The article says Moonshot cut hacking skills in Kimi K3.1 Pro (a capability cut, not a withheld release), and Alibaba kept Qwen4-Max weights closed. The body text matches the article exactly.",
+      "fix": "Optional: retitle to 'Other Chinese labs are acting too' or 'Rivals are tightening cyber limits'."
+    },
+    {
+      "where": "threads_caption (advisory, not blocking)",
+      "problem": "It says the policy 'would keep a model closed if it matches leading systems in one of four risk areas' and leaves out the 'unless DeepSeek documents a margin of safety' qualifier. The first sentence's 'may' hedge softens this.",
+      "fix": "Optional: add 'unless it documents a margin of safety'."
+    }
+  ]
+}

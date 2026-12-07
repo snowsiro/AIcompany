@@ -1,0 +1,128 @@
+{
+  "id": "2026-12-07-deepseek-open-weights",
+  "date": "2026-12-07",
+  "category": "POLICY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "CHINA AI · POLICY",
+    "headline": [
+      "DEEPSEEK **MAY**",
+      "CLOSE ITS TOP AI"
+    ],
+    "hook_options": [
+      [
+        "DEEPSEEK **MAY**",
+        "CLOSE ITS TOP AI"
+      ],
+      [
+        "**4** RISKS COULD",
+        "LOCK DEEPSEEK AI"
+      ],
+      [
+        "DEEPSEEK'S **OPEN**",
+        "RULE HAS A LIMIT"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "number",
+      "myth-flip"
+    ],
+    "hook_type": "claim",
+    "hook_pick_reason": "The claim keeps the 'may' hedge from the article's headline and is fully backed by slides 1-3: the policy holds back a model that matches the world's leading systems in a risk area unless DeepSeek documents a margin of safety. The number option is supported (four risk areas, slide 2) but 'lock' sounds firmer than the policy and the count is less striking than the open-weights shift. The myth-flip option is supported by slide 1 (MIT licence so far) and slide 5 (DeepSeek says it stays committed to open weights), but 'rule' is vague. No hook says DeepSeek 'will stop' or 'ends' open weights. No reader-impact hook: the article describes a policy for future DeepSeek releases and states no effect on ordinary readers.",
+    "image_prompt": "Cinematic wide shot of a vast dark vault at night, a huge glowing golden lattice sphere half enclosed behind heavy translucent glass doors that are slowly sliding shut, thin beams of light still streaming out through the gap into deep blue haze, volumetric light, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The shift",
+      "title": "DeepSeek may stop sharing its strongest models",
+      "body": [
+        "DeepSeek, a Chinese AI lab, has published model weights under the MIT licence, a permissive open licence, until now. Its new safety policy, published Thursday, could keep its **most powerful models closed**, The Next Web reports."
+      ]
+    },
+    {
+      "kicker": "The trigger",
+      "title": "Four risk areas decide it",
+      "body": [
+        "A model that matches the world's leading systems in one of **four risk areas** is held back: cyberattacks, chemical and biological threats, harmful manipulation of people, and AI escaping human control. It stays closed unless DeepSeek documents a margin of safety."
+      ]
+    },
+    {
+      "kicker": "The process",
+      "title": "Three levels, filters off, a committee",
+      "body": [
+        "Each new model is sorted into **three levels**, judged separately in each risk area. Open-weight candidates are tested with DeepSeek's online safety filters **switched off**. Its AI ethics committee needs at least seven members."
+      ]
+    },
+    {
+      "kicker": "The context",
+      "title": "Others are holding back too",
+      "body": [
+        "As SCMP's Chong Ming Lee put it, via TNW, this is the first formal framework of its kind from a Chinese AI developer. Moonshot, a Chinese startup behind Kimi, says it cut hacking skills in Kimi K3.1 Pro. Alibaba kept Qwen4-Max weights closed."
+      ]
+    },
+    {
+      "kicker": "The balance",
+      "title": "DeepSeek says it is still committed to open",
+      "body": [
+        "DeepSeek says it **remains committed to open weights**. The policy covers future releases and does not say it will pull existing models. Whether a top model ends up closed depends on how DeepSeek applies it."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "DeepSeek's new safety policy, published Thursday, holds back any model that matches the world's leading systems in one of four risk areas; the model stays closed unless DeepSeek documents a margin of safety (The Next Web)."
+    },
+    {
+      "source": 0,
+      "text": "The four risk areas are cyberattacks, chemical and biological threats, harmful manipulation of people, and AI escaping human control."
+    },
+    {
+      "source": 0,
+      "text": "Until now DeepSeek has published model weights and inference code under the MIT licence."
+    },
+    {
+      "source": 0,
+      "text": "The policy sorts each new model into three levels, judged separately in each risk area. The article as briefed does not give the level names, so the cards do not name them."
+    },
+    {
+      "source": 0,
+      "text": "DeepSeek will test every open-weight candidate with its online safety filters switched off."
+    },
+    {
+      "source": 0,
+      "text": "DeepSeek's AI Technology Ethics Committee needs at least seven members."
+    },
+    {
+      "source": 0,
+      "text": "SCMP's Chong Ming Lee called it the first formal framework of its kind from a Chinese AI developer (reported by The Next Web; attributed opinion, not independently checked)."
+    },
+    {
+      "source": 0,
+      "text": "Moonshot said it had cut its hacking skills in Kimi K3.1 Pro, and Alibaba kept Qwen4-Max weights closed (per The Next Web). Moonshot is described on the card as a Chinese AI startup behind Kimi."
+    },
+    {
+      "source": 0,
+      "text": "DeepSeek says it remains committed to open weights; the policy covers future releases and does not say it will pull existing models."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "DeepSeek may stop sharing open weights for its most powerful models",
+      "date": "Dec 6, 2026",
+      "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models"
+    }
+  ],
+  "caption": "DeepSeek may stop sharing the weights of its most powerful AI models, The Next Web reports.\n\nA new DeepSeek safety policy, published Thursday, would hold back any model that matches the world's leading systems in one of four risk areas, unless the company documents a margin of safety. DeepSeek says it remains committed to open weights, and the policy covers future releases.\n\n→ The four areas: cyberattacks, chemical and biological threats, harmful manipulation, AI escaping human control\n→ Open-weight candidates would be tested with online safety filters switched off\n→ As SCMP's Chong Ming Lee put it, via TNW, it is the first formal framework of its kind from a Chinese AI developer\n\nShould top AI models be open to everyone?\n\nSource: The Next Web, \"DeepSeek may stop sharing open weights for its most powerful models\", Dec 6, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#DeepSeek",
+    "#OpenWeights",
+    "#ChinaAI"
+  ],
+  "threads_caption": "DeepSeek may stop sharing the weights of its most powerful models. Its new safety policy would keep a model closed if it matches leading systems in one of four risk areas.\n\nDeepSeek says it stays committed to open weights; the policy covers future releases.\n\nSource: The Next Web, \"DeepSeek may stop sharing open weights for its most powerful models\". #DeepSeek"
+}

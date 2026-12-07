@@ -2,6 +2,21 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-07
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-06) 도달 2 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. **미병합 PR 확인**: 12-06 아침 글(PR #130)과 저녁 글(PR #131)이 draft로 열려 있고 main에 없음(지난 저녁 보고 참고). 이 런은 병합하지 않음
+3. 게시물: `2026-12-07-deepseek-open-weights` (CHINA AI · POLICY, 훅 "DEEPSEEK MAY CLOSE ITS TOP AI"). DeepSeek의 새 안전 정책으로 최상위 모델의 오픈 웨이트 공개가 중단될 수 있다는 보도. 소스 The Next Web 단일(Bloomberg·SCMP 인용, 원문 미확인), 모든 주장 "may"/출처 표기. 독자 영향 훅 없음(사유는 post.json)
+4. 검수: fact 1차 불합격(Moonshot 주장을 사실처럼 씀) → 수정 후 2차 통과, hook 8 통과, brand 통과. 재작업 1회. 참고: 슬라이드 4 제목 "Others are holding back too"가 약간 느슨함(차단 사항 아님)
+5. 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. 읽기 불가: Reuters, The Verge, Yonhap(403). 아시아·유럽 각도는 약함. 예비 주제 2건(OpenAI·Anthropic 암호 취약점, YouTube AI 음악)은 `posts/_backlog/`에 보관
+6. 참고: writer 서브에이전트가 `config/site.json`(제휴 목록)을 열람하려 했으나 권한 분류기가 거부함. 내용은 쓰이지 않음
+7. 렌더는 `npm ci` 후 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요. 브랜치는 시스템 지침에 따라 `claude/friendly-cori-6p6f0l`
+자세한 기록
+- 넘어온 ready 글 없음(main 기준). 월요일이라 주간 모음 없음
+- 아침 스캔이 main에 없어 morning-scan 수동 실행, 약 2분 내 도착. 후보 7개, 선정 점수 7~8
+
 ## [저녁 보고] 2026-12-06
 처리 1건 (ready 1) · 실패 0건
 결정할 일
