@@ -2,6 +2,18 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-07
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. **병합 필요**: 이 런은 PR 병합을 시도하지 않음(지난 저녁 런들에서 병합이 권한 분류기에 거부됨, 12-06 PR #130/#131 미병합 상태 유지 여부 확인 필요). 병합돼야 20:57 게시됨(20:57~23:00 사이면 publish.yml 수동 실행). 병합 전 render 체크가 끝나 reel.mp4 커밋이 PR에 있어야 함
+3. 게시물: `2026-12-07-evening-openeurollm-prelude` (EUROPE AI · RESEARCH, 훅 "EUROPE SHARES ITS 9B AI MODEL", 점수 8 = 글로벌 3 + 숫자 2 + 유럽 각도 3). OpenEuroLLM이 첫 언어 모델 Prelude 9B(90억 파라미터, 35개 언어, Apache 2.0)를 공개. 베이스 모델이며 챗봇용 아님 명시. 소스 heise online(독일어) 단일, 첫 게시 2026-12-07 10:11Z, 런 시작(18:16Z) 시점 약 8시간 경과(신선도 보너스 없음). 아침 DeepSeek/TNW와 다른 회사·매체. 독자 영향 훅 없음(사유는 post.json)
+4. 검수: fact 1차 불합격(슬라이드 4 "tested" 누락) , hook 1차 6점 불합격(전문용어 weights, OpenAI 오독) → 수정 후 2차 fact·brand 통과, hook 7 통과. 재작업 1회. 유로 금액은 기사에 환율이 없어 EUR만 표기
+5. 후보 신규 6 + 넘어온 7. 아침 스캔(13:07Z)이 오래돼 TNW 실시간 RSS 추가. Reuters·Verge·Yonhap 읽기 불가. 예비 주제(Gemini 4 가격 2배, Bloomsbury·Anthropic 합의금, Nvidia 등 에이전트 데이터 컨소시엄, IBM/MIT 37%)는 모두 TNW 단일 소스라 보류
+6. 렌더는 `npm ci` 후 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요. 브랜치는 시스템 지침에 따라 `daily/2026-12-07-evening` 대신 `claude/inspiring-darwin-y0s33r`
+자세한 기록
+- 넘어온 ready 글 없음(main 기준, 아침 DeepSeek 글 published), 월요일이라 주간 모음 없음
+
 ## [아침 보고] 2026-12-07
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-06) 도달 2 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
