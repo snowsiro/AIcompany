@@ -44,7 +44,7 @@
       "kicker": "The deal",
       "title": "SKT puts 40 Korean-chip servers to work",
       "body": [
-        "SK Telecom (SKT), Korea's largest mobile carrier, said it will deploy **40 RebelServer** AI servers in its AI data center. They run on Rebel100, the second-generation chip from Rebellions, a Korean AI chip startup."
+        "SK Telecom (SKT), a Korean telecom company, said it will deploy **40 RebelServer** AI servers in its AI data center. They run on Rebel100, the second-generation chip from Rebellions, a Korean AI chip company."
       ]
     },
     {
@@ -65,7 +65,7 @@
       "kicker": "The test",
       "title": "Checked on real-life scenarios",
       "body": [
-        "Before buying, SKT validated the servers with **K-Perf**, a Korean AI chip benchmark from the Telecommunications Technology Association (TTA). It simulates uses like chatbots and document search, not a chip's theoretical peak."
+        "SKT validated the servers with **K-Perf**, a Korean AI chip benchmark from the Telecommunications Technology Association (TTA). It simulates uses like chatbots and document search, not a chip's theoretical peak."
       ]
     },
     {
@@ -112,12 +112,12 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218206"
     }
   ],
-  "caption": "SK Telecom will deploy 40 servers built on Korean startup Rebellions' second-generation AI chip in its data center.\n\nThe speed and efficiency gains below are SKT's own figures, measured against Rebellions' first-generation server, not against Nvidia.\n\n→ Each RebelServer holds 8 Rebel100 cards; SKT says tokens per second are about 8x and power efficiency about 4.5x the older ATOM-Max server\n→ SKT validated them with K-Perf, a Korean benchmark that tests chatbot and document-search scenarios\n→ Uses: part of AI for All, in-house tax and accounting agents, AI security tools\n\nCan non-Nvidia chips run real AI services at scale?\n\nSource: AI Times, \"SKT adopts 40 domestic NPU 'RebelServers', to be used for 'AI for All'\" (in Korean) (Dec 8, 2026).\n\nFollow @ai.news.company for daily AI news.",
+  "caption": "SK Telecom will deploy 40 servers built on Korean AI chip company Rebellions' second-generation AI chip in its data center.\n\nThe speed and efficiency gains below are SKT's own figures, measured against Rebellions' first-generation server, not against Nvidia.\n\n→ Each RebelServer holds 8 Rebel100 cards; SKT says tokens per second are about 8x and power efficiency about 4.5x the older ATOM-Max server\n→ SKT validated them with K-Perf, a Korean benchmark that tests chatbot and document-search scenarios\n→ Uses: part of AI for All, in-house tax and accounting agents, AI security tools\n\nCan non-Nvidia chips run real AI services at scale?\n\nSource: AI Times, \"SKT adopts 40 domestic NPU 'RebelServers', to be used for 'AI for All'\" (in Korean) (Dec 8, 2026).\n\nFollow @ai.news.company for daily AI news.",
   "hashtags": [
     "#AINews",
     "#SKTelecom",
     "#Rebellions",
     "#KoreaAI"
   ],
-  "threads_caption": "SK Telecom will deploy 40 servers built on Korean startup Rebellions' second-generation AI chip.\n\nSKT says tokens per second are about 8x the first-generation server, by its own figures.\n\nSource: AI Times, \"SKT adopts 40 domestic NPU 'RebelServers', to be used for 'AI for All'\" (in Korean). #Rebellions"
+  "threads_caption": "SK Telecom will deploy 40 servers built on Korean AI chip company Rebellions' second-generation AI chip.\n\nSKT says tokens per second are about 8x the first-generation server, by its own figures.\n\nSource: AI Times, \"SKT adopts 40 domestic NPU 'RebelServers', to be used for 'AI for All'\" (in Korean). #Rebellions"
 }
