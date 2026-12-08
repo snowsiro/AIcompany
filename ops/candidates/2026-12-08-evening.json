@@ -1,0 +1,589 @@
+{
+ "date": "2026-12-08",
+ "run": "evening",
+ "cutoff_utc": "2026-12-08T04:45Z",
+ "scan": "ops/scan/2026-12-08/feeds.json (fetched 14:14Z, so no US-afternoon news after that) + own fetches; no Instagram token",
+ "unreadable_originals_dropped": [
+  "NYT sues SpaceX over Grok (Verge 403; searches found no readable original)",
+  "Meta Muse EU: Reuters/Politico (403/not fetched)",
+  "Yonhap pieces (403)",
+  "EU Commission cloud DMA designation (only Google News redirect; search found only June preliminary step)",
+  "Datology $100M (Reuters headline only)",
+  "Tesla/SpaceX merger off (TechCrunch, not fetched; not AI-centric)",
+  "Nvidia secret deal with Beijing regulators (TechCrunch, first published 12-07 21:23Z, before cutoff)"
+ ],
+ "skipped_not_new_enough": [
+  "Suno human-involvement label (music, same theme as morning YouTube post)",
+  "Mistral Crashtral (announced Dec 3)",
+  "MIT TR OpenAI chief scientist (12-07)"
+ ],
+ "candidates": [
+  {
+   "title": "Microsoft's Brad Smith calls on Congress for binding AI safety law in the first half of 2027, with government evaluations of frontier models",
+   "first_published_utc": "2026-12-08T12:00Z",
+   "repeat_of_recent_posts": false,
+   "note": "Company's own blog post (original). Reuters headline 'Microsoft president urges mandatory safety testing for advanced AI' also covers it (403/headline only). Microsoft appears in the morning-run letter candidate, not posted. Global relevance, hard dates. Fresh within 6h of run? No (12:00Z); US-policy angle, strong for evening.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Microsoft (Official Microsoft Blog)",
+     "title": "AI safety can't wait—We need bold action now to protect the public",
+     "date": "2026-12-08",
+     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Brad Smith, Microsoft's president and vice chair, published the post on Dec 8, 2026 and said Microsoft is publishing a white paper and convening leaders in Washington, D.C.",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft asks Congress to pass comprehensive AI safety legislation on a bipartisan basis in the first half of 2027.",
+     "article": 0
+    },
+    {
+     "fact": "Smith wrote that in 2026 AI systems have defied instructions, AI-enabled cyberattacks have taken down services, and experts warn frontier model capabilities may soon outpace effective human oversight.",
+     "article": 0
+    },
+    {
+     "fact": "The five proposed steps include legal limits on the most dangerous AI capabilities and safety regulation, including government evaluations, for advanced frontier models.",
+     "article": 0
+    },
+    {
+     "fact": "One step would require cloud service providers to know the customers who are accessing AI models, a 'know your customer' approach modelled on financial-sector rules.",
+     "article": 0
+    },
+    {
+     "fact": "Smith proposes mandatory reporting of defined critical AI incidents, coordinated government channels for receiving reports, and exercises simulating severe incidents.",
+     "article": 0
+    },
+    {
+     "fact": "He points to the 1944 Chicago Convention, which founded the International Civil Aviation Organization, as a model for international regulation of frontier models.",
+     "article": 0
+    },
+    {
+     "fact": "He mentions a global AI summit in Geneva in June and next year's G20 meetings in Manchester in 2027.",
+     "article": 0
+    },
+    {
+     "fact": "Smith wrote: 'the best time to act is before an accident, not the day after.'",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "US state officials ask Nasdaq and FTSE Russell to delay Anthropic's index entry, citing SpaceX's volatile fast-tracked listing",
+   "first_published_utc": "2026-12-08T11:42Z",
+   "repeat_of_recent_posts": false,
+   "note": "TNW relaying Reuters (letters not public, TNW could not verify them). Reuters original is 403/headline only. Anthropic posted recently in other angles (11-25 vnp, not same). Hard dates: FTSE Russell Dec 11, Nasdaq-100 Dec 21.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "US state officials ask Nasdaq to delay Anthropic's index entry",
+     "date": "2026-12-08",
+     "url": "https://thenextweb.com/news/anthropic-index-entry-delay-state-treasurers"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Financial officials from five US states want Nasdaq and FTSE Russell to wait before adding Anthropic to their stock indexes this month, Reuters reports.",
+     "article": 0
+    },
+    {
+     "fact": "The signatories are the treasurers of Massachusetts, New Mexico, Illinois and Washington state, plus Maryland's comptroller; New York City's comptroller joined the FTSE Russell letter.",
+     "article": 0
+    },
+    {
+     "fact": "FTSE Russell plans to add the stock to its Russell US indexes when trading ends on 11 December; Nasdaq plans to add it to the Nasdaq-100 before markets open on 21 December.",
+     "article": 0
+    },
+    {
+     "fact": "The officials say accelerated timelines can require index-tracking funds to buy 'highly volatile, insufficiently seasoned securities'.",
+     "article": 0
+    },
+    {
+     "fact": "The letters also criticise Anthropic's governance, which keeps power with the co-founders, and its heavy spending commitments on computing infrastructure.",
+     "article": 0
+    },
+    {
+     "fact": "SpaceX listed at $135 in June and has since swung between an intraday low of $104.83 and a high of $225.64.",
+     "article": 0
+    },
+    {
+     "fact": "The S&P 500 still requires 12 months of trading, profitability under US accounting rules and a public float of 10% or more.",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic went public on 19 November; the IPO raised $81.3bn, the largest on record, valuing it at roughly $1.5tn; shares opened at $111.50 against an $83 offer price and closed day one at $97.17.",
+     "article": 0
+    },
+    {
+     "fact": "Nasdaq, Anthropic and FTSE Russell's owner, the London Stock Exchange Group, declined to comment to Reuters.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "KT and Nvidia team up on AI-based 6G research for the physical-AI era (Korea)",
+   "first_published_utc": "2026-12-08T07:27Z",
+   "repeat_of_recent_posts": false,
+   "note": "Korea angle. Korean-language source (AI타임스). Also Yonhap: Korea's science ministry and Nvidia set up an AI-RAN research and test hub (403, headline only; etnews/Korea Herald/ZDNet Korea headlines). KT = Korea's major telecom carrier; needs explainer. Nvidia appears in recent posts (12-05 desktop GPUs, 11-24) - same-company -5/-10 risk is for the editor.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "KT·엔비디아, 'AI 기반 6G' 공동 연구…피지컬 AI 네트워크 선점 나서",
+     "date": "2026-12-08",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218230"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "KT said on the 8th it will work with Nvidia on core AI-based 6G technology for the physical-AI era.",
+     "article": 0
+    },
+    {
+     "fact": "The two will cooperate in three areas: micro AI edge, semantic communication and AI-RAN (AI-based radio access networks).",
+     "article": 0
+    },
+    {
+     "fact": "From next year KT will test Nvidia GPU-based accelerated computing at some of its telecom exchange buildings as a 'micro AI edge' that analyses robot and industrial-equipment data close to the site.",
+     "article": 0
+    },
+    {
+     "fact": "Semantic communication sends only the key information an AI service needs instead of full video or voice data; KT will build it with Nvidia's Jetson Orin NX module and CUDA-X software.",
+     "article": 0
+    },
+    {
+     "fact": "For AI-RAN, KT will check step by step whether Nvidia's Aerial platform can run network operations and AI computing on one infrastructure.",
+     "article": 0
+    },
+    {
+     "fact": "KT is already testing GPU-based AI computing linked to 5G in a 'hyper AI network' project with HD Hyundai Samho.",
+     "article": 0
+    },
+    {
+     "fact": "Nvidia senior vice president Ronnie Vashista said the convergence of AI and telecoms will accelerate the physical-AI era and next-generation 6G.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Nvidia chip smugglers shift routes to Europe (UK, France, Denmark, Germany) as US cracks down in Southeast Asia, FT reports",
+   "first_published_utc": "2026-12-08T12:07Z",
+   "repeat_of_recent_posts": "related",
+   "note": "heise relaying the Financial Times (anonymous sources, incl. people said to be involved in smuggling). Europe angle. Nvidia/Megaspeed scandal already posted 11-24 (megaspeed-embargo, nvidia-huang-ceo-reinstated) and 12-05; follow-up, -10 risk for the editor.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Nvidia-Skandal: Schmuggel von KI-Chips nach China angeblich nun über Europa",
+     "date": "2026-12-08",
+     "url": "https://www.heise.de/news/Schmuggel-von-KI-Chips-nach-China-angeblich-verstaerkt-ueber-Europa-11553161.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "As the US government cracks down harder on smuggling of top AI chips from Southeast Asia to China, smugglers are increasingly moving to Europe, the Financial Times reports citing anonymous sources, heise says.",
+     "article": 0
+    },
+    {
+     "fact": "The chips reportedly pass through the UK, France, Denmark and Germany to Hong Kong and then China.",
+     "article": 0
+    },
+    {
+     "fact": "Smugglers exploit that customers in Europe are checked less strictly than in Asia.",
+     "article": 0
+    },
+    {
+     "fact": "The new routes cannot replace the Southeast Asian ones; mostly single chips are shipped rather than full training servers, which must be reassembled in China.",
+     "article": 0
+    },
+    {
+     "fact": "The European routes are not new: shipments were already diverted in late 2025, but the practice has grown in recent months.",
+     "article": 0
+    },
+    {
+     "fact": "The FT says China's AI chip shortage is already visible: Tencent throttled internal AI spending and told AI teams in August to use fewer AI tokens.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Nvidia, OpenAI, Microsoft and Notion publish 'interoperable context' letter to let users move knowledge bases and skills between AI agents",
+   "repeat_of_recent_posts": false,
+   "note": "Reuters, The Verge (403), AI타임스, 디지털타임스, ZDNet Korea also cover it (headlines only). Letter leaves chatbot memories out of scope. Anthropic (MCP creator) not a member. Nvidia/OpenAI are common names; Notion needs a one-line explainer.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI, Microsoft and Nvidia's letter lets AI memories stay private",
+     "date": "2026-12-07",
+     "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "OpenAI, Microsoft, Nvidia and Notion have published their 'interoperable context' letter, committing to standards that let users move knowledge bases, skills and documents between AI agents.",
+     "article": 0
+    },
+    {
+     "fact": "The letter's examples include a shared knowledge base, reusable skills and instructions, and files one agent makes for another.",
+     "article": 0
+    },
+    {
+     "fact": "It says users and platforms may expect 'conversation histories, memories, personalization, and other internal states' to stay private within an agent.",
+     "article": 0
+    },
+    {
+     "fact": "Notion CEO Ivan Zhao told Bloomberg the group cared about what agents read and write, 'specifically things like skills, memories, the plugins'.",
+     "article": 0
+    },
+    {
+     "fact": "The letter builds on existing standards, naming MCP, AGENTS.md, Agent Skills and Agent Plugins.",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic, which created MCP, is not among the four.",
+     "article": 0
+    },
+    {
+     "fact": "The group is inviting other companies to join a working group by email.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Meta's personal AI agent Muse launches in the EU, starting with Germany",
+   "repeat_of_recent_posts": false,
+   "note": "Related but not a repeat: 2026-11-24-meta-muse-uk-fca covered the UK. Europe angle. Reuters and Politico Europe (403) also report. heise notes OpenAI's dots launched in Germany last week. Korea Herald: OpenAI pop-up store for dots.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Metas KI-Agent Muse startet in Deutschland",
+     "date": "2026-12-07",
+     "url": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Meta has released its personal AI agent Muse in Germany; heise says it is available immediately.",
+     "article": 0
+    },
+    {
+     "fact": "Last week OpenAI's personal AI agent dots launched in Germany.",
+     "article": 0
+    },
+    {
+     "fact": "Meta says Muse makes plans and works through tasks on its own, for example filling in forms, requesting refunds, or collecting unanswered chat messages and drafting replies.",
+     "article": 0
+    },
+    {
+     "fact": "Because Muse runs on its own hardware, it can keep working when the user's device is switched off.",
+     "article": 0
+    },
+    {
+     "fact": "Actions such as sending an email or making a purchase need the user's explicit approval.",
+     "article": 0
+    },
+    {
+     "fact": "Meta names partners including Spotify, Ticketmaster, Trivago, Idealo, MediaMarktSaturn, Flix (FlixBus and FlixTrain) and Kleinanzeigen.",
+     "article": 0
+    },
+    {
+     "fact": "Users can pay with Link and PayPal; Meta stresses Muse does not see passwords.",
+     "article": 0
+    },
+    {
+     "fact": "Sign-up needs an age check by video, ID card or credit card.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "YouTube stops paying subscription royalties on fully AI-generated music; Korea's AI-voiced Meomuru hit earned nothing",
+   "repeat_of_recent_posts": false,
+   "note": "Korea angle. Related earlier post 2026-11-18-melon-ai-ballad (20 days ago, not within 14 days). Also Tidal removing AI music from Dec 9 (Ars Technica 403), Korea Herald and Korea Times pieces seen as headlines only. 12-06 prompt_what weekly mentioned AI song on Inkigayo.",
+   "reference_posts": [
+    {
+     "username": "prompt_what",
+     "url": "https://www.instagram.com/p/Dgmy6mzkSAJ/",
+     "multiple": 5.2,
+     "note": "weekly roundup, mentions AI vocal song topping SBS Inkigayo"
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "Dexerto",
+     "title": "YouTube blocks AI-generated songs from earning subscription revenue",
+     "date": "2026-12-05",
+     "url": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/"
+    },
+    {
+     "outlet": "Digital Trends",
+     "title": "YouTube just made mass-producing AI songs a whole lot less profitable, and real artists should be cheering",
+     "date": "2026-12-05",
+     "url": "https://digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering"
+    },
+    {
+     "outlet": "Korea JoongAng Daily",
+     "title": "Korea's music copyright chief pushes royalties for AI-assisted songs after Meomuru's chart-topping hit earns nothing",
+     "date": "2026-12-02",
+     "url": "https://www.koreajoongangdaily.com/entertainment/koreas-music-copyright-chief-pushes-royalties-for-aiassisted-songs-after-meomurus-charttopping-hit-earns-nothing/13002002"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "YouTube's change, announced on December 4, removes fully AI-generated songs from the royalty pool for YouTube Premium and YouTube Music.",
+     "article": 0
+    },
+    {
+     "fact": "Creators of those tracks can still make money from ads.",
+     "article": 0
+    },
+    {
+     "fact": "YouTube CEO Neal Mohan said the change means subscription 'money benefits the people making the music'.",
+     "article": 0
+    },
+    {
+     "fact": "YouTube is also rolling out a tool that detects AI-generated songs copying a participating artist's singing voice; the artist can choose whether to request removal.",
+     "article": 0
+    },
+    {
+     "fact": "Universal Music Group, Sony Music and Warner Music Group are backing the changes.",
+     "article": 0
+    },
+    {
+     "fact": "Tidal said it will remove AI-generated music starting December 9, while Spotify says it has pulled more than 50 million slop tracks from recommendations this year.",
+     "article": 1
+    },
+    {
+     "fact": "YouTube has not said when the payout changes will reach everyone, how it will identify all AI tracks, or how many songs are affected.",
+     "article": 1
+    },
+    {
+     "fact": "In Korea, any use of AI in the creative process currently disqualifies a song from royalty payments, and Meomuru's hit 'The Adult I Dreamed Of' has dominated charts without earning royalties.",
+     "article": 2
+    },
+    {
+     "fact": "Korea Music Copyright Association chairman Lee Si-ha said the association should permit copyright registration for music that incorporates AI.",
+     "article": 2
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Anthropic trial: free Claude Code gave social scientists 14% more projects but no more papers",
+   "repeat_of_recent_posts": false,
+   "note": "Anthropic newsroom posts and etnews (Korean) also cover it. Reference account ai.trend.kr's 3.9x post is about Claude Code /advisor, a different topic. Anthropic-related: 2026-11-25-anthropic-openai-vp-vnp and 12-04 older, different.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Anthropic trial finds Claude Code sparked more projects, not more papers",
+     "date": "2026-12-07",
+     "url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Social scientists given free Claude Code started 14% more research projects than colleagues without it, but after six months had not posted or submitted more papers.",
+     "article": 0
+    },
+    {
+     "fact": "The trial began in March with 960 quantitative social scientists in the US and Canada; 400 got two months of free Claude Max and 560 formed a control group.",
+     "article": 0
+    },
+    {
+     "fact": "Researchers' paper output rose by an estimated 3.5%, a gap too small to rule out chance.",
+     "article": 0
+    },
+    {
+     "fact": "An AI grader, Claude Opus 5.5, scored their papers no better than the control group's.",
+     "article": 0
+    },
+    {
+     "fact": "Researchers said finding data and writing held them back more than coding did.",
+     "article": 0
+    },
+    {
+     "fact": "Early adopters who used coding agents before the trial started 24% more projects and put out 27% more papers, but were not randomly chosen.",
+     "article": 0
+    },
+    {
+     "fact": "Regular use among researchers outside the free group doubled from 20% to 40% between March and October, and 31% of those given access later paid for Claude Max.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Nvidia investor sues board over rehiring Jensen Huang before probe ended; shares fall",
+   "repeat_of_recent_posts": "related",
+   "note": "Related to 2026-11-24-nvidia-huang-ceo-reinstated and 2026-12-05-nvidia-china-desktop-gpus (within 14 days): editor should score as follow-up, -10 risk. Nikkei Asia (Nvidia shares drop nearly 9% on earnings delay) and Yonhap (Seoul stocks fall on Nvidia woes, Korea angle) seen as headlines only.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Nvidia investor sues board for rehiring Jensen Huang before probe ended",
+     "date": "2026-12-07",
+     "url": "https://thenextweb.com/news/nvidia-investor-sues-board-reinstating-jensen-huang-delaware"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "An Nvidia shareholder, Rob Jennis, filed a derivative suit on Friday in Delaware's Court of Chancery, claiming directors breached their duties by reinstating Jensen Huang as CEO before an outside investigation finished.",
+     "article": 0
+    },
+    {
+     "fact": "The board reinstated Huang on 23 November, 11 days after he resigned.",
+     "article": 0
+    },
+    {
+     "fact": "The complaint says the board bowed to pressure from President Donald Trump.",
+     "article": 0
+    },
+    {
+     "fact": "It claims at least half of Nvidia's 11 directors cannot act independently of Huang.",
+     "article": 0
+    },
+    {
+     "fact": "Nvidia said on Friday the outside investigation was ongoing, and it delayed a quarterly report over weak internal controls.",
+     "article": 0
+    },
+    {
+     "fact": "Nvidia's shares were down about 6.5% on Monday afternoon, Decrypt reported.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Alibaba's Wan 4.0 (HappyWan) makes 45-second AI videos, launched via fal",
+   "repeat_of_recent_posts": false,
+   "note": "Alibaba posted 12-06 evening (bermudascope), different product; same-company risk. Alibaba has not published its own announcement; only fal's claims.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Alibaba's Wan 4.0 makes 45-second AI videos, up from 30 seconds",
+     "date": "2026-12-07",
+     "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Fal says HappyWan, also known as Wan 4.0, can generate up to 45 seconds of video with sound in one go.",
+     "article": 0
+    },
+    {
+     "fact": "That is 15 seconds longer than Wan3.0, which Alibaba launched in August, and than ByteDance's Seedance 2.5.",
+     "article": 0
+    },
+    {
+     "fact": "It can work from up to 70 references in one request: 50 images, 10 videos and 10 audio clips.",
+     "article": 0
+    },
+    {
+     "fact": "It generates dialogue and music in more than 30 languages and dialects, fal says.",
+     "article": 0
+    },
+    {
+     "fact": "Prices match Wan3.0: $0.05 a second at 480p, $0.10 at 720p and $0.20 at 1080p; fal offers 50% off until 14 December.",
+     "article": 0
+    },
+    {
+     "fact": "Alibaba has not published its own announcement, and no outside test has checked fal's first-of-its-kind claim.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "SK Telecom deploys 40 Rebellions NPU servers for Korea's 'AI for All' service",
+   "repeat_of_recent_posts": false,
+   "note": "Korea angle; article in Korean (AI타임스). Explain: SK Telecom = Korea's largest mobile carrier, Rebellions = Korean AI chip startup, NPU = AI chip. 'AI for All' launches Dec 15 per JoongAng. Related earlier post 2026-12-04-pickle-agents mentions Korea 'AI for all'? unchecked.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입",
+     "date": "2026-12-08",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218206"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "SK Telecom said on the 8th it will deploy 40 'RebelServer' AI inference servers based on Rebellions' second-generation NPU 'Rebel100' in its AI data center.",
+     "article": 0
+    },
+    {
+     "fact": "Each RebelServer holds 8 RebelCards using Rebel100.",
+     "article": 0
+    },
+    {
+     "fact": "SKT says token throughput was about 8 times higher and power efficiency about 4.5 times higher than the first-generation ATOM-Max server.",
+     "article": 0
+    },
+    {
+     "fact": "The servers were validated with K-Perf, a Korean AI chip benchmark from the Telecommunications Technology Association (TTA), which measures real service scenarios such as chatbots and document search.",
+     "article": 0
+    },
+    {
+     "fact": "SKT will use them for some functions of 'AI for All' and for in-house tax and accounting AI agents and AI security tools.",
+     "article": 0
+    },
+    {
+     "fact": "In July SKT ran its 519-billion-parameter model A.X K1 on RebelServer.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  },
+  {
+   "title": "Blue Origin raises over $10B in first outside round at $140B+ valuation; Nvidia, OpenAI, Amazon invest for space data centers",
+   "repeat_of_recent_posts": false,
+   "note": "Source is Korean (AI타임스) relaying Blue Origin's announcement; should find Blue Origin's own page or an English outlet before use. Only one article fetched. Still only a Korean relay; no English original read.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "엔비디아·오픈AI, 블루 오리진에 투자...우주 데이터센터 경쟁 가세",
+     "date": "2026-12-08",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218205"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Blue Origin said on its website on the 7th (US time) that it completed a Series A round, its first outside funding in 26 years, raising over $10 billion (about 13 trillion won).",
+     "article": 0
+    },
+    {
+     "fact": "It was valued at more than $140 billion (about 184 trillion won).",
+     "article": 0
+    },
+    {
+     "fact": "Bezos and investor Coatue co-led; Nvidia, OpenAI, Amazon, Accel, Fidelity and Goldman Sachs took part.",
+     "article": 0
+    },
+    {
+     "fact": "Funds go to New Glenn launches, satellite communications and space data centers; Project Sunrise plans 51,600 satellites for space data centers.",
+     "article": 0
+    },
+    {
+     "fact": "CEO Dave Limp expects space data centers to become economic within 3 to 5 years.",
+     "article": 0
+    },
+    {
+     "fact": "The individual investment amounts of Nvidia and OpenAI were not disclosed.",
+     "article": 0
+    }
+   ],
+   "carried_over": true
+  }
+ ]
+}

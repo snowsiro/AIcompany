@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-08
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 병합·게시. 12-06 아침(#130)·12-07 저녁(#133) draft PR도 아직 열려 있음
+3. 게시물: `2026-12-08-evening-sk-telecom-rebellions-npu` (KOREA AI · INDUSTRY, 훅 "40 SERVERS RUN ON KOREAN CHIPS", 점수 8 = 글로벌 2 + 숫자 2 + 한국 각도 3). SK텔레콤이 리벨리온 Rebel100 기반 RebelServer 40대를 도입. 8배·4.5배는 SKT 주장(1세대 ATOM-Max 대비)으로 표기. 소스 AI타임스 단일(12-08, 한국어). 아침 YouTube 글과 다른 회사·매체. 독자 영향 훅 없음(사유는 post.json)
+4. 검수: fact 통과, hook 7 통과(커버 "RUN"은 현재형이나 기사는 "도입 예정"에 가까움, 차단 아님; "GO ON"이 더 정확), brand 통과. 재작업 0회
+5. 새 저녁 기사 중 6점 이상 없음 → 아침 후보 이월 사용. 스캔(feeds.json)이 14:14Z라 미국 오후 뉴스 없음. 예비: `posts/_backlog/2026-12-08-microsoft-ai-safety-law.md`(MS Brad Smith 안전법 요청, 점수 5). Reuters·Verge·Yonhap·Politico 읽기 불가
+6. 첫 게시 시각은 후보 파일에 시각 없이 12-08로만 기록됨(이월 기사), 신선도 보너스 없음
+7. 렌더는 `npm ci` 후 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요. 브랜치는 시스템 지침에 따라 `claude/inspiring-darwin-t8ag80`
+자세한 기록
+- 넘어온 ready 글 없음(main 기준)
+
 ## [아침 보고] 2026-12-08
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-07) 도달 1 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
