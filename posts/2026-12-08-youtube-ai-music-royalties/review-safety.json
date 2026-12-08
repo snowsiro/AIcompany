@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "issues": [
+    "Note (non-blocking): cover.image_url is empty, so the cover renders with the template fallback background. Cover image still needed (list under decisions). The image_prompt itself has no people, logos or text.",
+    "Note (non-blocking): 'slop tracks' is Spotify's wording as reported by Digital Trends and is attributed, so it does not mock anyone."
+  ]
+}

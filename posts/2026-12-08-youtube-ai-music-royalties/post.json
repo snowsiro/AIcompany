@@ -1,0 +1,152 @@
+{
+  "id": "2026-12-08-youtube-ai-music-royalties",
+  "date": "2026-12-08",
+  "category": "INDUSTRY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "GLOBAL AI · INDUSTRY",
+    "headline": [
+      "YOUTUBE **CUTS** PAY",
+      "FOR AI SONGS"
+    ],
+    "hook_options": [
+      [
+        "YOUTUBE **CUTS** PAY",
+        "FOR AI SONGS"
+      ],
+      [
+        "SPOTIFY PULLS",
+        "**50M** AI TRACKS"
+      ],
+      [
+        "KOREA'S CHART HIT",
+        "PAID **NOTHING**"
+      ],
+      [
+        "AI SONGS LOSE",
+        "**YOUTUBE** PAYOUTS"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "number",
+      "myth-flip",
+      "claim"
+    ],
+    "hook_type": "claim",
+    "hook_pick_reason": "The claim names YouTube and the stake (pay for AI songs) and is fully backed by slides 1-2: fully AI-generated songs leave the Premium and Music royalty pool, while ads can still pay. 'Cuts pay' stays accurate because the card says ads remain. The number option is true only as Spotify's own claim, from Digital Trends, and 'pulls' covers recommendations only (slide 4). The myth-flip names no company and the Korean case (slides 5-6) is the side story, not the main news. The second claim repeats the first. No reader-impact hook: the articles state no effect on listeners or ordinary readers; they cover royalty rules for music makers and platforms.",
+    "image_prompt": "Cinematic wide shot of a dark concert hall stage at night where a giant glowing golden vinyl record made of circuit-like grooves hovers above rows of empty velvet seats, a stream of golden coins pouring from it is being diverted by a translucent glass barrier into the shadows, volumetric light beams, deep blue haze, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The change",
+      "title": "YouTube drops AI songs from its royalty pool",
+      "body": [
+        "YouTube announced on Dec 4 that **fully AI-generated songs** no longer share in the royalty pool, the subscription money paid out to music makers, for YouTube Premium and YouTube Music, Dexerto reports."
+      ]
+    },
+    {
+      "kicker": "The catch",
+      "title": "Ads can still pay AI creators",
+      "body": [
+        "Creators of those tracks can still **earn from ads**. YouTube CEO Neal Mohan said subscription \"money benefits the people making the music.\" Universal, Sony and Warner, the three big record labels, back the changes."
+      ]
+    },
+    {
+      "kicker": "The unknowns",
+      "title": "A voice-copy detector, but gaps remain",
+      "body": [
+        "A new tool spots AI songs copying a participating artist's voice, and the artist chooses on removal. Digital Trends says YouTube has **not said** when this reaches everyone, how it will spot AI tracks, or how many songs it hits."
+      ]
+    },
+    {
+      "kicker": "The pile-on",
+      "title": "Tidal and Spotify are cleaning up too",
+      "body": [
+        "Per Digital Trends, Tidal will **remove AI-generated music** from Dec 9. Spotify says it has pulled more than **50 million** slop tracks from recommendations this year."
+      ]
+    },
+    {
+      "kicker": "Korea's case",
+      "title": "A Korean chart hit earned nothing",
+      "body": [
+        "In Korea, any use of AI in the creative process currently **disqualifies a song** from royalties. So Meomuru's hit \"The Adult I Dreamed Of\" dominated the charts without earning any, Korea JoongAng Daily reports. That is Korea's rule, not YouTube's."
+      ]
+    },
+    {
+      "kicker": "Korea's push",
+      "title": "Korea's music body wants AI songs registered",
+      "body": [
+        "Lee Si-ha, chairman of the Korea Music Copyright Association, which manages music rights in Korea, said it should **permit copyright registration** for music that incorporates AI, per Korea JoongAng Daily."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "YouTube's change, announced on December 4, removes fully AI-generated songs from the royalty pool for YouTube Premium and YouTube Music (Dexerto)."
+    },
+    {
+      "source": 0,
+      "text": "Creators of those tracks can still make money from ads."
+    },
+    {
+      "source": 0,
+      "text": "YouTube CEO Neal Mohan said the change means subscription 'money benefits the people making the music'."
+    },
+    {
+      "source": 0,
+      "text": "YouTube is rolling out a tool that detects AI-generated songs copying a participating artist's singing voice; the artist can choose whether to request removal."
+    },
+    {
+      "source": 0,
+      "text": "Universal Music Group, Sony Music and Warner Music Group are backing the changes. The card describes them as the three big record labels (common description, not stated in the article)."
+    },
+    {
+      "source": 1,
+      "text": "Tidal said it will remove AI-generated music starting December 9, while Spotify says it has pulled more than 50 million slop tracks from recommendations this year (Digital Trends; the card does not say Spotify bans AI music)."
+    },
+    {
+      "source": 1,
+      "text": "YouTube has not said when the payout changes will reach everyone, how it will identify all AI tracks, or how many songs are affected."
+    },
+    {
+      "source": 2,
+      "text": "In Korea, any use of AI in the creative process currently disqualifies a song from royalty payments, and Meomuru's hit 'The Adult I Dreamed Of' has dominated charts without earning royalties (Korea JoongAng Daily). This is a Korean rule, separate from YouTube's."
+    },
+    {
+      "source": 2,
+      "text": "Korea Music Copyright Association chairman Lee Si-ha said the association should permit copyright registration for music that incorporates AI. The card describes the association as managing music rights in Korea."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "Dexerto",
+      "title": "YouTube blocks AI-generated songs from earning subscription revenue",
+      "date": "Dec 5, 2026",
+      "url": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/"
+    },
+    {
+      "outlet": "Digital Trends",
+      "title": "YouTube just made mass-producing AI songs a whole lot less profitable, and real artists should be cheering",
+      "date": "Dec 5, 2026",
+      "url": "https://digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering"
+    },
+    {
+      "outlet": "Korea JoongAng Daily",
+      "title": "Korea's music copyright chief pushes royalties for AI-assisted songs after Meomuru's chart-topping hit earns nothing",
+      "date": "Dec 2, 2026",
+      "url": "https://www.koreajoongangdaily.com/entertainment/koreas-music-copyright-chief-pushes-royalties-for-aiassisted-songs-after-meomurus-charttopping-hit-earns-nothing/13002002"
+    }
+  ],
+  "caption": "YouTube just removed fully AI-generated songs from its Premium and Music royalty pool, Dexerto reports.\n\nAnnounced Dec 4, the change still lets creators earn from ads. YouTube has not said when it reaches everyone or how many songs it affects.\n\n→ YouTube is adding a tool that flags AI songs copying an artist's voice; the artist decides on removal\n→ Digital Trends: Tidal removes AI music from Dec 9, and Spotify says it pulled 50M+ slop tracks from recommendations\n→ In Korea, any AI use disqualifies a song from royalties, so Meomuru's chart hit earned nothing (Korea JoongAng Daily)\n\nShould AI-made songs get paid like human ones?\n\nSource: Dexerto, Dec 5, 2026; Digital Trends, Dec 5, 2026; Korea JoongAng Daily, Dec 2, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#YouTube",
+    "#AIMusic",
+    "#KoreaAI"
+  ],
+  "threads_caption": "YouTube removed fully AI-generated songs from its Premium and Music royalty pool, though ads can still pay creators.\n\nIn Korea, a chart-topping AI-linked hit earns nothing under local rules.\n\nSource: Dexerto, \"YouTube blocks AI-generated songs from earning subscription revenue\". #YouTube"
+}

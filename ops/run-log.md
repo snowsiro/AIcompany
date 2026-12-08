@@ -2,6 +2,21 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-08
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-07) 도달 1 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6
+2. **미병합 PR 확인**: 12-06 아침(#130)·저녁(#131) draft PR이 아직 main에 없을 수 있음(이전 보고 참고). 이 런은 병합하지 않음
+3. 게시물: `2026-12-08-youtube-ai-music-royalties` (GLOBAL AI · INDUSTRY, 훅 "YOUTUBE CUTS PAY FOR AI SONGS", 점수 11). YouTube가 12-04부터 완전 AI 생성 음악을 구독 로열티 풀에서 제외(광고 수익은 유지), 한국 Meomuru 히트곡은 한국 규정상 로열티 0. 소스 Dexerto·Digital Trends·Korea JoongAng Daily. 독자 영향 훅 없음(사유는 post.json)
+4. 검수: fact 통과, hook 7 통과(심사 시점에 슬라이드 JPG가 없어 텍스트만 심사 → 렌더 후 재확인 권장), brand 통과. 재작업 0회
+5. 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. Reuters·Verge·Politico·Sifted·Ars 읽기 불가(403). 예비 주제는 `posts/_backlog/2026-12-08-morning-runners-up.md`
+6. 캡션 끝 "Weekly digest: link in bio."에 맞는 `newsletter_url` 설정 여부 확인 필요
+7. 렌더는 `npm ci` 후 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요. 브랜치는 시스템 지침에 따라 `claude/friendly-cori-f57r8g`
+자세한 기록
+- 넘어온 ready 글 없음. 화요일이라 주간 모음 없음
+- 아침 스캔이 main에 없어 morning-scan 수동 실행, 약 1분 내 도착. 후보 8개
+
 ## [아침 보고] 2026-12-07
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-06) 도달 2 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
