@@ -35,16 +35,18 @@ Today is {{date}} (Vienna time). Run these steps in order, using the subagents i
    and no 성과 line. Include the story's first-published time and its age at ready.
 8. Commit, push `daily/{{date}}-evening`, open one PR titled `post: {{date}} evening <headline>` with the cover image and
    the three verdicts in the body. Aim for ready by 20:30.
-9. **Merge and post.** If the post is ready, check every number, name, date and quote once more against the article text
-   (`node scripts/article.mjs <url>`), then merge the PR yourself (squash or merge commit, never force-push main).
-   - Wait for the PR's `render` check to finish green first (about 4 minutes), and merge only after its
-     `render: update slides [skip ci]` commit is on the PR. That commit adds `reel.mp4`; merging earlier leaves the post
-     without a Reel (2026-11-01: merged 9 seconds after the check started, so the Reel never reached main).
-   - Merged before 20:57: done. The 20:57 publish start posts it.
-   - Merged between 20:57 and 23:00 Vienna: start the publish workflow yourself (GitHub tool `actions_run_trigger`,
-     method `run_workflow`, workflow `publish.yml`, ref `main`, no inputs). Its 3-hour guard prevents a double post.
-   - Not ready by 23:00: leave it ready on main. Tomorrow's morning run sees it in its backlog check and makes no new
-     post, so it takes the 13:57 slot.
+9. **Hand over for merge (do not merge).** If the post is ready, check every number, name, date and quote once more against
+   the article text (`node scripts/article.mjs <url>`), then stop at an open PR. Do not try `ready_for_review` or the merge
+   yourself: since 2026-11-30 the unattended run's permission check ("Destructive or Unwanted Actions") denies both,
+   so the PR stayed a draft two evenings in a row (PR #118, #120) and the 20:57 slot found nothing to post.
+   - The merge is done by the 20:57 publish-slot check (the project thread's routine "인스타 게시 시작"), the same way the
+     morning PR is merged. It re-checks the post against the article, waits for the PR's `render` check to add its
+     `render: update slides [skip ci]` commit (that commit adds `reel.mp4`; merging earlier leaves the post without a
+     Reel, 2026-11-01), merges, and starts `publish.yml`.
+   - Put this line in the PR body so nobody waits for a self-merge: "Merge: by the 20:57 slot check after its own fact
+     check. Not self-merged (unattended runs may not merge)."
+   - If the PR can't be opened, or the post is not ready, say so in the evening report and push notification.
+   - Not ready by 23:00: the post stays out of main. Tomorrow's morning run makes its own post as usual.
 
 Stop and report instead of guessing when: no source can be reached, the budget would be exceeded,
 or a fact cannot be confirmed in the original article. End with a one-line push notification of the result.
