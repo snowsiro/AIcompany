@@ -35,7 +35,7 @@
       "claim"
     ],
     "hook_type": "number",
-    "hook_pick_reason": "The number option names Samsung and the $14.5B price, and slides 1-5 back both: Samsung's largest acquisition, aimed at data-center cooling. The claim 'AI's next bill is cooling' is the editorial angle but the article does not say cooling is the next big cost, so it is riskier. The quote hook rests on a translated CEO line and 'HVAC' is jargon for global readers. The last option is vaguer. Rivalry is not supported by the article, so it is skipped. No reader-impact hook: the article states no effect on ordinary readers; it covers a corporate acquisition and a CEO quote.",
+    "hook_pick_reason": "The number option names Samsung and the $14.5B price, and slides 1-4 back both: Samsung's largest acquisition, aimed at data-center cooling. The claim 'AI's next bill is cooling' is the editorial angle but the article does not say cooling is the next big cost, so it is riskier. The quote hook rests on a translated CEO line and 'HVAC' is jargon for global readers. The last option is vaguer. Rivalry is not supported by the article, so it is skipped. No reader-impact hook: the article states no effect on ordinary readers; it covers a corporate acquisition and a CEO quote.",
     "image_prompt": "Cinematic wide shot of a vast dark data-center hall at night, rows of server racks glowing amber, giant frosted cooling pipes and a huge golden-lit chiller unit venting a cold blue mist across the floor, volumetric light beams, deep blue haze, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
     "image_url": ""
   },
@@ -69,13 +69,6 @@
       ]
     },
     {
-      "kicker": "The pairing",
-      "title": "Europe's FläktGroup meets North America's Modexus",
-      "body": [
-        "Samsung is pairing Europe's **FläktGroup** with North America's Modexus, per AI Times."
-      ]
-    },
-    {
       "kicker": "The reason",
       "title": "Samsung's CEO: \"essential\"",
       "body": [
@@ -106,10 +99,6 @@
     },
     {
       "source": 0,
-      "text": "Samsung pairs Europe's FläktGroup with North America's Modexus. FläktGroup ownership is not described in the brief, so the card does not claim how Samsung holds it."
-    },
-    {
-      "source": 0,
       "text": "CEO Roh Tae-moon said the AI infrastructure market will keep growing, and that joining the AI data-center HVAC business is essential to build a foundation for future growth (translated from Korean)."
     }
   ],
@@ -123,7 +112,7 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218240"
     }
   ],
-  "caption": "Samsung Electronics will buy US data-center cooling firm Modexus Solutions for $14.5B (about ₩19T), AI Times reports.\n\nIts board approved the deal on Dec 9. It is Samsung's largest acquisition, above Harman's $8B in 2017.\n\n→ Modexus makes chillers plus air- and liquid-cooling products, with 29 sites in 10 countries\n→ Samsung pairs Europe's FläktGroup with North America's Modexus\n→ CEO Roh Tae-moon: joining AI data-center HVAC is \"essential to build a foundation for future growth\" (translated)\n\nIs cooling the next big AI investment?\n\nSource: AI Times, \"Samsung Electronics acquires AI data-center cooling company Modexus for 19 trillion won\" (in Korean), Dec 9, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "caption": "Samsung Electronics will buy US data-center cooling firm Modexus Solutions for $14.5B (about ₩19T), AI Times reports.\n\nIts board approved the deal on Dec 9. It is Samsung's largest acquisition, above Harman's $8B in 2017.\n\n→ Modexus makes chillers plus air- and liquid-cooling products, with 29 sites in 10 countries\n→ CEO Roh Tae-moon: joining AI data-center HVAC is \"essential to build a foundation for future growth\" (translated)\n\nIs cooling the next big AI investment?\n\nSource: AI Times, \"Samsung Electronics acquires AI data-center cooling company Modexus for 19 trillion won\" (in Korean), Dec 9, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
   "hashtags": [
     "#AINews",
     "#Samsung",
