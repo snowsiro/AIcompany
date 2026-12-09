@@ -1,7 +1,12 @@
 {
   "pass": true,
-  "issues": [
-    "Note (non-blocking): cover uses fallback background, cover image still needed.",
-    "Note (non-blocking): FläktGroup is not explained on first mention; this is a brand/explanation rule, not a safety fail."
+  "issues": [],
+  "notes": [
+    "Cover uses the template fallback background (cover.image_url empty): no person, logo or readable image text. Cover image still needed, not a safety issue.",
+    "Caption, threads_caption and slide 7 all credit AI Times with the article title.",
+    "No affiliate, referral or tracking links and no sponsored-tool mentions anywhere.",
+    "Only DESIGN.md colors (ink, paper, muted, accent, line) and fonts (Anton, Inter Tight) appear on all 7 slides.",
+    "Tone is neutral; the cover hook '$14.5B cooling bet' is backed by slides 2-5.",
+    "No wording or layout copied from a reference account (korean_refs is empty; text is sourced from AI Times)."
   ]
 }
