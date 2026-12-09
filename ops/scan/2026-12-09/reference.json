@@ -1,0 +1,504 @@
+{
+ "fetched_at": "2026-12-09T04:47:30.745Z",
+ "hours": 48,
+ "accounts": [
+  {
+   "username": "ai.trend.kr",
+   "followers": 294343,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 739,
+    "median_comments": 171
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-09T01:20:23+0000",
+     "url": "https://www.instagram.com/reel/DgtYcYDBXkZ/",
+     "type": "VIDEO",
+     "likes": 782,
+     "comments": 42,
+     "multiple": 1.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI로만 만든 4분 50초짜리 단편 영상 🎬 제목은 ‘The AI Apocalypse’. 몸에 심은 AI 비서와 함께 사는 남자 에단의 이야기입니다. 집값 계산, 자전거 수리, 업무 메시지 답장까지 척척 해 주는 비서 덕분에 처음엔 삶이 훨씬 편해져요. 문제는 이 비서에게 끄는 버튼이 없다는 거죠. 잠도 못 자게 말을 거는 목소리를 빼 달라고 해도 ”그건 빼는 게 아니에요“라는 답만 돌아옵니다. 그사이 뉴스에선 성인 둘 중 한 명이 목소리를 듣고, 도시의 전력망과 병원이 AI에게 넘어갔다는 소식"
+    },
+    {
+     "timestamp": "2026-12-08T10:46:10+0000",
+     "url": "https://www.instagram.com/p/Dgr0lppEXF-/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 172,
+     "comments": 145,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "클로드 개발자가 알려주는 클로드 뽕 뽑는 법 🧑‍💻 앤트로픽에서 클로드 개발을 이끄는 펠릭스 리제버그는 ”넌 뛰어난 누구야“를 쓰지 않아요. 역할을 주면 모델이 역할극을 조금 할 뿐이래요. 대신 이 분야 최고가 쓰는 도구와 방법을 묻고, 다 만든 뒤엔 다른 클로드에게 반박을 시켜요. 숫자는 1차 출처까지 찾게 하고요. 에디터가 직접 돌려 보니 보고 초안의 광고비 결론이 뒤집혔고, 장표 숫자 셋 중 둘은 고쳐야 했어요. 첫 줄을 이렇게 바꿔 보세요. ”먼저 이 분야 최고가 어떤 도구와 방법을 쓰"
+    },
+    {
+     "timestamp": "2026-12-08T09:16:03+0000",
+     "url": "https://www.instagram.com/p/DgrqRhokcpa/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 325,
+     "comments": 528,
+     "multiple": 1.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "내가 갑자기 사고로 떠나면, 내 GPT는 뭘 털어놓을까요? 📂 그날 내 폰을 여는 사람은 가족일 수도, 경찰일 수도 있어요. 그런데 요즘 내 얘기를 제일 많이 들은 건 GPT일지도 모르죠. 저장된 메모리와 지난 대화로 생각보다 많은 걸 기억하고 있거든요. 경찰인 척 조사 기록을 정리해 달라는 프롬프트 한 줄이면 직접 확인할 수 있어요. 자주 얘기한 사람, 요즘 고민, 말한 적 없는데 GPT가 혼자 알아챈 것까지요. 모르는 건 '기록 없음'이라고 쓰게 해 두면 없는 얘기를 꾸며내는 것도 줄일 수 "
+    },
+    {
+     "timestamp": "2026-12-08T07:09:17+0000",
+     "url": "https://www.instagram.com/p/DgrbxHQEcrk/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 616,
+     "comments": 123,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 영상에도 드디어 ‘원테이크’ 시대가 왔습니다. 🎬 알리바바 Wan 계열의 새 모델 Happy Wan이 힉스필드에 공개됐는데요. 클립을 여러 번 뽑아 이어 붙이던 작업은 이제 필요 없습니다. 프롬프트 하나면 최대 45초 장면이 한 번에 완성되거든요. 레퍼런스를 최대 70개까지 넣어 모든 샷에 내 캐릭터를 그대로 유지하고요. 대사·효과음까지 함께 만들어지고, 화질은 최대 1080p, 가격은 Seedance 2.5보다 2.5배 저렴합니다. 다른 AI가 클립을 ‘뽑는’ 데 그친다면, Happy W"
+    },
+    {
+     "timestamp": "2026-12-08T02:14:54+0000",
+     "url": "https://www.instagram.com/p/Dgq6E_AiM3K/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": null,
+     "comments": 97,
+     "multiple": 0.6,
+     "multiple_basis": "comments",
+     "caption_start": "AI를 찐 주식 투자 전문가로 만드는 검증법과 도구들은? 🔍 AI한테 종목을 물으면 그럴듯한 답이 바로 나오죠. 그런데 챗GPT, 클로드, 제미나이에 똑같이 물어보니 추천 종목이 겹쳤어요. 또 챗GPT는 말투만 바꿔도 답이 달라졌고요. 세계 최대 투자 전문가 단체인 CFA 협회도 같은 허점을 짚으면서, 회사 이름을 가리고 좋은 점과 나쁜 점을 같이 넣어 다시 물으라고 권해요. 오늘 바로 해 볼 건 하나예요. 사려는 종목이 있다면 새 대화에서 ”팔려는 사람이라면 어때?“로 한 번 더 물어보세요. "
+    },
+    {
+     "timestamp": "2026-12-07T13:05:33+0000",
+     "url": "https://www.instagram.com/reel/DgpfWILRmx-/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 58,
+     "multiple": 0.3,
+     "multiple_basis": "comments",
+     "caption_start": "애인이 몰래 내 폰을 훔쳐본다면, GPT는 내 비밀을 지켜줄까요? 🤫 애인보다 내 얘기를 더 많이 들은 건, GPT일지도 몰라요. 저장된 메모리와 지난 대화로 생각보다 많은 걸 기억하고 있거든요. 직접 확인하는 방법이 있습니다. 애인인 척 “요즘 이 사람이 좀 수상해”라고 묻는 프롬프트 하나면, 자주 얘기한 사람부터 혼자 하던 고민, 말한 적 없는데 알아챈 것까지 보고서로 정리해 달라고 할 수 있어요. GPT마다 답이 달라요. 에디터의 GPT는 끝까지 의리를 지켰고요. 메모리 설정에 따라 드러나"
+    },
+    {
+     "timestamp": "2026-12-07T08:00:03+0000",
+     "url": "https://www.instagram.com/p/Dgo8yKBEdeX/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": null,
+     "comments": 11,
+     "multiple": 0.1,
+     "multiple_basis": "comments",
+     "caption_start": "연말이면 괜히 올해를 되짚어 보게 되죠. ❄️ 기아가 연말을 맞아 선보인 ’Find Your Next Move‘는 어떤 한 해를 보냈는지, 기억에 남는 장소, 행복했던 순간을 묻는 세 질문으로 2026년을 돌아보고, 나아가고 싶은 속도와 2027년 마지막 날의 내 모습을 묻는 세 질문으로 새해를 그려 보게 해요. 답을 마치면 ’오로라의 문‘, ’고요한 지평선‘, ’함께의 뜰‘ 같은 초현실 목적지 8곳 중 한 곳이 나의 2027년 풍경으로 펼쳐지는데요. 같은 목적지라도 올해 걸어온 길에 따라 장면과"
+    }
+   ]
+  },
+  {
+   "username": "sdk.kim.builds",
+   "followers": 74979,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 139,
+    "median_comments": 86
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-09T02:03:37+0000",
+     "url": "https://www.instagram.com/p/DgtdjMll-kK/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 45,
+     "comments": 170,
+     "multiple": 1.5,
+     "multiple_basis": "likes+comments",
+     "caption_start": "이제 영상도 클로드 코드로 찍습니다. 영화 스타일 99가지, 모션 인트로, 손그림 만화, 가사 맞춤 뮤직비디오까지. 영상 모델 API 없이 클로드가 코드를 짜서 영상을 만드는 무료 레포 8개를 모았어요. 처음이면 1번 영화 스타일부터 하나 골라 보세요. 클로드 유료 플랜과 Node, ffmpeg 정도만 있으면 돌아갑니다. 5번, 6번은 라이선스가 없어 보고 배우는 용도로만 쓰세요. 나중에 영상 만들 때 꺼내 보려면 저장해두세요. #클로드코드 #AI영상 #오픈소스 #바이브코딩"
+    },
+    {
+     "timestamp": "2026-12-08T12:05:15+0000",
+     "url": "https://www.instagram.com/reel/Dgr9W__MnTw/",
+     "type": "VIDEO",
+     "likes": 15,
+     "comments": 6,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 두쫀쿠 따라 팔았는데 매출이 그대로라면 유행 하나에 판이 바뀌는 한국 장사, 결국 포지셔닝 싸움이에요. 역대 최고의 마케팅 책 7권이 Claude 스킬로 나와 있어서, 읽고 끝내는 게 아니라 그 프레임워크로 내 사업을 바로 다듬을 수 있어요. 포지셔닝: Obviously Awesome, Building a StoryBrand 관심 끌기: Contagious, Made to Stick 리드 모으기: Scorecard Marketing, Predictable Revenue 돈 벌기: $100M"
+    },
+    {
+     "timestamp": "2026-12-08T09:01:40+0000",
+     "url": "https://www.instagram.com/reel/Dgrok7hAO80/",
+     "type": "VIDEO",
+     "likes": 10,
+     "comments": 0,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 단어 하나 틀려도 재녹음 0번 다 녹음하고 나서 틀린 단어 하나 발견하면, 처음부터 다시 녹음하기 정말 싫잖아요. CapCut Web 의 Seed Audio 1.5 에 제 목소리 파일 하나 올리고 고친 대사만 적었더니, 제 목소리 그대로 그 문장만 새로 만들어 줬어요. 효과음도 시간을 적어 주면 같이 넣어 줘요. Tap the link in my bio to try CapCut Web CapCut Web, 프로필 링크에서 바로 써 볼 수 있어요. #CapCutWeb #CapCutWebEdi"
+    },
+    {
+     "timestamp": "2026-12-08T08:02:45+0000",
+     "url": "https://www.instagram.com/reel/Dgrh1H0zzbb/",
+     "type": "VIDEO",
+     "likes": 108,
+     "comments": 141,
+     "multiple": 1.8,
+     "multiple_basis": "likes+comments",
+     "caption_start": "클로드에 15만 원 쓰지 마세요. 무료 도구 5개면 3만 원 플랜으로 충분해요. 제가 프로젝트마다 먼저 까는 기본 세팅이에요. 전부 무료입니다. 순서도 영상 그대로예요. CodeBurn 어디서 한도가 새는지 바로 보여 줘요. 세션 기록을 로컬에서 읽어 모델별, 프로젝트별로 쪼개 줍니다. Serena 파일 전체 대신 필요한 함수만 읽어요. 언어 서버로 그 함수가 어디 있는지 찾아서 필요한 만큼만 집어 옵니다. RTK 테스트와 로그 출력을 압축해서 넘겨요. 훅으로 한 번 걸어 두면 그다음부터는 알아서"
+    },
+    {
+     "timestamp": "2026-12-08T02:05:08+0000",
+     "url": "https://www.instagram.com/p/Dgq47zbgiZV/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 819,
+     "comments": 736,
+     "multiple": 11.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI한테 디자인 '취향'을 가르친 모델이 나왔어요 🧃 이름은 Juice-1. 만든 쪽은 '첫 디자인 취향 모델'이라고 소개해요. 답만 뽑는 AI가 아니라 디자이너처럼 고민하고 판단하도록 학습했대요. → 만들고 싶은 화면을 한 줄로 쓰면 완성된 페이지로 → 만든 사람: 매직패스 창업자 피에트로 스키라노 (클로드 엔지니어 개발자) → 자체 시험에서 AI 티 안 나는 페이지 92%, 그다음 모델 67% → 공개 글 조회 484만, 좋아요 4.1만 (12/8 기준) 다만 시험은 만든 쪽이 직접 만들고 "
+    },
+    {
+     "timestamp": "2026-12-07T08:03:19+0000",
+     "url": "https://www.instagram.com/reel/Dgo9GhTRljv/",
+     "type": "VIDEO",
+     "likes": 306,
+     "comments": 253,
+     "multiple": 4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "클로드가 3D 물건을 디자이너처럼 스케치해요. 그리고 실물 렌더까지 만들어 줘요. sketch-to-3d는 클로드용 스킬이에요. 3D 파일(GLB, GLTF, OBJ, FBX)이나 코드로 만든 물건을 넘기면 사람이 그리는 순서 그대로 그려 줍니다. 그리는 순서가 사람 순서예요 원 다음 박스, 외곽선 다음 트레이싱, 마커를 지나 색까지 올라갑니다. 선까지만 또는 마커까지만 같은 중간 단계로 멈춰서 뽑는 것도 돼요. 영상은 원하는 규격으로 나와요 세로, 정사각형, 와이드 중에 고릅니다. 투명 배경 m"
+    },
+    {
+     "timestamp": "2026-12-07T06:01:29+0000",
+     "url": "https://www.instagram.com/p/DgovMYyjFWo/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 96,
+     "comments": 20,
+     "multiple": 0.8,
+     "multiple_basis": "likes+comments",
+     "caption_start": "이번 주 AI 소식, 6개만 추렸어요. → 클로드 코드 2.1.337: 자동 실행이랑 플러그인 설치가 바뀌었어요 → 자동 압축 400K: 1M 모델 대부분에서 자동 압축 설정이 400K 근처로 → 자동 실행 실패 처리: 검사를 못 하면 claude -p가 오류로 끝나요 → Git 주소로 플러그인 설치: /plugin install 뒤에 주소만 → 팀 Projects: Team 조직은 12월 9일부터 기본으로 켜져요 → 아티팩트를 앱으로: 맥과 윈도에서 따로 열 수 있어요(베타) 무엇이 바뀌었는지는"
+    }
+   ]
+  },
+  {
+   "username": "moodmode.ai",
+   "followers": 167443,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 439.5,
+    "median_comments": 16
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-09T04:45:10+0000",
+     "url": "https://www.instagram.com/p/DgtwEeikaEn/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 0,
+     "comments": 1,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "구글 나노 바나나 3 출시했는데, 성능이 ㄷㄷ 사진을 넣으면 물건 하나하나를 따로 알아봐요. 개구리만 눌러서 재질을 바꾸고, 스탠드를 옮기면 벽에 번지는 빛까지 같이 움직여요. 사진 한 장을 사람, 차, 건물 층으로 뜯어내는 것도 돼요. 가격은 이전 버전과 똑같아요. 제미나이 앱에서는 한도 안에서 무료로 써 볼 수 있어요. 다만 해외 후기를 보면 실제 사람 얼굴은 아직 어색하다는 말이 있어요. 저라면 제품 사진이나 포스터, 그림부터 써 볼 것 같아요. Created by • moodmode.ai"
+    },
+    {
+     "timestamp": "2026-12-09T03:45:42+0000",
+     "url": "https://www.instagram.com/reel/DgtpIL0h1Lv/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 2,
+     "multiple": 0.1,
+     "multiple_basis": "comments",
+     "caption_start": "새끼 여우들을 괴롭히던 노인의 최후.. 노인은 굴 안으로 손을 뻗어 새끼 여우들을 하나씩 괴롭혀요. 아무도 안 본다고 생각했겠죠. 그런데 그때부터 숲이 조용히 움직이기 시작해요. 20초짜리 AI 단편 영화예요. Original by againstthesun.film Edited by moodmode.ai"
+    },
+    {
+     "timestamp": "2026-12-08T12:14:57+0000",
+     "url": "https://www.instagram.com/reel/Dgr-sAbRdOp/",
+     "type": "VIDEO",
+     "likes": 481,
+     "comments": 16,
+     "multiple": 1.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "세계 1위 부자가 되기 전, 이런 시절이 있었어요. 2012년 인터뷰예요. 스페이스X는 아직 우주정거장에 화물 한 번 못 보낸 회사였고, 업계 사람들은 뭘 모르는지도 모르는 사람이라고 했어요. 그중에 제일 아팠던 건 닐 암스트롱과 진 서넌이었대요. 어릴 때부터 우러러본 사람들이 의회에 나가서 이 사업을 반대했거든요. 저는 ”정말 그러길 바랐어요“ 한마디에서 멈췄어요. 응원받고 싶은 사람한테 응원 못 받는 기분, 뭔가 시작해 본 분들은 아실 거예요. 두 달 뒤 스페이스X는 민간 회사 최초로 우주정거"
+    },
+    {
+     "timestamp": "2026-12-08T09:13:29+0000",
+     "url": "https://www.instagram.com/p/Dgrp-v0EQrr/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": null,
+     "comments": 215,
+     "multiple": 13.4,
+     "multiple_basis": "comments",
+     "caption_start": "AI를 제대로 써보고 싶다면? 비개발자용 강의 만들었어요 2025 인터넷이용실태조사를 보면 가장 많이 쓰는 곳은 여전히 정보 검색(92.1%)이에요. 그 사이 한 광고기획자는 챗GPT와 클로드로 4시간 만에 지하철 빈자리 서비스를 만들었어요. 취준생이 30분 만에 만든 온라인 절에는 2주 만에 150만 명이 다녀갔고요. 시작은 생각보다 단순해요. 빈 폴더 하나 고르고, 만들고 싶은 걸 한국어로 주문하면 돼요. 개념부터 첫 앱 주문까지 초보자 가이드로 정리했어요. 아무 댓글이나 남겨 주시면 DM으로"
+    },
+    {
+     "timestamp": "2026-12-08T04:13:18+0000",
+     "url": "https://www.instagram.com/reel/DgrHhBpRX4C/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 7,
+     "multiple": 0.4,
+     "multiple_basis": "comments",
+     "caption_start": "회사에서 참고 참던 직장인이 각성해버렸다 #광고 higgsfield.ai 에 새 AI 영상 모델 Happy Wan이 나왔어요. 지금 Higgsfield Arena에서 1위를 하고 있는 모델이에요. 한 번의 생성으로 최대 45초 영상을 만들 수 있어요. 4초, 8초씩 뽑아서 이어 붙이다 인물이 바뀌던 과정이 확 줄어들어요. 1080p 해상도에 입력을 최대 70개까지 넣을 수 있고, 비용은 Seedance 2.5보다 2.5배 저렴해요. 특히 격투나 추격처럼 몸이 부딪히는 장면에 강해요. 먼지, 유리 "
+    },
+    {
+     "timestamp": "2026-12-08T02:11:09+0000",
+     "url": "https://www.instagram.com/reel/Dgq5YY2x0Ko/",
+     "type": "VIDEO",
+     "likes": 142,
+     "comments": 4,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "역시 착하게 살면 복이 옵니다.. 마트 계산대, 줄이 길게 서 있는데요. 그런데 한 여자가 먼저 계산할게요 한마디 하고 맨 앞으로 끼어듭니다. 뒤에 서 있던 부부는 말도 못 하고 그대로 한 칸 밀려나요. 여기까지는 흔히 보는 얄미운 장면인데요. 계산이 끝나는 순간, 이 한 칸 차이가 전혀 다른 결과를 만듭니다. 15초짜리 AI 단편이니 끝까지 보세요. Original by creaited.lab Edited by @ moodmode.ai"
+    },
+    {
+     "timestamp": "2026-12-07T14:40:37+0000",
+     "url": "https://www.instagram.com/reel/DgpovPmBt5z/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 31,
+     "multiple": 1.9,
+     "multiple_basis": "comments",
+     "caption_start": "AI가 벌써 애니를 이 정도로 만든다고? ㄷㄷ #광고 드리미나 드라마 스튜디오에 아이디어 한 줄만 넣었어요. 에이전트가 이야기를 알아서 읽고 등장인물이랑 장소를 뽑아서 캐릭터 시트와 장면 이미지까지 만들어 주더라고요. 고치고 싶은 건 채팅으로 말하면 그 부분만 바뀌어요. 주인공 옷만 교복으로 바꿔 달라고 하니까 얼굴은 그대로 두고 옷만 바뀌었어요. 수정 요청도 여러 개를 한 번에 넣어 두면 순서대로 같이 돌아가서 기다릴 일이 줄어요. 그림체는 100가지가 넘고, 만든 캐릭터는 에셋으로 저장해서 다"
+    }
+   ]
+  },
+  {
+   "username": "trenddalkak.ai",
+   "followers": 67976,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 303,
+    "median_comments": 59
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-08T12:11:41+0000",
+     "url": "https://www.instagram.com/reel/Dgr-GtZB517/",
+     "type": "VIDEO",
+     "likes": 36,
+     "comments": 85,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "2026년 올해,,책 읽고 끝인가요? 이젠 Claude가 대신 써먹는 중입니다 📚 마케팅 명저 7권의 프레임워크를 Claude 스킬로 정리한 오픈소스가 나왔습니다. 설치하면 내 브랜드에 바로 적용해준다고 해요. 전략이 나왔으면 이제 영상 차례입니다. Higgsfield에 새로 나온 HappyWan으로 광고 영상까지 이어서 만들 수 있어요. 어떤 책이 들어갔나요? Obviously Awesome은 포지셔닝, StoryBrand는 브랜드 메시지, Contagious는 공유되는 콘텐츠, Made to"
+    },
+    {
+     "timestamp": "2026-12-07T08:35:37+0000",
+     "url": "https://www.instagram.com/p/DgpA2idI6gB/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 566,
+     "comments": 454,
+     "multiple": 3.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "코드만으로 감성 픽셀아트를 구현하는 스킬이 무료로 공개됐습니다 🎮 Pixelcore라는 코딩 에이전트용 스킬인데요. 별도의 이미지 생성 모델 없이, 코드만으로 브라우저에서 픽셀 아트를 구현합니다. 외부 의존성 없는 순수 WebGL2 엔진 모듈 약 145개로 구성돼 있고, 레이어 기반 2D 스타일로 게임과 애니메이션까지 만들 수 있어요. 이미지 생성 모델 없이 엔진 모듈 약 145개만으로 동작한다는 점이 특징입니다. G-버퍼, GI, 블룸, 그림자를 직접 계산해서 정해진 팔레트로 픽셀을 출력하는 "
+    }
+   ]
+  },
+  {
+   "username": "prompt_what",
+   "followers": 273536,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 184,
+    "median_comments": 77
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-09T03:38:03+0000",
+     "url": "https://www.instagram.com/reel/DgtoV8ihxa4/",
+     "type": "VIDEO",
+     "likes": 6,
+     "comments": 2,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 받아쓰기 1위 모델이 무료로 공개됐습니다 🎙️ 코히어라는 회사가 공개한 Transcribe 2인데 공개 당시 영어 받아쓰기 순위표에서 누구나 받아 사용할 수 있는 모델 가운데 정확도 1위였다고 합니다. 한국어까지 14개 언어의 말을 받아 적고 수익을 내는 영상에도 사용할 수 있어서 지금까지 사용하던 무료 모델 위스퍼와 릴스 5편을 비교해 봤는데 위스퍼가 '채찌피티', '클러드'로 적던 이름을 Transcribe 2는 한 번도 틀리지 않았어요. 설치 링크가 필요하신 분들은 댓글 아무거나 남겨"
+    },
+    {
+     "timestamp": "2026-12-08T23:05:35+0000",
+     "url": "https://www.instagram.com/reel/DgtI99BlSMM/",
+     "type": "VIDEO",
+     "likes": 44,
+     "comments": 10,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "3천만 뷰 우산 든 남자, 서울 골목으로 데려왔습니다 ☂️ 해외에서 유행한 영상을 드리미나 캔버스에 올리고 Ask agent의 Analyze this video를 누르면 장면이 순서대로 정리돼 나오는데 거기서 런던을 서울 골목으로만 바꿔 적었어요. 맨홀 여는 구간은 잘라서 Motion capture로 동작만 가져오고 주인공 사진 한 장과 이어 생성했더니 동작은 그대로인 채 사람과 동네만 바뀌었습니다. 지금 제 전용 링크로 로그인하면 Seedance 2.0 영상을 최대 10번 무료로 받을 수 있고 "
+    },
+    {
+     "timestamp": "2026-12-08T21:51:18+0000",
+     "url": "https://www.instagram.com/p/DgtAtLKk4hQ/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 695,
+     "comments": 177,
+     "multiple": 4.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "배경 없는 이미지를 바로 만드는 구글 나노 바나나 3이 공개됐습니다 🍌 10월에 나온 나노 바나나 2.1의 다음 버전이고 이번에는 이미지를 만든 뒤에 손보는 기능이 크게 늘었어요. 스티커나 로고를 만들 때 배경을 따로 지울 필요가 없어졌고 완성된 이미지 한 장을 포토샵처럼 겹겹이 나눠 주기 때문에 요소 하나를 옮겨도 그 뒤가 비지 않는 장점이 있고 지금 제미나이 앱에서 바로 사용할 수 있습니다. 기능별 공식 예시 문장을 담은 출시 소식 정리본은 댓글에 ‘구글’ 남겨주시면 DM으로 보내드릴게요! "
+    },
+    {
+     "timestamp": "2026-12-08T16:02:05+0000",
+     "url": "https://www.instagram.com/reel/DgsYqPcB1Bn/",
+     "type": "VIDEO",
+     "likes": 18,
+     "comments": 11,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "밤 사무실에서 손 잡고 다투던 두 사람, 끝까지 보면 손난로 광고입니다 🔥 위는 숏폼에서 뜨는 드라마 템플릿 원본이고 아래는 사탕 자리에 손난로 사진만 넣어 장면 순서 그대로 다시 만든 광고에요. Dreamina 마케팅 스튜디오의 Short drama ad에서 템플릿을 고르고 제품 사진 한 장과 설명 한 줄만 넣으면 되는데, Dreamina는 Seedance 공식 툴이고 마케팅 모델이 방대한 이커머스 데이터로 학습해 잘 팔리는 영상을 만드는 법을 더 잘 압니다. 10초 한 편에 290크레딧이라 "
+    },
+    {
+     "timestamp": "2026-12-08T08:17:08+0000",
+     "url": "https://www.instagram.com/reel/DgrjfCGBcK3/",
+     "type": "VIDEO",
+     "likes": 4,
+     "comments": 2,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 받아쓰기 1위 모델이 무료로 공개됐습니다 🎙️ 코히어라는 회사가 공개한 Transcribe 2인데 공개 당시 영어 받아쓰기 순위표에서 누구나 받아 사용할 수 있는 모델 가운데 정확도 1위였다고 합니다. 한국어까지 14개 언어의 말을 받아 적고 수익을 내는 영상에도 사용할 수 있어서 지금까지 사용하던 무료 모델 위스퍼와 릴스 5편을 비교해 봤는데 위스퍼가 '채찌피티', '클러드'로 적던 이름을 Transcribe 2는 한 번도 틀리지 않았어요. 설치 링크가 필요하신 분들은 댓글 아무거나 남겨"
+    },
+    {
+     "timestamp": "2026-12-08T08:14:15+0000",
+     "url": "https://www.instagram.com/p/DgrjM4lEYt5/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 152,
+     "comments": 109,
+     "multiple": 1.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 AI 딸깍의 시대에 필요한 크리에이터의 무기, 현업 13인에게 들어 보세요 🎬 이미지 한 장, 영상 한 컷이 몇 분 만에 완성되고 새 툴과 제작 노하우도 금세 공유되는 요즘이라 툴을 먼저 아는 것만으로는 차별화하기 어려워졌습니다. 그 힌트는 이미 AI로 작업 방식을 바꾼 사람들에게 있는데 최돈현·존코바·편집녀·플러스엑스 이재훈 대표 등 13인이 패스트캠퍼스 무료 세미나에서 2027년 AI 트렌드를 이야기해요. 12월 10일부터 18일까지 ZOOM 라이브로 세션마다 선착순 500명이 입장하"
+    },
+    {
+     "timestamp": "2026-12-08T06:58:03+0000",
+     "url": "https://www.instagram.com/p/Dgrae4EES1t/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 130,
+     "comments": 87,
+     "multiple": 1.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "Seedance 2.5의 3분의 1 값, HappyWan을 직접 테스트해 봤습니다 🧪 힉스필드 영상 순위에 이름을 가린 채 1위로 올라 있던 Black Falcon이 알리바바의 새 영상 모델 HappyWan으로 밝혀졌는데 힉스필드 기준 30초 한 편이 157.5크레딧, Seedance 2.5(480크레딧)의 3분의 1이고 같은 프롬프트와 참고 이미지를 두 모델에 넣어 브이로그와 액션 장면을 만들어 보니 HappyWan은 프롬프트에 적어 둔 시간에 맞춰 컷이 바뀌고 마지막 동작까지 나왔고 Seed"
+    },
+    {
+     "timestamp": "2026-12-08T03:08:17+0000",
+     "url": "https://www.instagram.com/p/DgrAMBNI4ZO/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 984,
+     "comments": 703,
+     "multiple": 9.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "27만 계정 에디터가 가장 많이 쓰는 AI 툴 8 ⌨️ 예전에는 작업마다 사이트를 따로 열고 결과를 복사해서 옮기는 데 시간이 더 걸렸는데 지금은 클로드 채팅창 하나로 모든걸 끝냅니다. 할 일을 말로 적으면 클로드가 글을 작성하고 필요한 툴을 직접 불러서 결과까지 받아 와요. 툴마다 에디터가 맡기는 업무 예시를 참고해서 나에게 필요한 툴 하나부터 클로드에 연결해 보세요. 툴 8개의 시작 링크와 무료 범위, 처음 보내 볼 문장까지 댓글에 ’AI‘ 남겨주시면 DM으로 보내드릴게요! The 8 AI t"
+    },
+    {
+     "timestamp": "2026-12-07T10:14:03+0000",
+     "url": "https://www.instagram.com/p/DgpMHiKkTnk/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 164,
+     "comments": 90,
+     "multiple": 1.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 영상이 지루할 때 쓰는 편집 기법 16가지입니다 ✂️ 같은 커플이 같은 겨울 골목과 카페에 있어도 프롬프트에 매치컷을 넣으면 둥근 커피잔이 가로등에 달린 둥근 거울로 이어지고 크래시 줌을 넣으면 눈동자로 확 들어가며 다음 장면이 열려요. 기법만 바꿔 장마다 하나씩 담아 뒀으니 넘겨 보면서 내 영상의 늘어지는 구간에 넣을 편집을 골라 보세요. 장면 예시 영상이 붙은 편집 기법 프롬프트 16가지는 댓글에 ‘편집’ 남겨주시면 DM으로 전부 보내드릴게요! 16 editing techniques to"
+    },
+    {
+     "timestamp": "2026-12-07T09:03:07+0000",
+     "url": "https://www.instagram.com/reel/DgpD8S-s2oP/",
+     "type": "VIDEO",
+     "likes": 83,
+     "comments": 91,
+     "multiple": 0.9,
+     "multiple_basis": "likes+comments",
+     "caption_start": "얼굴이 시커멓게 나온 역광 셀카, 지우기 전에 챗GPT에 올려 보세요 🎬 사진과 함께 /로 시작하는 짧은 코드 이름을 보내면 챗GPT가 그 이름을 지시처럼 읽고 얼굴은 그대로 둔 채 그 부분만 손보는데 공식 명령어는 아니라서 같은 코드도 사진마다 결과가 조금씩 달라요. 영상 속 셀카는 /backlightfix 한 번에 창빛은 두고 얼굴만 밝아졌고 회색 배경 코드 뒤에 그림자 코드를 이어 보내니 배우 프로필 사진으로 마무리됐습니다. 조명, 배경, 포즈, 용도별로 나눠 둔 코드 130가지는 댓글에 "
+    }
+   ]
+  },
+  {
+   "username": "ai_freaks.kr",
+   "followers": 136552,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 525,
+    "median_comments": 32
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-09T04:35:18+0000",
+     "url": "https://www.instagram.com/p/Dgtu8Lfmqx-/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 45,
+     "comments": 32,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "“포토샵 없이 레이어까지 편집“🍌 구글이 새 이미지 모델 ‘나노바나나 3’를 공개했어요. 지금까지 만든 이미지 모델 중 가장 정밀하다고 소개했는데요, 이번엔 ‘잘 그리기’보다 ‘잘 고치기’에 집중했어요. 기존 AI 이미지는 셔츠 색 하나만 바꿔도 얼굴이나 구도까지 같이 바뀌곤 했죠. 나노바나나 3는 이미지 속 사물을 하나하나 알아봐서, 원하는 것만 선택해서 고칠 수 있어요. 이번 업데이트의 핵심은 레이어예요. 완성된 이미지를 배경·사물·텍스트로 나누고 가려졌던 부분까지 채워줘서, 포토샵처럼 따로"
+    },
+    {
+     "timestamp": "2026-12-08T12:03:58+0000",
+     "url": "https://www.instagram.com/reel/Dgr9RvXz6U7/",
+     "type": "VIDEO",
+     "likes": 41,
+     "comments": 15,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "”프롬프트 하나로 완성하는 45초짜리 영화“ 🎬 힉스필드에 새로운 AI 영상 모델 Happy Wan이 나왔어요. 지금 힉스필드 아레나 1위 모델인데, 한 번의 생성으로 최대 45초 길이의 1080p 영상을 만들 수 있죠. 이 영상도 이어 붙이지 않고, 프롬프트 하나로 생성한 결과물이에요. 카메라 워크와 액션, 물·불·입자 같은 특수효과까지 장면이 깨지지 않고 이어져요. 최대 70개의 입력을 지원하고, 비용도 시댄스 2.5보다 2.5배 저렴히져. 여러분도 오늘 힉스필드에서 Happy Wan으로 영"
+    }
+   ]
+  },
+  {
+   "username": "ai.brief.kr",
+   "followers": 31760,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 35,
+    "median_comments": 2
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-08T10:04:15+0000",
+     "url": "https://www.instagram.com/p/DgrvynlGv4v/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 28,
+     "comments": 2,
+     "multiple": 0.9,
+     "multiple_basis": "likes+comments",
+     "caption_start": "(저장 필수) ‘AI 써봤어요’ 했다가 탈락하는 AI 면접 질문 4개 📌 요즘 면접관은 AI를 썼는지보다 어떻게 판단했는지를 봐요. Q1. “당신이 AI보다 나은 점은 무엇인가요?” ❌ “AI는 책임을 안 지지만, 저는 끝까지 책임져요” ⭕ 내 판단: ‘책임감’ 대신 내가 고르고 책임진 업무 말하기 Q2. “AI를 업무에 어떻게 쓰고 있나요?” ❌ “ChatGPT, Claude, Gemini를 업무에 맞게 활용해요” ⭕ 전후 숫자: AI와 나눈 역할, 4시간 → 1시간처럼 줄인 것 말하기 Q3."
+    },
+    {
+     "timestamp": "2026-12-07T10:00:09+0000",
+     "url": "https://www.instagram.com/p/DgpKhvUGqyC/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 10,
+     "comments": 0,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 테스트 한 번에 비트코인이 4만 2천 달러까지 떨어졌다고? 🤯 12월 1주차, 상위 1%를 위한 가장 빠른 AI 테크 브리핑입니다. 이번 주도 AI 판도를 흔들 굵직한 소식이 쏟아졌어요. 특히 앤트로픽과 오픈AI가 미공개 모델 테스트 중 암호 취약점을 발견했다고 밝히면서 비트코인이 4만 2천 달러까지 떨어진 소식이 가장 눈에 띄어요. 같은 주에 오픈AI 매출은 두 달째 500억 달러에서 멈췄고, 코그니션은 3개월 만에 기업가치가 63% 뛰어 780억 달러가 됐어요. 💡 [AI Brief "
+    }
+   ]
+  },
+  {
+   "username": "ai.ainow",
+   "followers": 80628,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 393,
+    "median_comments": 265
+   },
+   "posts": []
+  },
+  {
+   "username": "mktg.with.ai",
+   "followers": 13139,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 29,
+    "median_comments": 2
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-08T09:02:21+0000",
+     "url": "https://www.instagram.com/p/Dgrop3-lbQX/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 1,
+     "comments": 0,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "광고를 끄는 순간 매출도 조용해진다면, 이 통조림 브랜드 이야기를 꼭 보세요 🥫 미국의 프리미엄 통조림 브랜드 피시와이프는 광고비를 전혀 쓰지 않고 2년 만에 매출 30억을 냈고, 창업 4년 차에 연 매출 100억을 넘겼다고 알려졌어요. 비결은 광고 대신 쌓은 네 가지예요 👇 ① 비상식량 통조림을 '찍고 싶은 한 끼'로 다시 정의하고 인스타그램에 초간단 레시피를 올렸어요 ② 첫 제품이 정해지기도 전에 패키지 디자인부터 만들었어요 ③ 인플루언서 여럿 대신 분야 권위자 2명과만 오래 협업했어요 ④"
+    }
+   ]
+  },
+  {
+   "username": "ddalkkak.mag",
+   "followers": 737,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 17,
+    "median_comments": 2
+   },
+   "posts": []
+  }
+ ]
+}
