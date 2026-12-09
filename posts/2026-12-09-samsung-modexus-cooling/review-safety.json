@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "issues": [
+    "Note (non-blocking): cover uses fallback background, cover image still needed.",
+    "Note (non-blocking): FläktGroup is not explained on first mention; this is a brand/explanation rule, not a safety fail."
+  ]
+}
