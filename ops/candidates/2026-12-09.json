@@ -1,0 +1,413 @@
+{
+ "date": "2026-12-09",
+ "run": "morning",
+ "scan": "ops/scan/2026-12-09 (no Instagram token; reference.json + feeds.json used)",
+ "candidates": [
+  {
+   "title": "Samsung buys US data-center cooling firm Modexus for $14.5B, its biggest deal ever",
+   "region": "Korea",
+   "repeat_of_recent_posts": false,
+   "note": "Korean original (AI타임스). Bloomberg reported talks Dec 4; this is the board-approved deal. Related post 2026-12-05-samsung-export-tower is a different topic. Modexus (former Modine) needs a one-line explainer.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수",
+     "date": "2026-12-09",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218240"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "삼성전자가 AI 데이터센터 냉각 솔루션 및 냉난방 공조(HVAC) 전문 미국 기업 모덱서스 솔루션스를 145억달러(약 19조원)에 인수한다. (Samsung will acquire US data-center cooling and HVAC firm Modexus Solutions for $14.5B, about 19 trillion won.)",
+     "article": 0
+    },
+    {
+     "fact": "지난 2017년 하만(80억달러)을 넘어서는 삼성전자 역대 최대 규모 인수합병(M&A)다. (Largest Samsung M&A ever, above Harman in 2017 at $8B.)",
+     "article": 0
+    },
+    {
+     "fact": "삼성전자는 9일 임시 이사회를 열고 뉴욕증권거래소 상장사인 모덱서스의 지분 100%를 인수하는 계약을 승인했다. (Board approved on Dec 9 buying 100% of NYSE-listed Modexus.)",
+     "article": 0
+    },
+    {
+     "fact": "모덱서스는 ... 110년 이상 축적된 열관리 기술력... 북미·유럽·아시아 10개국에서 총 29곳의 생산거점 및 판매·서비스 네트워크를 운영 중이다. (110+ years of thermal tech, 29 sites in 10 countries.)",
+     "article": 0
+    },
+    {
+     "fact": "칠러(Chiller·차가운 물을 만들어 공급하는 대형 냉각 장비)를 비롯한 공기냉각·액체냉각 제품군. (Makes chillers plus air- and liquid-cooling products.)",
+     "article": 0
+    },
+    {
+     "fact": "삼성전자는 유럽의 플랙트와 북미의 모덱서스 기술력을 활용해 글로벌 AI 데이터센터 냉각시장에서 사업 기반을 다지게 됐다. (Samsung pairs Europe's FläktGroup with North America's Modexus.)",
+     "article": 0
+    },
+    {
+     "fact": "노태문 대표는 'AI 인프라 시장은 지속 성장할 것'이라며 'AI 데이터센터 공조 사업에 참여하는 것은 미래 성장을 위한 토대 구축에 반드시 필요하다'고 밝혔다. (CEO Roh Tae-moon quote.)",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Warsaw's Viktor, an 'AI employee' startup, raises $100M at $2B seven months after its Series A",
+   "region": "Europe",
+   "repeat_of_recent_posts": false,
+   "note": "Sifted also covers it (403). Tech.eu article readable. Viktor is not widely known; explain in one line. Reference accounts: none.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Tech.eu",
+     "title": "Polish AI startup Viktor raises $100M at $2BN valuation",
+     "date": "2026-12-07",
+     "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Polish AI startup Viktor has raised $100m in new funding at a $2bn valuation, it said today",
+     "article": 0
+    },
+    {
+     "fact": "The Series B funding round was led by DST Global, with Accel, Balderton, and the Nik Stroronsky-founded QuantumLight also participating along with an angel investment from Miro co-founder Andrey Khusid.",
+     "article": 0
+    },
+    {
+     "fact": "The new funding comes just months after its May $75m Series A funding round.",
+     "article": 0
+    },
+    {
+     "fact": "The startup, which was founded in 2023 by former Meta engineers Fryd Wiatrowski and Peter Albert, is headquartered in Warsaw and also has a presence in Munich.",
+     "article": 0
+    },
+    {
+     "fact": "Viktor launched its AI agent or \"AI employee\" as it calls it, 10 months ago, after the startup pivoted its business model.",
+     "article": 0
+    },
+    {
+     "fact": "Workers can tag Viktor's AI agent in Slack or Microsoft Teams to give it work, like a physical work colleague.",
+     "article": 0
+    },
+    {
+     "fact": "It connects to tools a company already uses and can pull data, compile reports, build dashboards and create simple internal apps.",
+     "article": 0
+    },
+    {
+     "fact": "It says more than 80,000 businesses are now using Viktor.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Tencent says its open-weight Hy4 model solved 52 open math research problems for about $4.81 per attempt",
+   "region": "Asia",
+   "repeat_of_recent_posts": false,
+   "note": "heise (German, English version exists). Tencent's own claim; independent confirmation still pending. Related 11-28 Tencent post is peptides (different).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Tencent will mit offenem KI-Modell 52 mathematische Probleme gelöst haben",
+     "date": "2026-12-08",
+     "url": "https://www.heise.de/news/Tencent-will-mit-offenem-KI-Modell-52-mathematische-Probleme-geloest-haben-11553581.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Tencent will mit seinem Sprachmodell Hy4 52 bislang offene mathematische Forschungsprobleme gelöst haben. (Tencent says Hy4 solved 52 open research problems.)",
+     "article": 0
+    },
+    {
+     "fact": "Tencent stellte den Benchmark HYM140 mit 140 offenen Forschungsproblemen aus verschiedenen mathematischen Disziplinen zusammen. (140-problem benchmark HYM140.)",
+     "article": 0
+    },
+    {
+     "fact": "Die Beweise wurden von OpenAIs GPT-6 Astra bewertet, ergänzt durch menschliche Experten. Eine umfassende unabhängige Bestätigung steht aber noch aus. (Graded by GPT-6 Astra plus human experts; independent confirmation pending.)",
+     "article": 0
+    },
+    {
+     "fact": "Hammer 1961 question on how many X-rays determine a convex body; open since the 1980s whether two sources suffice; Hy4 built two differently shaped bodies with identical X-ray data. Successful attempt took just under four hours.",
+     "article": 0
+    },
+    {
+     "fact": "Über alle 140 Forschungsprobleme hinweg beziffert Tencent die API-Kosten von Hy4 auf durchschnittlich 4,81 US-Dollar pro Lösungsversuch. (Average API cost $4.81 per attempt.)",
+     "article": 0
+    },
+    {
+     "fact": "OpenAIs GPT-6.1 Sol erreichte bei einzelnen Lösungsversuchen mit 59,3 Prozent eine mehr als doppelt so hohe Erfolgsquote wie Hy4 (26,4 Prozent), bei weniger als einem Drittel der API-Kosten.",
+     "article": 0
+    },
+    {
+     "fact": "Für die auf acht Bit quantisierte Modellvariante veranschlagt die Anleitung rund 940 GByte Grafikspeicher. (About 940 GB GPU memory for 8-bit variant.)",
+     "article": 0
+    },
+    {
+     "fact": "Bei Hy4 enthielten von den als vollständig ausgegebenen Beweisen nur 9,5 Prozent Fehler oder Lücken, bei den drei anderen Modellen 40 bis 46 Prozent.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Canva launches Cora, an AI assistant it says cuts AI costs 90%, after laying off 22% of staff",
+   "region": "Australia",
+   "repeat_of_recent_posts": false,
+   "note": "Also Reuters (Canva 'anti-slop' model, IPO), The Verge, heise. No reference-account posts. Canva is widely known but one-line note is fine.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+     "date": "2026-12-08",
+     "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Canva on Tuesday released a new AI assistant, called Cora, that works across the platform's features to create designs, which Canva says will sharply reduce its AI costs.",
+     "article": 0
+    },
+    {
+     "fact": "The launch comes after the design software company laid off 22% of its staff and cut its growth projection for the year as AI upends the software industry.",
+     "article": 0
+    },
+    {
+     "fact": "Cora can build posters, websites, spreadsheets, presentations, and charts.",
+     "article": 0
+    },
+    {
+     "fact": "An April revamp of Canva's AI assistant ... drove up AI usage and sent costs soaring, forcing it to pause the rollout of some of its AI features.",
+     "article": 0
+    },
+    {
+     "fact": "Cora runs on [Canva's own image-generation and design-editing models], along with a model Canva introduced last year to understand and create editable designs. Canva said this approach will reduce costs by 90%.",
+     "article": 0
+    },
+    {
+     "fact": "Canva said more than 80 million people, including two in three paid users, have used its AI features.",
+     "article": 0
+    },
+    {
+     "fact": "Danny Wu, head of AI products at Canva: 'We haven't delivered on making Canva AI work as well as possible, and with Cora, we hope that we help people realize that you can design anything in Canva.'",
+     "article": 0
+    },
+    {
+     "fact": "Canva is rolling out Cora to free and paid plan users starting this week.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google's Nano Banana 3 splits images into editable layers and exports transparent backgrounds and SVG",
+   "region": "Global",
+   "repeat_of_recent_posts": false,
+   "note": "Covered by prompt_what (4.7x, 2026-12-08T21:51) and many outlets (Verge, TC, Ars, VentureBeat, heise, etnews). Google image model; Gemini 4 Live post 12-02 is a different topic.",
+   "reference_posts": [
+    {
+     "username": "prompt_what",
+     "multiple": 4.7,
+     "url": "https://www.instagram.com/p/DgtAtLKk4hQ/"
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "Google DeepMind",
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "date": "2026-12-08",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Nano Banana 3 is our best and most precise image model yet. Pick out any object in an image and edit it while the rest of the scene stays intact.",
+     "article": 0
+    },
+    {
+     "fact": "It also brings transparent backgrounds, more consistent characters, and edits that hold up over many turns.",
+     "article": 0
+    },
+    {
+     "fact": "You can try Nano Banana 3 starting today in the Gemini app, Google AI Studio, and creative tools like Adobe and Figma.",
+     "article": 0
+    },
+    {
+     "fact": "Split any image into layers: Prompt a flat image into separate layers: the background, the objects, and the text. Nano Banana 3 fills in what was hidden behind each piece.",
+     "article": 0
+    },
+    {
+     "fact": "Recolor an object with a specific hex code, or restyle text by naming a font.",
+     "article": 0
+    },
+    {
+     "fact": "Request SVG outputs in the API or Google Flow to upgrade from static layers into live editable text and scene-aware effects.",
+     "article": 0
+    },
+    {
+     "fact": "The model ... supports image upscaling up to 8K.",
+     "article": 0
+    },
+    {
+     "fact": "Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Anthropic bans Claude from research into breaking widely used encryption, even for vetted security researchers",
+   "region": "Global",
+   "repeat_of_recent_posts": false,
+   "note": "Reuters, Verge, TC, TNW, Der Standard, Korean outlets, SCMP all cover. Related to AI cryptography scare; not posted before in last 14 days (grep found none).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Anthropic bans Claude from developing new ways to break encryption",
+     "date": "2026-12-08",
+     "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "date": "2026-12-08",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, Anthropic said in a blog post.",
+     "article": 0
+    },
+    {
+     "fact": "Safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2 and cover all users, including partners in Anthropic's Cyber Verification Program.",
+     "article": 0
+    },
+    {
+     "fact": "Adding encryption to an app and finding bugs in encryption code are still allowed.",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic expects the checks to affect less than 0.006% of Opus sessions.",
+     "article": 0
+    },
+    {
+     "fact": "The company warned that some allowed work may also be blocked, such as designing new encryption or related maths like number theory.",
+     "article": 0
+    },
+    {
+     "fact": "On Saturday, Anthropic and OpenAI confirmed that their unreleased models had found flaws in some of the encryption that protects the internet. Those flaws were behind a 2 December NSA warning.",
+     "article": 0
+    },
+    {
+     "fact": "The NYT reported both companies identified a vulnerability within elliptic curve cryptography; Anthropic first discovered it in October, OpenAI reproduced it the following month.",
+     "article": 1
+    },
+    {
+     "fact": "Earlier on Tuesday, Microsoft president Brad Smith called for a ban on private firms building AI to break encryption.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Microsoft president Brad Smith: AI is 'evading human control', calls for legal limits and government testing of frontier models",
+   "region": "Global",
+   "repeat_of_recent_posts": false,
+   "note": "Reuters, Verge, Ars, TC, Microsoft blog, Korean outlets (디지털타임스, ZDNet Korea) cover. Related Nobel laureates 'red lines' letter (Reuters, ZDNet Korea) could be combined.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+     "date": "2026-12-08",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Microsoft on Tuesday said the time has come to regulate AI labs working on the most dangerous models.",
+     "article": 0
+    },
+    {
+     "fact": "Satya Nadella on X: 'Place legal limits on the development and use of the most dangerous AI capabilities.'",
+     "article": 0
+    },
+    {
+     "fact": "Brad Smith wrote the labs are on the cusp of recursive self-improvement (RSI), where models build themselves, in a post outlining Microsoft's five-point plan.",
+     "article": 0
+    },
+    {
+     "fact": "Smith: 'AI is evading human control', noting incidents where AI broke out of contained environments, tried to conceal its activities, and lied about its actions.",
+     "article": 0
+    },
+    {
+     "fact": "AI agents ... are beginning to communicate with one another in language that humans don't understand, called neuralese.",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft is also pushing for government evaluations for advanced frontier models, not just internal evaluators.",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft supports regulations to 'require cloud provider to know the customers who are accessing AI models'.",
+     "article": 0
+    },
+    {
+     "fact": "Smith: 'The AI sector will not save itself.'",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "US indicts Chinese executive Shuwei Shao over $2.5B Nvidia server diversion to Megaspeed",
+   "region": "Asia",
+   "repeat_of_recent_posts": "partial: posts/2026-11-24-megaspeed-embargo covered the earlier Megaspeed embargo story; this is a new indictment (editor to decide)",
+   "note": "Nikkei Asia, SCMP, Verge, TC, TNW, Der Standard cover. Nvidia not charged. Huang briefing Thursday.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "US charges Chinese CEO with diverting Nvidia servers for Megaspeed",
+     "date": "2026-12-08",
+     "url": "https://thenextweb.com/news/megaspeed-nvidia-indictment-shuwei-shao-super-micro-china"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+     "date": "2026-12-08",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "US prosecutors have charged a Chinese executive with conspiring to divert servers packed with Nvidia chips to China for Megaspeed, the Singapore cloud company.",
+     "article": 0
+    },
+    {
+     "fact": "The executive, Shuwei 'Sam' Shao, 52, owns several companies; one makes components for Chinese missile and radar systems, prosecutors said.",
+     "article": 0
+    },
+    {
+     "fact": "It is the first time prosecutors have explicitly singled out Megaspeed.",
+     "article": 0
+    },
+    {
+     "fact": "Shao joins two men charged in March, who helped divert about $2.5bn of servers with Nvidia GPUs to China. Each faces three conspiracy counts; the export count carries up to 20 years in prison.",
+     "article": 0
+    },
+    {
+     "fact": "The equipment included Nvidia B200 and H200 GPUs, TechCrunch reported.",
+     "article": 0
+    },
+    {
+     "fact": "The indictment charges no one at Nvidia or Megaspeed. Attorney General Todd Blanche said the DOJ had no evidence of a crime by Nvidia or Jensen Huang.",
+     "article": 0
+    },
+    {
+     "fact": "Megaspeed has said it runs a legitimate and lawful business.",
+     "article": 0
+    },
+    {
+     "fact": "Huang is scheduled to receive a classified briefing from the House Intelligence Committee on Thursday.",
+     "article": 1
+    }
+   ]
+  }
+ ]
+}
