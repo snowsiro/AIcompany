@@ -1,17 +1,16 @@
-# Brand review: 2026-12-09-samsung-modexus-cooling
+# Brand/safety re-review: 2026-12-09-samsung-modexus-cooling
 
-Verdict: FAIL on one design point (safety check: PASS, see review-safety.json).
+Verdict: PASS
 
-## Checked, OK
-- All 7 slides viewed. Colors and fonts are limited to DESIGN.md values. Accent use is at most 2 spots per body slide.
-- Cover: Anton uppercase, 2 lines (both 16 characters or fewer), one accent item ($14.5B), tag `KOREA AI · INDUSTRY`, handle at the bottom. Fallback background is used, with no image and no text in the image.
-- Body slides 2-6: kicker with tag pill, accent bar, 76px title, body of 45 words or fewer, handle and progress dots. No overflow.
-- Slide 7: required title, sub-line, follow box, Save/Share, and source (AI Times, title, date).
-- FläktGroup is gone. The post credits AI Times, and Modexus is introduced in one line.
+Checked all 7 slides in slides/ against CLAUDE.md and DESIGN.md.
 
-## Issues
-1. Slide 6 (CEO quote) does not follow the quote-slide rule in DESIGN.md. It is a plain body slide. It has no large accent quote mark (Anton) above the quote and no short accent line before the speaker. The quote text also contains straight quotation marks, and the title has them too (`"essential"`), while DESIGN.md says not to put quotation marks inside the quote. Fix: render slide 6 with the quote layout, or confirm that the template has no quote layout and record that exception.
+- Cover: fallback template background (no image_url), so no real person, logo or readable text. Tag KOREA AI · INDUSTRY is valid. Headline lines are 16 characters or fewer, with one accent item ($14.5B).
+- Slide 6 (changed): now uses the template quote layout. It has the large accent quote mark, the quote text, and a short accent line before the speaker. There are no inner quotation marks. The accent covers one span, which is within the limit of 2.
+- Slides 2-6: kicker with pill, accent bar, 76px title, body text. Accent used at most once per slide. Colors and fonts match DESIGN.md (ink, paper, muted, accent, line; Anton and Inter Tight only).
+- Slide 7: follow layout with the required title, subtitle, follow box, and Save/Share row. The source is AI Times with article title and date.
+- Caption and threads_caption both credit AI Times and give the article title.
+- No affiliate, referral or tracking links, and no sponsored-tool mentions.
+- Tone is neutral. The hook "SAMSUNG'S $14.5B COOLING BET" is supported by slides 2-6.
+- Nothing is copied from a reference account.
 
-## Non-blocking
-- cover.image_url is empty, so the cover uses the fallback background. List "cover image needed" under 결정할 일.
-- Slide 7's source line wraps to 3 lines but fits.
+Note for fact-checker, not a safety issue: the Harman description ("car-audio and connected-car company") is flagged in facts[] as common knowledge, not from the source.
