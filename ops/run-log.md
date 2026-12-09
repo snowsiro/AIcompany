@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-09
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 병합·게시. 12-07 저녁(#133)·12-06 아침(#130) draft PR도 열려 있음
+3. 게시물: `2026-12-09-evening-eu-brain-data-ban` (EUROPE AI · POLICY, 훅 "EU DRAFT: BOSSES OFF YOUR BRAIN", 점수 10 = 글로벌 3 + 숫자 2 + 유럽 3 + 저녁 신선도 2). EU 일자리 질 법(Quality Jobs Act) 초안이 직장에서 AI의 뇌 데이터 처리를 금지할 수 있다는 보도(12-15 발표 예정). 소스 The Next Web 단일(Politico 인용, 첫 게시 14:18Z, ready 시점 약 4시간 후). 모든 문장 "draft/would", 미검증 단서 슬라이드 포함. 아침 삼성 글과 다른 기관·매체
+4. 검수: fact 통과, hook 7 통과(커버에 "brain data" 없어 약간 모호, 차단 아님), brand 통과(비차단: 슬라이드 5 폰데어라이엔 직함, 슬라이드 1 "Politico reported" 표기 통일 제안). 재작업 0회
+5. 예비: OpenAI x Mazda(10점, 자사 시뮬레이션 주장만 소스) 등은 `posts/_backlog/2026-12-09-evening-runners-up.md`. Politico·Reuters 읽기 불가. 캡션에 newsletter 줄 없음(site.json 미열람, 확인 필요)
+6. 브랜치는 시스템 지침에 따라 `claude/inspiring-darwin-5vd8rd` (플레이북의 daily/ 브랜치 아님)
+자세한 기록
+- 넘어온 ready 글 없음(main 기준, 아침 글 published)
+- 새 저녁 기사 5건 + 아침 이월 7건 후보
+
 ## [아침 보고] 2026-12-09
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-08) 도달 1 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
