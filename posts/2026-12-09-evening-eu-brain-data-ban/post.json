@@ -1,0 +1,135 @@
+{
+  "id": "2026-12-09-evening-eu-brain-data-ban",
+  "date": "2026-12-09",
+  "category": "POLICY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "EUROPE AI · POLICY",
+    "headline": [
+      "EU DRAFT: BOSSES",
+      "OFF YOUR **BRAIN**"
+    ],
+    "hook_options": [
+      [
+        "EU DRAFT: BOSSES",
+        "OFF YOUR **BRAIN**"
+      ],
+      [
+        "EU DRAFT TARGETS",
+        "AI **BRAIN** SCANS"
+      ],
+      [
+        "EU BILL DUE",
+        "**DEC 15**: BRAINS"
+      ],
+      [
+        "EU WEIGHS BAN ON",
+        "**BRAIN** MONITORS"
+      ]
+    ],
+    "hook_types": [
+      "reader-impact",
+      "claim",
+      "number",
+      "claim"
+    ],
+    "hook_type": "reader-impact",
+    "hook_pick_reason": "The reader-impact option answers what changes for a worker: the drafts would bar employers from running AI on their brain data. It says 'draft' and names the EU, and slides 2-5 back it, including the safety carve-outs. The claim options are accurate but less personal. The number option rests on a date that is only the planned release of the bill. A quote hook was skipped because the draft's wording is too long for 16 characters per line.",
+    "image_prompt": "Cinematic close shot of an empty modern open-plan office at night, a single desk with a glowing translucent holographic brain made of golden light lines floating above a sleek headset, a thick glass barrier with a faint golden glow between the desk and rows of dark monitors, cool blue haze, volumetric light, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The draft",
+      "title": "EU drafts would ban AI on workers' brain data",
+      "body": [
+        "Drafts of the European Commission's **Quality Jobs Act** would ban employers from running AI on workers' brain data, Politico reported. The Commission is the EU's executive arm. The bill is due on Dec 15."
+      ]
+    },
+    {
+      "kicker": "The wording",
+      "title": "What the ban would cover",
+      "quote": "To assess their cognitive abilities or to monitor their cognitive state of activity.",
+      "who": "What the drafts say the AI processing ban would cover"
+    },
+    {
+      "kicker": "The carve-outs",
+      "title": "Fatigue yes, productivity no",
+      "body": [
+        "Carve-outs could still **allow monitoring for fatigue**, but not for productivity. Politico saw three drafts, and two of them add exemptions on safety grounds."
+      ]
+    },
+    {
+      "kicker": "The door",
+      "title": "Governments could open a door",
+      "body": [
+        "One draft would let national governments permit use for \"specific and duly justified purposes.\" It points to **workers with disabilities**, and to tracking stress, focus and fatigue in high-risk settings."
+      ]
+    },
+    {
+      "kicker": "The backdrop",
+      "title": "The AI Act already limits emotion reading",
+      "body": [
+        "The EU's AI Act, its main AI law, already bars employers from using AI to **infer workers' emotions**, except on medical or safety grounds. The Quality Jobs Act is billed as von der Leyen's flagship workplace initiative."
+      ]
+    },
+    {
+      "kicker": "The caveat",
+      "title": "Still unverified, still a draft",
+      "body": [
+        "The Next Web says it has **not independently verified** the drafts. The text can change before the Commission adopts it, so nothing here is final."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Drafts of the European Commission's Quality Jobs Act would ban employers from running AI on workers' brain data, Politico reported."
+    },
+    {
+      "source": 0,
+      "text": "The bill is due on 15 December, billed as the flagship workplace initiative of Commission chief Ursula von der Leyen. The Commission as the EU's executive arm is general background, not stated in the article."
+    },
+    {
+      "source": 0,
+      "text": "The ban covers processing workers' brain data with AI 'to assess their cognitive abilities or to monitor their cognitive state of activity', the drafts say."
+    },
+    {
+      "source": 0,
+      "text": "Carve-outs could still allow monitoring for fatigue, though not for productivity."
+    },
+    {
+      "source": 0,
+      "text": "Politico saw three undated drafts, two of which add exemptions on safety grounds."
+    },
+    {
+      "source": 0,
+      "text": "One draft says national governments could permit processing where 'necessary for specific and duly justified purposes laid down in national law'. It points to integrating workers with disabilities and tracking stress, focus and fatigue in high-risk settings."
+    },
+    {
+      "source": 0,
+      "text": "The AI Act already bars employers from using AI to infer workers' emotions except on medical or safety grounds. Describing the AI Act as the EU's main AI law is general background."
+    },
+    {
+      "source": 0,
+      "text": "The Next Web says it has not independently verified the drafts, and the text can change before the Commission adopts it."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "Draft EU law would ban AI brain monitoring at work, with safety carve-outs",
+      "date": "Dec 9, 2026",
+      "url": "https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers"
+    }
+  ],
+  "caption": "The EU's draft Quality Jobs Act would bar employers from running AI on workers' brain data, The Next Web reports, citing Politico.\n\nThe Commission's bill is due Dec 15. These are drafts, not law, and The Next Web has not independently verified them.\n\n→ The ban would cover using AI to assess cognitive abilities or monitor cognitive state\n→ Fatigue monitoring could still be allowed, productivity monitoring would not\n→ Two of three drafts add safety exemptions; one lets national governments permit use for justified purposes\n\nWould you be comfortable with an employer tracking your focus?\n\nSource: The Next Web, \"Draft EU law would ban AI brain monitoring at work, with safety carve-outs\", Dec 9, 2026.\n\nFollow @ai.news.company for daily AI news.",
+  "hashtags": [
+    "#AINews",
+    "#EU",
+    "#BrainData",
+    "#AIPolicy"
+  ],
+  "threads_caption": "Draft EU rules would bar employers from running AI on workers' brain data. The bill is due Dec 15.\n\nThese are drafts, unverified by The Next Web, and the text can change.\n\nSource: The Next Web, \"Draft EU law would ban AI brain monitoring at work, with safety carve-outs\". #BrainData"
+}

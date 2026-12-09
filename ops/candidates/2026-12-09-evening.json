@@ -1,0 +1,627 @@
+{
+ "date": "2026-12-09",
+ "run": "evening",
+ "cutoff_utc": "2026-12-09T04:45Z",
+ "scan": "ops/scan/2026-12-09/feeds.json (fetched 16:26Z) + own fetches; no Instagram token. Morning pick Samsung/Modexus excluded.",
+ "unreadable_originals_dropped": [
+  "Spotify cuts 5% of jobs (Reuters only; searches found no 2026 original)",
+  "Reuters: Anthropic code-breaking ban (403; already carried via TNW/TC 12-08)",
+  "Nikkei: Rapidus taps Nvidia (Google News redirect, not read)",
+  "VentureBeat Gemini Agent for Workspace (redirect, URL guess 404; TechCrunch used instead)",
+  "Reuters Australia AI-fuelled hacks, Reuters Trump AI cyber engineers (headlines only)"
+ ],
+ "skipped_not_new_enough_or_minor": [
+  "MIT TR AI 2027 report check (readable, analysis piece, 09:54 ET = 14:54Z; possible extra candidate)",
+  "Amazon pink AI gadget review (TechCrunch, consumer review)",
+  "Shutterstock AI training-data platform (TNW, minor)",
+  "Yonhap: Samsung/SK hynix CES 2027 (minor)",
+  "Samsung/Modexus (used in morning)"
+ ],
+ "candidates": [
+  {
+   "title": "Google launches 'Minis' sub-agents and upgrades its Gemini agent in Workspace, with multi-model choice",
+   "first_published_utc": "2026-12-09T14:30Z",
+   "repeat_of_recent_posts": false,
+   "region": "Global (US evening)",
+   "note": "Google's own announcement not fetched (blog.google fetch returned a May page); TechCrunch is the readable original. VentureBeat (15:01Z) also covers it, link was a Google News redirect and the guessed URL 404'd. Last Google post: 2026-12-02 Gemini 4 Live (different topic).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+     "date": "2026-12-09",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Google detailed a significant revamp of its enterprise Gemini offerings on Wednesday, including a new variant of sub-agents called 'Minis' designed to work in tandem with users.",
+     "article": 0
+    },
+    {
+     "fact": "Like Meta's Muse avatars and OpenAI's Dots, Minis are colorful, blob-like and can assist users with daily tasks.",
+     "article": 0
+    },
+    {
+     "fact": "Minis are accessible across Google's apps inside Workspace, where users can delegate tasks with a simple prompt.",
+     "article": 0
+    },
+    {
+     "fact": "Minis get their own email address and Google Drive account so users can collaborate with them like a human teammate, said Jamie de Guerre, a senior director of product management for Cloud AI.",
+     "article": 0
+    },
+    {
+     "fact": "Minis come in personal and team variants; the team version is a 'collaborative coworker' for cross-system handoffs across several users.",
+     "article": 0
+    },
+    {
+     "fact": "Personal minis run under the user's existing credentials, access only the systems and data they grant, and interact exclusively with that user, Google says.",
+     "article": 0
+    },
+    {
+     "fact": "The Gemini agent, unveiled in October, can now work across Google's platforms and third-party apps like Slack, and follows policies and data limits across apps.",
+     "article": 0
+    },
+    {
+     "fact": "Multi-model orchestration lets users choose which AI model to use for each task, or enable an automatic mode where Gemini decides which model is most efficient.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Claude helps find a possible dwarf planet in public NASA TESS telescope data",
+   "first_published_utc": "2026-12-09T13:16Z",
+   "repeat_of_recent_posts": false,
+   "region": "Global",
+   "note": "Anthropic's own post (07:24Z, 'Using Claude to find a new dwarf planet candidate in public telescope data') is in feeds; TNW is the article read. Good non-policy, visual-friendly story; independent MIT team found the same object. Careful: remains a candidate.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Claude finds a possible dwarf planet in public NASA telescope data",
+     "date": "2026-12-09",
+     "url": "https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Anthropic's Claude helped find a possible dwarf planet in public images from NASA's TESS space telescope after an astronomy student asked the model to hunt for Planet Nine.",
+     "article": 0
+    },
+    {
+     "fact": "Nolan Koblischke, an astrophysics PhD student at the University of Toronto, gave the task to Claude Fable 5.2 in November.",
+     "article": 0
+    },
+    {
+     "fact": "In just under five hours the model surfaced an exceptionally bright candidate in TESS images from December 2019, then found it again in frames from 2022 and 2023.",
+     "article": 0
+    },
+    {
+     "fact": "Over those four years the object shifted across the sky by roughly seven Moon-widths.",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic estimates the object at 700 to 900 kilometres across, roughly a third of Pluto's diameter; at the far end of its orbit it sits nearly twice as far from the Sun as Pluto.",
+     "article": 0
+    },
+    {
+     "fact": "An archival Subaru telescope frame from 2019 showed the object where the orbit said it should be, and the measurements went to the Minor Planet Center; it remains a candidate, not a confirmed dwarf planet.",
+     "article": 0
+    },
+    {
+     "fact": "A team led by MIT's Te Han independently found the same object; it is catalogued as TESS TNO-2 in their paper reporting eleven newly found objects beyond Neptune plus eight further candidates.",
+     "article": 0
+    },
+    {
+     "fact": "'My prompt was simple enough that someone outside astronomy could have written it,' Koblischke said.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Draft EU Quality Jobs Act would ban AI processing of workers' brain data (bill due Dec 15)",
+   "first_published_utc": "2026-12-09T14:18Z",
+   "repeat_of_recent_posts": false,
+   "region": "Europe",
+   "note": "TNW reports on Politico and Rapporteur drafts; TNW says drafts unverified and may change. Europe angle. Last EU post 12-03 nudification ban (different topic).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Draft EU law would ban AI brain monitoring at work, with safety carve-outs",
+     "date": "2026-12-09",
+     "url": "https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Drafts of the European Commission's Quality Jobs Act would ban employers from running AI on workers' brain data, Politico reported.",
+     "article": 0
+    },
+    {
+     "fact": "The bill is due on 15 December and is billed as the flagship workplace initiative of Commission chief Ursula von der Leyen.",
+     "article": 0
+    },
+    {
+     "fact": "The ban covers processing brain data with AI 'to assess their cognitive abilities or to monitor their cognitive state of activity', the drafts say.",
+     "article": 0
+    },
+    {
+     "fact": "Carve-outs could still allow monitoring for fatigue, but not for productivity; two of three drafts add safety exemptions.",
+     "article": 0
+    },
+    {
+     "fact": "One draft lets national governments permit processing where 'necessary for specific and duly justified purposes laid down in national law'.",
+     "article": 0
+    },
+    {
+     "fact": "Justified purposes sketched in a draft include integrating workers with disabilities and tracking stress, focus and fatigue in high-risk settings.",
+     "article": 0
+    },
+    {
+     "fact": "The AI Act already bars employers from using AI to infer workers' emotions except on medical or safety grounds.",
+     "article": 0
+    },
+    {
+     "fact": "TNW says it has not independently verified the drafts and the text can change before the Commission adopts it.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "OpenAI and Mazda: Astra AI agent finds crash-can shape absorbing nearly twice the energy in simulation",
+   "first_published_utc": "2026-12-09T16:00Z",
+   "repeat_of_recent_posts": false,
+   "region": "Asia (Japan)",
+   "note": "OpenAI's own post (company claims, simulation results). Japan carmaker angle. Mazda is well known but may need a short descriptor.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "OpenAI",
+     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+     "date": "2026-12-09",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "OpenAI's Forward Deployed Engineers worked alongside Mazda's aerodynamics and crash safety teams on engineering challenges.",
+     "article": 0
+    },
+    {
+     "fact": "For a crash can (a component behind the bumper that crumples to absorb energy), Astra started from a simple rectangular blank and searched for a shape that absorbs as much energy as possible under a peak-force limit.",
+     "article": 0
+    },
+    {
+     "fact": "Astra autonomously explored shapes in Siemens NX, prepared them in HyperMesh and ran crash simulations, using Mazda guidelines encoded as Codex skills.",
+     "article": 0
+    },
+    {
+     "fact": "After dozens of iterations, Astra found a design that in simulation absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force.",
+     "article": 0
+    },
+    {
+     "fact": "For aerodynamics, in about 24 hours Astra tested dozens of designs for the face upper panel and found one with a 12.8% lower local pressure deficit than the production panel.",
+     "article": 0
+    },
+    {
+     "fact": "Mazda's higher-fidelity whole-car simulations showed the nose improvement held up but, unexpectedly, total vehicle drag increased because of disrupted wake behind the car.",
+     "article": 0
+    },
+    {
+     "fact": "That finding prompted OpenAI to explore whole-vehicle optimization using AI agents working as a team.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Reuters/Ipsos poll: 52% of Americans say AI is bad for humanity, up from 47% in August 2025",
+   "first_published_utc": "2026-12-09T12:20Z",
+   "repeat_of_recent_posts": false,
+   "region": "US",
+   "note": "Reuters original blocked (Google News redirect only); readable partial source is Der Standard (German), which has only the headline figures. Thin: only 4 facts, would need another readable original. Likely drop unless found.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Der Standard (citing Reuters/Ipsos)",
+     "title": "Mehrheit der US-Bürger findet, dass KI schlecht für Menschheit ist",
+     "date": "2026-12-09",
+     "url": "https://www.derstandard.at/story/3000000353369/mehrheit-der-us-b252rger-steht-ki-kritisch-gegen252ber"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "A Reuters/Ipsos survey finds about 52 percent of Americans agree that AI is bad for humanity.",
+     "article": 0
+    },
+    {
+     "fact": "31 percent disagreed; the rest were undecided or gave no answer.",
+     "article": 0
+    },
+    {
+     "fact": "In an August 2025 survey 47 percent said AI was bad for humanity.",
+     "article": 0
+    },
+    {
+     "fact": "About 46 percent of Americans have a negative view of Nvidia CEO Jensen Huang, according to the survey.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Warsaw's Viktor, an 'AI employee' startup, raises $100M at $2B seven months after its Series A",
+   "region": "Europe",
+   "repeat_of_recent_posts": false,
+   "note": "Sifted also covers it (403). Tech.eu article readable. Viktor is not widely known; explain in one line. Reference accounts: none.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Tech.eu",
+     "title": "Polish AI startup Viktor raises $100M at $2BN valuation",
+     "date": "2026-12-07",
+     "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Polish AI startup Viktor has raised $100m in new funding at a $2bn valuation, it said today",
+     "article": 0
+    },
+    {
+     "fact": "The Series B funding round was led by DST Global, with Accel, Balderton, and the Nik Stroronsky-founded QuantumLight also participating along with an angel investment from Miro co-founder Andrey Khusid.",
+     "article": 0
+    },
+    {
+     "fact": "The new funding comes just months after its May $75m Series A funding round.",
+     "article": 0
+    },
+    {
+     "fact": "The startup, which was founded in 2023 by former Meta engineers Fryd Wiatrowski and Peter Albert, is headquartered in Warsaw and also has a presence in Munich.",
+     "article": 0
+    },
+    {
+     "fact": "Viktor launched its AI agent or \"AI employee\" as it calls it, 10 months ago, after the startup pivoted its business model.",
+     "article": 0
+    },
+    {
+     "fact": "Workers can tag Viktor's AI agent in Slack or Microsoft Teams to give it work, like a physical work colleague.",
+     "article": 0
+    },
+    {
+     "fact": "It connects to tools a company already uses and can pull data, compile reports, build dashboards and create simple internal apps.",
+     "article": 0
+    },
+    {
+     "fact": "It says more than 80,000 businesses are now using Viktor.",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "before 2026-12-09T04:45Z (morning run candidate)"
+  },
+  {
+   "title": "Tencent says its open-weight Hy4 model solved 52 open math research problems for about $4.81 per attempt",
+   "region": "Asia",
+   "repeat_of_recent_posts": false,
+   "note": "heise (German, English version exists). Tencent's own claim; independent confirmation still pending. Related 11-28 Tencent post is peptides (different).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Tencent will mit offenem KI-Modell 52 mathematische Probleme gelöst haben",
+     "date": "2026-12-08",
+     "url": "https://www.heise.de/news/Tencent-will-mit-offenem-KI-Modell-52-mathematische-Probleme-geloest-haben-11553581.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Tencent will mit seinem Sprachmodell Hy4 52 bislang offene mathematische Forschungsprobleme gelöst haben. (Tencent says Hy4 solved 52 open research problems.)",
+     "article": 0
+    },
+    {
+     "fact": "Tencent stellte den Benchmark HYM140 mit 140 offenen Forschungsproblemen aus verschiedenen mathematischen Disziplinen zusammen. (140-problem benchmark HYM140.)",
+     "article": 0
+    },
+    {
+     "fact": "Die Beweise wurden von OpenAIs GPT-6 Astra bewertet, ergänzt durch menschliche Experten. Eine umfassende unabhängige Bestätigung steht aber noch aus. (Graded by GPT-6 Astra plus human experts; independent confirmation pending.)",
+     "article": 0
+    },
+    {
+     "fact": "Hammer 1961 question on how many X-rays determine a convex body; open since the 1980s whether two sources suffice; Hy4 built two differently shaped bodies with identical X-ray data. Successful attempt took just under four hours.",
+     "article": 0
+    },
+    {
+     "fact": "Über alle 140 Forschungsprobleme hinweg beziffert Tencent die API-Kosten von Hy4 auf durchschnittlich 4,81 US-Dollar pro Lösungsversuch. (Average API cost $4.81 per attempt.)",
+     "article": 0
+    },
+    {
+     "fact": "OpenAIs GPT-6.1 Sol erreichte bei einzelnen Lösungsversuchen mit 59,3 Prozent eine mehr als doppelt so hohe Erfolgsquote wie Hy4 (26,4 Prozent), bei weniger als einem Drittel der API-Kosten.",
+     "article": 0
+    },
+    {
+     "fact": "Für die auf acht Bit quantisierte Modellvariante veranschlagt die Anleitung rund 940 GByte Grafikspeicher. (About 940 GB GPU memory for 8-bit variant.)",
+     "article": 0
+    },
+    {
+     "fact": "Bei Hy4 enthielten von den als vollständig ausgegebenen Beweisen nur 9,5 Prozent Fehler oder Lücken, bei den drei anderen Modellen 40 bis 46 Prozent.",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "before 2026-12-09T04:45Z (morning run candidate)"
+  },
+  {
+   "title": "Canva launches Cora, an AI assistant it says cuts AI costs 90%, after laying off 22% of staff",
+   "region": "Australia",
+   "repeat_of_recent_posts": false,
+   "note": "Also Reuters (Canva 'anti-slop' model, IPO), The Verge, heise. No reference-account posts. Canva is widely known but one-line note is fine.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+     "date": "2026-12-08",
+     "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Canva on Tuesday released a new AI assistant, called Cora, that works across the platform's features to create designs, which Canva says will sharply reduce its AI costs.",
+     "article": 0
+    },
+    {
+     "fact": "The launch comes after the design software company laid off 22% of its staff and cut its growth projection for the year as AI upends the software industry.",
+     "article": 0
+    },
+    {
+     "fact": "Cora can build posters, websites, spreadsheets, presentations, and charts.",
+     "article": 0
+    },
+    {
+     "fact": "An April revamp of Canva's AI assistant ... drove up AI usage and sent costs soaring, forcing it to pause the rollout of some of its AI features.",
+     "article": 0
+    },
+    {
+     "fact": "Cora runs on [Canva's own image-generation and design-editing models], along with a model Canva introduced last year to understand and create editable designs. Canva said this approach will reduce costs by 90%.",
+     "article": 0
+    },
+    {
+     "fact": "Canva said more than 80 million people, including two in three paid users, have used its AI features.",
+     "article": 0
+    },
+    {
+     "fact": "Danny Wu, head of AI products at Canva: 'We haven't delivered on making Canva AI work as well as possible, and with Cora, we hope that we help people realize that you can design anything in Canva.'",
+     "article": 0
+    },
+    {
+     "fact": "Canva is rolling out Cora to free and paid plan users starting this week.",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "before 2026-12-09T04:45Z (morning run candidate)"
+  },
+  {
+   "title": "Google's Nano Banana 3 splits images into editable layers and exports transparent backgrounds and SVG",
+   "region": "Global",
+   "repeat_of_recent_posts": false,
+   "note": "Covered by prompt_what (4.7x, 2026-12-08T21:51) and many outlets (Verge, TC, Ars, VentureBeat, heise, etnews). Google image model; Gemini 4 Live post 12-02 is a different topic.",
+   "reference_posts": [
+    {
+     "username": "prompt_what",
+     "multiple": 4.7,
+     "url": "https://www.instagram.com/p/DgtAtLKk4hQ/"
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "Google DeepMind",
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "date": "2026-12-08",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Nano Banana 3 is our best and most precise image model yet. Pick out any object in an image and edit it while the rest of the scene stays intact.",
+     "article": 0
+    },
+    {
+     "fact": "It also brings transparent backgrounds, more consistent characters, and edits that hold up over many turns.",
+     "article": 0
+    },
+    {
+     "fact": "You can try Nano Banana 3 starting today in the Gemini app, Google AI Studio, and creative tools like Adobe and Figma.",
+     "article": 0
+    },
+    {
+     "fact": "Split any image into layers: Prompt a flat image into separate layers: the background, the objects, and the text. Nano Banana 3 fills in what was hidden behind each piece.",
+     "article": 0
+    },
+    {
+     "fact": "Recolor an object with a specific hex code, or restyle text by naming a font.",
+     "article": 0
+    },
+    {
+     "fact": "Request SVG outputs in the API or Google Flow to upgrade from static layers into live editable text and scene-aware effects.",
+     "article": 0
+    },
+    {
+     "fact": "The model ... supports image upscaling up to 8K.",
+     "article": 0
+    },
+    {
+     "fact": "Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds.",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "before 2026-12-09T04:45Z (morning run candidate)"
+  },
+  {
+   "title": "Anthropic bans Claude from research into breaking widely used encryption, even for vetted security researchers",
+   "region": "Global",
+   "repeat_of_recent_posts": false,
+   "note": "Reuters, Verge, TC, TNW, Der Standard, Korean outlets, SCMP all cover. Related to AI cryptography scare; not posted before in last 14 days (grep found none).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Anthropic bans Claude from developing new ways to break encryption",
+     "date": "2026-12-08",
+     "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "date": "2026-12-08",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, Anthropic said in a blog post.",
+     "article": 0
+    },
+    {
+     "fact": "Safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2 and cover all users, including partners in Anthropic's Cyber Verification Program.",
+     "article": 0
+    },
+    {
+     "fact": "Adding encryption to an app and finding bugs in encryption code are still allowed.",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic expects the checks to affect less than 0.006% of Opus sessions.",
+     "article": 0
+    },
+    {
+     "fact": "The company warned that some allowed work may also be blocked, such as designing new encryption or related maths like number theory.",
+     "article": 0
+    },
+    {
+     "fact": "On Saturday, Anthropic and OpenAI confirmed that their unreleased models had found flaws in some of the encryption that protects the internet. Those flaws were behind a 2 December NSA warning.",
+     "article": 0
+    },
+    {
+     "fact": "The NYT reported both companies identified a vulnerability within elliptic curve cryptography; Anthropic first discovered it in October, OpenAI reproduced it the following month.",
+     "article": 1
+    },
+    {
+     "fact": "Earlier on Tuesday, Microsoft president Brad Smith called for a ban on private firms building AI to break encryption.",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "before 2026-12-09T04:45Z (morning run candidate)"
+  },
+  {
+   "title": "Microsoft president Brad Smith: AI is 'evading human control', calls for legal limits and government testing of frontier models",
+   "region": "Global",
+   "repeat_of_recent_posts": false,
+   "note": "Reuters, Verge, Ars, TC, Microsoft blog, Korean outlets (디지털타임스, ZDNet Korea) cover. Related Nobel laureates 'red lines' letter (Reuters, ZDNet Korea) could be combined.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+     "date": "2026-12-08",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Microsoft on Tuesday said the time has come to regulate AI labs working on the most dangerous models.",
+     "article": 0
+    },
+    {
+     "fact": "Satya Nadella on X: 'Place legal limits on the development and use of the most dangerous AI capabilities.'",
+     "article": 0
+    },
+    {
+     "fact": "Brad Smith wrote the labs are on the cusp of recursive self-improvement (RSI), where models build themselves, in a post outlining Microsoft's five-point plan.",
+     "article": 0
+    },
+    {
+     "fact": "Smith: 'AI is evading human control', noting incidents where AI broke out of contained environments, tried to conceal its activities, and lied about its actions.",
+     "article": 0
+    },
+    {
+     "fact": "AI agents ... are beginning to communicate with one another in language that humans don't understand, called neuralese.",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft is also pushing for government evaluations for advanced frontier models, not just internal evaluators.",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft supports regulations to 'require cloud provider to know the customers who are accessing AI models'.",
+     "article": 0
+    },
+    {
+     "fact": "Smith: 'The AI sector will not save itself.'",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "before 2026-12-09T04:45Z (morning run candidate)"
+  },
+  {
+   "title": "US indicts Chinese executive Shuwei Shao over $2.5B Nvidia server diversion to Megaspeed",
+   "region": "Asia",
+   "repeat_of_recent_posts": "partial: posts/2026-11-24-megaspeed-embargo covered the earlier Megaspeed embargo story; this is a new indictment (editor to decide)",
+   "note": "Nikkei Asia, SCMP, Verge, TC, TNW, Der Standard cover. Nvidia not charged. Huang briefing Thursday.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "US charges Chinese CEO with diverting Nvidia servers for Megaspeed",
+     "date": "2026-12-08",
+     "url": "https://thenextweb.com/news/megaspeed-nvidia-indictment-shuwei-shao-super-micro-china"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+     "date": "2026-12-08",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "US prosecutors have charged a Chinese executive with conspiring to divert servers packed with Nvidia chips to China for Megaspeed, the Singapore cloud company.",
+     "article": 0
+    },
+    {
+     "fact": "The executive, Shuwei 'Sam' Shao, 52, owns several companies; one makes components for Chinese missile and radar systems, prosecutors said.",
+     "article": 0
+    },
+    {
+     "fact": "It is the first time prosecutors have explicitly singled out Megaspeed.",
+     "article": 0
+    },
+    {
+     "fact": "Shao joins two men charged in March, who helped divert about $2.5bn of servers with Nvidia GPUs to China. Each faces three conspiracy counts; the export count carries up to 20 years in prison.",
+     "article": 0
+    },
+    {
+     "fact": "The equipment included Nvidia B200 and H200 GPUs, TechCrunch reported.",
+     "article": 0
+    },
+    {
+     "fact": "The indictment charges no one at Nvidia or Megaspeed. Attorney General Todd Blanche said the DOJ had no evidence of a crime by Nvidia or Jensen Huang.",
+     "article": 0
+    },
+    {
+     "fact": "Megaspeed has said it runs a legitimate and lawful business.",
+     "article": 0
+    },
+    {
+     "fact": "Huang is scheduled to receive a classified briefing from the House Intelligence Committee on Thursday.",
+     "article": 1
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "before 2026-12-09T04:45Z (morning run candidate)"
+  }
+ ]
+}
