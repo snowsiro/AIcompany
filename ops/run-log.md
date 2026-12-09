@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-09
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-08) 도달 1 · 팔로워 2 · 링크 클릭 0 · 최고 도달 google-belgium-farciennes-halt (108)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. 게시물: `2026-12-09-samsung-modexus-cooling` (KOREA AI · INDUSTRY, 훅 "SAMSUNG'S $14.5B COOLING BET", 점수 8). 삼성전자가 미국 데이터센터 냉각 기업 Modexus를 $14.5B(약 ₩19T)에 인수, 삼성 역대 최대 인수. 소스 AI타임스 단일(12-09, 한국어). 독자 영향 훅 없음(사유는 post.json)
+3. 검수: fact 통과, hook 8 통과, brand 1차 불합격(FläktGroup 설명 없음 → 언급 삭제) → 2차 불합격(인용 슬라이드가 템플릿 인용 레이아웃 아님 → 수정) → 3차 통과. 재작업 2회(상한). 슬라이드 8장→7장
+4. 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. Yonhap·Sifted·Politico 읽기 불가(403). 예비 주제는 `posts/_backlog/2026-12-09-morning-runners-up.md`
+5. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시. 브랜치는 시스템 지침에 따라 `claude/friendly-cori-2mq5st`
+자세한 기록
+- 넘어온 ready 글 없음. 수요일이라 주간 모음 없음
+- 아침 스캔이 main에 없어 morning-scan 수동 실행, 약 1분 내 도착. 후보 8개
+- Hook-judge가 "AI"를 커버에 넣으면 더 선명하다고 제안(선택 사항, 반영 안 함)
+
 ## [저녁 보고] 2026-12-08
 처리 1건 (ready 1) · 실패 0건
 결정할 일
