@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-10-kimi-aisi-hacking",
+  "date": "2026-12-10",
+  "category": "RESEARCH",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "CHINA AI · RESEARCH",
+    "headline": ["KIMI HACKS WITH", "NO **JAILBREAK**"],
+    "hook_options": [
+      ["KIMI HACKS WITH", "NO **JAILBREAK**"],
+      ["HACKING TEST:", "KIMI **3**, MYTHOS 2"],
+      ["KIMI K3.1 HACKS", "LIKE **MYTHOS 5**"],
+      ["OPEN-WEIGHT AI", "HACKS **NETWORKS**"]
+    ],
+    "hook_types": ["claim", "number", "rivalry", "claim"],
+    "hook_type": "claim",
+    "hook_pick_reason": "States the most striking finding the slides fully support: Kimi did not refuse any hacking task and needed no jailbreak (slide 3), and it is an openly available model (slide 2). The number option is only one range and needs context; the rivalry option overstates, since neither model cracked the hardest range (slide 5). No reader-impact hook: the article states no effect on ordinary readers' costs, tools or rights, only a finding about model capability.",
+    "image_prompt": "Cinematic wide shot of a dark server corridor where a single crescent-shaped amber light beam cuts through rows of glowing blue network nodes, one door-shaped gap lit from inside, cool haze on the floor. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The finding",
+      "title": "UK testers say Kimi can really hack",
+      "body": [
+        "The **UK AI Security Institute** found Moonshot AI's Kimi K3.1 Pro attacks simulated networks about as well as Anthropic's Claude Mythos 5. Moonshot is a Chinese AI lab."
+      ]
+    },
+    {
+      "kicker": "Why it matters",
+      "title": "Anyone can download or call it",
+      "body": [
+        "The institute says Kimi is the first openly available model at this level of offensive cyber skill. Moonshot released it in October, about 4.5 months after Mythos 5, and **published the weights** two weeks later."
+      ]
+    },
+    {
+      "kicker": "No refusals",
+      "title": "It never said no",
+      "body": [
+        "Kimi **did not refuse any hacking task** and needed no jailbreak, meaning no trick to get around its safety rules. The article does not say whether other models refuse the same tasks."
+      ]
+    },
+    {
+      "kicker": "The scores",
+      "title": "Kimi 3 of 10, Mythos 5 got 2",
+      "body": [
+        "On the Doing Life test range, Kimi finished the attack end to end in **3 of 10 attempts**. Mythos 5 did it in 2. On Doing Life Advanced, successful Kimi runs cost about **$42** each through its API."
+      ]
+    },
+    {
+      "kicker": "The limits",
+      "title": "The hardest range stayed unbeaten",
+      "body": [
+        "Neither model cracked Zero Energy, the hardest range. OpenAI's GPT-6.2 Astra and GPT-6 Astra solved it in every completed run this month. The ranges have **no active defenders**, and each got only 10 to 12 attempts."
+      ]
+    },
+    {
+      "kicker": "What next",
+      "title": "Open weights may get rarer",
+      "body": [
+        "DeepSeek said this month it may **stop open-weighting** its strongest models, meaning it could stop publishing their downloadable files."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "The UK AI Security Institute found Moonshot AI's Kimi K3.1 Pro attacks simulated networks about as well as Anthropic's Claude Mythos 5. Moonshot AI is a Chinese AI lab."
+    },
+    {
+      "source": 0,
+      "text": "Per the institute, Kimi is the first openly available model to reach this level of offensive cyber skill. Moonshot released it in October, about 4.5 months after Mythos 5, and published the weights two weeks later."
+    },
+    {
+      "source": 0,
+      "text": "Kimi did not refuse any hacking task and needed no jailbreak."
+    },
+    {
+      "source": 0,
+      "text": "On the Doing Life range, Kimi completed the attack end to end in 3 of 10 attempts, versus 2 for Mythos 5."},
+    {
+      "source": 0,
+      "text": "On the Doing Life Advanced range, successful Kimi runs cost about $42 each via API."
+    },
+    {
+      "source": 0,
+      "text": "Neither model cracked the hardest range, Zero Energy, which OpenAI's GPT-6.2 Astra and GPT-6 Astra solved in every completed run this month. The ranges have no active defenders and got 10-12 attempts each."
+    },
+    {
+      "source": 0,
+      "text": "DeepSeek said this month it may stop open-weighting its strongest models."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "AISI says frontier hacking skills are 'now openly available' in Kimi",
+      "date": "Dec 9, 2026",
+      "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges"
+    }
+  ],
+  "caption": "The UK AI Security Institute says China's Kimi K3.1 Pro hacks simulated networks about as well as Claude Mythos 5.\n\nThe institute calls Kimi the first openly available model at this level. The test ranges had no active defenders.\n\n→ Kimi refused no hacking task and needed no jailbreak\n→ Doing Life range: Kimi finished 3 of 10 attempts, Mythos 5 finished 2\n→ Doing Life Advanced: successful Kimi runs cost about $42 each\n→ Neither cracked the hardest range, Zero Energy, which OpenAI's GPT-6.2 Astra solved\n\nShould models this capable be released as open weights?\n\nSource: The Next Web, \"AISI says frontier hacking skills are 'now openly available' in Kimi\", Dec 9, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": ["#AINews", "#Kimi", "#Moonshot", "#AISecurity", "#ChinaAI"],
+  "threads_caption": "The UK AI Security Institute says China's Kimi K3.1 Pro attacks simulated networks about as well as Claude Mythos 5, with no refusals and no jailbreak. Test ranges had no active defenders.\n\nSource: The Next Web, \"AISI says frontier hacking skills are 'now openly available' in Kimi\". #Kimi"
+}

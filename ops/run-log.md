@@ -2,6 +2,22 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-10
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-09) 도달 1 · 팔로워 2 (변화 수집 안 됨) · 링크 클릭 0 · 최고 도달: 수집 파일 참고(ops/metrics/2026-12-10.json)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6
+2. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시. 12-07 저녁(#133)·12-06 아침(#130) draft PR도 열려 있음
+3. 게시물: `2026-12-10-kimi-aisi-hacking` (CHINA AI · RESEARCH, 훅 "KIMI HACKS WITH NO JAILBREAK", 점수 8). 영국 AI Security Institute가 Moonshot AI의 오픈웨이트 Kimi K3.1 Pro가 모의 네트워크 공격에서 Claude Mythos 5와 비슷하다고 평가. 소스 The Next Web 단일. 태그는 lint 카테고리 제약상 SECURITY 대신 RESEARCH
+4. 검수: fact 1차 불합격(슬라이드 4 "2 of 10" 분모 미확인, $42 출처 범위 혼동) → 수정 후 통과, hook 7 통과, brand 통과. 재작업 1회
+5. Nano Banana 3(참고 계정 4곳 보도)은 미국 기사라 저녁 런으로. 예비: `posts/_backlog/2026-12-10-*.md`
+자세한 기록
+- 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. Ars Technica·The Verge·Yonhap 읽기 불가(403)
+- 아침 스캔이 main에 없어 morning-scan 수동 실행, 약 3분 내 도착. 후보 7개
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요했음(npm ci 후)
+- 넘어온 ready 글 없음. 목요일이라 주간 모음 없음
+- 브랜치는 시스템 지침에 따라 daily/2026-12-10
+
 ## [저녁 보고] 2026-12-09
 처리 1건 (ready 1) · 실패 0건
 결정할 일

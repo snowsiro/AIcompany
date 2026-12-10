@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-10",
+ "run": "morning",
+ "candidates": [
+  {
+   "title": "Google's Nano Banana 3 splits images into editable layers; free in Gemini app and Search",
+   "reference_posts": [
+    {
+     "username": "prompt_what",
+     "url": "https://www.instagram.com/p/DguWkkkI1ui/",
+     "multiple": 10.1
+    },
+    {
+     "username": "prompt_what",
+     "url": "https://www.instagram.com/p/DgtAtLKk4hQ/",
+     "multiple": 6.6
+    },
+    {
+     "username": "ai.trend.kr",
+     "url": "https://www.instagram.com/p/Dgtw5LtCAhE/",
+     "multiple": 1.5
+    },
+    {
+     "username": "ai_freaks.kr",
+     "url": "https://www.instagram.com/p/Dgtu8Lfmqx-/",
+     "multiple": 1.5
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Google integriert Photoshop-Funktionen in neuen KI-Bildmodellierer Nano Banana 3",
+     "date": "2026-12-09",
+     "url": "https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html"
+    },
+    {
+     "outlet": "Google (blog)",
+     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+     "date": "2026-12-08",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Nano Banana 3 can split new and existing images into layers; the model recognises objects inside an image so they can be moved.",
+     "article": 0
+    },
+    {
+     "text": "When an object is moved, shadows are adjusted; if it is a light source, lighting and shadows of other objects change too.",
+     "article": 0
+    },
+    {
+     "text": "Objects can be separated from background and text and edited separately; words in an image can be marked, translated, or changed in font and colour (hex codes work).",
+     "article": 0
+    },
+    {
+     "text": "Nano Banana 2.1 came two months earlier, with lower image prices; Nano Banana 3 is based on Gemini 3.6 Flash.",
+     "article": 0
+    },
+    {
+     "text": "All images made or changed carry a watermark and C2PA content credentials.",
+     "article": 0
+    },
+    {
+     "text": "It is free for all users of the Gemini app, Google Search and Gemini Notebook (formerly NotebookLM).",
+     "article": 0
+    },
+    {
+     "text": "Google says it rolls out globally in Search from Dec 8, with support for transparent backgrounds.",
+     "article": 1
+    },
+    {
+     "text": "In Search, ask it to create an image, or use the plus (+) menu in the Search box or AI Mode to upload and edit; Google Lens has a Create option.",
+     "article": 1
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Strongest reference signal (4 accounts, up to 10.1x). Appeared as a candidate on 12-09 but no post found in posts/. Ars/Verge blocked (403); heise + Google used."
+  },
+  {
+   "title": "UK AI Security Institute: open-weight Kimi K3.1 Pro hacks simulated networks as well as Claude Mythos 5",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "AISI says frontier hacking skills are ‘now openly available’ in Kimi",
+     "date": "2026-12-09",
+     "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges"
+    }
+   ],
+   "facts": [
+    {
+     "text": "The UK's AI Security Institute said Tuesday that Moonshot AI's Kimi K3.1 Pro attacks simulated networks as well as Anthropic's Claude Mythos 5.",
+     "article": 0
+    },
+    {
+     "text": "It is the first openly available model to reach that level of offensive cyber capability, the institute found.",
+     "article": 0
+    },
+    {
+     "text": "Kimi did not refuse any hacking tasks and needed no jailbreak; it was used as released through its API.",
+     "article": 0
+    },
+    {
+     "text": "On the Doing Life range Kimi completed it end to end in 3 of 10 attempts, Mythos 5 in 2.",
+     "article": 0
+    },
+    {
+     "text": "Kimi's successful runs cost about $42 each through its API.",
+     "article": 0
+    },
+    {
+     "text": "Neither cracked the hardest range, Zero Energy; OpenAI's GPT-6.2 Astra and GPT-6 Astra solved it in every completed run this month.",
+     "article": 0
+    },
+    {
+     "text": "Moonshot released Kimi K3.1 Pro in October, about 4.5 months after Mythos 5, and published weights two weeks later.",
+     "article": 0
+    },
+    {
+     "text": "Limits: ranges have no active defenders, 10-12 attempts per range.",
+     "article": 0
+    },
+    {
+     "text": "DeepSeek said this month it may stop releasing its most powerful models as open weights.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "China/UK angle; DeepSeek open-weights post 12-07 is a related repeat-risk (different story)."
+  },
+  {
+   "title": "ByteDance CEO takes direct control of Seed AI lab in biggest shake-up since 2021",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "ByteDance CEO Liang Rubo takes direct control of its Seed AI lab",
+     "date": "2026-12-09",
+     "url": "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Liang Rubo has taken direct charge of Seed; foundation and multimedia model, data and benchmarking teams report straight to him, per an internal memo reviewed by Bloomberg.",
+     "article": 0
+    },
+    {
+     "text": "Bloomberg called it ByteDance's biggest shake-up since its 2021 push into gaming and education.",
+     "article": 0
+    },
+    {
+     "text": "ByteDance is trying to catch up with Chinese rivals such as Moonshot AI and DeepSeek.",
+     "article": 0
+    },
+    {
+     "text": "Product, engineering and algorithm teams are pulled out of individual apps incl. Douyin, TikTok, Toutiao.",
+     "article": 0
+    },
+    {
+     "text": "Han Shangyou, former head of Douyin, will run a new group incubating AI-native businesses.",
+     "article": 0
+    },
+    {
+     "text": "ByteDance runs Doubao, China's most popular chatbot, and Seedance; its models still trail Anthropic and OpenAI.",
+     "article": 0
+    },
+    {
+     "text": "Founder Zhang Yiming has said ByteDance could match those labs, but not before 2029 or 2030.",
+     "article": 0
+    },
+    {
+     "text": "In November it was in talks over a $500m Azure deal to use OpenAI models via Microsoft.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": ""
+  },
+  {
+   "title": "Claude-assisted team also proves part of the Yang-Mills problem, after OpenAI's October claim",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI 이어 클로드로 밀레니엄 난제 '양-밀스 문제' 일부 해결",
+     "date": "2026-12-10",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218285"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Per Quanta Magazine (Dec 9), a team using Anthropic's Claude completed a separate proof on part of the Yang-Mills problem, one of the seven Millennium Prize problems ($1M prize, set by Clay Institute in 2000).",
+     "article": 0
+    },
+    {
+     "text": "OpenAI announced Oct 26 it proved part of it; on Nov 10 an independent committee released over 1 million lines of Lean code.",
+     "article": 0
+    },
+    {
+     "text": "Northwestern mathematician Ethan Sussman and Anthropic researcher Levent Alpoge fed Balaban's work to Claude; 1,400-page result on GitHub Nov 9, Lean proof added on the 20th.",
+     "article": 0
+    },
+    {
+     "text": "Both proofs cover uniqueness of the Yang-Mills field at short distances; long-distance uniqueness and the mass gap remain unsolved.",
+     "article": 0
+    },
+    {
+     "text": "Mathematicians used dozens of AI agents to turn the Lean code into a 287-page human-readable draft.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Korean source only (secondary to Quanta); cite Quanta if findable."
+  },
+  {
+   "title": "Rivian to add Claude to its cars' assistant, shows D2 robotaxi for Uber",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Rivian plans to bring Claude to its cars and shows its D2 Uber robotaxi",
+     "date": "2026-12-09",
+     "url": "https://thenextweb.com/news/rivian-point-to-point-d2-uber-robotaxi-claude-autonomy-day"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Rivian plans to add Anthropic's Claude to its voice assistant; OpenAI voice models already run conversations.",
+     "article": 0
+    },
+    {
+     "text": "D2 is a driverless R2-based car, on Uber's network only from 2028.",
+     "article": 0
+    },
+    {
+     "text": "Uber agreed in March to invest up to $1.25B, starting with $300M, and buy 10,000 robotaxis.",
+     "article": 0
+    },
+    {
+     "text": "Point to Point hands-free driving goes to early-access Autonomy+ subscribers next week, wider rollout mid-2027.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": ""
+  },
+  {
+   "title": "OpenAI adds ChatGPT interventions for violence risk: warnings, ended chats, 24-hour pauses",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "OpenAI",
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "date": "2026-12-09",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Interventions include in-chat warnings, ending concerning conversations and temporarily pausing account access.",
+     "article": 0
+    },
+    {
+     "text": "Built with Moonshot, a US online-safety and violence-prevention organisation (not Moonshot AI).",
+     "article": 0
+    },
+    {
+     "text": "When concerning use continues across conversations, access may be paused for 24 hours.",
+     "article": 0
+    },
+    {
+     "text": "For teens, ChatGPT suggests a parent, guardian, counselor or teacher; linked parents may get a safety notification.",
+     "article": 0
+    },
+    {
+     "text": "Discussing violence is not by itself a reason to end a chat.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": ""
+  },
+  {
+   "title": "Nvidia cuts CEO Jensen Huang's salary to $1 as earnings are delayed",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Nvidia has reduced CEO Jensen Huang's salary to $1",
+     "date": "2026-12-09",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "8-K filed after Wednesday close: Huang's salary reduced to $1 through fiscal 2028, no cash incentive plan, no new equity awards in March 2027.",
+     "article": 0
+    },
+    {
+     "text": "It followed his reinstatement as CEO; CFO Colette Kress served as interim CEO.",
+     "article": 0
+    },
+    {
+     "text": "Kress got a $250,000 cash stipend and $20M in stock grants; $15M stock to four C-suite members.",
+     "article": 0
+    },
+    {
+     "text": "Nvidia's earnings report is delayed.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Odd story; check weirdness before use."
+  }
+ ]
+}
