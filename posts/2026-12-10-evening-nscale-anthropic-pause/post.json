@@ -1,0 +1,135 @@
+{
+  "id": "2026-12-10-evening-nscale-anthropic-pause",
+  "date": "2026-12-10",
+  "category": "INDUSTRY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "US AI · INDUSTRY",
+    "headline": [
+      "$45B ANTHROPIC",
+      "PLAN ON **HOLD**"
+    ],
+    "hook_options": [
+      [
+        "$45B ANTHROPIC",
+        "PLAN ON **HOLD**"
+      ],
+      [
+        "NSCALE PUTS AN",
+        "8 GW SITE ON **ICE**"
+      ],
+      [
+        "BANK OF NVIDIA",
+        "**RETHINKS** FUNDING"
+      ],
+      [
+        "AI DATA CENTERS",
+        "NEED **FINANCING**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "claim",
+      "claim",
+      "claim"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "The number option puts the money and the stake up front: Anthropic has said it would spend up to $45B on Nvidia chips at Monarch, and Nscale is pausing work there. 'Plan' refers to Anthropic's stated spend, not a $45B site. 'On hold' matches TechCrunch's 'managed ramp-down' and 'temporarily pause', and does not claim a cancellation. Slides 2-3 carry the $45B figure. The claim options are accurate but less concrete; the fourth option is generic. No reader-impact hook: the article states no effect on ordinary readers, only on Nscale, Anthropic and Nvidia's partners.",
+    "image_prompt": "Cinematic wide shot of a vast half-built data center hall at dusk in a mountain valley, rows of server racks and cooling units standing dark and idle, construction cranes frozen against a deep blue sky, a single band of golden light across the empty floor, cool haze, volumetric light, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The pause",
+      "title": "Nscale pauses its huge West Virginia data center",
+      "body": [
+        "Nscale, a data center developer, is putting its **8-gigawatt Monarch Compute Campus** in West Virginia on ice, TechCrunch reports. The company says work is expected to pause temporarily as it addresses project financing."
+      ]
+    },
+    {
+      "kicker": "Nscale's words",
+      "title": "A \"managed ramp-down\"",
+      "quote": "We are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing.",
+      "who": "Nscale, on the project's Facebook page"
+    },
+    {
+      "kicker": "The Anthropic link",
+      "title": "Anthropic was meant to use it",
+      "body": [
+        "Nscale had been slated to give Anthropic about **a third of Monarch's initial 1.38 gigawatts**. Anthropic has said it would spend **up to $45B** on Nvidia chips hosted there."
+      ]
+    },
+    {
+      "kicker": "The Nvidia angle",
+      "title": "Nvidia is rethinking its financing",
+      "body": [
+        "TechCrunch says the halt comes as Nvidia rethinks data center financing. Its delayed report says neocloud partners \"may continue to experience\" delays raising capital and **securing land and power**. Nscale may not be alone."
+      ]
+    },
+    {
+      "kicker": "Nvidia's controls",
+      "title": "Nvidia's own financial controls",
+      "body": [
+        "The same report told investors Nvidia's internal financial controls **\"should no longer be relied upon.\"** It also said it was having trouble matching supply with demand. TechCrunch does not say this caused the pause."
+      ]
+    },
+    {
+      "kicker": "What's next",
+      "title": "Pause likely to run into 2027",
+      "body": [
+        "Work was due to pause for the holidays, but TechCrunch says the pause now **likely extends into 2027**. Nscale hopes to close new financing in Q1. It has reportedly delayed its IPO until next year."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing for the facility. The Monarch Compute Campus is the project name."
+    },
+    {
+      "source": 0,
+      "text": "Nscale is described as a U.K.-based developer."
+    },
+    {
+      "source": 0,
+      "text": "Nscale wrote on the project's Facebook page: 'We are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing.'"
+    },
+    {
+      "source": 0,
+      "text": "Nscale had been slated to provide about a third of Monarch's initial 1.38-gigawatt capacity to Anthropic. Anthropic has said it would spend up to $45 billion to use Nvidia chips hosted at Monarch."
+    },
+    {
+      "source": 0,
+      "text": "The halt comes as Nvidia rethinks its data center financing strategy. The chip company has frequently served as a backstop for deals and earned the 'Bank of Nvidia' nickname. This year it has reportedly committed over $40 billion in equity investments in other AI companies."
+    },
+    {
+      "source": 0,
+      "text": "In its delayed quarterly report, Nvidia said neocloud partners 'have experienced, and may continue to experience, delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule.' TechCrunch says Nscale may not be alone in facing headwinds."
+    },
+    {
+      "source": 0,
+      "text": "Nvidia also told investors its internal financial controls 'should no longer be relied upon' and that it was having trouble matching supply with demand. The article does not say this caused the pause."
+    },
+    {
+      "source": 0,
+      "text": "Work on Monarch was due to pause for the holidays, though the pause now looks likely to extend into 2027. Nscale hopes to close on new financing in the first quarter, though 'current market conditions are causing it to take more time.' It had reportedly intended to go public in November but has delayed its IPO until next year."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "TechCrunch",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "date": "Dec 10, 2026",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    }
+  ],
+  "caption": "Nscale just paused its 8-gigawatt Monarch data center in West Virginia, which was meant to host Anthropic, TechCrunch reports.\n\nNscale says work will temporarily pause while it addresses project financing. The article does not say the plans are cancelled.\n\n→ Anthropic has said it would spend up to $45B on Nvidia chips hosted at Monarch\n→ Nvidia's delayed report warns partners may face delays in raising capital and securing land and power\n→ Nscale hopes to close new financing in Q1 and has reportedly delayed its IPO to next year\n\nCan the AI build-out keep its pace if financing gets harder?\n\nSource: TechCrunch, \"Nscale’s Anthropic data center on hold as Nvidia’s austerity bites\", Dec 10, 2026.\n\nFollow @ai.news.company for daily AI news.",
+  "hashtags": [
+    "#AINews",
+    "#Nscale",
+    "#Anthropic",
+    "#DataCenters"
+  ],
+  "threads_caption": "Nscale paused its 8-gigawatt Monarch data center in West Virginia, meant to host Anthropic (up to $45B on Nvidia chips, per Anthropic).\n\nNscale says it is addressing project financing and work is expected to pause temporarily.\n\nSource: TechCrunch, \"Nscale’s Anthropic data center on hold as Nvidia’s austerity bites\". #Nscale"
+}

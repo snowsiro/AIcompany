@@ -1,0 +1,515 @@
+{
+ "date": "2026-12-10",
+ "run": "evening",
+ "cutoff_utc": "2026-12-10T04:45Z",
+ "candidates": [
+  {
+   "title": "Nscale halts work on 8-GW West Virginia data center meant for Anthropic as Nvidia financing tightens",
+   "first_published_utc": "2026-12-10T10:22Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+     "date": "2026-12-10",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing.",
+     "article": 0
+    },
+    {
+     "text": "Nscale said it is beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as it addresses project financing.",
+     "article": 0
+    },
+    {
+     "text": "Nscale had been slated to provide about a third of Monarch's initial 1.38-gigawatt capacity to Anthropic.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic has said it would spend up to $45 billion to use Nvidia chips hosted at Monarch.",
+     "article": 0
+    },
+    {
+     "text": "In its delayed quarterly report Nvidia said on Wednesday that neocloud partners may face delays in capital raising and in securing land and power.",
+     "article": 0
+    },
+    {
+     "text": "Nvidia told investors its internal financial controls 'should no longer be relied upon'.",
+     "article": 0
+    },
+    {
+     "text": "Nvidia has reportedly committed over $40 billion in equity investments in other AI companies this year.",
+     "article": 0
+    },
+    {
+     "text": "The UK-based developer had reportedly intended to go public in November but delayed its IPO until next year.",
+     "article": 0
+    },
+    {
+     "text": "Nscale hopes to close new financing in the first quarter.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Reuters (14:43Z) and Sifted (10:22Z, 403) also cover it; TechCrunch read. Ties to Nvidia/Huang salary carried story."
+  },
+  {
+   "title": "OpenAI and Anthropic each put $100M into a San Francisco housing fund",
+   "first_published_utc": "2026-12-10T17:05Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI and Anthropic put $200M into a fund to build San Francisco homes",
+     "date": "2026-12-10",
+     "url": "https://thenextweb.com/news/openai-anthropic-san-francisco-housing-catalyst-fund"
+    },
+    {
+     "outlet": "OpenAI",
+     "title": "Investing in San Francisco",
+     "date": "2026-12-10",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "OpenAI and Anthropic have each committed $100M to the SF Housing Catalyst Fund, a $240M pool run by the nonprofit Housing Accelerator Fund with city support.",
+     "article": 0
+    },
+    {
+     "text": "It aims to unlock up to 2,500 homes that have city approval but are stuck because building and borrowing cost too much.",
+     "article": 0
+    },
+    {
+     "text": "The first $30M goes to Mercy Housing California for Alma Cove, 100 affordable homes for seniors on Treasure Island; 33 are set aside for formerly homeless seniors.",
+     "article": 0
+    },
+    {
+     "text": "At least 20% of the fund is reserved for affordable housing.",
+     "article": 0
+    },
+    {
+     "text": "First homes could start construction as early as spring 2027.",
+     "article": 0
+    },
+    {
+     "text": "San Francisco's median single-family home price rose 29% in a year to $2.39M in October, per Compass data reported by Bloomberg.",
+     "article": 0
+    },
+    {
+     "text": "The fund comes weeks after Anthropic's record IPO, and in October the city paused new data centres.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI says its commitment is up to $100 million in loans.",
+     "article": 1
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Mostly Anthropic/OpenAI story; check against any Anthropic-heavy post in last days."
+  },
+  {
+   "title": "Time names Anthropic CEO Dario Amodei 2026 Person of the Year",
+   "first_published_utc": "2026-12-10T17:07Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Dario Amodei, 'a prophet of the AI age', is Time's Person of the Year",
+     "date": "2026-12-10",
+     "url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Time named Anthropic CEO Dario Amodei its 2026 Person of the Year, three weeks after Anthropic's $1.5tn stock market debut.",
+     "article": 0
+    },
+    {
+     "text": "Time called the 43-year-old 'a prophet of the AI age'.",
+     "article": 0
+    },
+    {
+     "text": "He is the eighth solo business leader to get the title, after Intel's Andy Grove, Amazon's Jeff Bezos, Facebook's Mark Zuckerberg and SpaceX's Elon Musk among others.",
+     "article": 0
+    },
+    {
+     "text": "The cover profile by Billy Perrigo draws on interviews with more than 40 people.",
+     "article": 0
+    },
+    {
+     "text": "Time puts Amodei's wealth at about $28bn; he and six co-founders have each pledged 80% of their Anthropic equity to charity.",
+     "article": 0
+    },
+    {
+     "text": "Amodei refused to drop two red lines in the Pentagon contract: no mass surveillance of Americans, no autonomous weapons.",
+     "article": 0
+    },
+    {
+     "text": "On 30 November Amodei announced Anthropic had paused its next training run for at least six weeks.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic's red team found the model now called Mythos could find flaws in every commonly used web browser and OS; Amodei withheld it.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Strong shareable; heavy Anthropic cluster today (Nscale, SF fund, Time). Pick at most one."
+  },
+  {
+   "title": "Adobe's Photoshop, Lightroom, Express and Acrobat now work inside Meta's Muse agent",
+   "first_published_utc": "2026-12-10T17:20Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Adobe for Muse takes Meta's agent 'from planning to producing'",
+     "date": "2026-12-10",
+     "url": "https://thenextweb.com/news/adobe-for-muse-copilot-claude-connectors"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Meta's Muse AI agent can now call on tools from Photoshop, Lightroom, Adobe Express and Acrobat; available in the US from today.",
+     "article": 0
+    },
+    {
+     "text": "Muse is Meta's personal AI agent; this week it also started working inside Messenger and Facebook.",
+     "article": 0
+    },
+    {
+     "text": "Muse can brighten lighting, balance colours and soften backgrounds across a batch of product photos, then share them as an Instagram carousel once the owner approves.",
+     "article": 0
+    },
+    {
+     "text": "Adobe's connector for Microsoft Copilot brings nine apps into Copilot Cowork, for enterprise customers.",
+     "article": 0
+    },
+    {
+     "text": "Adobe's connector for Claude now lets users edit images by hand, on free and paid plans.",
+     "article": 0
+    },
+    {
+     "text": "Adobe's tools also run in ChatGPT, Google Gemini and Slack through the Model Context Protocol (MCP).",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Related: Meta Muse launched in South Korea today (Yonhap 08:31Z, 403 on fetch; Korea Herald, TechCrunch 16:00Z Muse business integrations)."
+  },
+  {
+   "title": "Australia's PM calls for global response to AI-assisted hacks; Bunnings, Queensland justice dept hit",
+   "first_published_utc": "2026-12-10T10:14Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Albanese says big tech can't have 'more power than nation states'",
+     "date": "2026-12-10",
+     "url": "https://thenextweb.com/news/australia-global-response-ai-hacks-g20-bunnings"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Australian PM Anthony Albanese called on Thursday for a global response to AI-assisted data breaches, Reuters reported; it is on the agenda for next week's G20 summit in Florida.",
+     "article": 0
+    },
+    {
+     "text": "Wesfarmers said hackers accessed about 70,000 Bunnings customer and supplier records.",
+     "article": 0
+    },
+    {
+     "text": "Queensland's government disclosed a cyber incident at its Department of Justice.",
+     "article": 0
+    },
+    {
+     "text": "Minister Tony Burke said the gap between finding a flaw and exploiting it was two and a half years, shrank to 10 hours at the start of this year, and is now briefed as 31 minutes.",
+     "article": 0
+    },
+    {
+     "text": "Burke: 'Overwhelmingly, artificial intelligence is not creating vulnerabilities. Overwhelmingly, it is finding vulnerabilities and finding them fast.'",
+     "article": 0
+    },
+    {
+     "text": "Albanese: 'We can't allow these big tech companies to potentially have more power than nation states.'",
+     "article": 0
+    },
+    {
+     "text": "On 5 December the FBI warned that hackers are using autonomous AI tools against government and critical infrastructure organisations.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Thematically near the Kimi/AISI morning post (AI hacking); Reuters 10:14Z original not fetched."
+  },
+  {
+   "title": "Google's Nano Banana 3 splits images into editable layers; free in Gemini app and Search",
+   "reference_posts": [
+    {
+     "username": "prompt_what",
+     "url": "https://www.instagram.com/p/DguWkkkI1ui/",
+     "multiple": 10.1
+    },
+    {
+     "username": "prompt_what",
+     "url": "https://www.instagram.com/p/DgtAtLKk4hQ/",
+     "multiple": 6.6
+    },
+    {
+     "username": "ai.trend.kr",
+     "url": "https://www.instagram.com/p/Dgtw5LtCAhE/",
+     "multiple": 1.5
+    },
+    {
+     "username": "ai_freaks.kr",
+     "url": "https://www.instagram.com/p/Dgtu8Lfmqx-/",
+     "multiple": 1.5
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Google integriert Photoshop-Funktionen in neuen KI-Bildmodellierer Nano Banana 3",
+     "date": "2026-12-09",
+     "url": "https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html"
+    },
+    {
+     "outlet": "Google (blog)",
+     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+     "date": "2026-12-08",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Nano Banana 3 can split new and existing images into layers; the model recognises objects inside an image so they can be moved.",
+     "article": 0
+    },
+    {
+     "text": "When an object is moved, shadows are adjusted; if it is a light source, lighting and shadows of other objects change too.",
+     "article": 0
+    },
+    {
+     "text": "Objects can be separated from background and text and edited separately; words in an image can be marked, translated, or changed in font and colour (hex codes work).",
+     "article": 0
+    },
+    {
+     "text": "Nano Banana 2.1 came two months earlier, with lower image prices; Nano Banana 3 is based on Gemini 3.6 Flash.",
+     "article": 0
+    },
+    {
+     "text": "All images made or changed carry a watermark and C2PA content credentials.",
+     "article": 0
+    },
+    {
+     "text": "It is free for all users of the Gemini app, Google Search and Gemini Notebook (formerly NotebookLM).",
+     "article": 0
+    },
+    {
+     "text": "Google says it rolls out globally in Search from Dec 8, with support for transparent backgrounds.",
+     "article": 1
+    },
+    {
+     "text": "In Search, ask it to create an image, or use the plus (+) menu in the Search box or AI Mode to upload and edit; Google Lens has a Create option.",
+     "article": 1
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Strongest reference signal (4 accounts, up to 10.1x). Appeared as a candidate on 12-09 but no post found in posts/. Ars/Verge blocked (403); heise + Google used.",
+   "carried_over": true
+  },
+  {
+   "title": "ByteDance CEO takes direct control of Seed AI lab in biggest shake-up since 2021",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "ByteDance CEO Liang Rubo takes direct control of its Seed AI lab",
+     "date": "2026-12-09",
+     "url": "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Liang Rubo has taken direct charge of Seed; foundation and multimedia model, data and benchmarking teams report straight to him, per an internal memo reviewed by Bloomberg.",
+     "article": 0
+    },
+    {
+     "text": "Bloomberg called it ByteDance's biggest shake-up since its 2021 push into gaming and education.",
+     "article": 0
+    },
+    {
+     "text": "ByteDance is trying to catch up with Chinese rivals such as Moonshot AI and DeepSeek.",
+     "article": 0
+    },
+    {
+     "text": "Product, engineering and algorithm teams are pulled out of individual apps incl. Douyin, TikTok, Toutiao.",
+     "article": 0
+    },
+    {
+     "text": "Han Shangyou, former head of Douyin, will run a new group incubating AI-native businesses.",
+     "article": 0
+    },
+    {
+     "text": "ByteDance runs Doubao, China's most popular chatbot, and Seedance; its models still trail Anthropic and OpenAI.",
+     "article": 0
+    },
+    {
+     "text": "Founder Zhang Yiming has said ByteDance could match those labs, but not before 2029 or 2030.",
+     "article": 0
+    },
+    {
+     "text": "In November it was in talks over a $500m Azure deal to use OpenAI models via Microsoft.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "",
+   "carried_over": true
+  },
+  {
+   "title": "Claude-assisted team also proves part of the Yang-Mills problem, after OpenAI's October claim",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI 이어 클로드로 밀레니엄 난제 '양-밀스 문제' 일부 해결",
+     "date": "2026-12-10",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218285"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Per Quanta Magazine (Dec 9), a team using Anthropic's Claude completed a separate proof on part of the Yang-Mills problem, one of the seven Millennium Prize problems ($1M prize, set by Clay Institute in 2000).",
+     "article": 0
+    },
+    {
+     "text": "OpenAI announced Oct 26 it proved part of it; on Nov 10 an independent committee released over 1 million lines of Lean code.",
+     "article": 0
+    },
+    {
+     "text": "Northwestern mathematician Ethan Sussman and Anthropic researcher Levent Alpoge fed Balaban's work to Claude; 1,400-page result on GitHub Nov 9, Lean proof added on the 20th.",
+     "article": 0
+    },
+    {
+     "text": "Both proofs cover uniqueness of the Yang-Mills field at short distances; long-distance uniqueness and the mass gap remain unsolved.",
+     "article": 0
+    },
+    {
+     "text": "Mathematicians used dozens of AI agents to turn the Lean code into a 287-page human-readable draft.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Korean source only (secondary to Quanta); cite Quanta if findable.",
+   "carried_over": true
+  },
+  {
+   "title": "Rivian to add Claude to its cars' assistant, shows D2 robotaxi for Uber",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Rivian plans to bring Claude to its cars and shows its D2 Uber robotaxi",
+     "date": "2026-12-09",
+     "url": "https://thenextweb.com/news/rivian-point-to-point-d2-uber-robotaxi-claude-autonomy-day"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Rivian plans to add Anthropic's Claude to its voice assistant; OpenAI voice models already run conversations.",
+     "article": 0
+    },
+    {
+     "text": "D2 is a driverless R2-based car, on Uber's network only from 2028.",
+     "article": 0
+    },
+    {
+     "text": "Uber agreed in March to invest up to $1.25B, starting with $300M, and buy 10,000 robotaxis.",
+     "article": 0
+    },
+    {
+     "text": "Point to Point hands-free driving goes to early-access Autonomy+ subscribers next week, wider rollout mid-2027.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "",
+   "carried_over": true
+  },
+  {
+   "title": "OpenAI adds ChatGPT interventions for violence risk: warnings, ended chats, 24-hour pauses",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "OpenAI",
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "date": "2026-12-09",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Interventions include in-chat warnings, ending concerning conversations and temporarily pausing account access.",
+     "article": 0
+    },
+    {
+     "text": "Built with Moonshot, a US online-safety and violence-prevention organisation (not Moonshot AI).",
+     "article": 0
+    },
+    {
+     "text": "When concerning use continues across conversations, access may be paused for 24 hours.",
+     "article": 0
+    },
+    {
+     "text": "For teens, ChatGPT suggests a parent, guardian, counselor or teacher; linked parents may get a safety notification.",
+     "article": 0
+    },
+    {
+     "text": "Discussing violence is not by itself a reason to end a chat.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "",
+   "carried_over": true
+  },
+  {
+   "title": "Nvidia cuts CEO Jensen Huang's salary to $1 as earnings are delayed",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Nvidia has reduced CEO Jensen Huang's salary to $1",
+     "date": "2026-12-09",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "8-K filed after Wednesday close: Huang's salary reduced to $1 through fiscal 2028, no cash incentive plan, no new equity awards in March 2027.",
+     "article": 0
+    },
+    {
+     "text": "It followed his reinstatement as CEO; CFO Colette Kress served as interim CEO.",
+     "article": 0
+    },
+    {
+     "text": "Kress got a $250,000 cash stipend and $20M in stock grants; $15M stock to four C-suite members.",
+     "article": 0
+    },
+    {
+     "text": "Nvidia's earnings report is delayed.",
+     "article": 0
+    }
+   ],
+   "repeat_last_14_days": false,
+   "note": "Odd story; check weirdness before use.",
+   "carried_over": true
+  }
+ ]
+}

@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-10
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 충전 후 필요하면 커버만 교체. 오늘 커버 크레딧 0/6
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 병합·게시. 12-07 저녁(#133)·12-06 아침(#130) draft PR도 열려 있음
+3. 게시물: `2026-12-10-evening-nscale-anthropic-pause` (US AI · INDUSTRY, 훅 "$45B ANTHROPIC PLAN ON HOLD", 점수 8). Nscale이 Anthropic용 웨스트버지니아 8GW 데이터센터(Monarch) 공사를 일시 중단, Nvidia 금융 긴축과 같은 시기. 소스 TechCrunch 단일(첫 게시 약 10:22Z, 아침 Kimi/The Next Web 글과 다른 회사·매체). 점수 8은 유럽 각도(Nscale 영국 회사) +3에 의존, 판단 여지 있음. 게시된 글 아님: 취소가 아니라 "paused"로만 표기
+4. 검수: fact 1차 불합격(슬라이드 6 "restart" 과장, 슬라이드 5 인과 문구, 커버 $45B가 사이트 규모로 읽힘) → 수정 후 통과, hook 7 통과, brand 통과. 재작업 1회
+5. 예비: 새 스토리 SF 주택 펀드(OpenAI·Anthropic 각 $100M), Time 아모데이, Adobe×Meta Muse, 호주 AI 해킹 등과 Nano Banana 3(이월, 점수 약 15, 저녁 규칙상 새 글 6점 이상이라 미선택)은 `posts/_backlog/2026-12-10-evening-runners-up.md`. 캡션에 newsletter 줄 없음(site.json 미열람)
+6. 브랜치는 시스템 지침에 따라 `claude/inspiring-darwin-gy2njw` 기반
+자세한 기록
+- 넘어온 ready 글 없음(아침 글 published)
+- 새 기사 5건 + 아침 이월 6건 후보. Reuters·Sifted·Ars 읽기 불가
+
 ## [아침 보고] 2026-12-10
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-09) 도달 1 · 팔로워 2 (변화 수집 안 됨) · 링크 클릭 0 · 최고 도달: 수집 파일 참고(ops/metrics/2026-12-10.json)
