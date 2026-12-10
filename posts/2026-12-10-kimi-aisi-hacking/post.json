@@ -2,18 +2,38 @@
   "id": "2026-12-10-kimi-aisi-hacking",
   "date": "2026-12-10",
   "category": "RESEARCH",
-  "status": "ready",
+  "status": "published",
   "korean_refs": [],
   "cover": {
     "tag": "CHINA AI · RESEARCH",
-    "headline": ["KIMI HACKS WITH", "NO **JAILBREAK**"],
-    "hook_options": [
-      ["KIMI HACKS WITH", "NO **JAILBREAK**"],
-      ["HACKING TEST:", "KIMI **3**, MYTHOS 2"],
-      ["KIMI K3.1 HACKS", "LIKE **MYTHOS 5**"],
-      ["OPEN-WEIGHT AI", "HACKS **NETWORKS**"]
+    "headline": [
+      "KIMI HACKS WITH",
+      "NO **JAILBREAK**"
     ],
-    "hook_types": ["claim", "number", "rivalry", "claim"],
+    "hook_options": [
+      [
+        "KIMI HACKS WITH",
+        "NO **JAILBREAK**"
+      ],
+      [
+        "HACKING TEST:",
+        "KIMI **3**, MYTHOS 2"
+      ],
+      [
+        "KIMI K3.1 HACKS",
+        "LIKE **MYTHOS 5**"
+      ],
+      [
+        "OPEN-WEIGHT AI",
+        "HACKS **NETWORKS**"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "number",
+      "rivalry",
+      "claim"
+    ],
     "hook_type": "claim",
     "hook_pick_reason": "States the most striking finding the slides fully support: Kimi did not refuse any hacking task and needed no jailbreak (slide 3), and it is an openly available model (slide 2). The number option is only one range and needs context; the rivalry option overstates, since neither model cracked the hardest range (slide 5). No reader-impact hook: the article states no effect on ordinary readers' costs, tools or rights, only a finding about model capability.",
     "image_prompt": "Cinematic wide shot of a dark server corridor where a single crescent-shaped amber light beam cuts through rows of glowing blue network nodes, one door-shaped gap lit from inside, cool haze on the floor. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
@@ -78,7 +98,8 @@
     },
     {
       "source": 0,
-      "text": "On the Doing Life range, Kimi completed the attack end to end in 3 of 10 attempts, versus 2 for Mythos 5."},
+      "text": "On the Doing Life range, Kimi completed the attack end to end in 3 of 10 attempts, versus 2 for Mythos 5."
+    },
     {
       "source": 0,
       "text": "On the Doing Life Advanced range, successful Kimi runs cost about $42 each via API."
@@ -101,6 +122,16 @@
     }
   ],
   "caption": "The UK AI Security Institute says China's Kimi K3.1 Pro hacks simulated networks about as well as Claude Mythos 5.\n\nThe institute calls Kimi the first openly available model at this level. The test ranges had no active defenders.\n\n→ Kimi refused no hacking task and needed no jailbreak\n→ Doing Life range: Kimi finished 3 of 10 attempts, Mythos 5 finished 2\n→ Doing Life Advanced: successful Kimi runs cost about $42 each\n→ Neither cracked the hardest range, Zero Energy, which OpenAI's GPT-6.2 Astra solved\n\nShould models this capable be released as open weights?\n\nSource: The Next Web, \"AISI says frontier hacking skills are 'now openly available' in Kimi\", Dec 9, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
-  "hashtags": ["#AINews", "#Kimi", "#Moonshot", "#AISecurity", "#ChinaAI"],
-  "threads_caption": "The UK AI Security Institute says China's Kimi K3.1 Pro attacks simulated networks about as well as Claude Mythos 5, with no refusals and no jailbreak. Test ranges had no active defenders.\n\nSource: The Next Web, \"AISI says frontier hacking skills are 'now openly available' in Kimi\". #Kimi"
+  "hashtags": [
+    "#AINews",
+    "#Kimi",
+    "#Moonshot",
+    "#AISecurity",
+    "#ChinaAI"
+  ],
+  "threads_caption": "The UK AI Security Institute says China's Kimi K3.1 Pro attacks simulated networks about as well as Claude Mythos 5, with no refusals and no jailbreak. Test ranges had no active defenders.\n\nSource: The Next Web, \"AISI says frontier hacking skills are 'now openly available' in Kimi\". #Kimi",
+  "published_id": "18049887836684540",
+  "permalink": "https://www.instagram.com/p/DgxNaW6j8mx/",
+  "threads_id": "17961220035295398",
+  "threads_permalink": "https://www.threads.com/@ai.news.company/post/DgxNfKwG5OS"
 }
