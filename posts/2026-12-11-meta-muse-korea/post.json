@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-11-meta-muse-korea",
+  "date": "2026-12-11",
+  "category": "TOOLS",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · TOOLS",
+    "headline": [
+      "META'S FREE AI",
+      "AGENT HITS **KOREA**"
+    ],
+    "hook_options": [
+      [
+        "META'S FREE AI",
+        "AGENT HITS **KOREA**"
+      ],
+      [
+        "META VS NAVER",
+        "AND **KAKAO**?"
+      ],
+      [
+        "10M+ SET UP",
+        "META'S **MUSE**"
+      ],
+      [
+        "FREE AI AGENT:",
+        "IT **SHOPS** FOR YOU"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "rivalry",
+      "number",
+      "reader-impact"
+    ],
+    "hook_type": "claim",
+    "hook_pick_reason": "Names Meta and Korea and states the launch plus the free basic tier, all covered on slides 2 and 3. The rivalry option overstates: the Naver and Kakao question is open and Muse has no stated conflict with them. The number option is a US and Canada figure from Meta, not Korea. The reader-impact option is supported (free basics, shopping partners) but is a weaker, less newsy lead.",
+    "image_prompt": "Cinematic night view of a futuristic Seoul skyline with a glowing amber orb of light floating above rooftops, thin golden data streams linking shop windows, delivery scooters and a train line below, deep blue haze. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The launch",
+      "title": "Meta's Muse agent is now in Korea",
+      "body": [
+        "Meta launched its personal AI agent **Muse** in South Korea on December 10, on iOS, Android and the muse.ai website. Basic features are **free**, with a paid plan for heavier use."
+      ]
+    },
+    {
+      "kicker": "The partners",
+      "title": "It plugs into Korean apps",
+      "body": [
+        "Partners include Musinsa and 29CM (fashion), Yogiyo (food delivery), MyRealTrip (travel), SOCAR (car sharing), Gmarket (online shopping), Genie Music (music), plus 11st, CJ OnStyle, CJ Olive Young, Agoda, AliExpress and Spotify."
+      ]
+    },
+    {
+      "kicker": "The safety design",
+      "title": "It asks before sensitive moves",
+      "body": [
+        "Muse runs in its own cloud virtual machine, and a separate security agent checks its actions. For **sensitive actions** such as sending email, it shows you first and waits for approval."
+      ]
+    },
+    {
+      "kicker": "Instagram link",
+      "title": "It can plan from your saved posts",
+      "body": [
+        "Muse connects to Instagram. It can plan a **weekend outing** from posts you saved and help with DMs. Working directly inside Instagram DMs is listed as coming soon."
+      ]
+    },
+    {
+      "kicker": "The scale",
+      "title": "Big numbers, with caveats",
+      "body": [
+        "Meta says more than **10 million** people set up Muse in the US and Canada in October. Bank of America recently estimated **5.85 million** daily users. Meta's figure is not for Korea."
+      ]
+    },
+    {
+      "kicker": "The open question",
+      "title": "Can it get into Naver and Kakao?",
+      "body": [
+        "Korean outlet etnews says the key question is whether Muse can connect to Naver, Kakao and Coupang. It notes they and others have **restricted access** by Korean agent Pickle, which passed 1 million monthly users."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Meta launched its personal AI agent Muse in Korea on December 10 (Korea time), on iOS, Android and the muse.ai website."
+    },
+    {
+      "source": 0,
+      "text": "All basic features are free, with a paid subscription plan for heavier use."
+    },
+    {
+      "source": 0,
+      "text": "Korean launch partners include 11st, MyRealTrip, Musinsa/29CM, SOCAR, Yogiyo, Genie Music, CJ OnStyle, CJ Olive Young and Gmarket, plus Agoda, AliExpress and Spotify."
+    },
+    {
+      "source": 0,
+      "text": "Muse runs in a dedicated cloud virtual machine (Muse Secure VM); a separate security agent checks its actions, and it shows sensitive actions such as sending email to the user for approval first."
+    },
+    {
+      "source": 0,
+      "text": "Muse connects to Instagram: it can plan a weekend outing from saved posts, help with DMs, and (coming soon) take work directly inside Instagram DMs."
+    },
+    {
+      "source": 1,
+      "text": "Per Meta, more than 10 million people had set up Muse in the US and Canada in October; Bank of America recently estimated its daily active users at 5.85 million."
+    },
+    {
+      "source": 1,
+      "text": "etnews: Naver, Kakao, Coupang, Musinsa and Korail have restricted access by the Korean AI agent Pickle, so whether Muse can connect to Naver, Kakao and Coupang is the key question."
+    },
+    {
+      "source": 2,
+      "text": "Pickle's monthly active users passed 1 million, and it released a PC version on December 10."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "Meta Newsroom Korea",
+      "title": "Meta의 개인 AI 에이전트 'Muse' 한국 출시",
+      "title_en": "Meta's personal AI agent 'Muse' launches in Korea",
+      "language": "Korean",
+      "date": "Dec 10, 2026",
+      "url": "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/"
+    },
+    {
+      "outlet": "전자신문 (etnews)",
+      "title": "뮤즈, 무료·인스타로 韓 시장 공략…네이버·카카오·통신사와 AI 에이전트 대전",
+      "title_en": "Muse targets Korea with free access and Instagram: AI agent battle with Naver, Kakao and telcos",
+      "language": "Korean",
+      "date": "Dec 10, 2026",
+      "url": "https://www.etnews.com/20261210000308"
+    },
+    {
+      "outlet": "전자신문 (etnews)",
+      "title": "피클, 메타 '뮤즈' 상륙하자 PC 연결…이용자 100만 돌파",
+      "title_en": "Pickle adds PC version as Meta's 'Muse' lands, passing 1 million users",
+      "language": "Korean",
+      "date": "Dec 10, 2026",
+      "url": "https://www.etnews.com/20261210000421"
+    }
+  ],
+  "caption": "Meta just launched its Muse AI agent in Korea, and the basics are free.\n\nIt works with Korean apps, but the big test is Korea's biggest platforms.\n\n→ Free basics, paid plan for heavy use, on iOS, Android and muse.ai\n→ Partners include Musinsa, Yogiyo, MyRealTrip and SOCAR\n→ Sensitive actions like sending email need your approval first\n→ Open question: can Muse connect to Naver, Kakao and Coupang?\n\nWould you let an AI agent handle your errands?\n\nSource: Meta Newsroom Korea, \"Meta's personal AI agent 'Muse' launches in Korea\" (in Korean), Dec 10, 2026; etnews, \"Muse targets Korea with free access and Instagram: AI agent battle with Naver, Kakao and telcos\" (in Korean), Dec 10, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#MetaAI",
+    "#Muse",
+    "#KoreaAI",
+    "#AIAgents"
+  ],
+  "threads_caption": "Meta just launched its Muse AI agent in Korea, with free basics and Korean shopping and service partners. The open question: can it connect to Naver, Kakao and Coupang?\n\nSource: Meta Newsroom Korea, \"Meta's personal AI agent 'Muse' launches in Korea\" (in Korean). #KoreaAI"
+}

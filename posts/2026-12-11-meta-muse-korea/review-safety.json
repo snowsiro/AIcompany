@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "issues": [
+    "Non-blocking: cover.image_url is empty, so the rendered cover image could not be inspected. The image_prompt specifies no people, no text and no logos, and should be re-checked on the final render for readable signage or logos on the shop windows.",
+    "Non-blocking: rendered JPG slides were not reviewed. Color and font compliance was judged from the post.json content only (no color or font overrides, and at most 2 bold highlights per slide)."
+  ]
+}

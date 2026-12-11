@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-11",
+ "run": "morning",
+ "stories": [
+  {
+   "title": "Meta launches its Muse AI agent in South Korea, free, with Korean shopping partners",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "notes": "Biggest signal today (22.5x). Related earlier posts: 2026-12-04-pickle-agents, 2026-11-24-meta-muse-uk-fca (different story). Facts are translated from Korean; Yonhap/Korea Times/Korea Herald English versions returned 403.",
+   "reference_posts": [
+    {
+     "username": "prompt_what",
+     "url": "https://www.instagram.com/p/DgwX1uIkSqo/",
+     "multiple": 22.5
+    },
+    {
+     "username": "moodmode.ai",
+     "url": "https://www.instagram.com/p/DgwNXRHkXZ7/",
+     "multiple": 3.7
+    },
+    {
+     "username": "trenddalkak.ai",
+     "url": "https://www.instagram.com/p/DgwH_UPlJAv/",
+     "multiple": 1.9
+    },
+    {
+     "username": "sdk.kim.builds",
+     "url": "https://www.instagram.com/p/Dgwdzj5iOnH/",
+     "multiple": 1.5
+    },
+    {
+     "username": "ai_freaks.kr",
+     "url": "https://www.instagram.com/p/DgwQf6YGhhr/",
+     "multiple": 0.4
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "Meta Newsroom Korea",
+     "title": "Meta의 개인 AI 에이전트 'Muse' 한국 출시",
+     "date": "2026-12-10",
+     "url": "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/"
+    },
+    {
+     "outlet": "전자신문 (etnews)",
+     "title": "뮤즈, 무료·인스타로 韓 시장 공략…네이버·카카오·통신사와 AI 에이전트 대전",
+     "date": "2026-12-10",
+     "url": "https://www.etnews.com/20261210000308"
+    },
+    {
+     "outlet": "전자신문 (etnews)",
+     "title": "피클, 메타 '뮤즈' 상륙하자 PC 연결…이용자 100만 돌파",
+     "date": "2026-12-10",
+     "url": "https://www.etnews.com/20261210000421"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Meta launched its personal AI agent Muse in Korea on December 10 (Korea time), on iOS, Android and the muse.ai website.",
+     "article": 0
+    },
+    {
+     "text": "All basic features are free, with a paid subscription plan for heavier use.",
+     "article": 0
+    },
+    {
+     "text": "Muse runs in a dedicated cloud virtual machine (Muse Secure VM); a separate security agent checks its actions, and it shows sensitive actions such as sending email to the user for approval first.",
+     "article": 0
+    },
+    {
+     "text": "Korean launch partners include 11st, MyRealTrip, Musinsa/29CM, SOCAR, Yogiyo, Genie Music, CJ OnStyle, CJ Olive Young and Gmarket, plus Agoda, AliExpress and Spotify.",
+     "article": 0
+    },
+    {
+     "text": "Muse connects to Instagram: it can plan a weekend outing from saved posts, help with DMs, and (coming soon) take work directly inside Instagram DMs.",
+     "article": 0
+    },
+    {
+     "text": "Per Meta, more than 10 million people had set up Muse in the US and Canada by October; Bank of America recently estimated its daily active users at 5.85 million.",
+     "article": 1
+    },
+    {
+     "text": "etnews: Naver, Kakao, Coupang, Musinsa and Korail have restricted access by the Korean AI agent Pickle, so whether Muse can connect to Naver, Kakao and Coupang is the key question.",
+     "article": 1
+    },
+    {
+     "text": "Pickle's monthly active users passed 1 million, and it released a PC version on December 10.",
+     "article": 2
+    },
+    {
+     "text": "Korea's free national AI services 'Everyone's AI' (SK Telecom A.dot All, Kakao, KT) launch on December 15.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Anthropic ends Claude Duet research preview, launches in 150+ countries including Korea",
+   "region": "Global/Korea",
+   "repeat_of_last_14_days": false,
+   "notes": "Only one source (etnews, Korean); Yonhap English 403. Needs second source before posting if possible.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "전자신문 (etnews)",
+     "title": "앤트로픽, AI 에이전트 '클로드 듀엣' 한국 등 150개국 개시",
+     "date": "2026-12-11",
+     "url": "https://www.etnews.com/20261211000135"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Anthropic said on December 10 (US time) it is ending the research preview of Claude Duet and launching the service in more than 150 countries including Korea.",
+     "article": 0
+    },
+    {
+     "text": "It comes 50 days after Duet was first shown on October 21.",
+     "article": 0
+    },
+    {
+     "text": "Pro, Max, Ultra and Team subscribers get it without a waitlist, on iOS, Android, Mac and the web; Enterprise customers can apply for a private beta.",
+     "article": 0
+    },
+    {
+     "text": "The European Economic Area, UK and Switzerland are excluded for now and will get it later.",
+     "article": 0
+    },
+    {
+     "text": "Duet finds and does work on its own from connected email and calendar: it can suggest client meetings, build presentations and mock up website redesigns from meeting notes.",
+     "article": 0
+    },
+    {
+     "text": "It uses Claude Opus 5.5 by default and runs on its own cloud computer and browser, so it keeps working when the app or device is off.",
+     "article": 0
+    },
+    {
+     "text": "Approval requests are down by about one third versus the preview; payments and deletions still ask for approval.",
+     "article": 0
+    },
+    {
+     "text": "etnews notes OpenAI's 'Dots' agent came first, so big-tech competition in personal AI assistants is heating up.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Kakao open-sources Kanana-2-o, a 1.3B on-device model that understands text, images and speech",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "notes": "Kakao needs a one-line explainer (Korea's largest messenger company).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "전자신문 (etnews)",
+     "title": "카카오, 온디바이스 옴니모달 AI 모델 오픈소스 공개…상업 라이선스 허용",
+     "date": "2026-12-11",
+     "url": "https://www.etnews.com/20261211000071"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Kakao released Kanana-2-o-1.3b, its own on-device omni-modal model that understands text, images and speech, as open source on Hugging Face, announced December 11.",
+     "article": 0
+    },
+    {
+     "text": "The model has 1.3 billion parameters and can run on devices such as smartphones.",
+     "article": 0
+    },
+    {
+     "text": "A 4-bit quantized version cuts memory use to about one third, and an inference-speedup helper model is released alongside it.",
+     "article": 0
+    },
+    {
+     "text": "Running on the device means photo and voice data need not be sent to outside servers, and it works with unstable connections.",
+     "article": 0
+    },
+    {
+     "text": "In a 52-benchmark comparison across 6 areas, it scored 74.1 (Korean image) and 65.6 (Korean audio), highest among compared models.",
+     "article": 0
+    },
+    {
+     "text": "It beat Naver's HyperCLOVAX-SEED-Omni-8B by 13.1 points on Korean image and Krafton's Raon-Speech-9B by 0.3 points on Korean audio.",
+     "article": 0
+    },
+    {
+     "text": "It uses the Kanana Open License, which allows commercial use under certain conditions.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Nvidia to keep ownership of AI systems it supplies to foreign clouds to stop chip smuggling to China",
+   "region": "US/Asia",
+   "repeat_of_last_14_days": false,
+   "notes": "Same company as several recent posts (2026-11-24-nvidia-huang-ceo-reinstated, 2026-11-24-megaspeed-embargo, 2026-12-05-nvidia-china-desktop-gpus); new angle (business-model change). Apply -5 same-company rule if paired with another Nvidia pick.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Here is Jensen Huang's plan to stop Nvidia chip diversion",
+     "date": "2026-12-10",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "Nvidia will own the systems it supplies to stop chip diversion, Huang says",
+     "date": "2026-12-10",
+     "url": "https://thenextweb.com/news/nvidia-chip-diversion-huang-house-intelligence-retain-ownership"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
+     "date": "2026-12-11",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218333"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Huang told the House Intelligence Committee Nvidia will adopt an 'end-to-end compliance business model': complete systems supplied to cloud providers, with Nvidia retaining ownership throughout use.",
+     "article": 0
+    },
+    {
+     "text": "Cloud providers must disclose all end users to Nvidia and get US Commerce Department licences where required.",
+     "article": 0
+    },
+    {
+     "text": "Nvidia will do physical inspections, and non-US neocloud customers must use its open-source Fleet Intelligence monitoring software.",
+     "article": 0
+    },
+    {
+     "text": "'A cloud provider cannot resell systems it does not own,' Huang wrote.",
+     "article": 1
+    },
+    {
+     "text": "Vera Rubin, Nvidia's newest chip generation, goes to regional cloud providers only under the new framework, starting now.",
+     "article": 1
+    },
+    {
+     "text": "Megaspeed is a Singapore neocloud the US suspects of diverting advanced Nvidia chips to China.",
+     "article": 0
+    },
+    {
+     "text": "Nvidia shares fell more than 5% Thursday to $124.50, the lowest of the year, wiping out the gain after Huang's reinstatement.",
+     "article": 1
+    },
+    {
+     "text": "Nvidia's AI cloud, industrial and enterprise segment had Q3 revenue of $47.5B (about 63 trillion won), up 195% year on year.",
+     "article": 2
+    }
+   ]
+  },
+  {
+   "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1: 93 languages, 8-hour audio",
+   "region": "Global",
+   "repeat_of_last_14_days": false,
+   "notes": "Low reference-account buzz; solid but less viral.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Google (Blog)",
+     "title": "Accurate, robust transcription for real-world audio",
+     "date": "2026-12-10",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "구글, 93개 언어 지원 음성 인식 AI '제미나이 트랜스크라이브 1' 공개",
+     "date": "2026-12-11",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218344"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Gemini Transcribe 1 supports 93 languages and recordings up to 8 hours long, with word-level timestamps.",
+     "article": 0
+    },
+    {
+     "text": "Gemini Transcribe Live 1 supports 88 languages for real-time streaming, voice agents and noisy phone calls.",
+     "article": 0
+    },
+    {
+     "text": "Both models accept up to 1,000 custom terms per request, such as drug names.",
+     "article": 0
+    },
+    {
+     "text": "Transcribe 1 processes pre-recorded audio about 30% faster than Gemini 3.5 Transcribe.",
+     "article": 0
+    },
+    {
+     "text": "On Artificial Analysis, Transcribe Live 1 reaches a 2.6% streaming word error rate (#3 overall); Transcribe 1 gets 2.2% non-streaming, down from 2.6%.",
+     "article": 0
+    },
+    {
+     "text": "On Voice Arena, Transcribe Live 1 ranks #1 for streaming on word error rate and entity accuracy.",
+     "article": 0
+    },
+    {
+     "text": "Both are in the Gemini app and on YouTube automatic captions for all videos including Shorts, rolling out to Chrome and Antigravity.",
+     "article": 0
+    },
+    {
+     "text": "AI타임스: API cost per hour of audio is $0.19 (Transcribe 1) and $0.38 (Live 1), down from $0.30 and $0.54.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "OpenAI adds ChatGPT interventions for violence: warnings, closed chats and 24-hour account pauses",
+   "region": "Global",
+   "repeat_of_last_14_days": false,
+   "notes": "Do not confuse Moonshot with Moonshot AI/Kimi (posted 2026-12-10-kimi-aisi-hacking).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "OpenAI",
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "date": "2026-12-09",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "ChatGPT will lock out users 'fixated on violence' for 24 hours",
+     "date": "2026-12-10",
+     "url": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot"
+    }
+   ],
+   "facts": [
+    {
+     "text": "OpenAI is adding automated in-chat warnings when a person appears fixated on violence.",
+     "article": 0
+    },
+    {
+     "text": "ChatGPT may end a concerning conversation; the user can then no longer access it.",
+     "article": 0
+    },
+    {
+     "text": "If concerning use continues across conversations, OpenAI may pause the account for 24 hours.",
+     "article": 0
+    },
+    {
+     "text": "Parents with linked teen accounts may get a safety notice if a teen's chat is closed or account paused.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI estimates about 60% of accounts reviewed by its safety experts would have received a warning, closed chat or pause before that review.",
+     "article": 0
+    },
+    {
+     "text": "Accounts with the protections sent 43% fewer messages indicating possible risk of harm to others.",
+     "article": 0
+    },
+    {
+     "text": "Built with Moonshot, a violence-prevention and online-safety organization (not the Chinese AI lab Moonshot AI).",
+     "article": 0
+    },
+    {
+     "text": "The news came a day after a court filing in the Tumbler Ridge cases; eight US states sued over ChatGPT safety in October.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Meta releases Universal Brain Model, trained on 113,000 hours of brain recordings",
+   "region": "Global",
+   "repeat_of_last_14_days": false,
+   "notes": "Related to 2026-12-09-evening-eu-brain-data-ban topic-wise but different story. Single source (Korean).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개",
+     "date": "2026-12-11",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218341"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Meta released Universal Brain Model, a single foundation model for brain activity, announced on its blog December 9.",
+     "article": 0
+    },
+    {
+     "text": "It was trained on about 113,000 hours of recordings from 35,000+ people across 526 studies, covering 5 measurement types including EEG, MEG and fMRI.",
+     "article": 0
+    },
+    {
+     "text": "On the 74-task NeuralBench it scored highest overall on all 5 measurement types versus 60 existing models.",
+     "article": 0
+    },
+    {
+     "text": "Typed-sentence reconstruction from MEG: 71% median character accuracy versus 63% for Meta's earlier model.",
+     "article": 0
+    },
+    {
+     "text": "Seizure detection at one false alarm per hour rose from 60% to 75%; sleep-stage balanced accuracy from 69% to 79%.",
+     "article": 0
+    },
+    {
+     "text": "Meta says it must not be used to diagnose disease or judge a person's health or mental state.",
+     "article": 0
+    },
+    {
+     "text": "Weights are non-commercial only; the 308M-parameter best model comes later.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "TIME names Anthropic CEO Dario Amodei 2026 Person of the Year",
+   "region": "Global",
+   "repeat_of_last_14_days": false,
+   "notes": "Single source (Korean); verify with TIME original before use. Same company as Claude Duet pick.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "아모데이, 타임 '올해의 인물'…2년 연속 AI 주역 선정",
+     "date": "2026-12-11",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218318"
+    }
+   ],
+   "facts": [
+    {
+     "text": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, announced December 10 (US time).",
+     "article": 0
+    },
+    {
+     "text": "It is the second year in a row TIME picked an AI figure; last year's cover showed eight people including Sam Altman, Jensen Huang, Elon Musk and Amodei.",
+     "article": 0
+    },
+    {
+     "text": "TIME cited Anthropic growing to an industry leader in under six years, with Claude used in business, education, life sciences and the military.",
+     "article": 0
+    },
+    {
+     "text": "The cover story also covers criticism that Anthropic accelerates the race despite safety promises.",
+     "article": 0
+    },
+    {
+     "text": "TIME says the pick is not an endorsement; it has chosen the person with the biggest influence since 1927.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google engineer of 14 years resigns, citing reckless pace of AI development and weapons policy",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "notes": "Allegation from one person; brand-safety care. Not Korea/Asia/Europe.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google engineer resigns over 'reckless pace of AI development'",
+     "date": "2026-12-10",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns.",
+     "article": 0
+    },
+    {
+     "text": "He said Google 'broke its promise not to develop AI for autonomous weapons' and he is 'alarmed at the reckless pace of AI development'.",
+     "article": 0
+    },
+    {
+     "text": "In 2025 Google published new AI principles with no ban on AI weapons and earlier this year signed a contract to supply the Pentagon with AI.",
+     "article": 0
+    },
+    {
+     "text": "He said the most tokens and best models seemed to go to Gemini research teams in a race to create self-improving AI.",
+     "article": 0
+    },
+    {
+     "text": "He joins a list of lab workers leaving this year, including former Anthropic researchers Gavin Weinberg and Jacob Coxon.",
+     "article": 0
+    },
+    {
+     "text": "TechCrunch has reached out to Google for comment.",
+     "article": 0
+    }
+   ]
+  }
+ ],
+ "dropped_or_skipped": [
+  "Nscale/Anthropic data center pause: already posted 2026-12-10-evening",
+  "Black Forest Labs buys Mimic Robotics (Sifted/Tech.eu): Sifted 403, Tech.eu via Google News redirect unreadable; web search found no coverage",
+  "Getty loses UK appeal (Reuters via Google News redirect, unreadable)",
+  "DeepSeek $250b IPO target (SCMP, redirect unreadable, search found no confirmation)",
+  "Nano Banana 3 / Happy Wan: older than 24h and no article fetched",
+  "Macron AI military (Politico 403)",
+  "Korea college-exam AI cheating ban (Yonhap 403)",
+  "KT 3,500 offices as AI compute (zdnet redirect unreadable)"
+ ]
+}

@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-11
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-10) 도달 1 · 팔로워 2 (변화 수집 안 됨) · 링크 클릭 0 · 최고 도달: 수집 파일 참고(ops/metrics/2026-12-11.json)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시. 12-07 저녁(#133)·12-06 아침(#130) draft PR도 열려 있을 수 있음
+3. 게시물: `2026-12-11-meta-muse-korea` (KOREA AI · TOOLS, 훅 "META'S FREE AI AGENT HITS KOREA"). Meta의 AI 에이전트 Muse가 한국에 무료 출시, 네이버·카카오 연동 여부는 미정(etnews). 소스 전부 한국어(Meta Newsroom Korea, etnews 2건)로 영문 번역 사실, 영어 매체는 403
+4. 검수: fact 1차 불합격(슬라이드 5 "neither figure is for Korea" 근거 부족, 슬라이드 2 Genie Music 분류) → 수정 후 통과, hook 7 통과, brand 통과(수정 전 버전 기준, 수정은 사실 문구 한정). 재작업 1회
+5. 예비: `posts/_backlog/2026-12-11-runnerups.md` (아침 예비 Kakao Kanana-2-o, 저녁 후보 Anthropic Claude Duet는 2차 소스 필요). 저녁은 Meta·etnews 피하기
+자세한 기록
+- 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. 아침 스캔이 main에 없어 morning-scan 수동 실행, 약 3분 내 도착
+- 후보 9개. Yonhap, Sifted, Politico, JoongAng, Reuters 403, Google News 리다이렉트 해석 불가
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+
 ## [저녁 보고] 2026-12-10
 처리 1건 (ready 1) · 실패 0건
 결정할 일
