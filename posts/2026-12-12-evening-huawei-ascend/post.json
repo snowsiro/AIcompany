@@ -1,0 +1,131 @@
+{
+  "id": "2026-12-12-evening-huawei-ascend",
+  "date": "2026-12-12",
+  "category": "INDUSTRY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "CHINA AI · INDUSTRY",
+    "headline": [
+      "HUAWEI: 1M+",
+      "ASCEND **SHIPPED**"
+    ],
+    "hook_options": [
+      [
+        "HUAWEI: 1M+",
+        "ASCEND **SHIPPED**"
+      ],
+      [
+        "HUAWEI SAYS",
+        "SUPPLY IS **SHORT**"
+      ],
+      [
+        "HUAWEI EXPECTS",
+        "**10X** ASCEND SALES"
+      ],
+      [
+        "XU: SUPPLY IS",
+        "THE **BOTTLENECK**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "claim",
+      "number",
+      "claim"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "The number option leads with the hardest fact (more than 1 million Ascend AI computing products shipped in 2026, per Huawei's rotating chairman Eric Xu) and 'shipped' matches the article. It says 'products', not chips, because the article does not define the unit. Slides 2-3 carry the supply admission, so the story is not oversold. The 10x option is Huawei's expectation, not a result, so it is weaker. The fourth option paraphrases Xu's supply admission and is less concrete. No reader-impact hook: the article states no effect on ordinary readers, only on Huawei, its suppliers and China's AI chip supply.",
+    "image_prompt": "Cinematic wide shot of a vast semiconductor factory hall at night, rows of glowing wafer-handling robots and sealed cleanroom pods receding into the distance, a long conveyor carrying identical dark circuit boards, warm amber light cutting through cold blue haze, volumetric light, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The number",
+      "title": "Huawei says 1M+ Ascend products shipped",
+      "body": [
+        "Huawei says it shipped **more than 1 million Ascend AI computing products** in 2026, beating expectations. Ascend is Huawei's AI chip line. The article does not say what counts as a product."
+      ]
+    },
+    {
+      "kicker": "Who said it",
+      "title": "From the rotating chairman",
+      "body": [
+        "Eric Xu, Huawei's rotating chairman, said it at the company's annual conference for core suppliers, Bloomberg reported. The figures are **Huawei's own statements**, not independently verified."
+      ]
+    },
+    {
+      "kicker": "The bottleneck",
+      "title": "Supply is still the problem",
+      "quote": "The main bottleneck restricting our development over the next few years is still insufficient supply.",
+      "who": "Eric Xu, Huawei, per SCMP"
+    },
+    {
+      "kicker": "The plan",
+      "title": "Ascend sales to grow tenfold",
+      "body": [
+        "Xu said Ascend sales will **grow tenfold over five years** and each new chip generation should roughly double computing power. He urged suppliers to get capacity ready and develop **local alternatives**."
+      ]
+    },
+    {
+      "kicker": "The limits",
+      "title": "Xu admits China's chips will trail",
+      "body": [
+        "Xu said China's chipmaking will **trail world leaders for a long time**, blaming limits on advanced processes, key equipment and raw materials. He also warned HarmonyOS, Huawei's operating system, may face short-term problems for two years."
+      ]
+    },
+    {
+      "kicker": "The bigger picture",
+      "title": "A record year expected",
+      "body": [
+        "Huawei expects its business to pass a record **1 trillion yuan ($150bn)** this year. At the event it also showed new Ascend SuperPoD systems, designed to link huge numbers of its chips together."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Huawei shipped more than 1 million of its Ascend AI computing products in 2026, beating expectations, rotating chairman Eric Xu said. He spoke at the company's annual conference for its core suppliers, Bloomberg reported on Saturday."
+    },
+    {
+      "source": 0,
+      "text": "Xu said Ascend sales will grow tenfold over the next five years. He also said the computing power of each new generation of chips would roughly double."
+    },
+    {
+      "source": 0,
+      "text": "'The main bottleneck restricting our development over the next few years is still insufficient supply,' Xu said, according to the SCMP. He urged suppliers to get production capacity ready and to develop local alternatives."
+    },
+    {
+      "source": 0,
+      "text": "Huawei also expects its business to pass a record 1 trillion yuan ($150bn) this year, Xu said."
+    },
+    {
+      "source": 0,
+      "text": "Xu admitted China's chipmaking technology will trail world leaders for a long time. He blamed limits on access to advanced processes, key equipment and raw materials."
+    },
+    {
+      "source": 0,
+      "text": "He warned that HarmonyOS, Huawei's operating system, may face short-term problems over the next two years, as memory prices are rising sharply and global consumer demand is weak."
+    },
+    {
+      "source": 0,
+      "text": "At the same event, Huawei laid out new Ascend SuperPoD systems designed to link huge numbers of its chips together."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "Huawei shipped over 1 million Ascend AI products",
+      "date": "Dec 12, 2026",
+      "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
+    }
+  ],
+  "caption": "Huawei says it shipped more than 1 million Ascend AI computing products in 2026, and still cannot make enough, The Next Web reports, citing Bloomberg and SCMP.\n\nThese are Huawei's own statements, from a speech by rotating chairman Eric Xu. The article does not say what counts as a product.\n\n→ Xu: \"The main bottleneck... is still insufficient supply\"\n→ Huawei expects Ascend sales to grow tenfold over five years\n→ Huawei expects its business to pass a record 1 trillion yuan ($150bn) this year\n\nCan Huawei scale Ascend as fast as it hopes?\n\nSource: The Next Web (citing Bloomberg and SCMP), \"Huawei shipped over 1 million Ascend AI products\", Dec 12, 2026.\n\nFollow @ai.news.company for daily AI news.",
+  "hashtags": [
+    "#AINews",
+    "#Huawei",
+    "#Ascend",
+    "#ChinaAI"
+  ],
+  "threads_caption": "Huawei says it shipped more than 1 million Ascend AI computing products in 2026, but its rotating chairman Eric Xu says supply is still the main bottleneck.\n\nHuawei also expects Ascend sales to grow tenfold in five years (its own statement).\n\nSource: The Next Web, \"Huawei shipped over 1 million Ascend AI products\". #Huawei"
+}
