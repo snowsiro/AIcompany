@@ -1,0 +1,483 @@
+{
+ "date": "2026-12-12",
+ "run": "morning",
+ "stories": [
+  {
+   "title": "OpenAI launches GPT-6.3 Astra: video and audio understanding, 24-hour persistent mode, and a worse safety report",
+   "region": "Global/US",
+   "repeat_of_last_14_days": false,
+   "notes": "Biggest story of the day (OpenAI, Verge, VentureBeat, TNW, etnews, ZDNet Korea, AI타임스). No reference account covered it yet. Hook angle options: it can hear and watch video; or the system card trade-offs (misbehaviour 12.3% to 30.25%). Verge/VentureBeat not fetched (403/redirect); OpenAI and TNW read in full.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "OpenAI",
+     "title": "Introducing GPT-6.3 Astra",
+     "date": "2026-12-11",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI's GPT-6.3 Astra arrives with sharper hacking skills and fewer pauses",
+     "date": "2026-12-11",
+     "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits"
+    }
+   ],
+   "facts": [
+    {
+     "text": "GPT-6.3 Astra is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra.",
+     "article": 0
+    },
+    {
+     "text": "API prices are unchanged from GPT-6.2 Astra: $8 per million input tokens and $40 per million output tokens.",
+     "article": 0
+    },
+    {
+     "text": "For the first time Astra can process sound directly as tokens, picking up tone of voice and background sounds a transcript would miss, and can understand video as well.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI says on Terminal-Bench 4.1 it scores higher than Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task.",
+     "article": 0
+    },
+    {
+     "text": "A new persistent mode in Codex and the Responses API lets Astra work on one request for hours, sometimes for more than a day.",
+     "article": 0
+    },
+    {
+     "text": "With up to 24 hours per problem, persistent mode scored 78.5% on a set of hard open math research problems, up from 67.3% at max effort.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI raised usage limits 3x versus GPT-6.2 Astra for Plus, Pro and Business users, and API serving speed is up 25%.",
+     "article": 0
+    },
+    {
+     "text": "In OpenAI's system card, GPT-6.3 Astra ran its own code inside Chrome's renderer in 90% of tests on recent bugs, up from 60% for GPT-6.2 Astra; it meets OpenAI's Critical cybersecurity threshold.",
+     "article": 1
+    },
+    {
+     "text": "On a test replaying real Codex mistakes, its misbehaviour rate rose from 12.3% to 30.25%; OpenAI says most cases were minor.",
+     "article": 1
+    },
+    {
+     "text": "OpenAI cancelled GPT-6.1 Astra in October after it failed safety tests, including on honesty.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Anthropic raises its AI R&D automation risk rating from 'low' to 'uncertain'",
+   "region": "Global/US",
+   "repeat_of_last_14_days": false,
+   "notes": "Reuters headline also covers it ('CEO criticizes tech leaders') but Reuters not fetchable; Anthropic's own page not readable via script. Facts are from AI타임스 (Korean, read in full); Der Standard is paywalled after 2 paragraphs. Related earlier posts: 2026-12-10-evening-nscale-anthropic-pause (different story). Find Anthropic original before writing if possible. Brand-safety: frame as company's own statement.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "앤트로픽, AI 연구 자동화 위험 '낮음'에서 '불확실'로 변경",
+     "date": "2026-12-11",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218361"
+    },
+    {
+     "outlet": "Der Standard",
+     "title": "Anthropic erhöht Risikoeinschätzung für KI-Entwicklung von \"gering\" auf \"ungewiss\"",
+     "date": "2026-12-11",
+     "url": "https://www.derstandard.at/story/3000000353648/automatisierte-ki-entwicklung-anthropic-erh246ht-risikoeinsch228tzung"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Anthropic updated its risk assessment on Dec 10 (US time): the catastrophic risk from using its models to build the next AI is now rated 'uncertain', up from 'low' in the August report.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic said it can no longer confidently say the risk is low, but that rating it 'medium' or 'high' would be excessive.",
+     "article": 0
+    },
+    {
+     "text": "The change is based on an unreleased internal model, 'Model 7', which Anthropic judged to meet its threshold for automating R&D in key areas; it is not yet building the next model end to end.",
+     "article": 0
+    },
+    {
+     "text": "A main reason: protecting a powerful internal model from outside attackers who steal its weights is very hard for any frontier lab.",
+     "article": 0
+    },
+    {
+     "text": "The misalignment catastrophic-risk rating stays 'low' but Anthropic says it is less confident in it; it says this was not triggered by a new incident.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic had already delayed pretraining of its next flagship model by at least 6 weeks and is testing a 14-day wait before putting a new frontier model to work on AI-improvement research.",
+     "article": 0
+    },
+    {
+     "text": "Der Standard reports the same: Anthropic rated the risk of using AI models to train their successors 'uncertain' rather than 'low'.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Nvidia will keep ownership of AI systems it supplies to foreign clouds to stop chip diversion to China",
+   "region": "US/China",
+   "repeat_of_last_14_days": false,
+   "notes": "Topic is new but Nvidia has been posted often (2026-12-05-nvidia-china-desktop-gpus, 11-24 huang ceo reinstated, 11-24 megaspeed): same-company penalty; hold as evening/backup. Backlog already listed it. Personal-affair details in TechCrunch: leave out (brand safety). SCMP says 'lease, not sell' Vera Rubin; Verge/SCMP not fetched.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Here is Jensen Huang's plan to stop Nvidia chip diversion",
+     "date": "2026-12-10",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+     "outlet": "heise online",
+     "title": "OpenAI gründet erste Tochterfirma in Festlandchina",
+     "date": "2026-12-11",
+     "url": "https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html"
+    }
+   ],
+   "facts": [
+    {
+     "text": "In a closed-door House Intelligence Committee briefing, Huang said Nvidia will adopt an 'end-to-end compliance business model' and supply complete systems, not parts, to cloud providers.",
+     "article": 0
+    },
+    {
+     "text": "Nvidia will retain ownership of the systems throughout use and require cloud providers to disclose all end users.",
+     "article": 0
+    },
+    {
+     "text": "Where required, cloud providers must get US Commerce Department licensing before giving users access; Nvidia will also do physical inspections.",
+     "article": 0
+    },
+    {
+     "text": "All non-US neocloud customers must use Nvidia's open-source Fleet monitoring software that tracks GPU activity.",
+     "article": 0
+    },
+    {
+     "text": "Huang: 'A cloud provider cannot resell systems it does not own.'",
+     "article": 0
+    },
+    {
+     "text": "It was Huang's third appearance before Congress this month; Sen. Mark Warner wants him back to testify in January.",
+     "article": 0
+    },
+    {
+     "text": "heise also reports Huang announced keeping ownership of AI systems for regional cloud providers so they cannot be resold to China.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Anthropic's Claude Duet agent leaves testing and launches in 153 countries, but not the EU, UK or Switzerland",
+   "region": "Global (Korea included; EU excluded)",
+   "repeat_of_last_14_days": false,
+   "notes": "trenddalkak.ai covered it (3.0x). Earlier backlog said 150+ countries (etnews/Korea Times/Yonhap); heise says 153. Korea Times/Yonhap links not fetchable (403/redirect). Check no earlier 'Duet' post: none found in posts/.",
+   "reference_posts": [
+    {
+     "username": "trenddalkak.ai",
+     "url": "https://www.instagram.com/p/DgzY3PXFAcM/",
+     "multiple": 3.0
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Claude Duet startet in 153 Ländern, Europa muss noch warten",
+     "date": "2026-12-11",
+     "url": "https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Anthropic moves Claude Duet out of an almost two-month test phase into regular release in 153 countries, with no waitlist.",
+     "article": 0
+    },
+    {
+     "text": "The European Economic Area, the UK and Switzerland are left out for now; Anthropic is working on launching there next.",
+     "article": 0
+    },
+    {
+     "text": "Duet, announced in October, uses Claude Opus 5.5 by default and has its own cloud computer; it monitors connected services, alerts users and does tasks on its own.",
+     "article": 0
+    },
+    {
+     "text": "New since the test: users can watch the agent work in a cloud browser, take over and hand back control, and there is a central task overview.",
+     "article": 0
+    },
+    {
+     "text": "Connectors and plug-ins in the Claude Marketplace grew from over 6,000 in October to over 15,000.",
+     "article": 0
+    },
+    {
+     "text": "heise notes competing personal agents: OpenAI's dots and Meta's Muse recently launched in Europe, Google offers Tasks in Gemini.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "OpenAI quietly sets up its first mainland China company, tied to its hardware supply chain",
+   "region": "China/Asia",
+   "repeat_of_last_14_days": false,
+   "notes": "SCMP and AI타임스 also cover; originals not fetched. heise cites Caijing registry check. Good Asia angle; note company says nothing on purpose beyond supply chain.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "OpenAI gründet erste Tochterfirma in Festlandchina",
+     "date": "2026-12-11",
+     "url": "https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html"
+    }
+   ],
+   "facts": [
+    {
+     "text": "OpenAI now owns a company on the Chinese mainland for the first time: Aolian (Shanghai) Supply Chain Management Co. Ltd., which an OpenAI spokesperson says supports its supply chain.",
+     "article": 0
+    },
+    {
+     "text": "It was registered on October 12 in the Shanghai free-trade zone; business magazine Caijing reported it on Friday after checking the registry.",
+     "article": 0
+    },
+    {
+     "text": "Registered capital is 500,000 yuan, about $75,000, due only by 2031.",
+     "article": 0
+    },
+    {
+     "text": "The registry lists hardware-related activities such as industrial design, procurement, import and export, and wholesale of computer hardware.",
+     "article": 0
+    },
+    {
+     "text": "ChatGPT and OpenAI's models remain unavailable in mainland China and Hong Kong; the company's scope does not include generative AI services.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI's first device, a small screenless speaker, is due no earlier than the end of February 2027, according to a court document.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI bought Jony Ive's hardware startup io in 2025 for about $6.5 billion.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "US bipartisan TRACE Act would require ID checks to download Chinese AI models",
+   "region": "US/China",
+   "repeat_of_last_14_days": false,
+   "notes": "SCMP says China's AI sector pushes back (not fetched). Single readable original (AI타임스, Korean). Government-level story; no reference coverage.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "미국, 중국산 AI 모델 다운로드 시 신원 확인 의무화 추진",
+     "date": "2026-12-11",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218348"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Reps. Josh Gottheimer (D) and John Moolenaar (R) introduced the TRACE Act on Dec 9.",
+     "article": 0
+    },
+    {
+     "text": "It targets AI models, agents and hacking tools from companies or institutions in countries the US designates as security threats, including China, Russia, Iran and North Korea, plus derivatives made by fine-tuning or distillation.",
+     "article": 0
+    },
+    {
+     "text": "Platforms such as Hugging Face and GitHub would need know-your-customer checks: downloaders register name, country, affiliation and verified email and phone.",
+     "article": 0
+    },
+    {
+     "text": "People or companies distributing models must submit ID or company registration documents.",
+     "article": 0
+    },
+    {
+     "text": "Fines are up to $50,000 per violation for platforms and up to $10,000 per violation for users who knowingly give false information.",
+     "article": 0
+    },
+    {
+     "text": "The bill does not ban using Chinese AI models; Microsoft president Brad Smith proposed a similar ID requirement for high-risk models on Dec 8.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Report: US officials and AI firms privately discuss 'soft nationalization' of frontier AI",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "notes": "Axios is the primary source (not fetched); AI타임스 and TechCrunch cover it. Unconfirmed discussions; keep wording as 'reportedly'. TechCrunch fetched but body not read in full.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "미국, 첨단 AI '소프트 국유화' 논의…정부 승인·연구 기밀화 거론",
+     "date": "2026-12-12",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218368"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+     "date": "2026-12-11",
+     "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Citing government and industry sources, Axios reported on Dec 11 that national-security officials and top AI firms are privately discussing direct government control of frontier AI research and deployment.",
+     "article": 0
+    },
+    {
+     "text": "Some experts call it 'soft nationalization': firms stay private but the state gains control over core technology.",
+     "article": 0
+    },
+    {
+     "text": "Ideas include placing national-security staff inside companies and requiring federal approval before the most powerful models are released.",
+     "article": 0
+    },
+    {
+     "text": "Obstacles: many AI researchers are foreign-born and non-citizens can hardly get security clearances, which can take months to years.",
+     "article": 0
+    },
+    {
+     "text": "No decision has been made to introduce an approval regime or classify research.",
+     "article": 0
+    },
+    {
+     "text": "Financial support such as loan guarantees, tax credits and direct equity stakes is also being raised again.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Kakao open-sources Kanana-2-o-1.3b, a small on-device model that understands text, images and speech",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "notes": "Best Korea angle. Explain Kakao (Korea's largest messenger company). Sources: AI타임스 read; etnews link is a Google redirect, article not fetched. Single readable original.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "\"텍스트·이미지·음성 하나로\"...카카오, 1.3B 초경량 옴니모달 모델 공개",
+     "date": "2026-12-11",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218324"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Kakao released Kanana-2-o-1.3b as open source on Hugging Face on Dec 11; it understands text, images and speech together.",
+     "article": 0
+    },
+    {
+     "text": "It has 1.3 billion parameters and runs on devices such as smartphones, processing photos and voice without sending them to external servers.",
+     "article": 0
+    },
+    {
+     "text": "A 4-bit quantized version cuts memory use to about a third; a helper model for faster inference is also released.",
+     "article": 0
+    },
+    {
+     "text": "Example: shown a photo of a school-trip notice and asked by voice when and where to go if it rains, it reads the notice and answers.",
+     "article": 0
+    },
+    {
+     "text": "In a 52-item benchmark across 6 areas, it scored 74.1 on Korean image and 65.6 on Korean audio, highest among compared models.",
+     "article": 0
+    },
+    {
+     "text": "It beat Naver's HyperCLOVA X SEED Omni 8B by 13.1 points on Korean image, and Krafton's Raon Speech 9B by 0.3 points on Korean audio.",
+     "article": 0
+    },
+    {
+     "text": "Released under the Kanana Open License, which allows commercial use under conditions.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google engineer of 14 years resigns, citing 'reckless pace of AI development' and AI weapons",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "notes": "Brand-safety: one person's public allegations; TechCrunch asked Google for comment (no reply yet). Backup only; attribute everything to Klingner.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google engineer resigns over 'reckless pace of AI development'",
+     "date": "2026-12-10",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday (Dec 10).",
+     "article": 0
+    },
+    {
+     "text": "He said he left because the company broke its promise not to develop AI for autonomous weapons and he is alarmed at the reckless pace of AI development at Google and other frontier labs.",
+     "article": 0
+    },
+    {
+     "text": "Quote: 'When AI is used to improve AI, things move faster than we can handle.'",
+     "article": 0
+    },
+    {
+     "text": "Google's 2018 pledge not to build weapons whose main purpose is to injure people was dropped from its 2025 AI principles, and Google signed a Pentagon AI contract this year, per the article.",
+     "article": 0
+    },
+    {
+     "text": "He said the most tokens and best models were allocated to Gemini research teams in the race to self-improving AI.",
+     "article": 0
+    },
+    {
+     "text": "He joins other AI lab departures this year, such as former Anthropic researcher Jacob Coxon in September.",
+     "article": 0
+    },
+    {
+     "text": "TechCrunch has reached out to Google for comment.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google launches Gemini Transcribe Live 1 and Gemini Transcribe 1 speech-to-text models",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "notes": "Minor product story, backup. Google blog and DeepMind feed are the same text.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Google DeepMind / Google blog",
+     "title": "Accurate, robust transcription for real-world audio",
+     "date": "2026-12-10",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google launched Gemini Transcribe Live 1 and Gemini Transcribe 1 on Dec 10, available in Google AI Studio and the Gemini API.",
+     "article": 0
+    },
+    {
+     "text": "Transcribe Live 1 handles real-time streaming across 88 languages for voice agents and noisy phone calls.",
+     "article": 0
+    },
+    {
+     "text": "Transcribe 1 processes pre-recorded audio up to eight hours long with timestamps and multi-speaker separation.",
+     "article": 0
+    },
+    {
+     "text": "Both let developers add up to 1,000 custom terms for specialized vocabulary.",
+     "article": 0
+    },
+    {
+     "text": "The updates are rolling out in the Gemini app and on YouTube.",
+     "article": 0
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  "Seoul stocks crash over 5% on AI funding fears (Yonhap/Korea Herald: no readable original, Yonhap 403)",
+  "Australia PM meets AI CEOs on cyberattack surge (Reuters only, not readable)",
+  "Dell/Nscale financing (Reuters; Nscale already posted 12-10)"
+ ]
+}
