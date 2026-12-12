@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-12
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 병합·게시
+3. 게시물: `2026-12-12-evening-huawei-ascend` (CHINA AI · INDUSTRY, 훅 "HUAWEI: 1M+ ASCEND SHIPPED", 점수 8). 화웨이가 2026년 Ascend AI 제품 100만 개 이상 출하, 5년 내 10배 성장 예상, 공급이 병목이라고 밝힘. 소스 The Next Web 단일(Bloomberg·SCMP 인용; SCMP 원문 403). SCMP 최초 보도 07:19Z(약 08:19 Vienna), ready 시점 기준 나이 약 12시간. 모든 수치는 화웨이 주장으로 표기, "products"는 칩이 아님
+4. 검수: fact 통과, hook 7 통과, brand 통과. 재작업 0회
+5. 예비: `posts/_backlog/2026-12-12-evening-runners-up.md` (GPT-6.3 Astra 최우선, OpenAI 중국 법인, Claude Duet 등). 오늘 새 기사가 적었음(05:45 이후 신규 3건)
+자세한 기록
+- 넘어온 ready 글 없음(아침 글 published)
+- 후보 12개(신규 3 + 이월 9) `ops/candidates/2026-12-12-evening.json`
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요, npm ci 후
+
 ## [아침 보고] 2026-12-12
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-11) 도달 1 · 팔로워 2 (변화 수집 안 됨) · 링크 클릭 0 · 최고 도달: 수집 파일 참고(ops/metrics/2026-12-12.json)
