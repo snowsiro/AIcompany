@@ -1,0 +1,135 @@
+{
+  "id": "2026-12-12-kakao-kanana-omni",
+  "date": "2026-12-12",
+  "category": "TOOLS",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · TOOLS",
+    "headline": [
+      "KAKAO'S 1.3B AI",
+      "SEES AND **HEARS**"
+    ],
+    "hook_options": [
+      [
+        "KAKAO'S 1.3B AI",
+        "SEES AND **HEARS**"
+      ],
+      [
+        "KAKAO'S TINY AI",
+        "**SEES** AND HEARS"
+      ],
+      [
+        "KAKAO VS NAVER:",
+        "**KOREAN** IMAGES"
+      ],
+      [
+        "KAKAO AI KEEPS",
+        "YOUR **VOICE** LOCAL"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "claim",
+      "rivalry",
+      "reader-impact"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "Names Kakao and leads with the 1.3B figure and the capability (text, images and speech), both supported on slides 1 and 2. The claim option is similar but has no number. The rivalry option is only Kakao's own benchmark and needs the caveat on slide 5. The reader-impact option rests on Kakao's on-device claim and is a narrower lead.",
+    "image_prompt": "Cinematic close view of a glowing translucent smartphone-sized crystal core floating in dark space, with a golden eye-like lens on one side and soft golden sound waves rippling from the other, thin light threads tying them together, deep blue haze. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The release",
+      "title": "Kakao opens a pocket-size AI",
+      "body": [
+        "Kakao, a Korean messenger company, released open-source **Kanana-2-o-1.3b**. This one small model understands **text, images and speech** together, and it runs on devices such as smartphones."
+      ]
+    },
+    {
+      "kicker": "The privacy angle",
+      "title": "No trip to an outside server",
+      "body": [
+        "Kakao says photos and voice stay **off external servers**. In its demo, a user photographs a school-trip notice and asks what time and where to go, since rain is forecast. The model reads it and gives the meeting time and rainy-day venue."
+      ]
+    },
+    {
+      "kicker": "Built to fit",
+      "title": "Shrunk to run on small hardware",
+      "body": [
+        "A 4-bit version cuts memory use to about **a third**. A helper model speeds up inference, the step where the AI produces its answers. The model is shared on Hugging Face, the model-sharing site."
+      ]
+    },
+    {
+      "kicker": "The scoreboard",
+      "title": "Kakao's own benchmark",
+      "body": [
+        "Kakao tested 52 items across 6 areas. Its model has **average scores of 74.1 and 65.6 points** on Korean image and Korean audio, the highest among the models compared. This is Kakao's own evaluation."
+      ]
+    },
+    {
+      "kicker": "The rivals",
+      "title": "Ahead of Naver, by Kakao's count",
+      "body": [
+        "Kakao says it is ahead of Naver's (a Korean internet company) HyperCLOVA X SEED Omni 8B by **13.1 points** on Korean image, and Krafton's (a Korean game maker) Raon Speech 9B by **0.3 points** on Korean audio."
+      ]
+    },
+    {
+      "kicker": "The license",
+      "title": "Open, with conditions",
+      "body": [
+        "The Kanana Open License allows **commercial use** under conditions. The article does not list the conditions, so check the license text before building on it."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Kakao (a Korean messenger company) released the open-source Kanana-2-o-1.3b, a 1.3B-parameter omnimodal model that understands text, images and speech together."
+    },
+    {
+      "source": 0,
+      "text": "The model runs on devices such as smartphones and processes photos and voice without external servers."
+    },
+    {
+      "source": 0,
+      "text": "Example scene: a user photographs a school-trip notice and asks by voice what time and where to go because rain is forecast; the model reads the notice and gives the meeting time and rainy-day venue."
+    },
+    {
+      "source": 0,
+      "text": "A 4-bit version cuts memory use to about a third, and a helper model enables faster inference."
+    },
+    {
+      "source": 0,
+      "text": "Per Kakao's benchmark of 52 items across 6 areas, the model had area-average scores of 74.1 points on Korean image and 65.6 points on Korean audio, the highest among the compared models."
+    },
+    {
+      "source": 0,
+      "text": "Per Kakao, it is ahead of Naver's HyperCLOVA X SEED Omni 8B by 13.1 points on Korean image and Krafton's Raon Speech 9B by 0.3 points on Korean audio."
+    },
+    {
+      "source": 0,
+      "text": "The Kanana Open License allows commercial use under conditions."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI타임스 (AI Times)",
+      "title": "텍스트·이미지·음성 하나로...카카오, 1.3B 초경량 옴니모달 모델 공개",
+      "title_en": "Text, images and speech in one: Kakao unveils 1.3B ultra-light omnimodal model",
+      "language": "Korean",
+      "date": "Dec 11, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218324"
+    }
+  ],
+  "caption": "Kakao just open-sourced a 1.3B-parameter AI that sees and hears on a phone.\n\nKanana-2-o-1.3b handles text, images and speech in one small model, and Kakao says photos and voice are not sent to an outside server.\n\n→ Runs on devices such as smartphones; a 4-bit version cuts memory to about a third\n→ Kakao's own benchmark: average scores of 74.1 (Korean image) and 65.6 points (Korean audio), highest among models it compared\n→ Kakao says it beats Naver's HyperCLOVA X SEED Omni 8B by 13.1 points on Korean image\n\nWould you trust an AI that keeps your photos and voice on your phone?\n\nSource: AI Times (AI타임스), \"Text, images and speech in one: Kakao unveils 1.3B ultra-light omnimodal model\" (in Korean), Dec 11, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Kakao",
+    "#Kanana",
+    "#KoreaAI",
+    "#OnDeviceAI"
+  ],
+  "threads_caption": "Kakao just open-sourced Kanana-2-o-1.3b, a small AI that understands text, images and speech and runs on devices like smartphones. Kakao says photos and voice need no outside server. Benchmark results are Kakao's own.\n\nSource: AI Times, \"Text, images and speech in one: Kakao unveils 1.3B ultra-light omnimodal model\" (in Korean). #KoreaAI"
+}

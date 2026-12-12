@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-12
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-11) 도달 1 · 팔로워 2 (변화 수집 안 됨) · 링크 클릭 0 · 최고 도달: 수집 파일 참고(ops/metrics/2026-12-12.json)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시. 12-11 아침 draft PR(daily/2026-12-11)도 열려 있을 수 있음
+3. 게시물: `2026-12-12-kakao-kanana-omni` (KOREA AI · TOOLS, 훅 "KAKAO'S 1.3B AI SEES AND HEARS", 점수 약 8). 카카오가 온디바이스 오픈소스 멀티모달 모델 Kanana-2-o-1.3b 공개. 소스는 AI타임스 단일(한국어), 벤치마크는 카카오 발표로 표기. etnews 2차 소스는 열어 보지 못함
+4. 검수: fact 1차 불합격(슬라이드 2 비 관련 의역, 슬라이드 4 "Kakao chose the test set" 근거 없음) → 수정 후 통과, hook 7 통과, brand 통과. 재작업 1회
+5. 예비: 오늘 가장 큰 뉴스 GPT-6.3 Astra(미국, 저녁 런 후보), OpenAI 중국 법인 등록(heise), Anthropic AI R&D 위험 등급 상향(원문 필요). 후보 10개 `ops/candidates/2026-12-12.json`
+자세한 기록
+- 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. 아침 스캔이 main에 없어 morning-scan 수동 실행, 약 1분 내 도착
+- 후보 10개. Yonhap 403, Reuters 읽기 불가
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요, node_modules는 npm ci로 설치
+
 ## [아침 보고] 2026-12-11
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-10) 도달 1 · 팔로워 2 (변화 수집 안 됨) · 링크 클릭 0 · 최고 도달: 수집 파일 참고(ops/metrics/2026-12-11.json)
