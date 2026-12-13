@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "issues": [
+    "Non-blocking, cosmetic: on slide 07 the Korean source's title_en contains inner straight quotes, so the line renders with a doubled closing quote (...illegal copy\"\"). Consider single quotes in title_en.",
+    "Note: cover uses the template's graphic fallback (image_url is empty), so there is no person, logo or readable text in the cover image. The only text on the cover is the headline."
+  ]
+}

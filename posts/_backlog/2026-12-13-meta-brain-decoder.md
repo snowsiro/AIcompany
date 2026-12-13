@@ -1,0 +1,5 @@
+# Backlog: Meta Brain Perception Decoder (parked 2026-12-13, score about 5-8 depending on Europe angle)
+
+Meta AI with France's ENS and Inria (lead Jean-Remi King) published a paper and demo on Dec 10 that rebuilds up to 30 seconds of video, sound and dialogue from fMRI brain scans. Source: AI타임스 "메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원" (2026-12-13), https://www.aitimes.com/news/articleView.html?idxno=218386.
+
+Facts: 262.5 hours of fMRI, 4 participants (Courtois NeuroMod); beat existing models on 16 of 17 metrics, led on all 17 for unseen movies with lower overall quality; errors ("That can't be good" came out as "That can't be right"), adds objects not in the video; reads what a person sees and hears, not private thoughts; needs hours of per-person data and a large MRI; demo shows pre-generated results; hoped clinical use, e.g. coma patients. Caveats must stay in the post. Original Meta page not read. Not the same story as the Meta Muse post of 12-11. Region: GLOBAL (France partners) unless writer uses EUROPE with care. Good evening or slow-day candidate.

@@ -1,0 +1,21 @@
+{
+  "pass": false,
+  "issues": [
+    {
+      "where": "cover hook_options[1] (OPEN AI MATCHES / MYTHOS AT HACKING)",
+      "problem": "\"OPEN AI\" reads as OpenAI. The facts say OpenAI's GPT-6.2 Astra and GPT-6 Astra solved the hardest range, which neither Kimi nor Mythos cracked, and Kimi is a Moonshot AI model. \"MATCHES\" also overstates the facts, which say only \"about as well\" on simulated networks, and the headline drops \"5\" and the simulated-network limit.",
+      "fix": "Drop this option, or write \"OPEN-WEIGHT AI / HACKS ABOUT AS WELL AS MYTHOS 5\" (shortened to fit)."
+    },
+    {
+      "where": "cover hook_options[4] (3 OF 10 BREACHES / BY AN OPEN MODEL)",
+      "problem": "The fact is that on the Doing Life range only, in a simulated setting, Kimi finished the attack end to end in 3 of 10 attempts (Mythos 5 did 2). \"3 of 10 breaches\" drops the one-range and simulation context and could read as 3 of 10 real breaches or targets. The lead post's own hook_pick_reason says the number option needs context.",
+      "fix": "Drop this option, or write \"KIMI 3, MYTHOS 5 GOT 2 / IN A HACKING TEST\"."
+    }
+  ],
+  "checked_ok": [
+    "hook_options[0] and cover headline: KIMI HACKS WITH NO JAILBREAK, supported by the fact \"did not refuse any hacking task and needed no jailbreak\".",
+    "hook_options[2]: KIMI K3.1 REFUSED ZERO HACK TASKS, supported by the same fact.",
+    "hook_options[3]: KIMI VS CLAUDE MYTHOS 5 AT HACKING. It claims no winner, and the facts call it Anthropic's Claude Mythos 5."
+  ],
+  "note": "Only the cover hooks were checked, against the facts in posts/2026-12-10-kimi-aisi-hacking/post.json. The article was not reopened, as instructed. The chosen headline passes. Hooks 1 and 4 fail, so the whole review fails until they are fixed or removed."
+}

@@ -1,0 +1,129 @@
+{
+  "id": "2026-12-13-getty-stability-uk-appeal",
+  "date": "2026-12-13",
+  "category": "POLICY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "EUROPE AI · POLICY",
+    "headline": [
+      "UK: GETTY LOSES",
+      "TO STABILITY **AI**"
+    ],
+    "hook_options": [
+      [
+        "NO STORED COPY =",
+        "NO **ILLEGAL** COPY"
+      ],
+      [
+        "UK: GETTY LOSES",
+        "TO STABILITY **AI**"
+      ],
+      [
+        "3 JUDGES AGREE:",
+        "NO STORED **COPY**"
+      ],
+      [
+        "GETTY'S APPEAL",
+        "FAILS IN **UK** COURT"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "rivalry",
+      "number",
+      "claim"
+    ],
+    "hook_type": "rivalry",
+    "hook_pick_reason": "The rivalry option names both companies and the UK, and slide 1 delivers it exactly (Getty lost its appeal against Stability AI). It states no blanket rule, so it avoids the earlier fact-check issue; the narrow 'no stored copies' holding is on slide 2. The claim options (no stored copy = no illegal copy; Getty's appeal fails in UK court) are accurate but the first names no one. The number option relies on the 3-judge detail, which only AI Times reports. No reader-impact hook: the articles state no effect on ordinary readers, only on Getty, Stability AI and the open UK training-licence question.",
+    "image_prompt": "Cinematic wide shot of large glossy photo prints floating in a dark void, their edges dissolving into streams of glowing amber particles that flow into a vast luminous data network of blue light nodes, a single empty glass display case in the foreground holding nothing, volumetric light, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The ruling",
+      "title": "Getty loses its UK appeal",
+      "body": [
+        "On Dec 10, the Court of Appeal in London rejected **Getty Images' appeal** against Stability AI. Getty is a stock-photo company. Stability AI makes the Stable Diffusion image model. AI Times reports the 3-judge panel was unanimous."
+      ]
+    },
+    {
+      "kicker": "The reasoning",
+      "title": "No stored copies, no 'infringing copy'",
+      "body": [
+        "The judges found an AI model cannot be an **'infringing copy'** of a protected work when it stores no copies of it. The Next Web reports Stable Diffusion stores none of Getty's photographs."
+      ]
+    },
+    {
+      "kicker": "The download point",
+      "title": "A model download is not a tangible object",
+      "body": [
+        "The import and distribution provisions cover only **tangible objects**, The Next Web reports. So an electronic download of a model falls outside them."
+      ]
+    },
+    {
+      "kicker": "The backstory",
+      "title": "Getty had already narrowed its case",
+      "body": [
+        "Getty sued in **January 2023**. In June 2025 it dropped its main copyright claims because it could not show training happened in the UK."
+      ]
+    },
+    {
+      "kicker": "Still open",
+      "title": "The training question is unanswered",
+      "body": [
+        "This is a narrow ruling on what counts as a copy. UK courts **still have not decided** whether training an AI model on copyrighted work needs a licence. Getty is also suing Stability in the US."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 1,
+      "text": "Getty Images lost its appeal against Stability AI at the Court of Appeal in London on Thursday Dec 10; the panel was unanimous (3 judges)."
+    },
+    {
+      "source": 0,
+      "text": "Judges found an AI model cannot be an 'infringing copy' of a protected work when it stores no copies of it; Stable Diffusion stores none of Getty's photographs."
+    },
+    {
+      "source": 0,
+      "text": "The import and distribution provisions cover only tangible objects, so an electronic download of a model falls outside them."
+    },
+    {
+      "source": 0,
+      "text": "Getty sued in January 2023 and dropped its main copyright claims in June 2025 because it could not show training happened in the UK."
+    },
+    {
+      "source": 0,
+      "text": "UK courts still have not decided whether training an AI model on copyrighted work requires a licence."
+    },
+    {
+      "source": 0,
+      "text": "Getty is pursuing a parallel case against Stability in the US; Getty told Reuters governments including the UK should adopt stronger transparency requirements."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "Getty Images loses UK appeal against Stability AI, court says",
+      "date": "Dec 10, 2026",
+      "url": "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion"
+    },
+    {
+      "outlet": "AI타임스",
+      "title": "영국 법원 \"사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다\"",
+      "title_en": "UK court: 'Training on photos doesn't make an AI model an illegal copy'",
+      "language": "Korean",
+      "date": "Dec 12, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
+    }
+  ],
+  "caption": "Getty Images just lost its UK appeal against Stability AI: the Court of Appeal says an AI model that stores no copies is not an \"infringing copy\".\n\nIt is a narrow ruling on what counts as a copy. The bigger question, whether training on copyrighted work needs a licence, is still open in the UK.\n\n→ Stable Diffusion stores none of Getty's photographs, The Next Web reports\n→ Import and distribution rules cover only tangible objects, not electronic downloads\n→ Getty is still pursuing a parallel case against Stability in the US\n\nShould AI training on photos require a licence?\n\nSource: The Next Web, \"Getty Images loses UK appeal against Stability AI, court says\" (Dec 10, 2026); AI Times (in Korean), \"UK court: 'Training on photos doesn't make an AI model an illegal copy'\" (Dec 12, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Getty",
+    "#StabilityAI",
+    "#AICopyright"
+  ],
+  "threads_caption": "Getty Images lost its UK appeal against Stability AI: the Court of Appeal says a model that stores no copies is not an \"infringing copy\".\n\nIt is narrow: whether training needs a licence is still undecided in the UK.\n\nSource: The Next Web, \"Getty Images loses UK appeal against Stability AI, court says\". #StabilityAI"
+}

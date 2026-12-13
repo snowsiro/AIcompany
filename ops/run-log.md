@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-13
+처리 2건 (단일 ready 1 + 주간 모음 ready 1) · 실패 0건
+성과: 수집 안 됨(ops/metrics/2026-12-13.json 없음). 가장 최근 파일(12-12 수집, 12-11 기준): 도달 1 · 팔로워 2 · 링크 클릭 0
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. 단일 글·주간 모음 모두 `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시. 주간 모음은 09:57 게시 대상이라 그 전에 병합되지 않으면 오늘 게시 안 됨
+3. 단일 글: `2026-12-13-getty-stability-uk-appeal` (EUROPE AI · POLICY, 훅 "UK: GETTY LOSES TO STABILITY AI"). 영국 항소법원이 저장된 사본이 없는 AI 모델은 "infringing copy"가 아니라고 판결(Getty 패소). 학습에 라이선스가 필요한지는 여전히 미결로 표기. 소스 The Next Web + AI타임스. 검수: fact 1·2차 불합격(커버 훅이 조건 생략, 미사용 훅 후보 2개 과장) → 수정 후 3차 통과, hook 7 통과, brand 통과. 재작업 2회. 최종 선택 훅 외 미사용 훅 후보 수정 뒤에는 hook·brand 재검수 없음(렌더 슬라이드 불변)
+4. 주간 모음 `2026-12-13-weekly`: 리드 `2026-12-10-kimi-aisi-hacking`, 훅 "KIMI HACKS WITH NO JAILBREAK". fact(커버 훅 한정) 1차에서 미사용 후보 2개 불합격 → 해당 후보 삭제, 선택 훅은 통과. hook 7 통과(슬라이드 2 본문에 "no jailbreak"이 없다는 지적, 주간은 본문 수정 불가), brand 통과. 삭제 후 재검수는 하지 않음
+5. 예비: `posts/_backlog/2026-12-13-meta-brain-decoder.md`, `2026-12-13-trace-act-minimax.md`. 저녁 후보: GPT-6.3 Astra(OpenAI, heise 정가 동일 $8/$40 유의), Anthropic 나스닥100 편입
+자세한 기록
+- 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. 아침 스캔이 main에 없어 morning-scan 수동 실행, 약 1분 내 도착
+- 후보 8개(재탕 1, Huawei) `ops/candidates/2026-12-13.json`
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+
 ## [저녁 보고] 2026-12-12
 처리 1건 (ready 1) · 실패 0건
 결정할 일
