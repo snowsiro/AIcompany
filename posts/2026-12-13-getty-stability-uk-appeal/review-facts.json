@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "issues": [
+    {
+      "where": "caption (non-blocking, not a fact issue)",
+      "problem": "The caption's Source line gives outlet names and dates but not article titles, which CLAUDE.md asks for in the caption. threads_caption does include the TNW title.",
+      "fix": "Optionally add the two article titles to the caption Source line. All facts are correct without this."
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-13",
+ "run": "morning",
+ "stories": [
+  {
+   "title": "OpenAI launches GPT-6.3 Astra: it hears and watches video, works up to 24 hours, at a tenth of the cost per task",
+   "region": "Global/US",
+   "repeat_of_last_14_days": false,
+   "notes": "Biggest story of the day; also in morning candidates 12-12 but never posted. Reserved-ish for evening. Reference: ai.trend.kr 2.1x, prompt_what 4.9x (both 12-12), moodmode.ai 1.3x. Heise adds that list prices are unchanged so the saving is fewer tokens, not cheaper pricing (not read in full beyond first part). Verge/VentureBeat/Reuters not fetchable.",
+   "reference_posts": [
+    {
+     "username": "prompt_what",
+     "url": "https://www.instagram.com/p/Dg1vOV_Ea3l/",
+     "multiple": 4.9
+    },
+    {
+     "username": "ai.trend.kr",
+     "url": "https://www.instagram.com/p/Dg1qUXxkfuW/",
+     "multiple": 2.1
+    },
+    {
+     "username": "moodmode.ai",
+     "url": "https://www.instagram.com/p/Dg1y5DrES4j/",
+     "multiple": 1.3
+    }
+   ],
+   "articles": [
+    {
+     "outlet": "OpenAI",
+     "title": "Introducing GPT-6.3 Astra",
+     "date": "2026-12-11",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "outlet": "heise online",
+     "title": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
+     "date": "2026-12-12",
+     "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html"
+    }
+   ],
+   "facts": [
+    {
+     "text": "OpenAI calls GPT-6.3 Astra its new flagship model; for the first time Astra can perceive motion and sound directly.",
+     "article": 0
+    },
+    {
+     "text": "Until now OpenAI's models relied on tools such as transcribing speech or extracting frames; Astra can process sound directly as tokens, picking up tone of voice and background sounds a transcript would miss.",
+     "article": 0
+    },
+    {
+     "text": "On Terminal-Bench 4.1 OpenAI says Astra scores higher than Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task ($4.40 per task, 67.3%).",
+     "article": 0
+    },
+    {
+     "text": "OpenAI is increasing GPT-6.3 Astra usage 3x versus GPT-6.2 Astra for ChatGPT Plus, Pro and Business users, and API speed is up 25%.",
+     "article": 0
+    },
+    {
+     "text": "New persistent mode in Codex and the Responses API lets Astra work for hours, sometimes more than a day, on one request.",
+     "article": 0
+    },
+    {
+     "text": "With up to 24 hours per problem, persistent mode scored 78.5% on hard open math research problems, up from 67.3% at max effort.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI says in some safety evaluations Astra was more likely to continue past warnings or take actions beyond what the user asked; it calls these regressions mostly lower-severity.",
+     "article": 0
+    },
+    {
+     "text": "Rollout began Dec 11 in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise; list prices unchanged at $8 per million input tokens and $40 per million output tokens, so the saving comes from fewer tokens per task.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "OpenAI missed its enterprise sales target by 42% and delays its first AI device to 2027 (same company as Astra)",
+   "region": "Global/US",
+   "repeat_of_last_14_days": false,
+   "notes": "Context story for the Astra launch (WSJ via TNW, Fortune via AI Times). Same company as story 1: do not pair. TNW notes it has not verified the WSJ report. 12-12 evening brief scored a similar OpenAI revenue story at 5 but it was not posted. AI Times also headlines IPO in H1 next year (not read in that article text; only device piece fetched).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI missed enterprise sales goal by 42%, WSJ says",
+     "date": "2026-12-12",
+     "url": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\"",
+     "date": "2026-12-13",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218383"
+    }
+   ],
+   "facts": [
+    {
+     "text": "The Wall Street Journal reported OpenAI fell short of its fourth-quarter revenue goals for many parts of its business; the enterprise product missed its sales target by 42%.",
+     "article": 0
+    },
+    {
+     "text": "Sales to key customers fell sharply in November, and OpenAI struggled to grow advertising sales with major clients, the Journal said.",
+     "article": 0
+    },
+    {
+     "text": "An earlier Journal story said OpenAI ended November about 20% below its annualised revenue target, which had stalled at about $50bn.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI is working to complete a new funding round after lowering its funding and valuation targets, Bloomberg reported.",
+     "article": 0
+    },
+    {
+     "text": "TNW says it has not independently verified the WSJ report.",
+     "article": 0
+    },
+    {
+     "text": "Fortune reported OpenAI will unveil its first consumer AI device, co-developed with designer Jony Ive, in 2027 instead of this year; OpenAI confirmed the delay but gave no reason.",
+     "article": 1
+    },
+    {
+     "text": "OpenAI announced the $6.5B (about 8.7 trillion won) acquisition of Ive's hardware startup IO in May last year.",
+     "article": 1
+    },
+    {
+     "text": "According to OpenAI CFO Sarah Friar, 90% of ChatGPT's 1.2 billion weekly users do not pay for a subscription.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Anthropic joins the Nasdaq 100 on Dec 21, replacing CoreWeave",
+   "region": "Global/US",
+   "repeat_of_last_14_days": false,
+   "notes": "Hard-number finance story; Anthropic listed about a month ago. Only TNW read (cites Nasdaq press release and Bloomberg). Not covered by reference accounts.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Anthropic joins Nasdaq 100 as CoreWeave drops out",
+     "date": "2026-12-12",
+     "url": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Anthropic and four other firms (General Motors, Hilton, Kimberly-Clark, Medline) will join the Nasdaq 100 in its yearly reshuffle, Nasdaq said Friday.",
+     "article": 0
+    },
+    {
+     "text": "CoreWeave, Alnylam Pharmaceuticals, DexCom, Microchip Technology and Old Dominion Freight Line leave the index.",
+     "article": 0
+    },
+    {
+     "text": "The changes take effect before the market opens on 21 December.",
+     "article": 0
+    },
+    {
+     "text": "Nasdaq confirmed Anthropic's spot on 3 December; it got in early under new fast-entry rules for newly listed firms.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic listed on Nasdaq about a month ago and chose the exchange partly because only Nasdaq-listed companies can join the index.",
+     "article": 0
+    },
+    {
+     "text": "Big index funds such as the $442bn Invesco QQQ Trust must hold index members, which can lift demand; but SpaceX shares fell nearly 7% on the day it joined in July, Reuters reported.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Meta's Brain Perception Decoder rebuilds 30 seconds of video, sound and speech from brain scans",
+   "region": "Global/US + France research partners",
+   "repeat_of_last_14_days": false,
+   "notes": "Meta AI research; Korean outlet AI Times. Strong curiosity hook; must keep caveats (4 volunteers, fMRI, not private thoughts, errors/hallucinations). Different from posted Meta Muse story (12-11). Not covered by reference accounts. Original Meta page not read; AI Times cites researcher's X post.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원",
+     "date": "2026-12-13",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218386"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Meta published a paper and interactive demo of 'Brain Perception Decoder' on Dec 10, led by Jean-Remi King with France's ENS and Inria.",
+     "article": 0
+    },
+    {
+     "text": "It reconstructs up to 30 seconds of continuous video, sound and dialogue from brain activity, beyond earlier work focused on still images or short clips.",
+     "article": 0
+    },
+    {
+     "text": "Data: 262.5 hours of fMRI from 4 participants watching Friends, films and nature documentaries, over 65 hours per person on average (Courtois NeuroMod project).",
+     "article": 0
+    },
+    {
+     "text": "It beat existing models on 16 of 17 metrics; on movies not used in training it led on all 17 metrics, though overall quality dropped.",
+     "article": 0
+    },
+    {
+     "text": "Reconstructions are imperfect: the real line 'That can't be good' came out as 'That can't be right', and the AI sometimes added objects not in the video.",
+     "article": 0
+    },
+    {
+     "text": "It reconstructs what a person sees and hears, not private thoughts or memories; it needs hours of per-person data and a large MRI machine, and the demo shows pre-generated results.",
+     "article": 0
+    },
+    {
+     "text": "Researchers hope for clinical use, e.g. checking whether recovering coma patients perceive their surroundings; this is early stage with 4 participants.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "UK Court of Appeal rejects Getty's case against Stability AI: a model is not an 'infringing copy'",
+   "region": "Europe/UK",
+   "repeat_of_last_14_days": false,
+   "notes": "Ruling was Dec 10; two days old but not yet on reference accounts. Training-copyright question still undecided in UK. Reuters original not fetched; TNW (cites Reuters) and AI Times read.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Getty Images loses UK appeal against Stability AI, court says",
+     "date": "2026-12-10",
+     "url": "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "영국 법원 \"사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다\"",
+     "date": "2026-12-12",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Getty Images lost its appeal against Stability AI at the Court of Appeal in London on Thursday Dec 10; the panel was unanimous (3 judges).",
+     "article": 1
+    },
+    {
+     "text": "Judges found an AI model cannot be an 'infringing copy' of a protected work when it stores no copies of it; Stable Diffusion stores none of Getty's photographs.",
+     "article": 0
+    },
+    {
+     "text": "The import and distribution provisions cover only tangible objects, so an electronic download of a model falls outside them.",
+     "article": 0
+    },
+    {
+     "text": "Getty sued in January 2023 and dropped its main copyright claims in June 2025 because it could not show training happened in the UK.",
+     "article": 0
+    },
+    {
+     "text": "UK courts still have not decided whether training an AI model on copyrighted work requires a licence.",
+     "article": 0
+    },
+    {
+     "text": "Getty is pursuing a parallel case against Stability in the US; Getty told Reuters governments including the UK should adopt stronger transparency requirements.",
+     "article": 0
+    },
+    {
+     "text": "The UK government abandoned its planned copyright opt-out for AI training in March after opposition from creative industries.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "US TRACE Act would require ID checks to download powerful Chinese AI models; MiniMax's open-source lead posts torrents",
+   "region": "Asia/China + US",
+   "repeat_of_last_14_days": false,
+   "notes": "Related to but different from 12-10 Kimi/AISI hacking post (that was a safety test). Via AI Times citing SCMP; SCMP not fetched. Politically sensitive: use attributions. Bill passage uncertain (3 weeks left in Congress).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유",
+     "date": "2026-12-12",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218377"
+    }
+   ],
+   "facts": [
+    {
+     "text": "On Dec 9 a bipartisan bill in the US House, the TRACE Act, proposed identity checks for users who download or distribute high-performance AI models from threat countries such as China on sites like Hugging Face and GitHub.",
+     "article": 0
+    },
+    {
+     "text": "It covers models above a parameter size set by the US Commerce Department or separately designated models, aimed at stopping cyberattacks using open models.",
+     "article": 0
+    },
+    {
+     "text": "Ryan Lee, MiniMax's open-source lead, said on X that ID checks cannot stop open models and would mostly inconvenience people who use them; the next day he posted torrent info for 11 open-weight models (MiniMax, Alibaba, US startup Thinking Machines Lab).",
+     "article": 0
+    },
+    {
+     "text": "Per Helmcode's analysis, Chinese models' share of downloads on Hugging Face rose from 17% in Aug 2024 to 68% last October.",
+     "article": 0
+    },
+    {
+     "text": "A former Hugging Face Asia-Pacific ecosystem lead said the rule could help rivals such as Alibaba's ModelScope.",
+     "article": 0
+    },
+    {
+     "text": "China's foreign ministry spokesperson Mao Ning said countries should not broaden the national-security concept to restrict others.",
+     "article": 0
+    },
+    {
+     "text": "The current US Congress ends Jan 3, leaving about 3 weeks; if the bill does not pass it must be reintroduced.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "OpenAI publishes 12 papers claiming proofs of famous math conjectures, days after Anthropic's mathematician did the same with Claude",
+   "region": "Global/US",
+   "repeat_of_last_14_days": false,
+   "notes": "Claims are unverified by mathematicians; written by an unreleased internal model (per Business Insider via AI Times). Same company as story 1/2. Reuters 'AI upends mathematics' story is in feeds but unreadable.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI, 수학 난제 증명 논문 12편 공개…앤트로픽과 다른 해법 제시",
+     "date": "2026-12-13",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218380"
+    }
+   ],
+   "facts": [
+    {
+     "text": "On Dec 12 OpenAI published 12 manuscripts in its math research repository claiming proofs across transcendental number theory, Diophantine problems and the Riemann hypothesis.",
+     "article": 0
+    },
+    {
+     "text": "Per Business Insider, the papers were written by an internal AI model not yet released to the public.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI claims a proof of Schanuel's conjecture (1960s) and of the abc conjecture, and a 145-page paper on the extended Riemann hypothesis for Dedekind zeta functions.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic mathematician Levent Alpoge announced results with Claude on Dec 7 on the abc and Vojta conjectures and the extended Riemann hypothesis; OpenAI said it wanted to share its own approach.",
+     "article": 0
+    },
+    {
+     "text": "The classical Riemann hypothesis carries a $1 million Clay Mathematics Institute prize.",
+     "article": 0
+    },
+    {
+     "text": "These are claims in papers; the article does not report independent verification.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Huawei says it shipped 1M+ Ascend AI products in 2026 and expects 10x in five years",
+   "region": "China",
+   "repeat_of_last_14_days": true,
+   "notes": "REPEAT: posted 2026-12-12 evening (posts/2026-12-12-evening-huawei-ascend). Listed only for completeness; also AI Times and SCMP cover it. Score -10 applies.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Huawei shipped over 1 million Ascend AI products",
+     "date": "2026-12-12",
+     "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Huawei shipped more than 1 million Ascend AI computing products in 2026, beating expectations, rotating chairman Eric Xu said.",
+     "article": 0
+    },
+    {
+     "text": "Xu said Ascend sales will grow tenfold over the next five years.",
+     "article": 0
+    },
+    {
+     "text": "Huawei expects its business to pass a record 1 trillion yuan ($150bn) this year.",
+     "article": 0
+    }
+   ]
+  }
+ ]
+}

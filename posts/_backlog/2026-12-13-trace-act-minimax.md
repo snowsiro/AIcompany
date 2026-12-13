@@ -1,0 +1,5 @@
+# Backlog: US TRACE Act ID checks for Chinese open models (parked 2026-12-13, score 8)
+
+Dec 9 bipartisan US House bill would require identity checks to download or distribute high-performance AI models from threat countries such as China on Hugging Face and GitHub. MiniMax's open-source lead Ryan Lee said on X that ID checks cannot stop open models, then posted torrent info for 11 open-weight models. Source: AI타임스 "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유" (2026-12-12), https://www.aitimes.com/news/articleView.html?idxno=218377. Cites SCMP, which was not fetched.
+
+Facts: covers models above a parameter size set by Commerce or designated models; Chinese models' share of Hugging Face downloads rose from 17% (Aug 2024) to 68% (last October) per Helmcode; China foreign ministry spokesperson Mao Ning said countries should not broaden national security; Congress ends Jan 3, so the bill must pass in about 3 weeks or be reintroduced. Politically sensitive: attribute everything, no taking sides. Single source; seek a second outlet before posting. Region CHINA or GLOBAL. Different from the 12-10 Kimi/AISI post.
