@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-13
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 병합·게시
+3. 게시물: `2026-12-13-evening-gpt-6-3-astra` (US AI · TOOLS, 훅 "UP TO 24 HOURS: ASTRA WORKS SOLO", 점수 14). OpenAI GPT-6.3 Astra: 소리·영상 직접 인식, persistent mode(수 시간~하루 이상), 정가 불변($8/$40)이라 절감은 토큰 감소 덕, heise의 Vals AI 비교로 비용 격차는 약 2.5배로 교정, OpenAI 자체 안전성 퇴행 언급. 소스 OpenAI + heise online. 최초 발표 12-11(이월 후보, 신선도 가산 없음), 나이 약 2일
+4. 검수: 1차 fact 불합격(3x 대상, 문구 2건) + hook 6 불합격(훅 교체) → 수정 후 2차 fact 통과, hook 7 통과, brand 통과. 재작업 1회. hook 심사는 "훅 payoff가 2번째 스와이프(슬라이드 3)"라 지적, 본문 순서는 유지. 카테고리는 lint 제약상 MODELS 대신 TOOLS
+5. 예비: Korea Modu AI(12-15 출시, 아침 슬롯 적합), 트럼프 사이버 AI 메모 NSPM-19(TNW 단일, 두 번째 소스 필요), Anthropic 나스닥100(12-21), Meta Brain Decoder, TRACE Act. 이번 런에서 backlog 파일은 쓰지 않음
+자세한 기록
+- 넘어온 ready 글 없음(아침 단일 글 게시됨)
+- 후보 9개(신규 3 + 이월 6) `ops/candidates/2026-12-13-evening.json`, 신규 중 6점 이상 없음 → 최고 이월 선택
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요, npm ci 후
+
 ## [아침 보고] 2026-12-13
 처리 2건 (단일 ready 1 + 주간 모음 ready 1) · 실패 0건
 성과: 수집 안 됨(ops/metrics/2026-12-13.json 없음). 가장 최근 파일(12-12 수집, 12-11 기준): 도달 1 · 팔로워 2 · 링크 클릭 0
