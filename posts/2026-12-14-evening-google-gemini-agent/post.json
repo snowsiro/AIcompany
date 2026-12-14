@@ -1,0 +1,134 @@
+{
+  "id": "2026-12-14-evening-google-gemini-agent",
+  "date": "2026-12-14",
+  "category": "TOOLS",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "GLOBAL AI · TOOLS",
+    "headline": [
+      "GEMINI NOW CALLS",
+      "SHOPS **FOR YOU**"
+    ],
+    "hook_options": [
+      [
+        "GEMINI NOW CALLS",
+        "SHOPS **FOR YOU**"
+      ],
+      [
+        "GOOGLE VS META:",
+        "THE **FREE** AGENT"
+      ],
+      [
+        "GEMINI CAN NOW",
+        "**PHONE** A SHOP"
+      ],
+      [
+        "4 COUNTRIES GET",
+        "A FREE **AGENT**"
+      ]
+    ],
+    "hook_types": [
+      "reader-impact",
+      "rivalry",
+      "claim",
+      "number"
+    ],
+    "hook_type": "reader-impact",
+    "hook_pick_reason": "The reader-impact hook answers what changes for an ordinary Gemini user: the agent can phone a business for availability, prices or appointments on your behalf, and slide 3 pays it off with the approval rule (purchases and sent messages need a voice or one-tap approval). It avoids 'free' on the cover because the article says free only 'for now'; slide 4 covers that. The rivalry option is backed by slide 5 but leans on Meta's Muse price, which is TNW's figure. The claim option is the same payload with less reach. The number option undersells the story and 'free' needs the 'for now' caveat.",
+    "image_prompt": "Cinematic wide shot of a dark, moody street at dusk lined with small glowing shop windows, a thin ribbon of soft blue and amber light arcing from a floating translucent crystalline orb in the upper sky down to each shopfront, like invisible phone lines, faint rain reflections, volumetric haze, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "What is new",
+      "title": "Gemini gets an agent tab",
+      "body": [
+        "Google's new Gemini agent lives in a **new Agent tab**, in one continuous conversation thread that carries context forward. It connects to Gmail, Calendar and Drive, and keeps working in the background, notifying you of updates."
+      ]
+    },
+    {
+      "kicker": "What it can do",
+      "title": "It can shop, and phone businesses",
+      "body": [
+        "The agent can research and monitor products and place orders through Universal Commerce Protocol (UCP). It can also **phone businesses** for you to check stock, get a price or book an appointment, then summarize what it did."
+      ]
+    },
+    {
+      "kicker": "Your say",
+      "title": "You approve the buying",
+      "body": [
+        "Purchases and sent messages need a **voice or one-tap approval**, per The Next Web. You can take over the screen at any time. Google says background web work runs in isolated virtual machines on Google Cloud."
+      ]
+    },
+    {
+      "kicker": "Where and cost",
+      "title": "Free and ad-free, for now",
+      "body": [
+        "It is rolling out to all users in the **US, Canada, Australia and South Korea**, with more countries next year. Google's Josh Woodward, who leads the Gemini app, told Semafor it stays free and ad-free for now, with a paid tier planned."
+      ]
+    },
+    {
+      "kicker": "The rivals",
+      "title": "Meta's Muse can cost up to $100",
+      "body": [
+        "The Next Web says Meta's Muse can cost **up to $100 a month**; OpenAI's agent needs a paid ChatGPT plan. Europe is missing from the first wave, though Meta and OpenAI offer agents there."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Gemini agent lives in a new 'Agent' tab with a single conversation thread that can forward context from previous messages. Like Gemini in Chrome, it connects to Google apps like Calendar, Gmail and Drive."
+    },
+    {
+      "source": 0,
+      "text": "The agent can research products, monitor products, place an order through Universal Commerce Protocol (UCP), and go through email."
+    },
+    {
+      "source": 0,
+      "text": "Gemini agent can call businesses on behalf of the user to check store availability of an item, get pricing for services, book an appointment, and provide a summary of its tasks. It will continue working even when a user locks their phone and will notify them of updates."
+    },
+    {
+      "source": 1,
+      "text": "Purchases and sent messages need a voice or one-tap approval. Users can take over the screen at any time. Background web work runs in isolated virtual machines on Google Cloud, Google said."
+    },
+    {
+      "source": 0,
+      "text": "The new Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS and Windows, with plans to make it available in more countries next year."
+    },
+    {
+      "source": 1,
+      "text": "Google's Josh Woodward, vice president for the Gemini app, told Semafor's Reed Albergotti that Google plans a paid tier for heavy users, but the agent stays free and ad-free for now."
+    },
+    {
+      "source": 1,
+      "text": "The agent is Google's answer to Meta's Muse, which launched across the EU this month. Meta's Muse can cost up to $100 a month. It also takes on OpenAI's dots agents, which need a paid ChatGPT plan."
+    },
+    {
+      "source": 1,
+      "text": "Europe is missing from the agent's first wave. Meta and OpenAI already offer their agents there. Google has said only that more countries will follow early next year."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "TechCrunch",
+      "title": "Google's new Gemini agent takes on Muse and Instinct",
+      "date": "Dec 14, 2026",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+      "outlet": "The Next Web",
+      "title": "Google's free Gemini agent shops, signs in and calls businesses",
+      "date": "Dec 14, 2026",
+      "url": "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
+    }
+  ],
+  "caption": "Google's new Gemini agent can shop for you and phone businesses to check stock, get prices or book appointments.\n\nIt is rolling out to all users in the US, Canada, Australia and South Korea. Europe is missing from the first wave.\n\n→ Purchases and sent messages need your voice or one-tap approval, and you can take over the screen\n→ Free and ad-free for now; Google's Josh Woodward told Semafor a paid tier is planned for heavy users (per The Next Web)\n→ TNW says Meta's rival Muse can cost up to $100 a month\n\nWould you let an AI phone a shop for you?\n\nSource: TechCrunch, \"Google's new Gemini agent takes on Muse and Instinct\" (Dec 14, 2026); The Next Web, \"Google's free Gemini agent shops, signs in and calls businesses\" (Dec 14, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Gemini",
+    "#GoogleAI"
+  ],
+  "threads_caption": "Google's new Gemini agent can shop for you and phone businesses to book appointments or check prices. Purchases need your approval.\n\nIt is free and ad-free for now, rolling out in the US, Canada, Australia and South Korea. Europe is missing from the first wave.\n\nSource: TechCrunch, \"Google's new Gemini agent takes on Muse and Instinct\". #Gemini"
+}
