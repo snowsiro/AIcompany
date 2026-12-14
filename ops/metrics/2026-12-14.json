@@ -1,23 +1,54 @@
 {
- "fetched_at": "2026-12-14T04:53:06.926Z",
+ "fetched_at": "2026-12-14T18:59:33.016Z",
  "days": 14,
  "account": {
   "day": "2026-12-13",
   "followers": 2,
-  "media_count": 108,
-  "reach": null,
-  "unavailable": [
-   "reach: OAuthException 2: An unexpected error has occurred. Please retry your request later. [GET /17841480764991937/insights; t",
-   "views: OAuthException 2: An unexpected error has occurred. Please retry your request later. [GET /17841480764991937/insights; t",
-   "accounts_engaged: OAuthException 2: An unexpected error has occurred. Please retry your request later. [GET /17841480764991937/insights; t",
-   "profile_links_taps: OAuthException 2: An unexpected error has occurred. Please retry your request later. [GET /17841480764991937/insights; t"
-  ],
-  "views": null,
-  "accounts_engaged": null,
-  "profile_links_taps": null,
+  "media_count": 109,
+  "reach": 4,
+  "views": 10,
+  "accounts_engaged": 0,
+  "profile_links_taps": 0,
   "follows_and_unfollows": null
  },
  "posts": [
+  {
+   "media_id": "18212437498374924",
+   "post": "2026-12-14-korea-modu-ai",
+   "format": "reel",
+   "hook_type": "number",
+   "region": "KOREA",
+   "category": "POLICY",
+   "published_at": "2026-12-14T13:00:44+0000",
+   "url": "https://www.instagram.com/reel/Dg7gsjLo8Hg/",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0
+  },
+  {
+   "media_id": "18157569928534694",
+   "post": "2026-12-14-korea-modu-ai",
+   "format": "carousel",
+   "hook_type": "number",
+   "region": "KOREA",
+   "category": "POLICY",
+   "published_at": "2026-12-14T12:58:55+0000",
+   "url": "https://www.instagram.com/p/Dg7gilvm4O8/",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0
+  },
   {
    "media_id": "18115832546229245",
    "post": "2026-12-13-evening-gpt-6-3-astra",
@@ -64,14 +95,14 @@
    "category": "POLICY",
    "published_at": "2026-12-13T13:00:44+0000",
    "url": "https://www.instagram.com/reel/Dg4752ITFqp/",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "saved": 0,
    "shares": 0,
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 705
   },
   {
    "media_id": "17919859566516989",
@@ -101,14 +132,14 @@
    "category": "WEEKLY",
    "published_at": "2026-12-13T09:01:09+0000",
    "url": "https://www.instagram.com/reel/Dg4ge4rhfgD/",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "saved": 0,
    "shares": 0,
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 3608
   },
   {
    "media_id": "18420777859085163",
@@ -138,14 +169,14 @@
    "category": "INDUSTRY",
    "published_at": "2026-12-12T20:06:10+0000",
    "url": "https://www.instagram.com/reel/Dg3Hy5SwrFq/",
-   "reach": 0,
+   "reach": 4,
    "views": 7,
    "saved": 0,
    "shares": 0,
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 893
   },
   {
    "media_id": "17944340643397097",
@@ -219,7 +250,7 @@
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 741
   },
   {
    "media_id": "17898164076438717",
@@ -545,14 +576,14 @@
    "category": "INDUSTRY",
    "published_at": "2026-12-05T20:04:49+0000",
    "url": "https://www.instagram.com/reel/DglGEzAxxQz/",
-   "reach": 0,
-   "views": 0,
+   "reach": 24,
+   "views": 26,
    "saved": 0,
    "shares": 0,
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 2477
   },
   {
    "media_id": "18641678746058963",
@@ -656,14 +687,14 @@
    "category": "INDUSTRY",
    "published_at": "2026-12-04T13:01:10+0000",
    "url": "https://www.instagram.com/reel/DghwzM2IUPV/",
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 1433
   },
   {
    "media_id": "18618256756067016",
@@ -693,14 +724,14 @@
    "category": "INDUSTRY",
    "published_at": "2026-12-03T20:07:38+0000",
    "url": "https://www.instagram.com/reel/Dgf807-hII9/",
-   "reach": 0,
+   "reach": 11,
    "views": 12,
    "saved": 0,
    "shares": 0,
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 1269
   },
   {
    "media_id": "17902356495395422",
@@ -730,14 +761,14 @@
    "category": "POLICY",
    "published_at": "2026-12-03T13:01:02+0000",
    "url": "https://www.instagram.com/reel/DgfL_-khFZe/",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "saved": 0,
    "shares": 0,
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 544
   },
   {
    "media_id": "18115901225619979",
@@ -767,14 +798,14 @@
    "category": "TOOLS",
    "published_at": "2026-12-02T20:15:35+0000",
    "url": "https://www.instagram.com/reel/DgdY7FHJZ7n/",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "saved": 0,
    "shares": 0,
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 653
   },
   {
    "media_id": "18096566075212658",
@@ -878,14 +909,14 @@
    "category": "POLICY",
    "published_at": "2026-12-01T13:01:13+0000",
    "url": "https://www.instagram.com/reel/DgaCa1SyGQ1/",
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "likes": 0,
    "comments": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 995
   },
   {
    "media_id": "18126250898516961",
@@ -907,41 +938,22 @@
    "profile_visits": 0
   },
   {
-   "media_id": "17922406203466040",
-   "post": "2026-11-30-openai-india-copyright-appeal",
-   "format": "reel",
-   "hook_type": "claim",
-   "region": "INDIA",
+   "media_id": "18199112377398743",
+   "post": "2026-12-14-korea-modu-ai",
+   "format": "story",
+   "hook_type": "number",
+   "region": "KOREA",
    "category": "POLICY",
-   "published_at": "2026-11-30T20:14:40+0000",
-   "url": "https://www.instagram.com/reel/DgYPOfoBCbo/",
-   "reach": 0,
-   "views": 0,
-   "saved": 0,
-   "shares": 0,
-   "likes": 0,
-   "comments": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
-  },
-  {
-   "media_id": "18127714187513231",
-   "post": "2026-11-30-openai-india-copyright-appeal",
-   "format": "carousel",
-   "hook_type": "claim",
-   "region": "INDIA",
-   "category": "POLICY",
-   "published_at": "2026-11-30T20:12:53+0000",
-   "url": "https://www.instagram.com/p/DgYPEGMDrqy/",
-   "reach": 0,
-   "views": 0,
-   "saved": 0,
-   "shares": 0,
-   "likes": 0,
-   "comments": 0,
-   "total_interactions": 0,
-   "follows": 0,
-   "profile_visits": 0
+   "published_at": "2026-12-14T13:00:59+0000",
+   "unavailable": [
+    "reach",
+    "views",
+    "replies",
+    "shares",
+    "navigation",
+    "follows",
+    "profile_visits"
+   ]
   },
   {
    "media_id": "18079659236771755",
@@ -951,42 +963,6 @@
    "region": "US",
    "category": "TOOLS",
    "published_at": "2026-12-13T20:11:02+0000",
-   "unavailable": [
-    "reach",
-    "views",
-    "replies",
-    "shares",
-    "navigation",
-    "follows",
-    "profile_visits"
-   ]
-  },
-  {
-   "media_id": "18458567998126890",
-   "post": "2026-12-13-getty-stability-uk-appeal",
-   "format": "story",
-   "hook_type": "rivalry",
-   "region": "EUROPE",
-   "category": "POLICY",
-   "published_at": "2026-12-13T13:00:58+0000",
-   "unavailable": [
-    "reach",
-    "views",
-    "replies",
-    "shares",
-    "navigation",
-    "follows",
-    "profile_visits"
-   ]
-  },
-  {
-   "media_id": "18390523855237480",
-   "post": "2026-12-13-weekly",
-   "format": "story",
-   "hook_type": "claim",
-   "region": "GLOBAL",
-   "category": "WEEKLY",
-   "published_at": "2026-12-13T09:01:29+0000",
    "unavailable": [
     "reach",
     "views",
