@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-14-korea-modu-ai",
+  "date": "2026-12-14",
+  "category": "POLICY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · POLICY",
+    "headline": ["3 GIANTS. 1 FREE", "**NATIONAL** AI"],
+    "hook_options": [
+      ["3 GIANTS. 1 FREE", "**NATIONAL** AI"],
+      ["A FREE AI AGENT", "FOR **EVERYONE**"],
+      ["SKT VS KT VS", "**KAKAO** FOR ALL"],
+      ["AI THAT BOOKS", "AND **PAYS**"]
+    ],
+    "hook_types": ["number", "claim", "rivalry", "claim"],
+    "hook_type": "number",
+    "hook_pick_reason": "The number hook names the whole story (three consortia, one free government-backed service) and slides 1 and 2 deliver it. The rivalry option frames a contest the articles do not describe (the three firms each run their own service under one project). 'Books and pays' is the stated goal, not a day-one fact, so it is weaker. No reader-impact hook: the articles describe the service for Korean citizens, not a cost or change for ordinary readers elsewhere.",
+    "image_prompt": "Cinematic wide shot of three glowing translucent orbs in different hues of gold, blue and amber hovering above a futuristic Seoul-like night cityscape, each linked by light streams to a central bright beacon, with trains of light racing below, volumetric haze, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "What's happening",
+      "title": "Korea's free AI for all citizens",
+      "body": ["**Modu AI** (“Everyone's AI”) is a government-backed free AI service. It is shown publicly Dec 14 at Pi Factory in Seoul's Gwangjin district and launches **Dec 15**."]
+    },
+    {
+      "kicker": "Three services",
+      "title": "SK Telecom, KT and Kakao each build one",
+      "body": ["Three consortia: **SK Telecom**, KT and Kakao. Each offers its own service: A.dot All, Eumcube and Toktok Baksa."]
+    },
+    {
+      "kicker": "The big idea",
+      "title": "Agents that act, not just answer",
+      "body": ["The goal is **AI agents** linked to public and private services, handling bookings and payments instead of only answering questions."]
+    },
+    {
+      "kicker": "How each works",
+      "title": "Phone, TV or KakaoTalk",
+      "body": ["SK Telecom's works by **app, web, phone call and text**, and is expected to show AI handling tasks over the phone.", "KT's also works on TV, with real estate and shopping info. Kakao's lives in KakaoTalk, with an AI character called Boksimi."]
+    },
+    {
+      "kicker": "The train ticket",
+      "title": "KTX booking by conversation",
+      "body": ["The Ministry of Science and ICT signed an agreement with **Korail** so users can search and book **KTX train tickets** by conversation. That is aimed for launch time, not guaranteed."]
+    }
+  ],
+  "facts": [
+    { "source": 0, "text": "The government-backed free AI service for all citizens, 'Modu AI' (Everyone's AI), is shown publicly on Dec 14 at Pi Factory in Seoul's Gwangjin district, a day before its Dec 15 official launch." },
+    { "source": 0, "text": "Three (3) consortia: SK Telecom, KT and Kakao. Each offers its own service: SKT 'A.dot All', KT 'Eumcube', Kakao 'Toktok Baksa'." },
+    { "source": 0, "text": "SK Telecom's service works by app, web, phone call and text, and is expected to show a feature where AI handles tasks over the phone for the user." },
+    { "source": 0, "text": "KT's service helps with real estate and shopping information and also works on TV." },
+    { "source": 0, "text": "Kakao's service lives in KakaoTalk, where users chat with an AI character called 'Boksimi' to get information and complete applications." },
+    { "source": 0, "text": "The goal is AI agents that link to public and private services to handle bookings and payments, not just answer questions." },
+    { "source": 1, "text": "The Ministry of Science and ICT signed an agreement with Korail so users can search and book KTX train tickets by conversation, aimed for launch time." }
+  ],
+  "sources": [
+    {
+      "outlet": "Yonhap News (via Korean Center)",
+      "title": "SKT·KT·카카오 3개 컨소시엄 서비스 공개 공공·민간 서비스 연계…예약·결제 등 지원",
+      "title_en": "SKT, KT and Kakao: three consortia unveil services linking public and private services, supporting bookings and payments",
+      "language": "Korean",
+      "date": "Dec 9, 2026",
+      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451854"
+    },
+    {
+      "outlet": "Byline Network",
+      "title": "전국민 AI 서비스 '모두의 AI' 15일 출시…\"KTX 예매도 이용 가능\"",
+      "title_en": "Nationwide AI service 'Modu AI' launches on the 15th: 'KTX booking available too'",
+      "language": "Korean",
+      "date": "Dec 2, 2026",
+      "url": "https://byline.network/2026/12/2-504/"
+    }
+  ],
+  "caption": "Korea's government-backed Modu AI, a free AI service for all citizens, launches Dec 15 through three consortia: SK Telecom, KT and Kakao.\n\nThe goal is AI agents that link to public and private services and handle bookings and payments, not just answer questions.\n\n→ SK Telecom's A.dot All: app, web, phone call and text\n→ KT's Eumcube: real estate and shopping info, also works on TV\n→ Kakao's Toktok Baksa: inside KakaoTalk, with an AI character called Boksimi\n\nWould you let a national AI book your train?\n\nSource: Yonhap News (via Korean Center) (in Korean), \"SKT, KT and Kakao: three consortia unveil services linking public and private services, supporting bookings and payments\" (Dec 9, 2026); Byline Network (in Korean), \"Nationwide AI service 'Modu AI' launches on the 15th: 'KTX booking available too'\" (Dec 2, 2026).\n\nFollow @ai.news.company for daily Korea AI news. Weekly digest: link in bio.",
+  "hashtags": ["#KoreaAI", "#ModuAI", "#SKTelecom", "#Kakao"],
+  "threads_caption": "Korea's Modu AI, a free government-backed AI service for all citizens, launches Dec 15 via three consortia: SK Telecom, KT and Kakao.\n\nThe goal: agents that handle bookings and payments, not just answers.\n\nSource: Yonhap News (via Korean Center), \"SKT, KT and Kakao: three consortia unveil services linking public and private services, supporting bookings and payments\" (in Korean). #KoreaAI"
+}

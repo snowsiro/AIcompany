@@ -1,0 +1,5 @@
+# Backlog: Nvidia will rent, not sell, newest chips to overseas cloud firms (GLOBAL AI · CHIPS)
+
+Runner-up 2026-12-14 (score about 5, no Korea/Asia/Europe angle). Sources: Reuters via The Standard HK (2026-12-12) and via Global Banking & Finance Review (2026-12-11).
+Facts: Huang said Nvidia keeps ownership of systems supplied to regional cloud providers to tackle smuggling to China; "A cloud provider cannot resell systems it does not own"; inspections plus chip identity/location verification; providers disclose end users and get US export licences; Vera Rubin only under these terms; about 40% of revenue overseas; $97.7B cash; analyst quotes Moorhead (control) and Ives (own vs hotel). Shares nearly halved since October highs. Related to earlier Nvidia China posts, so check overlap.
+Other runners-up: Kakao on Google AI glasses (AI타임스, 2026-12-14, KOREA, score 6, thin numbers); Google pauses Mercor (TechCrunch + AI타임스, score 5, keep the "not China-related per sources" caveat); Meta Brain Perception Decoder (AI타임스, keep 4-volunteer fMRI caveats).
