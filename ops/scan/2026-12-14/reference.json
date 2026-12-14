@@ -1,0 +1,475 @@
+{
+ "fetched_at": "2026-12-14T04:48:21.710Z",
+ "hours": 48,
+ "accounts": [
+  {
+   "username": "ai.trend.kr",
+   "followers": 296721,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 828.5,
+    "median_comments": 264
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-13T23:56:24+0000",
+     "url": "https://www.instagram.com/p/Dg6G_3ykq_B/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": null,
+     "comments": 65,
+     "multiple": 0.2,
+     "multiple_basis": "comments",
+     "caption_start": "메일, 회의록, 자료 조사, 이제 명령어 한 줄로 클로드 코드에 맡겨 보세요 📋 앱을 하나씩 열어 복사하고 붙이는 일이 많았다면, 클로드 코드에 앱마다 팀원을 하나씩 들여 보세요. 팀원 한 명을 들이는 데 필요한 건 명령어 한 줄이에요. 터미널에 붙여 넣고 로그인하면 클로드가 그 앱 안의 내용을 직접 읽고 일을 맡아요. 리서치팀은 Perplexity, Firecrawl, Claude in Chrome이에요. 출처가 달린 답을 찾아 오고, 웹페이지를 깔끔한 글로 옮기고, 내 크롬에서 직접 둘러보며"
+    },
+    {
+     "timestamp": "2026-12-13T11:00:32+0000",
+     "url": "https://www.instagram.com/p/Dg4uNKEku1Y/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 312,
+     "comments": 539,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI로 쓴 글을 사람처럼 보이게 하는 법 메릴랜드대와 구글 딥마인드 연구진이 사람 글과 AI 글을 나란히 놓고 비교해 보니, AI 티는 단어보다 글의 구성에서 났어요. 에트가 이 연구 결과를 바탕으로 AI 티 빼는 설정을 준비했는데요. 한 번 저장해 두면 초안을 붙일 때마다 알아서 고쳐 주고, 자기소개서와 메일, 인스타 글에 바로 쓰는 프롬프트도 함께 담았습니다. 이 프롬프트가 궁금하시다면? 댓글에 ‘에트’를 남겨 주세요. AI 티 빼는 편집장을 DM으로 바로 보내드릴게요. Title Image "
+    },
+    {
+     "timestamp": "2026-12-13T07:55:22+0000",
+     "url": "https://www.instagram.com/p/Dg4ZA9_keXv/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 336,
+     "comments": 72,
+     "multiple": 0.5,
+     "multiple_basis": "likes+comments",
+     "caption_start": "로봇이 이제 사람 몸짓을 그대로 따라 해요 🤖 유명 스트리머 스피드는 로봇을 원격으로 조종해 백플립에 UFC 선수와의 로봇 복싱 대결까지 보여 줬고, 메타의 AI 비서 '뮤즈'는 한국에 정식으로 들어왔어요. 일본에서는 AI로 가짜 개인정보 6억 건을 만들어 유출된 진짜 정보의 값을 떨어뜨리려는 예술 실험까지 등장했어요. 한 주간의 AI 소식이 더 궁금하다면 댓글에 '에트' 남겨주세요. 이번 주 핵심 소식과 모든 자료 정리본 바로 보내드릴게요. Editor ・ kiki Period ・ 2026.1"
+    },
+    {
+     "timestamp": "2026-12-13T05:06:24+0000",
+     "url": "https://www.instagram.com/p/Dg4FrbHkRwd/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 986,
+     "comments": 502,
+     "multiple": 1.8,
+     "multiple_basis": "likes+comments",
+     "caption_start": "힉스필드 AI 영화 공모전 1등부터 3등까지 분석해봤어요 🎬 1위 ANTHROPY(제작 kasheev)는 엄마가 딸을 위해 만든 VR 기기가 둘을 멀어지게 하는 이야기예요. 6,540 크레딧을 썼고, 상금은 20만 달러(약 2억 6천만 원)입니다. 2위 Googly(제작 machinamachina)는 소년이 만든 로켓에서 떨어진 눈알 스티커가 로켓을 따라잡으려는 스톱모션풍 모험이에요. 33,131 크레딧을 썼고, 상금은 15만 달러(약 2억 원)입니다. 3위 ‘And first place and"
+    },
+    {
+     "timestamp": "2026-12-13T01:39:51+0000",
+     "url": "https://www.instagram.com/p/Dg3uCoSiEKw/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 458,
+     "comments": 762,
+     "multiple": 1.5,
+     "multiple_basis": "likes+comments",
+     "caption_start": "클로드한테 맡긴 홈페이지, 왜 다 비슷해 보일까요? 🎨 에디터가 플러그인 없이 클로드 코드에 홈페이지를 8번 맡겨 봤는데요, 그중 5개가 베이지 바탕에 둥근 아치 그림, 알약 버튼까지 같은 틀로 나왔어요. 클로드한테 쓸 디자인 재료가 없으니 늘 비슷한 화면이 나오는 거죠. 그래서 디자인 재료를 더해 주는 플러그인 5개를 골랐어요. 메타가 8년 동안 다듬은 디자인 시스템 Astryx, 테마 50개에서 3개를 골라 주는 Hallmark, 화면 디자인 부품 1만 2천 개를 찾아 오는 21st, 마우스"
+    },
+    {
+     "timestamp": "2026-12-12T12:17:24+0000",
+     "url": "https://www.instagram.com/reel/Dg2SHkJS_UL/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 18,
+     "multiple": 0.1,
+     "multiple_basis": "comments",
+     "caption_start": "앵글 15개를 다 뽑아 봐도 초안은 무제한이에요. 🎬 힉스필드에서 Seedance 2.5 초안 모드를 무제한으로 쓸 수 있어요. 480p 초안을 마음껏 뽑아 보고, 마음에 드는 장면만 골라 고화질로 키우면 되는데요. 초안 6개를 뽑을 때마다 1080p 업스케일 1번이 무료예요. 영상처럼 팔로우, 로우 앵글, 더치 틸트까지 카메라 앵글을 하나씩 바꿔 가며 같은 장면을 여러 구도로 비교해 볼 수 있어요. 생성 버튼 누를 때마다 크레딧 걱정할 필요가 없는 거죠. 지금 바로 써 보고 싶다면 댓글을 남겨"
+    },
+    {
+     "timestamp": "2026-12-12T11:09:08+0000",
+     "url": "https://www.instagram.com/p/Dg2KZWwES1V/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 113,
+     "comments": 212,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI로 쓴 글이 다 비슷하게 느껴졌다면, 이 스킬을 써 보세요 ✍️ AI에 같은 주제를 물으면 누구나 비슷한 글을 받는데요. AI는 내가 겪은 일과 일하며 생긴 숫자를 모르기 때문이에요. 클로드 코드를 만드는 애디 오스마니가 이걸 막는 글쓰기 원칙 18개를 정리하고, AI가 그대로 따르게 만든 스킬 Clarity를 무료로 공개했어요. 인터뷰 모드를 켜면 AI가 바로 쓰지 않고 먼저 물어요. 실제 사례와 숫자, 이름을 받아 글을 짜고, 내가 말하지 않은 내용은 지어내지 않고 빈칸으로 남겨 둬요. 검"
+    },
+    {
+     "timestamp": "2026-12-12T09:00:02+0000",
+     "url": "https://www.instagram.com/p/Dg17sthkWmR/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 508,
+     "comments": 413,
+     "multiple": 1.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "엄마, 나 노는 거 아니고 공부하는 거라니까? 🎮 홍콩대 연구실이 공개한 Game-Anything은 배우고 싶은 지식을 게임으로 바꿔 주는 도구예요. 변호인이 되어 ‘이의 있습니다’를 외치고, 중앙은행장이 되어 금리를 정하다 보면 법률 용어와 금리가 저절로 손에 익어요. 공개된 게임만 벌써 16개이고, 가입 없이 브라우저에서 바로 해 볼 수 있어요. 그럼 내가 배우고 싶은 것도 될까 싶어서 에디터가 클로드 코드에 ‘주식 기초 용어를 배우는 게임을 만들어 줘’라고 말하고 몇 가지 질문에 답했더니,"
+    },
+    {
+     "timestamp": "2026-12-12T06:28:50+0000",
+     "url": "https://www.instagram.com/p/Dg1qUXxkfuW/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 1474,
+     "comments": 264,
+     "multiple": 2.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "아직 GPT-6.3 안 써 보셨다면, 이 8개부터 보세요. 👀 오픈AI가 12월 11일 새 대표 모델 GPT-6.3 아스트라를 공개했습니다. 영상과 소리를 글로 바꾸지 않고 직접 알아듣고, 새로 생긴 ’지속 모드‘로 맡기면 하루 넘게 혼자 작업을 이어 가죠. 유료 사용자는 추가 요금 없이 전보다 3배 더 쓸 수 있어요. 출시 하루 만에 X에는 GPT-6.3 아스트라의 결과물이 쏟아졌는데요. 메시 골 해설 영상부터 3D 던전 게임, 스모 중계, 직접 열차를 모는 파리 지하철까지 조회수와 반응이 뜨"
+    }
+   ]
+  },
+  {
+   "username": "sdk.kim.builds",
+   "followers": 76287,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 44,
+    "median_comments": 26
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-14T02:03:03+0000",
+     "url": "https://www.instagram.com/p/Dg6VcieiKOj/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 12,
+     "comments": 0,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "이번 주 AI 소식, 6개만 추렸어요. → 클로드 듀엣 정식 출시: Pro, Max, Ultra, Team이면 대기 없이 써요 → 아티팩트 탐색 페이지: 동료가 만든 아티팩트를 그대로 쓰거나 내 버전으로 만들어요(베타) → 슬랙 클로드 태그: 12월 8일 정식 출시, Team과 Enterprise 대상이에요 → 클로드 코드 2.1.340: 편집 수락 모드가 모든 mv 앞에서 물어봐요 → 클로드 코드 2.1.341: 샌드박스가 저장된 로그인 정보를 막아요 → 지피티 닷 전용 이메일: 메일을 전달해서"
+    },
+    {
+     "timestamp": "2026-12-13T10:09:34+0000",
+     "url": "https://www.instagram.com/reel/Dg4oSXpxt0N/",
+     "type": "VIDEO",
+     "likes": 27,
+     "comments": 2,
+     "multiple": 0.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 마네킹 3D 장면을 공포 영화로 바꿨어요 위가 완성본, 아래가 원본 Blender 장면이에요. Blender로 잡은 장면을 Astra 6.3과 Higgsfield HappyWan으로 공포 영화 한 장면처럼 바꿨어요. 나중에 따라 해 보시려면 저장해 두세요. #제작지원 higgsfield.ai #higgsfield #HiggsfieldCreator #AI영상 블렌더 공포영화"
+    },
+    {
+     "timestamp": "2026-12-13T08:03:46+0000",
+     "url": "https://www.instagram.com/reel/Dg4Z6QZh-z3/",
+     "type": "VIDEO",
+     "likes": 26,
+     "comments": 18,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 평면도에 선 하나 긋고 원테이크 룸투어 끝냈어요 ChatGPT Astra 6.3에 평면도를 주고, 같은 채팅에서 Blender로 집 모형을 짓고, 카메라 동선을 긋고, 방마다 기준 사진을 고정했어요. 마지막에 Higgsfield MCP로 HappyWan을 불러 집 투어 영상을 뽑았어요. HappyWan은 Seedance 2.5보다 2.5배 저렴해요. 1. Astra로 평면도 그리기 2. Blender로 집 모형 짓기 3. 평면도에 카메라 동선 긋기 4. 방마다 기준 사진 고정 후 Happy"
+    },
+    {
+     "timestamp": "2026-12-12T12:03:08+0000",
+     "url": "https://www.instagram.com/reel/Dg2Qgb7TSlY/",
+     "type": "VIDEO",
+     "likes": 17,
+     "comments": 26,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 상금 100만 달러 AI 영상 대회 수상작, 만든 과정이 전부 공개돼 있어요 수상작 Googly(machinamachina)는 Community 페이지에서 모델, 프롬프트, 테이크까지 다 볼 수 있어요. 644번 생성해서 실제로 쓴 샷은 59개. 수상자들은 Seedance 2.5로 480p 초안을 빠르게 뽑고, 제일 좋은 테이크 하나만 1080p로 올렸어요. 지금 Higgsfield에서 Seedance 2.5 480p 초안 무제한, 초안 6개마다 1080p 무료 업스케일 (대상 연간 요금제"
+    }
+   ]
+  },
+  {
+   "username": "moodmode.ai",
+   "followers": 170266,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 717,
+    "median_comments": 15
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-14T02:24:42+0000",
+     "url": "https://www.instagram.com/reel/Dg6X7YkRtic/",
+     "type": "VIDEO",
+     "likes": 303,
+     "comments": 11,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "영상 재생 중엔 분명히 강아지가 보이는데.. 색색 점들 사이로 강아지 한 마리가 걸어 다녀요. 올린 사람 말로는 GPT 6.3 Astra로 만든 착시 영상이라고 해요. 지금 영상을 한 번 멈춰 보세요. 여러분 눈엔 멈춘 화면에서도 보이나요? 댓글로 알려주세요 👀 Original by Elizaveta_ai Edited by moodmode.ai"
+    },
+    {
+     "timestamp": "2026-12-13T07:20:48+0000",
+     "url": "https://www.instagram.com/reel/Dg4U_v4xnLZ/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 70,
+     "multiple": 4.7,
+     "multiple_basis": "comments",
+     "caption_start": "몇 번을 다시 뽑아도 크레딧이 0원입니다 ㄷㄷ #광고 움직임은 블렌더 영상을 클로드로 만들고, 그걸 힉스필드 Seedance 2.5에 넣어서 애니 장면으로 뽑아봤어요. 화질을 480p 초안으로 고르면 크레딧이 0이에요. 마음에 들 때까지 무제한으로 다시 뽑고, 제일 잘 나온 것만 1080p로 올리면 됩니다. 초안 6번마다 1080p 업스케일도 1번 무료라, 하루 5개까지는 초안부터 1080p까지 크레딧 없이 끝낼 수 있어요. 이 혜택은 Higgsfield 연간 구독 플랜 대상이에요. 댓글에 시댄스"
+    },
+    {
+     "timestamp": "2026-12-13T03:59:17+0000",
+     "url": "https://www.instagram.com/reel/Dg3980lRNIV/",
+     "type": "VIDEO",
+     "likes": 691,
+     "comments": 9,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "크리스마스 저녁에 남편 내연녀가 집으로 찾아왔어요.. 애 셋 보느라 정신없는 크리스마스, 초인종이 울려요. 문 앞엔 모피 코트에 와인 한 병 든 여자가 서 있어요. 20초짜리 AI 단편인데, 아내의 대처 하나로 조회수 600만을 찍었어요. 여러분이라면 어떻게 하실 것 같아요? Original by tetiana.noir Edited by moodmode.ai"
+    },
+    {
+     "timestamp": "2026-12-12T11:30:06+0000",
+     "url": "https://www.instagram.com/reel/Dg2M3s2BaZh/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 25,
+     "multiple": 1.7,
+     "multiple_basis": "comments",
+     "caption_start": "전쟁 영화 카메라 동선, 이제 AI한테 시키면 됩니다.. #광고 Higgsfield.ai 에서 GPT-6.3 아스트라로 카메라 동선을 먼저 짜고, 그 구도 그대로 Seedance 2.5가 전투 장면을 뽑았어요. 항공샷, 로우앵글, 핸드헬드, 숄더샷까지 컷마다 카메라가 어디서 어떻게 움직일지 정해두니까 장면이 영화처럼 이어지더라고요. 초안은 Seedance 2.5 480p Draft Mode로 원하는 결과가 나올 때까지 무제한으로 뽑고, 초안 6번마다 1080p 업스케일 1번이 무료예요. 하루 최대"
+    },
+    {
+     "timestamp": "2026-12-12T09:35:15+0000",
+     "url": "https://www.instagram.com/reel/Dg2JXFEh59m/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 9,
+     "multiple": 0.6,
+     "multiple_basis": "comments",
+     "caption_start": "남자친구 가족이 들어온 줄도 모르고 춤추는 중.. [광고] 프라이팬을 들고 신나게 춤추다가 눈이 딱 마주치는 순간. 크리스마스 시트콤 같은 이 광고를 촬영 없이 Dreamina Marketing Studio에서 혼자 만들었어요. 제품은 헤드폰을 골랐고, 같은 인물과 주방을 이어가려고 참조 이미지 다섯 장을 넣었어요. 세로 10초, 1080P로 만들었어요. 10초 영상 하나에 910크레딧, 약 3달러(4천 원 정도)가 들었어요. 멤버십 요금과는 별개예요. 쇼핑 데이터로 학습한 마케팅 모델을 쓰는 시"
+    },
+    {
+     "timestamp": "2026-12-12T07:43:45+0000",
+     "url": "https://www.instagram.com/p/Dg1y5DrES4j/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 979,
+     "comments": 195,
+     "multiple": 1.6,
+     "multiple_basis": "likes+comments",
+     "caption_start": "GPT의 아스트라 성능 벤치마크 1위 탈환.. 오픈AI가 GPT-6.3 아스트라를 냈는데, 여러 시험을 합친 AI 지능 순위에서 892점으로 1위를 찍었어요. 2위 클로드 Fable 5.2가 659점이라 차이가 확 벌어졌어요. 먼저 써본 사람들은 24시간 넘게 혼자 레이싱 게임을 만들고, 내 컴퓨터 자료만 보고 15분 만에 영상을 뽑고, 축구 골 분석 영상까지 만들었어요. 저는 산타 점토 영상 보고 연말 가게 홍보는 이제 이걸로 되겠다 싶었어요. 지금은 Plus 이상 유료 요금제에서 쓸 수 있고,"
+    },
+    {
+     "timestamp": "2026-12-12T06:00:06+0000",
+     "url": "https://www.instagram.com/reel/Dg1nBSMhVz5/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 7,
+     "multiple": 0.5,
+     "multiple_basis": "comments",
+     "caption_start": "사람 셋을 구하고도 표정 하나 안 변하는 남자.. [광고] 요즘 해외에서 수천만 뷰 터지고 있는 도와주는 구경꾼 영상을 서울 출근길 버전으로 직접 만들어봤어요. 촬영은 한 번도 안 했습니다. · 제 전용 링크로 로그인하면 추첨으로 Seedance 2.0 영상 생성을 최대 10회 무료로 쓸 수 있어요 · 5달러를 더 내면 7일간 Seedance 2.0 라인업을 무제한으로 쓸 수 있어요 새로 개편된 드리미나 캔버스에서 이렇게 만들었어요. 1. 따라 하고 싶은 영상을 캔버스에 올리고 영상 분석을 눌러요"
+    }
+   ]
+  },
+  {
+   "username": "trenddalkak.ai",
+   "followers": 68214,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 303,
+    "median_comments": 63
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-13T10:20:55+0000",
+     "url": "https://www.instagram.com/reel/Dg4onNBBAST/",
+     "type": "VIDEO",
+     "likes": 16,
+     "comments": 36,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 영상이 밋밋한 이유, 프롬프트에 ’연출‘이 없어서예요 🎬 ”멋있게 움직여줘“로는 카메라가 뭘 해야 할지 알 수 없습니다. 카메라한테는 정확한 말로 시켜야 해요. 이 세 가지를 짚어주세요 ・카메라: 팬, 틸트, 트래킹, 달리 줌, 숏 사이즈, 앵글 ・물리: 무게감, 충돌, 관성처럼 움직임을 살리는 말 ・연기: 표정, 시선, 타이밍을 잡는 말 가이드에 담은 내용 ✔ 눌러서 바로 보는 연출 용어 도식 ✔ 복붙해서 쓰는 프롬프트 예시 ✔ 결과가 이상할 때 고치는 법 ✔ Happy Wan vs Se"
+    },
+    {
+     "timestamp": "2026-12-13T09:47:56+0000",
+     "url": "https://www.instagram.com/reel/Dg4ldMxht0M/",
+     "type": "VIDEO",
+     "likes": 40,
+     "comments": 8,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "POV : 첫사랑과 결혼하는 상상을 해버렸다.. AI로 제작된 POV 영상입니다. 웨딩 스냅 사진 몇 장으로 이런 영상을 만들었어요. 우리 이야기로도 똑같이 만들어볼 수 있습니다. Higgsfield의 Seedance 2.5로 웨딩 스냅 사진을 영상으로 이어봤어요. 마음에 드는 결과가 나올 때까지 여러 번 뽑다 보면 크레딧이 빨리 줄어드는데, 지금은 이벤트가 진행 중입니다. ・Seedance 2.5 480p 초안 이벤트 (대상 연간 요금제 한정) ・마음에 드는 초안은 1080p 업스케일 가능 (초"
+    }
+   ]
+  },
+  {
+   "username": "prompt_what",
+   "followers": 280010,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 337,
+    "median_comments": 109
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-14T00:03:39+0000",
+     "url": "https://www.instagram.com/reel/Dg6HuhwQq6V/",
+     "type": "VIDEO",
+     "likes": 230,
+     "comments": 424,
+     "multiple": 1.9,
+     "multiple_basis": "likes+comments",
+     "caption_start": "크리에이터라면 꼭 챙겨야 할 뮤즈 활용법 20가지입니다 📱 메타의 AI 비서 뮤즈에 인스타그램을 연결하면 내가 올린 글과 댓글, DM까지 직접 읽고 답하는데 에디터가 최근 글 12개를 맡겨 보니 42초 만에 반응이 가장 적은 글 3개를 골라 원인을 짚고 다시 올릴 때 바꿀 첫 문장까지 하나씩 제안해 줬어요. 댓글 답글과 게시물 예약도 부탁할 수 있고 내가 승인한 것만 계정에 올라갑니다. 크리에이터를 위한 뮤즈 프롬프트 20가지는 댓글에 '뮤즈' 남겨주시면 DM으로 보내드릴게요! 20 ways t"
+    },
+    {
+     "timestamp": "2026-12-13T10:00:39+0000",
+     "url": "https://www.instagram.com/p/Dg4nWnZES5z/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 217,
+     "comments": 23,
+     "multiple": 0.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "크리에이터를 위한 세상이 성큼 다가왔습니다 🎬 메타의 AI 비서 뮤즈가 한국에 들어왔고, 클로드 듀엣은 시키기 전에 할 일을 찾아 둡니다. GPT-6.3은 영상 속 소리까지 알아듣고, 나노 바나나 3은 이미지를 레이어로 나눠 고쳐요. 해피완은 45초 영상을 한 번에 만듭니다. 제미나이 노트북은 내 노트를 만화로 바꿔 주고, 픽셀코어는 코드만으로 픽셀 게임을 만들어요. 타임 올해의 인물이 된 앤트로픽 CEO, 공중제비를 돈 로봇, 12월 15일 나오는 무료 「모두의 AI」까지 모두 열여섯 건입니다"
+    },
+    {
+     "timestamp": "2026-12-13T06:53:23+0000",
+     "url": "https://www.instagram.com/p/Dg4R7AoEVGA/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 1282,
+     "comments": 109,
+     "multiple": 4.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "12월 15일부터 정부가 준비한 AI를 전 국민이 무료로 사용할 수 있습니다 🇰🇷 SKT·카카오·KT와 함께 만든 ’모두의 AI‘인데 전화나 카카오톡, TV까지 세 회사 서비스 중 편한 곳에서 말을 걸면 되고 요금도 사용량 제한도 없다는 것이 정부의 약속입니다. 출시 2주 전 대통령은 무료 대신 국민 부담 없는 쿠폰 방식을 제안했지만 정부는 다음 날 비용 부담 없이 제공하는 정책은 그대로라고 발표했고 출시일도 15일에서 바뀌지 않았어요. 부총리가 말한 ’해외 유료 AI의 거의 90% 이상‘ 성"
+    },
+    {
+     "timestamp": "2026-12-12T22:04:59+0000",
+     "url": "https://www.instagram.com/reel/Dg3VS1oM3vG/",
+     "type": "VIDEO",
+     "likes": 679,
+     "comments": 1305,
+     "multiple": 5.9,
+     "multiple_basis": "likes+comments",
+     "caption_start": "크리에이터라면 꼭 챙겨야 할 뮤즈 활용법 20가지입니다 📱 메타의 AI 비서 뮤즈에 인스타그램을 연결하면 내가 올린 글과 댓글, DM까지 직접 읽고 답하는데 에디터가 최근 글 12개를 맡겨 보니 42초 만에 반응이 가장 적은 글 3개를 골라 원인을 짚고 다시 올릴 때 바꿀 첫 문장까지 하나씩 제안해 줬어요. 댓글 답글과 게시물 예약도 부탁할 수 있고 내가 승인한 것만 계정에 올라갑니다. 크리에이터를 위한 뮤즈 프롬프트 20가지는 댓글에 '뮤즈' 남겨주시면 DM으로 보내드릴게요! 20 ways t"
+    },
+    {
+     "timestamp": "2026-12-12T09:39:54+0000",
+     "url": "https://www.instagram.com/p/Dg2ALsZkeKU/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 1884,
+     "comments": 2836,
+     "multiple": 14,
+     "multiple_basis": "likes+comments",
+     "caption_start": "프리미어와 캡컷 없이 영상 편집을 뮤즈에게 말로 맡깁니다 ✂️ 메타의 AI 비서 뮤즈에 영상 편집법을 알려 주는 무료 스킬 ffmpeg-skill을 저장해 두면 말이 끊긴 구간을 자르고 자막을 넣고 음량을 맞추는 일까지 대화창에서 한국어로 부탁할 수 있는데 직접 맡겨 보니 세로로만 바꿔 달라고 했을 땐 위아래가 검게 남았고 1080×1920으로 꽉 채우고 자막도 넣어 달라고 하니 릴스용 영상이 나왔어요. 스킬을 저장하는 순서와 내 영상에 맞게 바꿔 보내는 요청 문장 8개는 댓글에 ’뮤즈‘ 남겨주시"
+    },
+    {
+     "timestamp": "2026-12-12T07:11:42+0000",
+     "url": "https://www.instagram.com/p/Dg1vOV_Ea3l/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 1181,
+     "comments": 485,
+     "multiple": 4.9,
+     "multiple_basis": "likes+comments",
+     "caption_start": "오픈AI의 최첨단 모델 GPT-6.3 Astra가 공개됐습니다 🙇 동영상의 움직임과 소리를 직접 이해하는 오픈AI의 첫 모델인데 챗GPT 플러스와 프로, 비즈니스 구독자는 지난 GPT-6.2 Astra의 3배까지 사용할 수 있습니다. 공개 첫날부터 6.3이 축구 득점 장면 하나로 30분 만에 해설 영상을 만들고 마우스를 직접 움직여 그림판에 런던 거리를 그린 사례까지 화제가 됐는데 대부분 영어 게시물이라 하나씩 찾아 읽기는 번거로워요. 사례 원본과 바로 붙여 넣는 프롬프트 13개를 모은 정리본이"
+    }
+   ]
+  },
+  {
+   "username": "ai_freaks.kr",
+   "followers": 138481,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 513.5,
+    "median_comments": 37
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-13T09:58:15+0000",
+     "url": "https://www.instagram.com/reel/Dg4mxwKTtZz/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 6,
+     "multiple": 0.2,
+     "multiple_basis": "comments",
+     "caption_start": "”초안 6회 만들면, 업스케일 1회 무료🎁“ 힉스필드 연간 구독 플랜이라면? ’시댄스 2.5‘의 480p 초안 모드를 크레딧 차감 없이 무제한으로 쓸 수 있어요. 여기에 480p 초안을 6회 만들 때마다 1080p 업스케일 1회가 무료로 따라와요. 무료 업스케일은 하루 최대 5회까지예요. 초안은 마음껏 만들고, 고화질은 고른 결과에만 쓰세요. 💌 댓글에 남겨주시면 ’사용 링크 + 가이드‘ 보내드려요! 👉🏻 AI 소식 놓치지 않으려면? ai_freaks.kr 팔로우 :) higgsfield."
+    },
+    {
+     "timestamp": "2026-12-12T13:03:57+0000",
+     "url": "https://www.instagram.com/reel/Dg2XVNDMzZr/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 30,
+     "multiple": 0.8,
+     "multiple_basis": "comments",
+     "caption_start": "“평범한 교실을 괴물 영화처럼 찍는 법” 🎬 위는 3D 카메라 구도, 아래는 ‘시댄스 2.5’로 만든 장면이에요. 와이드로 교실을 보여주다가 클로즈업과 로우앵글로 넘어갈 때, 같은 공간의 긴장감이 어떻게 달라지는지 확인해보셨나요?! 지금 힉스필드에서는 480p로 초안을 6번 생성할 때마다 1080p 무료 업스케일 1회가 제공되고, 하루 최대 5회까지 받을 수 있어요. 💌 댓글 남겨주시면 ‘프롬프트 & 사용 가이드’ 전송! 👉🏻 AI 소식 놓치지 않으려면? ai_freaks.kr 팔로우 :)"
+    },
+    {
+     "timestamp": "2026-12-12T10:04:08+0000",
+     "url": "https://www.instagram.com/reel/Dg2CkL8McUg/",
+     "type": "VIDEO",
+     "likes": 442,
+     "comments": 15,
+     "multiple": 0.9,
+     "multiple_basis": "likes+comments",
+     "caption_start": "“내 격투 동작 복붙하는 휴머노이드 로봇” 🤯 유튜브 구독자 약 6,400만 명의 스트리머 ‘아이쇼스피드’가 지난 10일 중국 선전에서 라이브 방송을 했는데요. 로봇 격투 경기장에서 흰색 휴머노이드 로봇과 마주 섰어요. 손 인사부터 스쿼트, 호날두 세리머니, 백플립까지 로봇이 그대로 따라 했죠. 비결은 스피드가 착용한 모션캡처 장비로, 몸의 움직임을 읽어서 실시간으로 로봇에 옮겨버렸어요. 이 로봇은 중국 기업 엔진AI가 이날 처음 공개한 ’철갑용권‘이에요. 영화 리얼스틸의 중국어 제목 ’철갑강권"
+    }
+   ]
+  },
+  {
+   "username": "ai.brief.kr",
+   "followers": 31751,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 45,
+    "median_comments": 2
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-12T10:59:59+0000",
+     "url": "https://www.instagram.com/p/Dg2Pv3BGg42/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 59,
+     "comments": 1,
+     "multiple": 1.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 비서 4개, 다 써 볼 필요 없어요. 내 상황에 맞는 하나만 고르면 됩니다. 🤖 국내에서 피클을 선두로 오픈AI Dots, 메타 Muse, 그리고 Claude Duet까지 한국에 정식 출시됐는데요. 메타 Muse는 미국, 캐나다에서 6주 만에 1,000만 명이 접속했을 만큼 반응이 뜨겁습니다. 기능은 비슷해 보여도 잘하는 일은 확실히 달라요. 업무가 많다면 메일, 캘린더, 슬랙을 살펴보고 답장 초안까지 써 두는 Duet, 생활비를 아끼고 싶다면 더 싼 요금제와 가격 차액을 챙겨 주는 Dot"
+    }
+   ]
+  },
+  {
+   "username": "ai.ainow",
+   "followers": 80691,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 334,
+    "median_comments": 237
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-14T03:58:05+0000",
+     "url": "https://www.instagram.com/p/Dg6iqBSnRSr/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 14,
+     "comments": 9,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "🔥클로드가 PPT·엑셀을 잘 만드는 이유, 앤트로픽이 직접 공개했어요. 1. document-skills → 클로드 문서 기능이 실제로 쓰는 PPT·워드·엑셀·PDF 스킬 클로드 코드에 플러그인으로 깔고 이름만 부르면 돼요 2. brand-guidelines → 브랜드 색·글꼴을 담은 예시 스킬 우리 회사 것으로 바꾸면 문서마다 같은 양식이 입혀져요 3. SKILL.md → 이름·설명·지침만 적으면 되는 내 스킬 파일 반복되는 문서 기준을 하나씩 넣어 두세요 Claude.ai 유료 플랜에는 이 "
+    },
+    {
+     "timestamp": "2026-12-12T14:13:36+0000",
+     "url": "https://www.instagram.com/p/Dg2fgc5nYB-/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 45,
+     "comments": 100,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "📝PDF를 AI에 그냥 올리기 전에, 한 번만 바꿔서 넣어 보세요. 1. MarkItDown → 마이크로소프트가 공개한 무료 변환 도구 PDF·PPT·워드·엑셀을 마크다운 글로 바꿔요 2. markitdown 명령 → 「markitdown 보고서.pdf -o 보고서.md」 한 줄 나온 파일을 클로드나 GPT에 바로 넘겨요 3. 형식 11가지 → 이미지·음성·유튜브 링크·전자책까지 이미지·음성은 외부 AI 서비스를 거쳐요 설치는 Python 3.10 이상에서 pip install ’markitdo"
+    }
+   ]
+  },
+  {
+   "username": "mktg.with.ai",
+   "followers": 13365,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 33,
+    "median_comments": 5
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-13T14:31:23+0000",
+     "url": "https://www.instagram.com/p/Dg5GSZIm5ql/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 194,
+     "comments": 27,
+     "multiple": 6.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "이미 만든 릴스, 인스타에 한 번 올리고 끝내기엔 아깝잖아요 🎬 X가 11월부터 'Video Kickstart Bonus'라는 시범 프로그램을 열었어요. 약 한 달 동안 서로 다른 15일에 세로 영상 15개를 올리면 보너스를 주는데, 인스타·틱톡·유튜브에 올렸던 내 영상도 그대로 인정돼요 ✨ 금액은 다른 플랫폼까지 합친 팔로워 수로 정해져요. 여러 매체가 보도한 최대 금액은 기간당 약 400만원(3,000달러)이고, 한 뉴스레터 필자는 11월에 약 670만원(5,000달러)을 받았다고 본인이 밝"
+    }
+   ]
+  },
+  {
+   "username": "ddalkkak.mag",
+   "followers": 743,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 17,
+    "median_comments": 2
+   },
+   "posts": []
+  }
+ ]
+}
