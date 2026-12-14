@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-14
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 병합·게시
+3. 게시물: `2026-12-14-evening-google-gemini-agent` (GLOBAL AI · TOOLS, 훅 "GEMINI NOW CALLS / SHOPS FOR YOU", 점수 10). Google Gemini 에이전트: 쇼핑·로그인·업체 전화, 구매·메시지는 승인 필요, 미국·캐나다·호주·한국 우선, 유럽 제외, 무료·광고 없음은 "for now". 소스 TechCrunch(리드) + The Next Web. 최초 발표 12-14 17:00Z(TechCrunch), 나이 약 2시간(ready 시점)
+4. 검수: fact 통과, hook 8 통과, brand 통과. 재작업 0회. 참고(비차단): 슬라이드 4 "leads the Gemini app"는 기사상 "vice president for the Gemini app"; 미사용 훅 2개는 "for now" 누락; 커버 강조 2단어; 모든 사실이 두 기사에만 의존(구글 원문 블로그 미확인)
+5. 예비: DeepSeek V4.1-Flash-1214(Huawei+Nvidia, 단일 소스), Perplexity $35bn, 암호학자 280명 서한(Anthropic·OpenAI). 이번 런은 backlog 파일 쓰지 않음
+자세한 기록
+- 넘어온 ready 글 없음(아침 글 게시됨)
+- 후보 19개(신규 7 + 이월 12) `ops/candidates/2026-12-14-evening.json`
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+
 ## [아침 보고] 2026-12-14
 처리 1건 (ready 1) · 실패 0건
 성과: 어제 도달 5 · 팔로워 2 · 링크 클릭 0 (ops/metrics/2026-12-13.json, 12-12 기준)

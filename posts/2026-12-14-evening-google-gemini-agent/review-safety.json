@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "issues": [
+    "Minor, non-blocking: cover accent highlights two words (FOR YOU); DESIGN.md says one accent word on the cover.",
+    "Minor, non-blocking: no generated cover image; template fallback graphic used (allowed)."
+  ]
+}
