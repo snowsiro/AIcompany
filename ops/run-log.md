@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-14
+처리 1건 (ready 1) · 실패 0건
+성과: 어제 도달 5 · 팔로워 2 · 링크 클릭 0 (ops/metrics/2026-12-13.json, 12-12 기준)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시
+3. 게시물: `2026-12-14-korea-modu-ai` (KOREA AI · POLICY, 훅 "3 GIANTS. 1 FREE NATIONAL AI"). 12-15 출시 Modu AI(SKT·KT·Kakao 3개 컨소시엄). 소스 Yonhap(Korean Center 경유) + Byline Network. 검수: fact 1차 불합격(KT "built for TV", "consortia led by" 과장) → 수정 후 2차 통과, hook 7 통과, brand 통과. 재작업 1회
+4. 참고: 영문 서비스명(A.dot All 등)은 기사의 한글 로마자 표기. 소스 한국어 기사(영문 원문 없음). hook 심사: 커버에 회사·한국 이름이 없어 2초 읽기 약함(비차단)
+5. 예비: `posts/_backlog/2026-12-14-naver-bird-agent.md`, `2026-12-14-nvidia-rent-not-sell.md`; 저녁 후보: Mercor/Google, Kakao 구글 글라스, Anthropic 나스닥100(12-21)
+자세한 기록
+- 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. 아침 스캔이 main에 없어 morning-scan 수동 실행, 약 3분 내 도착
+- 후보 13개(신규 7 + 이월 6) `ops/candidates/2026-12-14.json`. Reuters·Yonhap English 등 일부 소스 차단
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+
 ## [저녁 보고] 2026-12-13
 처리 1건 (ready 1) · 실패 0건
 결정할 일
