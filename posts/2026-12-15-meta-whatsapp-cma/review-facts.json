@@ -1,0 +1,1 @@
+{ "pass": true, "issues": [ { "where": "hook_pick_reason (not published)", "problem": "Text says it picked 'Option 3' (5 DAYS: UK STOPS / META'S CUTOFF) but the chosen headline is option 4 (META CUT RIVALS. / UK SAID STOP).", "fix": "Optional: update hook_pick_reason to describe the chosen headline. Not a factual error in any slide, cover, caption or threads_caption." } ] }

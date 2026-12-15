@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "issues": [
+    "Non-blocking: cover.hook_pick_reason says 'Option 3' but the chosen headline is option 4 ('META CUT RIVALS. / UK SAID STOP'). Fix the label so the record matches."
+  ]
+}

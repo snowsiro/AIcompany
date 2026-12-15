@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-15-meta-whatsapp-cma",
+  "date": "2026-12-15",
+  "category": "POLICY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "EUROPE AI · POLICY",
+    "headline": [
+      "META CUT RIVALS.",
+      "UK SAID **STOP**"
+    ],
+    "hook_options": [
+      [
+        "META VS THE UK",
+        "OVER **WHATSAPP**"
+      ],
+      [
+        "UK ORDERS META:",
+        "KEEP RIVAL **AI**"
+      ],
+      [
+        "5 DAYS: UK STOPS",
+        "META'S **CUTOFF**"
+      ],
+      [
+        "META CUT RIVALS.",
+        "UK SAID **STOP**"
+      ]
+    ],
+    "hook_types": [
+      "rivalry",
+      "claim",
+      "number",
+      "claim"
+    ],
+    "hook_type": "claim",
+    "hook_pick_reason": "The chosen hook (index 3) tells the story in two beats, the action then the reaction: Meta began removing personal AI assistants from WhatsApp (slide 2), and the UK's CMA regulator ordered it to keep rival AI agents on the platform on the terms before its 9 December probe (slide 1). It names what happened, which the rivalry hook (Meta vs the UK) did not. 'Stop' is shorthand for the CMA's interim order, not a final ruling, which slide 5 states. No reader-impact hook: the article states no effect on ordinary users, such as which assistants they can reach or what they pay, and gives no user or agent counts.",
+    "image_prompt": "Cinematic wide shot of a vast dark hall with a glowing green-tinted translucent glass gateway in the center, many small soft lights of different colors streaming toward it from the left while a heavy metallic barrier half-closes on one side and a bright amber beam of light holds it open, volumetric haze, reflective floor, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The order",
+      "title": "The UK told Meta to keep rivals on WhatsApp",
+      "body": [
+        "The CMA, the UK's competition regulator, ordered Meta to let **rival AI agents** keep operating on WhatsApp. The terms must match those just before its 9 December investigation began. It acted five days after opening the case."
+      ]
+    },
+    {
+      "kicker": "Same day",
+      "title": "Meta was cutting them off",
+      "body": [
+        "The order landed as Meta began removing personal AI assistants from WhatsApp in most countries. Instinct, an AI agent startup, said it would leave except in Europe, Brazil and Turkey. Twin, another agent startup, was told to **pull its agent**."
+      ]
+    },
+    {
+      "kicker": "The stake",
+      "title": "Meta's own agent, Muse",
+      "body": [
+        "The CMA said the order aims to stop Meta **\"stifling competition to its Muse agent\"**. Meta launched Muse in the UK on 23 November and has since added it to Messenger and Facebook."
+      ]
+    },
+    {
+      "kicker": "Meta's reply",
+      "title": "Meta says there is no case",
+      "body": [
+        "Meta rejects the CMA's case. It said: **\"there is no reason for the CMA to intervene in the WhatsApp Business API\"**, adding that the CMA wrongly assumes the API is a key distribution channel for these chatbots."
+      ]
+    },
+    {
+      "kicker": "Not a verdict",
+      "title": "An interim order, not a ruling",
+      "body": [
+        "The order **does not decide the case**, and the CMA has set no date for a final decision. A similar order came in June from the European Commission, which told Meta to stop blocking rival AI assistants on WhatsApp."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "The UK's Competition and Markets Authority (CMA) ordered Meta to let rival AI agents operate on WhatsApp on the same terms as immediately before the CMA opened its investigation on 9 December."
+    },
+    {
+      "source": 0,
+      "text": "The CMA made the order five days after it opened a case into whether Meta is abusing its market power."
+    },
+    {
+      "source": 0,
+      "text": "The order came on the day Meta began cutting personal AI assistants off WhatsApp in most countries. Instinct, the AI agent startup, said it would leave WhatsApp that day except in Europe, Brazil and Turkey."
+    },
+    {
+      "source": 0,
+      "text": "Twin, another agent startup, was also told to pull its agent. Its boss, Hugo Mercier, said Meta was trying to kill rivals."
+    },
+    {
+      "source": 0,
+      "text": "The CMA said the order aims to stop Meta 'stifling competition to its Muse agent'."
+    },
+    {
+      "source": 0,
+      "text": "Meta launched Muse in the UK on 23 November and has since added it to Messenger and Facebook."
+    },
+    {
+      "source": 0,
+      "text": "Meta rejects the CMA's case: 'The facts are that there is no reason for the CMA to intervene in the WhatsApp Business API. This logic incorrectly assumes the WhatsApp Business API is a key distribution channel for these chat bots.'"
+    },
+    {
+      "source": 0,
+      "text": "The order does not decide the outcome of the case. The CMA has set no date for a final decision."
+    },
+    {
+      "source": 0,
+      "text": "The UK order follows a similar one in June from the European Commission, which told Meta to stop blocking rival AI assistants on WhatsApp."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+      "date": "Dec 14, 2026",
+      "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+    }
+  ],
+  "caption": "The UK's competition regulator just ordered Meta to keep rival AI agents running on WhatsApp.\n\nThe order came on the day Meta began cutting personal AI assistants off WhatsApp in most countries. It is an interim measure while the probe continues, not a final ruling.\n\n→ The CMA said it aims to stop Meta \"stifling competition to its Muse agent\"\n→ Instinct, an agent startup, said it would leave WhatsApp except in Europe, Brazil and Turkey\n→ Meta says there is \"no reason for the CMA to intervene\"\n\nShould chat apps have to open their doors to rival AI agents?\n\nSource: The Next Web, \"UK orders Meta to keep rival AI agents on WhatsApp during its probe\" (Dec 14, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Meta",
+    "#WhatsApp",
+    "#AIPolicy"
+  ],
+  "threads_caption": "The UK's competition regulator ordered Meta to keep rival AI agents running on WhatsApp, the same day Meta began cutting them off in most countries.\n\nIt is an interim order during the probe, not a final ruling. Meta says there is no reason for the CMA to intervene.\n\nSource: The Next Web, \"UK orders Meta to keep rival AI agents on WhatsApp during its probe\". #WhatsApp"
+}

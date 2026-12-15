@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-15
+처리 1건 (ready 1) · 실패 0건
+성과: 어제 도달 1 · 팔로워 2 · 링크 클릭 0 (ops/metrics/2026-12-15.json, 12-14 기준)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시
+3. 게시물: `2026-12-15-meta-whatsapp-cma` (EUROPE AI · POLICY, 훅 "META CUT RIVALS. / UK SAID STOP"). 영국 CMA가 Meta에 WhatsApp에서 경쟁 AI 에이전트 유지 임시 명령. 검수: fact 통과, hook 1차 불합격(6점, "META VS THE UK OVER WHATSAPP" 구체성 부족) → 훅 교체 후 2차 7점 통과, brand 통과. 재작업 1회
+4. 참고: 소스가 The Next Web 1건뿐(Bloomberg·Reuters 인용). CMA 원문 미확인(gov.uk 404, Bloomberg 403). 한국 후보는 모두 이월분이라 약함
+5. 예비: `posts/_backlog/2026-12-15-openai-skydive.md`(저녁 1순위), `2026-12-15-deepseek-v41-flash-1214.md`
+자세한 기록
+- 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. 아침 스캔이 main에 없어 morning-scan 수동 실행, 약 1분 내 도착
+- 후보 24개(신규 8 + 이월 16) `ops/candidates/2026-12-15.json`. Yonhap·Politico Europe 403
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 및 node_modules 심볼릭 링크 필요
+
 ## [저녁 보고] 2026-12-14
 처리 1건 (ready 1) · 실패 0건
 결정할 일
