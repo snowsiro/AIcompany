@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-15
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 병합·게시
+3. 게시물: `2026-12-15-evening-nvidia-china-chip-pause` (CHINA AI · INDUSTRY, 훅 "REPORT: NVIDIA / PAUSES 4 CHIPS", 점수 10). Nvidia가 중국행 AI 칩 일부 출하를 중단했다는 보도(Reuters 익명 소식통). 소스 TechCrunch 1건(Reuters 원문 미확인). 최초 발표 12-15 15:11Z, 나이 약 4.5시간(ready 시점)
+4. 검수: 1차 fact 불합격(범위 누락 "stops selling", "has not commented", "if true" 헷지 누락), hook 6점 불합격(숫자 없음) → 수정 후 2차 fact 통과, hook 7 통과, brand 통과. 재작업 1회
+5. 참고(비차단): 기사가 4번째 칩을 밝히지 않아 3개만 표기. 슬라이드 3 제목에 "reportedly" 없음(본문에 "Per Reuters"). 12-05 Nvidia 중국 글과 같은 회사지만 새 사건이라 반복 감점 미적용
+6. 예비: OpenAI Skydive(OpenAI+TechCrunch 2건 읽음, 내일 아침 1순위), Claude 위젯, Perplexity $35B, DeepSeek V4.1-Flash
+자세한 기록
+- 넘어온 ready 글 없음(아침 글 게시됨)
+- 후보 28개(신규 5 + 이월 23) `ops/candidates/2026-12-15-evening.json`. 신규는 모두 단일 소스
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 및 node_modules 심볼릭 링크 필요
+
 ## [아침 보고] 2026-12-15
 처리 1건 (ready 1) · 실패 0건
 성과: 어제 도달 1 · 팔로워 2 · 링크 클릭 0 (ops/metrics/2026-12-15.json, 12-14 기준)
