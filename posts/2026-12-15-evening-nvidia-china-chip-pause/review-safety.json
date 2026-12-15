@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "issues": [],
+  "notes": [
+    "Cover uses the template graphic fallback (image_url empty): no person, no logo, no text inside an image.",
+    "Caption and threads_caption both credit TechCrunch with the article title, and name Reuters as the original reporter.",
+    "No affiliate, referral or tracking links or sponsorship mentions in slides, caption or threads_caption.",
+    "Colors and fonts match DESIGN.md (ink, paper, muted, accent, line; Anton cover, Inter Tight body).",
+    "Tone is hedged throughout (reportedly, per Reuters, allegedly, if true). The cover hook REPORT: NVIDIA PAUSES 4 CHIPS is supported by slides 2-3.",
+    "Minor, non-blocking: slide 3 title 'Sales of four chips suspended' has no 'reportedly' of its own, but the body says 'Per Reuters'."
+  ]
+}

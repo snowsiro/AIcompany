@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "score": 7,
+  "better_option": null,
+  "notes": "Chosen hook (index 0) 'REPORT: NVIDIA PAUSES 4 CHIPS'. Clear in under 2 seconds: a known name, a verb and a number, large and readable on the cover. Curiosity is moderate: it answers what happened but not why it matters. Concrete: Nvidia and 4. Promise kept: slide 2 says the pause is reported by Reuters, citing anonymous sources, and slide 3 says four chips are suspended per Reuters. The REPORT label keeps the unconfirmed status honest. Only three chips are named, but the hook claims only the count, which the source gives. Stake: none, because it is about Nvidia and Chinese buyers. Option 1 ('$35B READY. NVIDIA PAUSED') has more curiosity, but the $35B is what three firms prepared for one cancelled chip (RTX Pro 5500), not the pause. It also drops the unconfirmed-report caveat and promises the number on slide 4, so it is riskier and I do not rate it better. Option 2 is vague on the cover. Option 3 is a two-week-old quote, not the news. hook_types labels are honest (number, number, claim, quote). No option is reader-impact, and hook_pick_reason has an honest 'No reader-impact hook:' reason. Minor: the cover has an empty gradient in the top half, so the headline carries all the load. The cover has a 'CHINA AI' tag that supplies the market. Pass at 7."
+}
