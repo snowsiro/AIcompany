@@ -1,0 +1,3 @@
+# Backlog: OpenAI Skydive (runner-up, 2026-12-15 morning)
+
+Voice-controlled computer use in the ChatGPT desktop app (macOS, Pro users outside EEA/UK/Switzerland, Business Premium globally). Sources: OpenAI "Meet Skydive" and TechCrunch "OpenAI's Skydive offers high-speed voice-controlled computer use" (both 2026-12-14). Details are in `ops/candidates/2026-12-15.json`. Speed figures differ by source (OpenAI "over 10x", TechCrunch 17x and 26x): quote them with attribution. Best fit for the evening run if it is still unposted. Usable Europe angle: the EEA, UK and Switzerland are left out at launch.
