@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-16
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield `balance` 호출이 3번 모두 60초 시간 초과(응답 없음)라 생성하지 않음. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 서비스 상태·잔액 확인 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 병합·게시
+3. 게시물: `2026-12-16-evening-state-ags-sue-ai-labs` (US AI · POLICY, 훅 "4 STATES SUE 9 AI COMPANIES", 점수 7). 미국 4개 주 법무장관이 AI 기업 9곳을 안전 문제로 소송(주장은 모두 "alleges" 표기). 소스 CNBC(리드, 12:25Z) + NPR. 나이 약 8시간(ready 시점)
+4. 검수: 1차 fact 불합격(슬라이드 6 "회사 응답 없음"이 사실과 다름: Anthropic 입장 있음) → 수정 후 2차 fact 통과, hook 7 통과, brand 통과. 재작업 1회. 참고(비차단): SpaceX·Z.ai 한 줄 설명 없음(기사에 근거 없음), 커버에 회사 이름 없음, Reuters 원문 읽기 불가
+5. 예비: Adobe 생성형 AI 끄기 설정(`posts/_backlog/2026-12-16-adobe-generative-ai-off-switch.md`), Goodfire/Irregular 각 $200M, OpenAI Skydive, Google Lyria 4. Pickle/Modu AI는 Yonhap 403로 원문 미확인
+자세한 기록
+- 넘어온 ready 글 없음(아침 글 게시됨)
+- 후보 36개(신규 6 + 이월 30) `ops/candidates/2026-12-16-evening.json`. Reuters·Yonhap 영문 403, Euractiv·Meta AI·JoongAng 실패
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 및 node_modules 심볼릭 링크 필요(커밋 제외)
+
 ## [아침 보고] 2026-12-16
 처리 1건 (ready 1) · 실패 0건
 성과: ops/metrics/2026-12-16.json 기준 (12-15 어제 수치는 파일 참조)

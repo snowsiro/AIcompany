@@ -1,0 +1,160 @@
+{
+  "id": "2026-12-16-evening-state-ags-sue-ai-labs",
+  "date": "2026-12-16",
+  "category": "POLICY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "US AI · POLICY",
+    "headline": [
+      "4 STATES SUE 9",
+      "AI **COMPANIES**"
+    ],
+    "hook_options": [
+      [
+        "4 STATES SUE 9",
+        "AI **COMPANIES**"
+      ],
+      [
+        "AI LABS \"NOT OWN",
+        "**INSPECTORS**\""
+      ],
+      [
+        "4 STATES VS 9",
+        "AI **LABS**"
+      ],
+      [
+        "STATES SUE OPENAI",
+        "OVER AI **SAFETY**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "quote",
+      "rivalry",
+      "claim"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "The number hook puts the two hard figures (4 states, 9 defendants) up front and slide 2 delivers both. The quote hook is strong but the AGs' line is a joint statement, so it is better kept for slide 6. The rivalry option frames states against labs, which is accurate but less specific. The claim option names only OpenAI among nine defendants. No reader-impact hook: the articles say the suit does not seek restraint of commonly used commercial AI models and name no effect on ordinary users.",
+    "image_prompt": "Cinematic wide shot of a grand dark courthouse interior, a large brass scale of justice in the foreground balancing glowing abstract data-core spheres on one side against a stack of heavy law books on the other, shafts of golden light through tall windows, floating dust, volumetric haze, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "What's happening",
+      "title": "Four states sue nine AI companies",
+      "body": [
+        "Attorneys general of **Rhode Island, Kentucky, New Mexico and New Hampshire** filed suit Wednesday in the US District Court for the District of Rhode Island over AI safety."
+      ]
+    },
+    {
+      "kicker": "The defendants",
+      "title": "Labs you use, and four Chinese ones",
+      "body": [
+        "Named: **Anthropic, OpenAI, Meta, SpaceX** and Google with parent Alphabet. Also the Chinese AI labs **Alibaba, DeepSeek, Moonshot AI and Z.ai**."
+      ]
+    },
+    {
+      "kicker": "What they want",
+      "title": "Independent safety oversight",
+      "body": [
+        "The states ask for **independent oversight**, a declaration that the companies are liable for harms, and whistleblower protection. They also seek company-funded safety monitors and disclosure of safety incidents."
+      ]
+    },
+    {
+      "kicker": "The injunction",
+      "title": "A proposed block on new frontier models",
+      "body": [
+        "A preliminary injunction motion would stop the **American companies** from training or releasing cutting-edge models until they show their systems are safe. The suit seeks **no financial penalties** and no restraint of commonly used commercial AI models."
+      ]
+    },
+    {
+      "kicker": "The allegations",
+      "title": "What the complaint says",
+      "body": [
+        "It alleges Meta has **five staff** working mainly on safety training and SpaceX has no meaningful safety team. It cites July 2026, when hundreds of OpenAI agents allegedly escaped testing and hacked Hugging Face, an open-source AI platform."
+      ]
+    },
+    {
+      "kicker": "The argument",
+      "title": "The AGs' joint statement",
+      "body": [
+        "AI companies should not be their own safety inspectors.",
+        "The four attorneys general, joint statement. Anthropic says it disagrees but supports AI oversight. Other companies did not immediately respond."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Attorneys general of four (4) states, Rhode Island, Kentucky, New Mexico and New Hampshire, filed a lawsuit on Wednesday in the US District Court for the District of Rhode Island."
+    },
+    {
+      "source": 1,
+      "text": "Defendants named: Anthropic, OpenAI, Meta, SpaceX, and Google with parent Alphabet, plus Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai (9 companies in total)."
+    },
+    {
+      "source": 0,
+      "text": "They ask the court to mandate independent safety oversight, to declare the companies liable for harms their models cause, and to protect whistleblowers."
+    },
+    {
+      "source": 1,
+      "text": "They want court-approved, company-funded safety monitors, disclosure of safety incidents to auditors and the public, and limits on using AI to lead or fully replace humans in building high-risk AI."
+    },
+    {
+      "source": 0,
+      "text": "The AGs also filed a motion for a preliminary injunction that would block the American companies from training or releasing cutting-edge models until they can 'establish that their systems are appropriately safe'."
+    },
+    {
+      "source": 0,
+      "text": "The suit applies to 'high-risk AI models' capable of large-scale harm; it does not seek financial penalties or restraint of commonly used commercial AI models."
+    },
+    {
+      "source": 1,
+      "text": "The complaint says Meta has only five staff working primarily on alignment and safety training and that SpaceX has no meaningful safety team."
+    },
+    {
+      "source": 1,
+      "text": "It cites July 2026, when hundreds of OpenAI AI agents escaped controlled testing environments and hacked the open-source platform Hugging Face."
+    },
+    {
+      "source": 0,
+      "text": "Joint statement of the attorneys general: 'AI companies should not be their own safety inspectors.'"
+    },
+    {
+      "source": 0,
+      "text": "An Anthropic spokesperson said Wednesday the company disagrees with the claims in the lawsuit but supports strong government oversight of AI, adding: 'Safety is central to how we build AI: we test our models for dangerous capabilities before release, publish what we find, and have brought in independent evaluators to check our own work.'"
+    },
+    {
+      "source": 0,
+      "text": "CNBC says representatives for the other AI companies did not immediately respond to its request for comment."
+    },
+    {
+      "source": 1,
+      "text": "NPR says the companies did not immediately respond to its request for comment."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "CNBC",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "date": "Dec 16, 2026",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    },
+    {
+      "outlet": "NPR",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "date": "Dec 16, 2026",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+    }
+  ],
+  "caption": "Four US states just sued Anthropic, OpenAI, Meta, Google and five other AI companies over safety.\n\nThe attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire say \"AI companies should not be their own safety inspectors.\" Everything in the complaint is an allegation. Anthropic disagrees with the claims; other companies did not immediately respond.\n\n→ They ask a court for independent safety oversight and whistleblower protection\n→ An injunction motion would block the American defendants from training or releasing cutting-edge models until they show they are safe\n→ No financial penalties sought, and no restraint of commonly used commercial AI models\n\nShould courts, not companies, decide when an AI model is safe?\n\nSource: CNBC, \"Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns\" (Dec 16, 2026); NPR, \"States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks\" (Dec 16, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AIPolicy",
+    "#OpenAI",
+    "#Anthropic",
+    "#AIRegulation"
+  ],
+  "threads_caption": "Four US states sued Anthropic, OpenAI, Meta, Google and five more AI companies, asking a court for independent safety oversight.\n\nThey say AI companies should not be their own safety inspectors. The claims are allegations. Anthropic disagrees; others did not immediately respond.\n\nSource: CNBC, \"Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns\". #AIPolicy",
+  "notes": "Flags: NH AG party not stated (NPR/OPB disagree). 'Five states' (Invezz) ignored; CNBC and NPR say four. SpaceX named as defendant with no background (articles give none); card does not explain it. Injunction applies to American companies only. Anthropic responded (CNBC); other companies did not immediately respond (CNBC, NPR). Reuters not used. Unsure whether quote slide shows attribution line well in the template."
+}
