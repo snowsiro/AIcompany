@@ -2,7 +2,7 @@
   "id": "2026-12-16-naver-bird",
   "date": "2026-12-16",
   "category": "TOOLS",
-  "status": "ready",
+  "status": "published",
   "korean_refs": [],
   "cover": {
     "tag": "KOREA AI · TOOLS",
@@ -132,5 +132,9 @@
     "#AIAgents"
   ],
   "threads_caption": "Naver launched its AI agent Bird in Korea on Dec 16 and says it is up to 8x faster than other agents.\n\nPayment, booking and login always need user approval.\n\nSource: AI Times, \"Naver launches AI agent 'Bird', entering the agent war with its ecosystem\" (in Korean). #Naver",
-  "notes": "Single-source risk: every fact comes from one AI Times article (Yonhap English original returned 403, not cited). 8x is Naver's own claim with no stated baseline, so competitors are not named. Article does not say who makes Pickle or what Claude Duet is: Pickle described only as a startup's AI agent app, Claude Duet left out. No pricing, global release, model or Bird user numbers."
+  "notes": "Single-source risk: every fact comes from one AI Times article (Yonhap English original returned 403, not cited). 8x is Naver's own claim with no stated baseline, so competitors are not named. Article does not say who makes Pickle or what Claude Duet is: Pickle described only as a startup's AI agent app, Claude Duet left out. No pricing, global release, model or Bird user numbers.",
+  "published_id": "18066337082575711",
+  "permalink": "https://www.instagram.com/p/DhAqHcJF6Fb/",
+  "threads_id": "18036562559864784",
+  "threads_permalink": "https://www.threads.com/@ai.news.company/post/DhAqL5BlXER"
 }
