@@ -2,6 +2,18 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-16
+처리 1건 (ready 1) · 실패 0건
+성과: ops/metrics/2026-12-16.json 기준 (12-15 어제 수치는 파일 참조)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시
+3. 게시물: `2026-12-16-naver-bird` (KOREA AI · TOOLS, 훅 "NAVER: UP TO 8X / FASTER AI AGENT"). 네이버 AI 에이전트 Bird 출시. 소스는 AI타임스 1건(Yonhap 영문 403). 8배는 네이버 주장으로 표기. 검수: fact 1차 불합격("up to" 누락 등 4건) → 수정 후 2차 통과, hook 7점 통과, brand 통과. 재작업 1회
+4. 참고: 카테고리 태그는 lint 허용값 때문에 TOOLS 사용. 인스타 토큰 없음: 뉴스 소스와 스캔만 사용. 아침 스캔이 main에 없어 morning-scan 수동 실행(약 몇 분 내 도착)
+5. 예비: OpenAI Skydive(저녁 1순위), Google Lyria 4, Goodfire/Irregular 각 $200M. `posts/_backlog/2026-12-14-naver-bird-agent.md`는 이제 낡음(삭제 승인 필요)
+자세한 기록
+- 후보 31개(신규 8 + 이월 23) `ops/candidates/2026-12-16.json`. Yonhap 영문·The Verge 403, Der Standard 유료벽, Euractiv·Meta AI·JoongAng 0건
+
 ## [저녁 보고] 2026-12-15
 처리 1건 (ready 1) · 실패 0건
 결정할 일
