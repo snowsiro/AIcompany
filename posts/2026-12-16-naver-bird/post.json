@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-16-naver-bird",
+  "date": "2026-12-16",
+  "category": "TOOLS",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · TOOLS",
+    "headline": [
+      "NAVER: UP TO 8X",
+      "**FASTER** AI AGENT"
+    ],
+    "hook_options": [
+      [
+        "NAVER: UP TO 8X",
+        "**FASTER** AI AGENT"
+      ],
+      [
+        "NAVER VS PICKLE",
+        "VS META'S **MUSE**"
+      ],
+      [
+        "NAVER'S AI AGENT",
+        "IS **LIVE** TODAY"
+      ],
+      [
+        "BIRD ASKS FIRST",
+        "BEFORE IT **PAYS**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "rivalry",
+      "claim",
+      "reader-impact"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "The number hook leads with the one hard figure in the article, attributes it to Naver, and slide 3 delivers it with the 'as measured at the time' caveat. The rivalry option implies a contest Bird has not entered on numbers (the article gives no Bird user count). The claim option is accurate but has no stake. The reader-impact hook is true (payment and booking always need user approval, slide 4) but is a safety detail, not the strongest story.",
+    "image_prompt": "Cinematic wide shot of a luminous bird made of flowing green light streams gliding above a futuristic Seoul-like night cityscape, trails of light connecting glowing shopping, map, calendar and mail icons in the abstract, volumetric haze, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "What's happening",
+      "title": "Naver launches its AI agent Bird",
+      "body": [
+        "**Naver**, a Korean internet company, launched its personal AI agent **Bird** on Dec 16. Members aged 19+ can join after real-name and phone verification, with access widening through friend invitations."
+      ]
+    },
+    {
+      "kicker": "Its edge",
+      "title": "The whole Naver ecosystem",
+      "body": [
+        "Bird links **shopping, reservations, maps, calendar and mail** through Naver's own APIs. Naver says it is up to about **8x faster** than other agents, as measured at the time."
+      ]
+    },
+    {
+      "kicker": "Your control",
+      "title": "You approve the final step",
+      "body": [
+        "Payment, booking confirmation, login and ID checks **always need user approval**. Naver also built its own encrypted storage for chats, memory and connection data, with keys separated per user."
+      ]
+    },
+    {
+      "kicker": "Agent to agent",
+      "title": "Your Bird talks to your friend's",
+      "body": [
+        "Bird can talk to a friend's Bird to **set up an appointment** and book a restaurant."
+      ]
+    },
+    {
+      "kicker": "The race",
+      "title": "Bird joins a crowded field",
+      "body": [
+        "Per Wiseapp-Retail, Pickle, a startup's AI agent app, had about **1.5M** daily users on Dec 15. Meta's Muse reached about **580,000**. The article gives no Bird user numbers."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Naver announced on Dec 16 that it launched its personal AI agent app Bird, on Google Play and the Apple App Store from 10 a.m. that day."
+    },
+    {
+      "source": 0,
+      "text": "Naver members aged 19 or older can use it after real-name and phone verification; users will be expanded step by step through friend invitations."
+    },
+    {
+      "source": 0,
+      "text": "Bird's strength is the Naver ecosystem: shopping, reservations, maps, calendar and mail are connected through Naver's own APIs."
+    },
+    {
+      "source": 0,
+      "text": "Naver says Bird is up to about 8x faster than other agents at tasks such as comparing the lowest coupon-applied prices and checking available rooms and prices, as measured at the time."
+    },
+    {
+      "source": 0,
+      "text": "Steps needing final confirmation, such as payment, booking confirmation, login and identity verification, always require user approval."
+    },
+    {
+      "source": 0,
+      "text": "Naver built its own storage for conversations, memory and connection data, plus a key management system that encrypts it, with encryption keys separated per user."
+    },
+    {
+      "source": 0,
+      "text": "Bird can talk to a friend's Bird to set up an appointment and book a restaurant."
+    },
+    {
+      "source": 0,
+      "text": "Per Wiseapp-Retail, Pickle's daily active users were about 1.5M as of Dec 15."
+    },
+    {
+      "source": 0,
+      "text": "Per the same survey, Meta Muse, launched in Korea on Dec 10, rose from about 270,000 daily users on launch day to about 580,000 on Dec 15."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI Times (AI타임스)",
+      "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
+      "title_en": "Naver launches AI agent 'Bird', entering the agent war with its ecosystem",
+      "language": "Korean",
+      "date": "Dec 16, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218501"
+    }
+  ],
+  "caption": "Naver just launched its AI agent Bird in Korea, and says it is up to 8x faster than other agents.\n\nNaver is a Korean internet company. Bird went live Dec 16 on Google Play and the App Store.\n\n→ Connects Naver shopping, reservations, maps, calendar and mail\n→ Payment, booking confirmation and login always need your approval\n→ Can talk to a friend's Bird to set up appointments\n\nWould you let an AI agent book your dinner?\n\nSource: AI Times (AI타임스) (in Korean), \"Naver launches AI agent 'Bird', entering the agent war with its ecosystem\" (Dec 16, 2026).\n\nFollow @ai.news.company for daily Korea AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#Naver",
+    "#NaverBird",
+    "#KoreaAI",
+    "#AIAgents"
+  ],
+  "threads_caption": "Naver launched its AI agent Bird in Korea on Dec 16 and says it is up to 8x faster than other agents.\n\nPayment, booking and login always need user approval.\n\nSource: AI Times, \"Naver launches AI agent 'Bird', entering the agent war with its ecosystem\" (in Korean). #Naver",
+  "notes": "Single-source risk: every fact comes from one AI Times article (Yonhap English original returned 403, not cited). 8x is Naver's own claim with no stated baseline, so competitors are not named. Article does not say who makes Pickle or what Claude Duet is: Pickle described only as a startup's AI agent app, Claude Duet left out. No pricing, global release, model or Bird user numbers."
+}
