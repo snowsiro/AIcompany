@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "issues": [
+    "Non-blocking: slide 2 title 'Labs you use, and four Chinese ones' is a little casual. The body is neutral and nothing is mocked.",
+    "Non-blocking: SpaceX and Z.ai get no one-line explanation (CLAUDE.md global-reader rule). This is a clarity issue, not a brand-safety one.",
+    "Non-blocking: the slide 7 attribution line 'The four attorneys general, joint statement.' is terse, but it is accurate.",
+    "Checked and OK: the rendered cover (slides/01.jpg) uses the template graphic fallback (grid, accent glow) with no person, logo or image text. The tag, headline, handle, colors and fonts match DESIGN.md. Slide 7 and the last slide (08) render within DESIGN.md. The last slide shows the follow block and sources, with no links.",
+    "Checked and OK: CNBC and NPR are credited in the caption, threads_caption, and last slide. Allegations are labeled as allegations. There are no affiliate, referral or tracking links and no sponsored-tool mentions. The hook '4 STATES SUE 9 AI COMPANIES' is supported by slides 1 and 2. The tone is neutral. No reference-account copying is visible. Slide 4 title now reads 'A proposed block on new frontier models'."
+  ]
+}
