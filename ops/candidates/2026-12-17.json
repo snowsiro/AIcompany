@@ -1,0 +1,565 @@
+{
+ "date": "2026-12-17",
+ "run": "morning",
+ "excluded_repeats": [
+  {
+   "title": "Naver Bird",
+   "reason": "posts/2026-12-16-naver-bird (reference accounts ai_freaks 2.3x, ai.brief 3.3x, prompt_what 2.8x all cover it)"
+  },
+  {
+   "title": "GPT-6.3 Astra shredder demo",
+   "reason": "posts/2026-12-13-evening-gpt-6-3-astra"
+  },
+  {
+   "title": "State AGs sue AI labs",
+   "reason": "posts/2026-12-16-evening-state-ags-sue-ai-labs"
+  },
+  {
+   "title": "Pickle 1.5M DAU / Modu AI",
+   "reason": "posts/2026-12-14-korea-modu-ai and 12-04 pickle"
+  },
+  {
+   "title": "Mistral loan guarantee",
+   "reason": "dropped: search found no confirmed French government guarantee"
+  }
+ ],
+ "stories": [
+  {
+   "title": "OpenAI launches 'Korea Cyber Action Plan 2.0' in Seoul: train 1,000 Korean AI cybersecurity professionals by next year",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T03:40:33Z",
+   "notes": "Korean-language source (AI타임스), facts translated. Korea angle plus Japan contrast. Not covered by reference accounts in scan. No prior post on this.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI \"AI로 공격자보다 먼저 취약점 찾아야\"…국내 보안 인재 1000명 양성",
+     "date": "2026-12-17",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218543"
+    }
+   ],
+   "facts": [
+    {
+     "text": "OpenAI will train 1,000 AI cybersecurity professionals in Korea by next year, through a program to find and fix vulnerabilities before attackers do.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI announced 'Korea Cyber Action Plan 2.0' at a press conference titled 'Defenders' Time' at the Grand InterContinental Seoul Parnas on the 17th.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI Chief Strategy Officer Jason Kwon said that as models like the recently released 'Astra' and 'Skydive' grow more capable, 'attackers are also finding and exploiting vulnerabilities faster.'",
+     "article": 0
+    },
+    {
+     "text": "Kwon said defenders are better placed because they know their own systems and can edit source code directly, but their time is shrinking as attacker capability rises.",
+     "article": 0
+    },
+    {
+     "text": "In a survey OpenAI commissioned from a Korea University graduate school of information security team, 96% of 106 security experts said adopting defensive AI is urgent, but only 26% said their security teams use it in practice.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI gave Daybreak Blue and Red to the Korean government first in May; the vulnerability notification period fell from up to a month to within a week, and a critical PHP vulnerability was found before disclosure.",
+     "article": 0
+    },
+    {
+     "text": "On the 15th OpenAI signed an agreement with Japan's National Cyber Directorate (NCO) to share undisclosed vulnerability information and is supporting local financial and medical institutions with about $5M worth of Daybreak.",
+     "article": 0
+    },
+    {
+     "text": "Headcount and schedule of the Korean program are still to be decided.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "About 20 Korean companies incl. Korean Air, LG U+ and KakaoBank join Sierra and Meta's 'Poppy' personal AI agent standard",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T04:21:28Z",
+   "notes": "Korean-language source (AI타임스), facts translated. Ties to Pickle (already in Korea posts) but new angle: open standard. Meta/Sierra company announcement not read. Related prior posts: 2026-12-04-pickle-agents, 2026-12-16-naver-bird (different angle, not repeat).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류",
+     "date": "2026-12-17",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218554"
+    }
+   ],
+   "facts": [
+    {
+     "text": "About 20 Korean companies, including Korean Air, LG Uplus and KakaoBank, will join a global standardization group connecting personal AI agents to company systems.",
+     "article": 0
+    },
+    {
+     "text": "Sierra, an enterprise conversational AI platform, said on the 17th the companies join as design partners of the 'Personal Agent Protocol (Poppy)', led by Sierra and Meta.",
+     "article": 0
+    },
+    {
+     "text": "In finance and insurance the partners include BC Card, KakaoBank, Hanwha General Insurance and Meritz Fire; in aviation and mobility Korean Air and Socar; in telecom and retail LG U+ and BGF Retail (CU).",
+     "article": 0
+    },
+    {
+     "text": "Poppy is an open technical specification that lets personal AI agents connect directly to company systems, authenticate, and handle tasks securely within seconds.",
+     "article": 0
+    },
+    {
+     "text": "It has five core elements: discovery, session, login, continuity and channel integration.",
+     "article": 0
+    },
+    {
+     "text": "Users log in directly on the company's own web page, and the agent does not access the password and acts only within the scope the user approved.",
+     "article": 0
+    },
+    {
+     "text": "One authentication token lets a task continue across a company's website, API and its own AI agent.",
+     "article": 0
+    },
+    {
+     "text": "Sierra announced on the 16th that Pickle had joined Poppy.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "OpenAI weighs filing IPO papers as early as late February for a spring listing, while some banks balk at extending its credit line",
+   "region": "US/Korea coverage",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T02:17:51Z",
+   "notes": "Korean-language source (AI타임스) citing The Information and Reuters; originals not fetched. Reading is second-hand, so editor may prefer to attribute carefully ('reported').",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI, 내년 봄 상장 추진...은행들은 추가 대출에 난색",
+     "date": "2026-12-17",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218539"
+    }
+   ],
+   "facts": [
+    {
+     "text": "OpenAI is reviewing publicly filing IPO documents as early as the end of February, aiming for an IPO next spring.",
+     "article": 0
+    },
+    {
+     "text": "The Information reported on the 16th that some OpenAI executives discussed publishing the filing at the end of February.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI privately filed IPO papers with regulators in June but postponed the IPO over the summer.",
+     "article": 0
+    },
+    {
+     "text": "Rival Anthropic listed last month and its shares rose 56% from the offering price.",
+     "article": 0
+    },
+    {
+     "text": "According to Reuters, OpenAI asked banks to expand its revolving credit facility, but some are reluctant because profitability may take a long time.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI expanded its revolving credit facility to about $5.2B in July; Anthropic secured a $15B facility in September before its IPO.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI told investors it expects about $35B revenue this year but about $45B cash burn, and a further $40B burn next year.",
+     "article": 0
+    },
+    {
+     "text": "Separately OpenAI is seeking $20B in new investment at a $1.25 trillion valuation.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "SpaceX is developing its own AI chip with Broadcom, targeting production as early as mid-2028",
+   "region": "US/Korea coverage",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T04:32:35Z",
+   "notes": "Korean-language source (AI타임스) citing Reuters; Reuters not fetched. Reuters Google News unreadable.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "엔비디아 칩만 쓰겠다더니...스페이스X도 자체 AI 칩 개발 나서",
+     "date": "2026-12-17",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218547"
+    }
+   ],
+   "facts": [
+    {
+     "text": "SpaceX is reportedly working with Broadcom to develop its own AI semiconductor.",
+     "article": 0
+    },
+    {
+     "text": "Reuters reported on the 16th, citing sources, that production is targeted for as early as mid-2028; if design slips it could move to 2029.",
+     "article": 0
+    },
+    {
+     "text": "It is at an early stage of development.",
+     "article": 0
+    },
+    {
+     "text": "Production is planned to be outsourced to Taiwan's TSMC; the Terafab chip plant Tesla and SpaceX are building in Texas is not part of the plan.",
+     "article": 0
+    },
+    {
+     "text": "The chips will first go into ground-based data centers.",
+     "article": 0
+    },
+    {
+     "text": "On August 4, in SpaceX's first earnings report after listing, Elon Musk said SpaceX would use only Nvidia chips for AI infrastructure.",
+     "article": 0
+    },
+    {
+     "text": "On the 1st SpaceX signed a deal with an Apollo Global Management affiliate to lease Nvidia's next-generation Vera Rubin chips and equipment worth up to $51.3B.",
+     "article": 0
+    },
+    {
+     "text": "Google, Amazon, Microsoft, Meta and OpenAI are already developing their own AI chips.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google pays $1B in FTC settlement and will let schools switch off AI in Search",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-16T17:39:53Z",
+   "notes": "Biggest consumer-policy story of the day; also in TNW, Ars, heise (German: Kindern KI aufgezwungen) and AI타임스 (1.3 trillion won). Only TechCrunch read. Not posted before. Lower Asia/Europe angle, but heise/AI Times coverage gives international pull.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "date": "2026-12-16",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google announced Wednesday it will let K-12 school administrators choose a version of Google Search without AI features such as AI Overviews, AI Mode or Google Lens.",
+     "article": 0
+    },
+    {
+     "text": "That version of Search will only include tabs for web, images, videos, news and books.",
+     "article": 0
+    },
+    {
+     "text": "Google will also bring a similar set of features to parents so they can control whether their children have access to AI.",
+     "article": 0
+    },
+    {
+     "text": "The changes follow an agreement with the US Federal Trade Commission and will roll out in the months ahead.",
+     "article": 0
+    },
+    {
+     "text": "Google agreed to pay $1 billion, the largest settlement to date under the Children's Online Privacy Protection Act (COPPA), per Reuters; TikTok's $400 million FTC settlement was the previous record.",
+     "article": 0
+    },
+    {
+     "text": "The FTC accused Google of deceptively rolling out Gemini AI to users under 13 without parental consent and violating COPPA.",
+     "article": 0
+    },
+    {
+     "text": "In November Google had planned to essentially disable schools' access to Search if they restricted AI features, saying AI and Search were 'deeply integrated'.",
+     "article": 0
+    },
+    {
+     "text": "Google VP Chris Phillips wrote: 'we're giving schools and families more control.'",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model, to a small group of partners",
+   "region": "US/Global",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-16T22:01:11Z",
+   "notes": "Original: TechCrunch; Google blog (blog.google, deepmind.google) not fetched. Fits with OpenAI Korea cyber story (same theme, different company). Not posted before.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "date": "2026-12-16",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google launched Titanium, its first dedicated cybersecurity frontier model, to a small group of partner organizations, the company announced Wednesday.",
+     "article": 0
+    },
+    {
+     "text": "Titanium is designed for seven areas: vulnerability discovery, exploitation, penetration testing, bug patching, malware reverse engineering, security operations assistance and AI red teaming.",
+     "article": 0
+    },
+    {
+     "text": "Google says five cybersecurity researchers and research groups used it to uncover more than 100 zero-day vulnerabilities in 'critical systems across the internet' in just 48 hours.",
+     "article": 0
+    },
+    {
+     "text": "Google says Titanium outperforms OpenAI's GPT Astra and Anthropic's Claude Fable on benchmarks including WebExploitBench, SRE Bench and SEC-bench Pro.",
+     "article": 0
+    },
+    {
+     "text": "Google expanded its Fairwind trusted-partner program with a new tier, Fairwind Beacon, for critical infrastructure defense and specialized security testing.",
+     "article": 0
+    },
+    {
+     "text": "Participation in Beacon is limited to select government, red team parties and infrastructure operators.",
+     "article": 0
+    },
+    {
+     "text": "Titanium follows Gemini 4 Carbon, Google's most recent frontier model, released in late October.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Police stop theft of two truckloads of Nvidia chips worth over $200M in Southern California",
+   "region": "US/Europe coverage",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T04:04:00Z",
+   "notes": "German source (heise online) citing LA Times and AP; facts translated. Links to chip smuggling theme (prior posts 12-05 nvidia-china-desktop-gpus, 12-15 nvidia-china-chip-pause: different story, not repeat). Also see TechCrunch Jensen Huang scandal timeline (not read).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt",
+     "date": "2026-12-17",
+     "url": "https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html"
+    }
+   ],
+   "facts": [
+    {
+     "text": "In Southern California police recovered two stolen semi-trailers carrying Nvidia chips worth more than $200 million.",
+     "article": 0
+    },
+    {
+     "text": "The trucks were headed to a large logistics and warehouse site near Los Angeles.",
+     "article": 0
+    },
+    {
+     "text": "Two men were arrested, and authorities are still investigating to find others involved.",
+     "article": 0
+    },
+    {
+     "text": "Police chased a truck reported stolen; because two vehicles followed it, a special cargo theft task force from the Inland Empire region was called in and found a second semi-trailer nearby; a further man was arrested.",
+     "article": 0
+    },
+    {
+     "text": "heise writes that chip export bans have made chips a lucrative business for organized crime.",
+     "article": 0
+    },
+    {
+     "text": "heise says it has become clearer for weeks that China apparently long obtained Nvidia chips via Southeast Asia, that smuggling routes may now be shifting, and that AI chips reportedly now reach China via Europe.",
+     "article": 0
+    },
+    {
+     "text": "The two men describe themselves as innocent; bail was set at $100,000 and they appear in court next Monday.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google's Lyria 4 music model plans a song first, then lets you rewrite one section or swap one instrument",
+   "region": "US/Global",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-15T16:00:00Z",
+   "notes": "Carried over from 2026-12-16 morning/evening candidates (unused). Original: Google DeepMind blog (read). Not posted before. Reference accounts not covering it.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Google DeepMind",
+     "title": "Lyria 4: Evolving music generation into co-production",
+     "date": "2026-12-15",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Lyria 4 plans a song before it generates, builds around your own recordings, and lets you change a single section or instrument while keeping everything that already works.",
+     "article": 0
+    },
+    {
+     "text": "It is rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible Google AI Ultra subscribers.",
+     "article": 0
+    },
+    {
+     "text": "It creates a structured song outline with sections, BPM, instrumentation, styling and lyrics for tracks from 45 seconds up to five minutes.",
+     "article": 0
+    },
+    {
+     "text": "You can upload a single stem, a hummed melody or a 5-to-20-second style clip as an anchor.",
+     "article": 0
+    },
+    {
+     "text": "With lyric translation, a chorus or full song can be translated across English, Spanish, French, Italian, Portuguese and Japanese while keeping the singer's vocal timbre, melody and rhythmic cadence.",
+     "article": 0
+    },
+    {
+     "text": "Tracks render in 48kHz audio.",
+     "article": 0
+    },
+    {
+     "text": "Every generated or edited track carries an imperceptible SynthID audio watermark.",
+     "article": 0
+    },
+    {
+     "text": "If a prompt names an artist, the model takes that as broad inspiration.",
+     "article": 0
+    },
+    {
+     "text": "Lyria 4 is also in Dream Track for YouTube Shorts, rolling out now, and soon in Studio.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Adobe adds one setting to turn off all generative AI in Photoshop and Lightroom",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-16T18:09:02Z",
+   "notes": "Carried over from 2026-12-16 evening candidates (unused). Original read: TNW (Adobe blog not fetched). Also TechCrunch and Verge headlines.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Adobe says some users ‘prefer to create without generative AI’",
+     "date": "2026-12-16",
+     "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Adobe put one tick box, called 'Enable generative AI features', in charge of every generative AI tool in Photoshop and Lightroom; it sits in Preferences and can be switched at any time.",
+     "article": 0
+    },
+    {
+     "text": "Illustrator and InDesign get it in January, with Premiere and After Effects in the spring.",
+     "article": 0
+    },
+    {
+     "text": "The features are on by default.",
+     "article": 0
+    },
+    {
+     "text": "AI tools that do not generate content, such as Select Subject in Photoshop and Masking in Lightroom, stay available.",
+     "article": 0
+    },
+    {
+     "text": "Adobe VP Deepa Subramaniam said Generative Fill is one of Photoshop's five most-used features and nearly a third of Lightroom users use its generative AI tools.",
+     "article": 0
+    },
+    {
+     "text": "Turning it off does not strip AI metadata from existing files and does not disable generative AI in third-party plugins.",
+     "article": 0
+    },
+    {
+     "text": "Adobe adds C2PA metadata to anything made or changed with its generative AI tools.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Meta's Muse can now make images and videos with new Muse Video 2 and Muse Image 2 models",
+   "region": "US/Global",
+   "repeat_of_last_14_days": true,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T01:09:22Z",
+   "notes": "Related prior post posts/2026-12-11-meta-muse-korea (different angle, Korea adoption); mark as near-repeat of company/product. Also Muse on Meta AI glasses (Verge, AI타임스).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Meta announced new image and video generation capabilities for its consumer agent Muse.",
+     "article": 0
+    },
+    {
+     "text": "Mark Zuckerberg revealed two new models, Muse Video 2 and Muse Image 2, both developed by Meta's Superintelligence Labs.",
+     "article": 0
+    },
+    {
+     "text": "The video model can only generate videos up to 30 seconds long, but Meta says it can string micro-videos into a longer narrative.",
+     "article": 0
+    },
+    {
+     "text": "Meta says Muse can generate consistent characters and settings across videos.",
+     "article": 0
+    },
+    {
+     "text": "Meta is marketing the features as a 'creative studio' for small businesses to create ads and for creators.",
+     "article": 0
+    },
+    {
+     "text": "Meta launched Muse this summer and recently launched Muse Charm, a small wearable, and integrated Muse with its smart glasses.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Ramp raises $3B at a $78B valuation, its third round of 2026",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-16T17:31:01Z",
+   "notes": "Fintech with AI angle; lower fit. Backup story.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Ramp raises $3B at $78B as it opens up its in-house AI tools",
+     "date": "2026-12-16",
+     "url": "https://thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Ramp raised $3B at a $78B valuation, led by Coatue with Thrive Capital, Founders Fund and TPG as co-leads.",
+     "article": 0
+    },
+    {
+     "text": "It is Ramp's third raise of 2026, after $750M at $44B in June and $1.85B at $60B in October.",
+     "article": 0
+    },
+    {
+     "text": "Ramp expects to end 2026 with more than $2.5B in annualised revenue, more than double a year earlier.",
+     "article": 0
+    },
+    {
+     "text": "It now serves 100,000 businesses, up from 85,000 in October.",
+     "article": 0
+    },
+    {
+     "text": "Its coding agent Inspect wrote 74% of code changes merged in the past month, the company said.",
+     "article": 0
+    },
+    {
+     "text": "Router, which picks an AI model for each task, cut Ramp's inference costs by 76% this year, it said.",
+     "article": 0
+    }
+   ]
+  }
+ ]
+}
