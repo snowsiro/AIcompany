@@ -2,6 +2,21 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-17
+처리 1건 (ready 1) · 실패 0건
+성과: 어제(12-16) 도달 2 · 팔로워 2 (변화 수치 없음) · 링크 클릭 0 · 최고 도달 12-16 evening state-ags (1)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 안 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시
+3. 게시물: `2026-12-17-openai-korea-cyber` (KOREA AI · INDUSTRY, 훅 "OPENAI TRAINS / 1,000 DEFENDERS", 점수 7). OpenAI의 한국 사이버 행동 계획 2.0(한국 보안 인력 1,000명 교육). 소스 AI타임스 1건(영문 원문·OpenAI 원문 미확인)
+4. 검수: fact 통과, hook 7 통과, brand 통과(1차에 전부 통과, 재작업 0). 참고(비차단): hook-judge가 "TRAINS"→"TO TRAIN" 제안(세부 미정이라), fact-checker가 "Daybreak security tools"는 추론이라 지적. 카테고리는 lint 허용값 때문에 INDUSTRY(브리프는 SECURITY)
+5. 예비(`posts/_backlog/`): Poppy 에이전트 표준(한국 기업 약 20곳), Google FTC $1B 합의(저녁 후보), Google Titanium 사이버 모델, OpenAI IPO, SpaceX 자체 AI 칩. 저녁 편집장은 OpenAI·AI타임스·사이버 주제 반복 피할 것
+자세한 기록
+- 05:47 morning-scan이 main에 없어 수동 실행, 약 1분 내 도착
+- 인스타 토큰 없음: 참고 계정은 scan의 reference.json만 사용. 3x+ 게시물 중 신규 뉴스 없음(네이버 Bird·GPT-6.3은 이미 게시)
+- 후보 11개 `ops/candidates/2026-12-17.json`. Reuters·Nikkei·SCMP·Euractiv·Korea Times/Herald/JoongAng·ZDNet Korea 0건, Yonhap·The Verge 403
+- 넘어온 ready 글 없음. 렌더에 node_modules 심볼릭 링크 필요(커밋 제외)
+
 ## [저녁 보고] 2026-12-16
 처리 1건 (ready 1) · 실패 0건
 결정할 일

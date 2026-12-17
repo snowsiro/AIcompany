@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-17-openai-korea-cyber",
+  "date": "2026-12-17",
+  "category": "INDUSTRY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · INDUSTRY",
+    "headline": [
+      "OPENAI TRAINS",
+      "1,000 **DEFENDERS**"
+    ],
+    "hook_options": [
+      [
+        "OPENAI TRAINS",
+        "1,000 **DEFENDERS**"
+      ],
+      [
+        "OPENAI SURVEY:",
+        "96% SAY **URGENT**"
+      ],
+      [
+        "DEFENDERS VS",
+        "**ATTACKERS** IN AI"
+      ],
+      [
+        "OPENAI'S CYBER",
+        "TEST IS **KOREA**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "number",
+      "rivalry",
+      "claim"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "The number hook leads with the one headline figure in the article, names the company, and slide 2 delivers it, with slide 5 saying plainly that headcount and schedule are still undecided. The survey option is strong but needs its 26% half to land, which slide 4 gives. The rivalry option is accurate but vague about who is doing what. The claim option rests on the brief's angle, not on a statement in the article. No reader-impact hook: the article is about security teams and officials, and states no effect on ordinary readers.",
+    "image_prompt": "Cinematic wide shot of a vast glowing digital fortress wall made of interlocking hexagonal light panels standing over a futuristic Seoul-like night skyline, streams of red fragmented light probing the wall while blue light threads weave the gaps shut, volumetric haze, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "What's happening",
+      "title": "OpenAI will train 1,000 defenders",
+      "body": [
+        "OpenAI unveiled its **Korea Cyber Action Plan 2.0** in Seoul on Dec 17. It aims to train **1,000 AI cybersecurity professionals** in Korea by next year, to find and fix vulnerabilities before attackers do."
+      ]
+    },
+    {
+      "kicker": "The worry",
+      "title": "Attackers are getting faster",
+      "body": [
+        "OpenAI's Chief Strategy Officer Jason Kwon said that as its recent models, Astra and Skydive, grow more capable, **attackers also find and exploit vulnerabilities faster**. Defenders know their own systems, he said, but their time is shrinking."
+      ]
+    },
+    {
+      "kicker": "Early results",
+      "title": "Faster fixes, says OpenAI",
+      "body": [
+        "OpenAI says it gave its Daybreak security tools to the Korean government first, in May. It says the vulnerability notification period fell from up to a month to **within a week**, and a critical PHP flaw was found before disclosure."
+      ]
+    },
+    {
+      "kicker": "The gap",
+      "title": "Wanted, but rarely used",
+      "body": [
+        "In a survey OpenAI commissioned from a Korea University information security team, **96% of 106 security experts** called adopting defensive AI urgent. Only **26%** said their team uses it in practice."
+      ]
+    },
+    {
+      "kicker": "Still open",
+      "title": "Details are not set yet",
+      "body": [
+        "The headcount and schedule of the Korean program are **still to be decided**. Elsewhere, OpenAI signed a deal on Dec 15 with Japan's national cyber office to share undisclosed vulnerability information, plus about **$5M** of Daybreak support."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "OpenAI will train 1,000 AI cybersecurity professionals in Korea by next year, through a program to find and fix vulnerabilities before attackers do."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI announced 'Korea Cyber Action Plan 2.0' at a press conference titled 'Defenders' Time' at the Grand InterContinental Seoul Parnas on the 17th."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI Chief Strategy Officer Jason Kwon said that as models like the recently released 'Astra' and 'Skydive' grow more capable, 'attackers are also finding and exploiting vulnerabilities faster.'"
+    },
+    {
+      "source": 0,
+      "text": "Kwon said defenders are better placed because they know their own systems and can edit source code directly, but their time is shrinking as attacker capability rises."
+    },
+    {
+      "source": 0,
+      "text": "In a survey OpenAI commissioned from a Korea University graduate school of information security team, 96% of 106 security experts said adopting defensive AI is urgent, but only 26% said their security teams use it in practice."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI gave Daybreak Blue and Red to the Korean government first in May; the vulnerability notification period fell from up to a month to within a week, and a critical PHP vulnerability was found before disclosure."
+    },
+    {
+      "source": 0,
+      "text": "On the 15th OpenAI signed an agreement with Japan's national cyber office (NCO) to share undisclosed vulnerability information and is supporting local financial and medical institutions with about $5M worth of Daybreak."
+    },
+    {
+      "source": 0,
+      "text": "Headcount and schedule of the Korean program are still to be decided."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI Times (AI타임스)",
+      "title": "오픈AI \"AI로 공격자보다 먼저 취약점 찾아야\"…국내 보안 인재 1000명 양성",
+      "title_en": "OpenAI: \"We must find vulnerabilities with AI before attackers do\"... training 1,000 security professionals in Korea",
+      "language": "Korean",
+      "date": "Dec 17, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218543"
+    }
+  ],
+  "caption": "OpenAI says it will train 1,000 AI cybersecurity professionals in Korea by next year.\n\nIt announced its Korea Cyber Action Plan 2.0 in Seoul on Dec 17. The goal is to find and fix vulnerabilities before attackers do.\n\n→ OpenAI says attackers find and exploit flaws faster as models improve\n→ In an OpenAI-commissioned survey, 96% of 106 Korean security experts called defensive AI urgent, but only 26% use it\n→ Headcount and schedule are still to be decided\n\nShould defenders get AI tools before attackers do?\n\nSource: AI Times (AI타임스) (in Korean), \"OpenAI: \"We must find vulnerabilities with AI before attackers do\"... training 1,000 security professionals in Korea\" (Dec 17, 2026).\n\nFollow @ai.news.company for daily Korea AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#OpenAI",
+    "#Cybersecurity",
+    "#KoreaAI",
+    "#AINews"
+  ],
+  "threads_caption": "OpenAI says it will train 1,000 AI cybersecurity professionals in Korea by next year.\n\nIts survey: 96% of 106 Korean security experts call defensive AI urgent, only 26% use it.\n\nSource: AI Times, \"OpenAI: \"We must find vulnerabilities with AI before attackers do\"... training 1,000 security professionals in Korea\" (in Korean). #OpenAI",
+  "notes": "Single-source risk: every fact is from one Korean outlet (AI Times); OpenAI original not read. Survey, the 'attackers faster' claim and the results are OpenAI's own and attributed so. Flags: (1) article gives no definition of Daybreak (Blue/Red), so called 'its Daybreak security tools' and Blue/Red left out; (2) Astra and Skydive named only as OpenAI's recent models, no specs; (3) Japan's NCO shown only as 'National Cyber Directorate'; (4) no cost, partners, curriculum, certification, trainee selection or date beyond 'by next year'; (5) no claim that OpenAI's tools beat rivals. Slide 3 and slide 5 attribute results and say details are undecided. Evening editor: Google's Titanium cyber model (TechCrunch, 12-16) is the same theme. Tag changed from the brief's SECURITY to INDUSTRY because lint only allows POLICY, INDUSTRY, ECONOMY, TOOLS, RESEARCH, STARTUPS. Image generation not attempted; image_url empty so the template background renders."
+}
