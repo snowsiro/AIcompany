@@ -1,0 +1,665 @@
+{
+ "fetched_at": "2026-12-17T04:48:27.306Z",
+ "hours": 48,
+ "accounts": [
+  {
+   "username": "ai.trend.kr",
+   "followers": 298999,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 999.5,
+    "median_comments": 265
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-17T04:01:42+0000",
+     "url": "https://www.instagram.com/p/DhCRdGviMS6/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": null,
+     "comments": 23,
+     "multiple": 0.1,
+     "multiple_basis": "comments",
+     "caption_start": "마음에 드는 컷이 나올 때까지, 몇 번이나 다시 뽑아보셨어요? 🎬 AI 영상은 한 번에 원하는 장면이 나오는 경우가 드물죠. 다시 뽑을 때마다 비용이 쌓이니, 아쉬워도 적당한 컷에서 멈추게 되는데요. Vivix W1.2는 2K 화질의 10초 영상 한 편이 약 200원입니다. 같은 길이를 해피완 1080p로 만들면 약 2,200원이니, 한 편 값으로 열한 편을 뽑아볼 수 있는 셈이죠. 프롬프트와 길이를 똑같이 맞춰 애니, 서울 골목, 해안도로 세 장면을 직접 비교해 봤는데요. 200원에 이 정도 "
+    },
+    {
+     "timestamp": "2026-12-17T01:21:33+0000",
+     "url": "https://www.instagram.com/p/DhB_ID4CJxu/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": null,
+     "comments": 378,
+     "multiple": 1.4,
+     "multiple_basis": "comments",
+     "caption_start": "올해 챗GPT한테 털어놓은 이야기, 편지로 돌려받아 봤어요. 💌 1년 동안 챗GPT와 나눈 대화를 바탕으로, 나에게 보내는 연말 편지 한 통을 받아 볼 수 있는 프롬프트를 만들었어요. ”열심히 살았어“ 같은 뻔한 말 대신 올해 실제로 붙잡고 있던 고민과 장면을 짚어 주고, 스스로 몰랐던 노력까지 꺼내 줘서 읽다 보면 괜히 마음이 뭉클해져요. 프롬프트는 두 가지로 준비했어요. 빨간 봉투 편지지에 담긴 이미지로 받는 버전과, 글로만 받는 버전이에요. 챗GPT 기억 기능이 켜져 있으면 더 깊은 내 이"
+    },
+    {
+     "timestamp": "2026-12-16T08:00:18+0000",
+     "url": "https://www.instagram.com/p/DhAH9xhkQYX/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 113,
+     "comments": 38,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 내 지갑을 보여준다고요? 어느 회사 AI인지부터 볼게요 💰 맛집정도는 AI 에이전트한테 가볍게 물어봐도, 내 결제 내역까지 보여주는 건 좀 신중해지잖아요. 12월 16일 네이버가 선보인 ’버드‘는 네이버 서비스를 이리저리 날아다니며, 시키기 전에 알아서 척척, 말하기 전에 콕 집어 챙겨주는 AI 얼리버드예요. 에디터가 버드한테 ”나 부자 되고 싶은데 내 소비 습관 어때?“라고 물었더니, 9~11월 네이버페이 결제 내역을 훑고 ”큰 지출이 있는 달에 소비가 확 늘어나는 편“이라고 팩폭 한 "
+    },
+    {
+     "timestamp": "2026-12-16T06:51:43+0000",
+     "url": "https://www.instagram.com/p/DhAAHY7kdaI/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 220,
+     "comments": 374,
+     "multiple": 0.6,
+     "multiple_basis": "likes+comments",
+     "caption_start": "내 홈페이지에서 AI 티, 싹 빼고 싶다면? 🧹 AI에게 홈페이지를 맡겼더니 보라색 그라데이션에 똑같은 카드 세 개, 어디서 많이 본 화면이 나온 적 있지 않나요? 공들인 내 홈페이지도 대충 만든 곳처럼 보일 수 있어요. 이럴 때 클로드의 작업 설명서인 스킬을 붙여 보세요. 색과 글꼴, 배치를 새로 짜 주는 스킬, 만든 화면에 AI 티가 없는지 재검토해 주는 스킬, 스크롤 움직임과 3D 배경을 더해 주는 스킬까지 9개를 모았어요. 명령어로 설치한 다음 만들고 싶은 화면을 말하면 돼요. 에디터도 "
+    },
+    {
+     "timestamp": "2026-12-16T05:46:09+0000",
+     "url": "https://www.instagram.com/reel/Dg_4i1CxUhV/",
+     "type": "VIDEO",
+     "likes": 230,
+     "comments": 13,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "화면만 가리면 비밀번호는 안전할까요? 😳 AI 평가 플랫폼 Intelligence가 휴대폰 비밀번호를 누르는 영상 5개를 GPT-6.3 아스트라에게 보여 줬습니다. 화면은 전혀 안 보이고, 폰 뒷면과 손만 찍힌 영상이었죠. 아스트라는 엄지가 움직이는 방향과 폰의 위치를 따라가며 네 자리 숫자를 추측했는데요. 영상마다 후보를 10개씩 냈더니, 5개 중 4개에서 진짜 비밀번호가 그 안에 있었어요. 첫 번째 영상은 한 번에 맞혔고요. 무작위로 10번 찍어서 맞힐 확률은 0.1%예요. 물론 영상 5개로"
+    },
+    {
+     "timestamp": "2026-12-16T04:27:19+0000",
+     "url": "https://www.instagram.com/reel/Dg_vfC4R1IC/",
+     "type": "VIDEO",
+     "likes": 522,
+     "comments": 31,
+     "multiple": 0.6,
+     "multiple_basis": "likes+comments",
+     "caption_start": "파쇄기에 넣은 문서, 이제 안심해도 될까요? 😳 한 X 사용자가 문서 4장을 보안용 파쇄기에 갈았습니다. 종이를 가로세로로 잘게 자르는 방식이었죠. 그 조각을 펼쳐 찍은 이미지만 GPT-6.3 아스트라에게 줬더니, 20분 만에 전부 되살렸다고 해요. 무슨 문서인지, 몇 장이었는지도 알려 주지 않았고요. 영상에는 강아지 사진부터 세금 서류의 손글씨까지 다시 맞춰지는 과정이 담겨 있어요. 2011년에는 미국 국방부 연구기관이 상금 5만 달러를 걸고 비슷한 문제를 내기도 했죠. 당시 우승팀은 33일이"
+    },
+    {
+     "timestamp": "2026-12-16T01:25:00+0000",
+     "url": "https://www.instagram.com/p/Dg_auhikhqQ/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 418,
+     "comments": 593,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "뮤즈 하나로 끝내는 인스타그램 콘텐츠 자동화 저장한 릴스는 쌓이는데 뭘 찍을지 모르겠고, 올리고 나면 DM이 밀리죠. 메타의 AI 에이전트 뮤즈로 콘텐츠 기획부터 제작, 분석을 다 맡겨봤습니다. 인스타 계정을 연결하고 공간을 6개 만들었어요. ”콘텐츠 기획“ 공간에선 30초 대본을 받았어요. 대화창에 11.65초짜리 가로 영상을 올리니 말이 끊긴 세 곳을 덜어 내고 6.6초 릴스로 만들어 줬어요. 끝까지 본 릴스 링크를 뮤즈의 ”릴스 분석“ 공간에 넣고 “첫 장면이랑 첫마디를 뽑아 줘”라고 해 보"
+    },
+    {
+     "timestamp": "2026-12-15T13:43:15+0000",
+     "url": "https://www.instagram.com/p/Dg-KaxoErCM/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 852,
+     "comments": 136,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "손가락을 튕겼더니 메일이 전송됐습니다. 🫰 오픈AI가 12월 14일, 말로 맥을 조작하는 ’스카이다이브‘를 공개했습니다. ”회의 내일로 옮겨 줘“라고 말하면 캘린더를 고치고, 손글씨 레시피를 보여 주면 재료 목록으로 정리해 주죠. 손가락을 튕기면 전송 버튼을 누르도록 나만의 신호를 정할 수도 있어요. 화면을 한 장씩 찍어 보던 이전 방식과 달리, 실시간 영상으로 보면서 움직이는데요. 오픈AI 자체 측정에서 과제 하나에 걸리는 시간은 11분에서 약 2분으로 줄었고, 정확도는 비슷했습니다. 지금은 "
+    },
+    {
+     "timestamp": "2026-12-15T08:35:51+0000",
+     "url": "https://www.instagram.com/p/Dg9nPRKEeol/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 997,
+     "comments": 306,
+     "multiple": 1.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "머릿속에만 있던 세계관, 이제 직접 움직여 볼 수 있어요 ✨ 클링 4.5가 힉스필드에 출시되었거든요. 힉스필드에서 바로 써 볼 수 있는 신모델입니다. 얼굴을 드러내지 않아도 괜찮아요. 내 캐릭터가 대신 나와 이야기를 전해 주니까요. 상상만 하던 장면을 애니로 옮기는 게 훨씬 쉬워졌습니다. 넣은 그림이 그대로 첫 장면이 되고, 최대 45초 동안 여러 장면이 끊기지 않고 이어져요. 장면이 바뀌어도 캐릭터의 얼굴과 옷이 그대로라 연재하기도 좋고, Seedance 2.5보다 저렴해서 마음에 들 때까지 시"
+    }
+   ]
+  },
+  {
+   "username": "sdk.kim.builds",
+   "followers": 76981,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 53,
+    "median_comments": 26
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-17T03:01:58+0000",
+     "url": "https://www.instagram.com/p/DhCKnE0Aa4z/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 6,
+     "comments": 10,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "클로드로 아직 메일만 쓰고 계세요? 사람들이 실제로 해본 활용법 27가지를 8개 묶음으로 모았어요. 1. 갖고 있는 기기 고치기: 킨들 탈옥, 공유기 점검, 구형 아이패드 재활용 2. 직접 만들기: 받아쓰기 마이크, 영수증 아침 신문, 경비 드론 3. 돈 아끼기: 구독 끊고 직접 만들기, 유료 된 앱 다시 만들기 4. 몰래 보는 것 찾기: 숨은 채굴기, 차 화면 녹음 앱, 숙소 몰카 5. 연구소처럼: 새 효소, 행성 후보, 1인 바이오 회사 6. 가족을 위해: 아이 게임 번역, 9살의 홈페이지, "
+    },
+    {
+     "timestamp": "2026-12-16T11:04:37+0000",
+     "url": "https://www.instagram.com/reel/DhAc5XwpwuG/",
+     "type": "VIDEO",
+     "likes": 2,
+     "comments": 2,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 유료 광고입니다. 드리미나(Dreamina)로부터 제작비를 지원받아 제작했습니다. 팔로워분들께 드리는 드리미나 전용 혜택이에요. 제 전용 링크로 드리미나에 처음 로그인하시면 시댄스(Seedance) 2.0 영상 생성 최대 10회 무료 추첨에 참여할 수 있어요. 여기서 5달러만 더 내면 시댄스 2.0 라인업을 7일 동안 무제한으로 쓸 수 있습니다. 혜택이 더 있으니까 프로필 링크의 드리미나 공식 페이지에서 확인해 보세요. (추첨이라 최대 10회가 모두에게 보장되는 수량은 아니에요. 가격과 기"
+    },
+    {
+     "timestamp": "2026-12-16T08:02:52+0000",
+     "url": "https://www.instagram.com/reel/DhAIEZThbdS/",
+     "type": "VIDEO",
+     "likes": 14,
+     "comments": 0,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "스포티파이 랩드 가장 악랄한 마케팅 ① 그런데 그 자랑이 곧 광고예요. → 전부 원래 갖고 있던 데이터로요. ② 손님이 자랑하고 싶어하면 자랑할 무언가를 쥐어주세요. ③ 깃허브 아이디만 넣으면 올해 코딩 성적표가 나와요. 연말 결산 만들 때 다시 보시게 저장해 두세요. . . . #코드회고 #깃허브 #GitHub #개발자 #연말결산 #코딩성적표 #스포티파이 #Spotify #랩드 #마케팅 #공유카드 #고객데이터 #AI코딩 #사이드프로젝트 #낭만빌더"
+    },
+    {
+     "timestamp": "2026-12-16T02:31:51+0000",
+     "url": "https://www.instagram.com/p/Dg_iVO8Et22/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 378,
+     "comments": 1963,
+     "multiple": 44.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "코딩 몰라도 됩니다. 클로드한테 한 문단으로 말했더니 생활 앱 5개가 나왔어요. 1. 포인트 마일리지 관리판: 흩어진 포인트를 모아 소멸일을 색으로 2. 월급날 현금흐름 달력: 돈이 빠듯한 주를 미리 3. 연락 챙김 장부: 연락 밀린 사람이 빨갛게 4. 취업 지원 관리판: 지원 현황을 칸반 보드로 5. 순자산 계산기: 내 순자산을 숫자 하나로 저희는 클로드 코드로 5개를 동시에 만들었고, 하나에 2분 남짓 걸렸어요. 클로드 채팅에서 같은 문장으로 부탁해도 아티팩트로 만들어 줘요(무료 플랜 포함)."
+    },
+    {
+     "timestamp": "2026-12-15T12:49:17+0000",
+     "url": "https://www.instagram.com/reel/Dg-EJOkTPQa/",
+     "type": "VIDEO",
+     "likes": 19,
+     "comments": 2,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 군대 제설을 게임으로 만들었어요 Astra 6.3한테 프롬프트 두 번 보냈더니 연병장에서 직접 눈 치우는 게임이 나왔어요. 캐릭터랑 눈 쌓인 연병장 이미지는 ChatGPT 안에서 Higgsfield로 만들었고, WASD로 움직이고 스페이스로 넉가래를 밀어요. 나중에 따라 해 보시려면 저장해 두세요. higgsfield.ai #HiggsfieldCreator #higgsfield #Astra #AI게임 제설"
+    },
+    {
+     "timestamp": "2026-12-15T09:51:29+0000",
+     "url": "https://www.instagram.com/reel/Dg9vzYyzpBW/",
+     "type": "VIDEO",
+     "likes": 22,
+     "comments": 18,
+     "multiple": 0.8,
+     "multiple_basis": "likes+comments",
+     "caption_start": "댓글에 “Kling” 남겨 주시면 링크 보내드려요 #광고 위아래 둘 다 AI가 만든 극장판 애니 마법 대결이에요. 위가 Kling 4.5, 아래가 Seedance 2.5인데, Kling 4.5가 훨씬 저렴한데도 퀄리티가 안 밀려요. Kling 4.5 시장 최저가로 Higgsfield에서 써 볼 수 있어요. 나중에 따라 해 보시려면 저장해 두세요. higgsfield.ai #higgsfieldcreator #higgsfield #Kling #AI영상 AI애니"
+    }
+   ]
+  },
+  {
+   "username": "moodmode.ai",
+   "followers": 172424,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 883,
+    "median_comments": 11
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-17T03:08:46+0000",
+     "url": "https://www.instagram.com/p/DhCLZYOEWbV/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 133,
+     "comments": 17,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "정부가 만든 무료 AI, 출시 이틀만에 후기가 쏟아지고 있어요.. 12월 15일 정부가 내놓은 모두의 AI는 SK텔레콤 에이닷올, 카카오 톡톡박사, KT 이음큐브 세 서비스를 묶은 이름이에요. 무료에 사용량 제한도 없어서 첫날부터 사람들이 몰렸어요. 그런데 써본 사람들 반응은 갈렸어요. 세차장이 50m 앞인데 걸어가라고 하고, 5.11이 5.9보다 크다고 하고, 월세를 보증금으로 바꿔 검색했어요. 같은 질문을 다시 하면 답이 바뀌는 경우도 있었어요. 반대로 생활 질문 30개 시험에선 29점을 받아"
+    },
+    {
+     "timestamp": "2026-12-16T11:26:50+0000",
+     "url": "https://www.instagram.com/reel/DhAfRu8RjLt/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 2,
+     "multiple": 0.2,
+     "multiple_basis": "comments",
+     "caption_start": "저승사자가 할머니 데리러 왔는데 하필.. [광고] 요즘 해외에서 터지고 있는 저승사자 노크 트렌드를 크리스마스 한국 아파트 버전으로 만들어봤어요. 배우도 촬영도 없이 드리미나 캔버스 하나로 끝냈습니다. 새로 개편된 드리미나 캔버스에서 이렇게 만들었어요. 1. Nano Banana 3로 저승사자와 할머니 장면 컷을 먼저 뽑아요 2. 마음에 드는 컷을 HappyWan 영상 노드에 연결하면 바로 영상이 돼요. 720P 기준 힉스필드보다 77% 저렴해요 3. 마음에 드는 영상이 있으면 모션 캡처로 그 움"
+    },
+    {
+     "timestamp": "2026-12-16T08:21:51+0000",
+     "url": "https://www.instagram.com/p/DhAKbpuEcK2/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 394,
+     "comments": 3014,
+     "multiple": 3.9,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI한테 내 인생 몇 단계냐고 팩폭으로 진단 받아보세요 브라질 작가 The Fisherman이 쓴 ’현실의 7단계‘라는 글이 X에서 조회수 8,400만을 넘겼어요. 사람이 자기 삶을 얼마나 주체적으로 사는지를 NPC부터 자유인까지 7단계로 나눈 글이에요. 일본에서는 이 글을 AI에 넣고 내 단계를 물어본 후기가 873만 조회로 번지는 중이에요. 평소 쓰던 챗GPT나 클로드 계정에 붙여 넣으면, AI가 기억하는 내 습관을 근거로 지금 몇 단계인지, 어디서 막혀 있는지 바로 말해 줘요. 위로나 칭찬은"
+    },
+    {
+     "timestamp": "2026-12-16T06:08:49+0000",
+     "url": "https://www.instagram.com/reel/Dg_7Fj5xfrE/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 7,
+     "multiple": 0.6,
+     "multiple_basis": "comments",
+     "caption_start": "새로 나온 영상 모델이 애니메이션을 끝내버렸어요 #광고 힉스필드에 Kling 4.5가 새로 들어왔어요. 애니메이션 쪽 실력이 확 올라간 게 바로 보여요. 그림 한 장만 넣어도 그림체를 그대로 살려서 움직이고, 한 번에 최대 45초까지, 장면이 바뀌는 것까지 알아서 이어서 만들어 줘요. 만드는 순서는 이렇게 하면 돼요. 1. 힉스필드 이미지에서 Nano Banana 3로 시작 장면, 끝 장면 두 장 만들기 2. 비디오에서 Kling 4.5 고르고 시작·종료 프레임에 두 장 넣기 3. 어떻게 움직일지"
+    },
+    {
+     "timestamp": "2026-12-16T03:09:18+0000",
+     "url": "https://www.instagram.com/reel/Dg_miNKRrcJ/",
+     "type": "VIDEO",
+     "likes": 75,
+     "comments": 4,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "GPT 6.3 아스트라가 정말 여러가지 성능을 보여주고 있습니다.. 신분증과 강아지 사진, 세금 서류, 인보이스를 가로세로로 잘게 자른 뒤, 조각을 다시 맞춰 원본을 복원하는 모습을 보여 주는 영상이에요. ‘Astra 6.3’으로 복원했다고 설명했어요. 다만 해당 모델과 실제 복원 성능은 별도로 확인하지 못했어요. 이 영상만으로 모든 파쇄 문서를 복원할 수 있다고 단정할 수는 없어요. 여러분은 이 장면을 보고 어떤 생각이 드셨나요? Original thijs Created by • moodmode"
+    },
+    {
+     "timestamp": "2026-12-15T12:34:28+0000",
+     "url": "https://www.instagram.com/reel/Dg-CeFuxxT5/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 1,
+     "multiple": 0.1,
+     "multiple_basis": "comments",
+     "caption_start": "괴수가 도시를 부수는데 이 사람만 평화롭다 [광고] 이 괴수 영화 같은 장면, 촬영 없이 드리미나에서 저 혼자 만들었어요. 드리미나에는 나노 바나나 3, 해피완, 시댄스, 픽스버스 같은 최고의 AI 모델이 한곳에 모여 있어요. 사이트를 옮겨 다닐 필요 없이 이미지부터 영상까지 여기서 다 끝나요. 만든 순서는 이래요. 1. 나노 바나나 3로 장면 네 장을 뽑아요 2. 그 네 장을 그대로 영상 모델에 넣어요 3. 컷이 이어진 영상이 나오면 끝이에요 5달러 베이직 플랜이면 나노 바나나 3를 7일 동안 "
+    },
+    {
+     "timestamp": "2026-12-15T09:38:53+0000",
+     "url": "https://www.instagram.com/p/Dg9uc_XEQWM/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 252,
+     "comments": 550,
+     "multiple": 0.9,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI로 나만의 PT 트레이너를 무료로 만들어보세요 해외에서 클로드로 만든 AI PT 영상이 화제가 됐길래, 한국어 버전으로 직접 만들어 봤어요. 옆에서 찍은 운동 영상 하나만 올리면 한 번 할 때마다 점수를 매기고, 뭘 고쳐야 하는지 한 줄로 알려줘요. 영상은 폰 안에서만 분석되고 어디에도 올라가지 않아요. 영상만 보고 잰 값이라 실제와 조금 다를 수 있으니, 통증이 있으면 꼭 전문가와 상담하세요. 아무 댓글이나 남겨 주시면 앱 링크 + 내 버전 직접 만드는 법 가이드를 DM으로 보내드릴게요. C"
+    },
+    {
+     "timestamp": "2026-12-15T06:46:32+0000",
+     "url": "https://www.instagram.com/p/Dg9aumSEakE/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 867,
+     "comments": 60,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "영상 업계 요즘 폐업률이 급상승하고 있어요 광고주가 AI로 뽑은 시안을 들고 와서 똑같이 만들어 달라는 일이 늘었대요. 단가는 반 넘게 떨어졌는데 AI가 우연히 만든 화면 전환까지 사람이 따라 만들어야 해서 일은 오히려 많아졌고요. 그사이 애니메이션 쪽에선 AI로 뽑은 전투 장면까지 올라오고 있어요. 여러분은 AI 영상, 아직 티가 난다고 보시나요 아니면 이미 넘어왔다고 보시나요? 댓글로 알려주세요. 영상 출처 Iancu_ai Curated by • moodmode.ai"
+    }
+   ]
+  },
+  {
+   "username": "trenddalkak.ai",
+   "followers": 68392,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 243,
+    "median_comments": 66
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-16T07:20:21+0000",
+     "url": "https://www.instagram.com/reel/DhADRo-h0kC/",
+     "type": "VIDEO",
+     "likes": 349,
+     "comments": 7,
+     "multiple": 1.5,
+     "multiple_basis": "likes+comments",
+     "caption_start": "크리스마스면 꼭 봐야 하는 <나 홀로 집에> AI 업계 편 2026년 AI 업계 총결산을 나 홀로 집에에 곁들인 영상이에요. Featured Artist: X@mom_agency_ 원문 제목은 ”All we want for Christmas is AGI...“입니다. 공동창업자들을 사라지게 만든 샘 알트먼부터 초인공지능을 훔치러 온 일론 머스크, 피자 배달부로 등장한 젠슨 황까지…🍕 올해 AI 업계 소식을 꾸준히 챙겨봤다면 아는 만큼 더 웃기는 디테일이 가득합니다. 제목도 HOME ’AI‘LON"
+    },
+    {
+     "timestamp": "2026-12-16T06:15:27+0000",
+     "url": "https://www.instagram.com/p/Dg_793zFleP/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 171,
+     "comments": 72,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "구글마저... AI 비서 판에 들어왔어요 👀 새 앱 깔 필요 없이, 쓰던 제미나이에 탭 하나 생겼습니다. 🔹 12/14(현지) 공개, 미국·캐나다·호주·한국 4개국 무료예요 기존 제미나이 앱에 ’에이전트‘ 탭이 생긴 형태라 따로 설치할 게 없습니다 순차 적용이라 아직 안 보일 수 있어요 시키면 하는 AI에서 챙겨주는 AI로 넘어간 느낌이에요 아침마다 오늘 우선순위, 일정 충돌, 메일 소식을 브리핑으로 정리해주고요 연체료 나오기 전 미납 청구서, 겹친 예약, 급한 메일만 콕 집어 알려줍니다 제미"
+    },
+    {
+     "timestamp": "2026-12-15T10:29:35+0000",
+     "url": "https://www.instagram.com/reel/Dg90FmUBtja/",
+     "type": "VIDEO",
+     "likes": 68,
+     "comments": 9,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "Kling 4.5 신모델 출시, 애니 연출이 달라졌습니다 🔥 이번 모델은 한 번에 최대 45초까지 이어서 뽑을 수 있어요. 짧은 컷을 이어 붙이던 방식이 아니라 45초를 한 호흡으로 만들어줘요. 카메라 연출과 액션 표현이 좋아졌다는 반응이 많습니다. · 한 번에 최대 45초 (Kling 4.0은 30초) · 한 프롬프트로 멀티샷 + 효과음·음악까지 같이 생성 · 손그림 타이밍, 타격감, 캐릭터 일관성을 강점으로 내세워요 · 애니메이션 리더보드(Higgsfield Arena)에서 블라인드 투표 1"
+    },
+    {
+     "timestamp": "2026-12-15T07:44:01+0000",
+     "url": "https://www.instagram.com/p/Dg9hTnaowpL/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 188,
+     "comments": 77,
+     "multiple": 1.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "마우스보다 빨라진 챗GPT의 컴퓨터 조작 오픈AI, 실시간 컴퓨터 조작 기능 Skydive OpenAI가 실시간 컴퓨터 조작 기능 Skydive를 공개했어요. 말하거나 입력하면 클릭, 타이핑, 앱 전환까지 내 컴퓨터를 직접 조작합니다. 현재 Mac 사용자부터 순차 공개 중이에요. 그래서 뭐가 다른가요? 기존에는 화면을 캡처하고 판단한 뒤 행동하는 과정을 반복했다면, 이제는 데스크톱 화면을 실시간 영상으로 보면서 음성도 실시간으로 처리합니다. 말이 끝나기도 전에 작업을 시작해요. 얼마나 빠른가요? "
+    }
+   ]
+  },
+  {
+   "username": "prompt_what",
+   "followers": 283700,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 638,
+    "median_comments": 78
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-17T03:40:05+0000",
+     "url": "https://www.instagram.com/p/DhCO-u9kcT4/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 44,
+     "comments": 78,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "챗GPT가 묻는 질문 6개에 답하면 12주 계획표가 완성되는 무료 프롬프트입니다 📅 챗GPT에 붙여 넣으면 계획표를 바로 내놓지 않고 3년 뒤 내 모습부터 일주일에 낼 수 있는 시간까지 하나씩 물어보는데 목표를 네 개 말했더니 어느 것을 다음 12주로 미룰지 되물었고 남은 세 개는 12주 뒤 확인할 숫자로 바꿔 줬어요. 매주 일요일에 계획한 행동을 몇 번 했는지만 적어 보내면 지킨 비율을 계산하고 다음 주 계획을 두 군데만 고쳐 줍니다. 그대로 붙여 넣는 12주 계획 프롬프트 4개가 필요하다면 "
+    },
+    {
+     "timestamp": "2026-12-16T12:04:47+0000",
+     "url": "https://www.instagram.com/p/DhAj8XeEQeg/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 1014,
+     "comments": 788,
+     "multiple": 2.8,
+     "multiple_basis": "likes+comments",
+     "caption_start": "네이버가 직접 만든 AI 비서 버드가 12월 16일 출시됐습니다 📱 이달 초 AI 비서 앱 피클의 네이버 로그인을 제한했다고 알려진 뒤라 더 눈길을 끄는데 버드는 쇼핑, 예약, 지도, 캘린더, 메일을 대화창 하나로 묶어 둔 비서이고 네이버가 든 예시를 보면 두 달마다 미용실에 가는 사람에게 예약을 먼저 제안하고 승인하면 캘린더 등록과 예약 시간에 맞춘 길 안내까지 이어서 해 줍니다. 출시 첫날 사용해 본 뉴스1 기자는 할인 쿠폰 3종을 3~4분 만에 받았지만 앱 전용 쿠폰이라 버드로 주문할 때는"
+    },
+    {
+     "timestamp": "2026-12-16T09:51:39+0000",
+     "url": "https://www.instagram.com/p/DhAUtUjkeYj/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 727,
+     "comments": 191,
+     "multiple": 1.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "조회수 1,239만까지 나온 클링 4.5 애니 사례 12편입니다 🎬 12월 14일 공개된 클링 4.5 Preview는 한 번에 최대 45초 영상을 소리까지 함께 만드는 영상 AI인데 X(옛 트위터)에서 조회수 10만을 넘긴 영상만 모아 보니 만든 사람이 1년 연습해 온 애니 액션을 그대로 살린 영상이 1,239만, 도망가는 동전을 한 번 생성으로 끝낸 영상이 817만 회를 기록했어요. 사례마다 만든 사람이 직접 밝힌 제작 방식도 한 줄씩 함께 정리했습니다. 사례 모음집과 출시 소식 정리본까지 전"
+    },
+    {
+     "timestamp": "2026-12-16T06:02:59+0000",
+     "url": "https://www.instagram.com/reel/Dg_6fmAshGb/",
+     "type": "VIDEO",
+     "likes": 57,
+     "comments": 76,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "#광고 AI로 만들었는데 'AI 티'가 안 나는 카페 포스터입니다 🍓 AI가 포스터를 통째로 그리면 한글이 뭉개지기 쉬운데 챗GPT에 미리캔버스 AI 커넥터를 연결하고 문장 끝에 '미리캔버스로 만들어줘'를 붙이면 디자이너가 만든 템플릿에 가게 이름과 가격을 채워 줘서 글자가 또렷하게 나와요. 마음에 안 드는 곳은 그 글자만 눌러 바꿀 수 있고 처음 연결하는 무료 회원은 미리캔버스 Pro도 7일 동안 무료입니다. 연결하는 법과 포스터·카드뉴스에 입력한 문장은 댓글에 '미리캔버스' 남겨주시면 DM으"
+    },
+    {
+     "timestamp": "2026-12-16T05:49:07+0000",
+     "url": "https://www.instagram.com/p/Dg_487qEbsG/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 98,
+     "comments": 5,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI 좀 쓴다면 꼭 알아야 할 올해의 인물 18명입니다 🧑‍💻 AI 소식에는 회사 이름만큼 사람 이름도 자주 나오는데 챗GPT, 제미나이, 클로드 뒤에 누가 있는지 알면 뉴스가 훨씬 쉽게 읽혀요. 12월 10일 타임지가 올해의 인물로 고른 다리오 아모데이를 1번에 두고 회사 규모와 올해 낸 성과를 기준으로 영향력 순서를 매겼고 장마다 그 사람 회사의 AI 로고와 가장 최근 소식을 붙였습니다. AI 뉴스에서 낯선 이름이 나올 때마다 꺼내 보기 좋게 저장해 두세요! If you use AI at "
+    },
+    {
+     "timestamp": "2026-12-16T04:02:53+0000",
+     "url": "https://www.instagram.com/reel/Dg_srRQg9Zh/",
+     "type": "VIDEO",
+     "likes": 15,
+     "comments": 7,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "비 오는 밤 우산 하나로 K드라마 예고편 두 편이 나왔습니다 ☔ 드리미나 2.0 캔버스의 3D 디렉터 콘솔에서 정류장과 카메라 자리를 먼저 잡고 두 사람 사진을 이어 시댄스로 비 오는 정류장 장면을 만들었습니다. 완성된 영상을 모션 캡처에 넣으면 움직임만 회색 인형으로 따로 나와서 같은 동작으로 예고편 한 편을 더 만들 수 있어요. 나노 바나나 3·해피완·픽스버스 V7까지 한 캔버스에서 고를 수 있고 전용 링크로 로그인하면 시댄스 2.0을 최대 10번 무료로 만들 수 있어요. 5달러 베이직 플랜이"
+    },
+    {
+     "timestamp": "2026-12-16T01:50:43+0000",
+     "url": "https://www.instagram.com/reel/Dg_djwWRowu/",
+     "type": "VIDEO",
+     "likes": 2067,
+     "comments": 65,
+     "multiple": 3.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "파쇄기 문서 복원하는 GPT-6.3 Astra 근황입니다 🧩 X 사용자 thijs가 교차 절단 파쇄기에 서류를 넣고 나온 조각 더미를 위에서 한 번 찍어 아스트라에게 넘겼는데 몇 장인지, 무슨 서류인지는 알려 주지 않았다고 합니다. 20분 뒤 강아지 사진과 미국 세금 서류인 W-9까지 네 장이 다시 맞춰졌고 미국 주민등록증 격인 사회보장카드는 번호와 서명까지 읽힐 정도였어요. 파쇄기만 믿고 버리던 서류도 이제는 한 번 더 생각해 봐야 할 것 같습니다. GPT-6.3 Astra can now re"
+    },
+    {
+     "timestamp": "2026-12-16T01:41:47+0000",
+     "url": "https://www.instagram.com/reel/Dg_chheOba6/",
+     "type": "VIDEO",
+     "likes": 1253,
+     "comments": 7,
+     "multiple": 2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "잘게 잘린 서류 4장을 GPT-6.3 아스트라가 사진 한 장으로 되살렸습니다 🧩 X 사용자 thijs가 교차 절단 파쇄기에 서류를 넣고 나온 조각 더미를 위에서 한 번 찍어 아스트라에게 넘겼는데 몇 장인지, 무슨 서류인지는 알려 주지 않았다고 합니다. 20분 뒤 강아지 사진과 미국 세금 서류인 W-9까지 네 장이 다시 맞춰졌고 미국 주민등록증 격인 사회보장카드는 번호와 서명까지 읽힐 정도였어요. 파쇄기만 믿고 버리던 서류도 이제는 한 번 더 생각해 봐야 할 것 같습니다. GPT-6.3 Astra"
+    },
+    {
+     "timestamp": "2026-12-16T00:58:26+0000",
+     "url": "https://www.instagram.com/p/Dg_Xr8pI6oS/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 557,
+     "comments": 260,
+     "multiple": 1.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "손 하나 안 대고 롤 1승, ChatGPT 새 기능 스카이다이브입니다 🎮 오픈AI가 12월 14일 맥용 ChatGPT 앱에 공개한 기능으로 말하거나 적기만 하면 화면을 보고 클릭과 입력, 앱 이동까지 대신해 주는데 공개 하루 만에 44분 동안 롤 한 판을 맡겨 이겼다는 사람이 나왔고 마인크래프트 철 골렘을 달걀로 유인해 잡거나 로봇 팔을 목소리로 움직이는 등 첫날에만 사례 영상이 쏟아졌는데 Pro나 Business Premium에서만 열리고 월 100달러 요금제는 일주일에 5시간뿐이라 에디터도 "
+    },
+    {
+     "timestamp": "2026-12-15T21:04:03+0000",
+     "url": "https://www.instagram.com/reel/Dg-8nwyB2hY/",
+     "type": "VIDEO",
+     "likes": 14,
+     "comments": 2,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "드라마 6화 엔딩을 세 갈래로 만들었습니다, 어떤 결말이 끌리세요? 🎆 연재 중인 드라마 5화를 Ask agent로 분석해 구도와 카메라, 조명까지 그대로 이어서 6화를 만들었어요. AI가 드리미나를 직접 다루게 해 주는 MCP·CLI를 클로드 코드에 연결하고 엔딩을 세 갈래로 만들어 달라고 하니 캔버스에 장면 세 개가 생겼습니다. 나노 바나나 3·해피완·픽스버스 V7 가운데 영상 모델 해피완은 720p 기준 초당 0.048달러라 숏드라마에 부담이 적어요. 전용 링크로 로그인하면 시댄스 2.0을"
+    },
+    {
+     "timestamp": "2026-12-15T16:05:11+0000",
+     "url": "https://www.instagram.com/reel/Dg-aa2PT839/",
+     "type": "VIDEO",
+     "likes": 31,
+     "comments": 11,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "춥다는 말 대신 겉옷부터 덮어 주는 남자, 벌써 3화째입니다 🧥 드리미나 2.0 캔버스에서 이어 가는 커플 숏드라마입니다. 줄거리 한 줄로 9칸 스토리보드를 만들고 칸마다 영상으로 이어 붙였어요. Ask agent에게 영상을 보여 주면 장면별 프롬프트를 알려 주니 다음 화도 같은 분위기로 바로 이어 갈 수 있습니다. 드리미나에 새로 들어온 나노 바나나 3·해피완·픽스버스 V7도 함께 둘러보세요. 전용 링크로 로그인하면 시댄스 2.0을 최대 10번 무료로 만들 수 있고 5달러 베이직 플랜이면 시댄"
+    },
+    {
+     "timestamp": "2026-12-15T11:04:05+0000",
+     "url": "https://www.instagram.com/reel/Dg94G87htMy/",
+     "type": "VIDEO",
+     "likes": 24,
+     "comments": 3,
+     "multiple": 0,
+     "multiple_basis": "likes+comments",
+     "caption_start": "클로드가 혼자 드라마 두 편을 만듭니다 🎬 앙숙 소꿉친구가 조별과제로 부딪히는 로맨스, 사람 손 없이 나온 결과물입니다. 드리미나 캔버스 왼쪽 메뉴의 MCP & CLI로 클로드 코드를 연결하고 줄거리 한 줄만 건넸어요. 드리미나에는 나노 바나나 3·해피완·픽스버스 V7이 함께 들어와 있어요. 그림체는 나노 바나나 3에서 잡고 움직임은 영상 모델 해피완에 맡기면 되는데 해피완은 720p 기준 초당 0.048달러입니다. 전용 링크로 로그인하면 시댄스 2.0을 최대 10번 무료로 만들 수 있고 5달러"
+    },
+    {
+     "timestamp": "2026-12-15T07:24:31+0000",
+     "url": "https://www.instagram.com/p/Dg9fEzGkfIs/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 2457,
+     "comments": 294,
+     "multiple": 4.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "정부가 만든 AI 사용 후기입니다 12월 15일 정부가 문을 연 ’모두의 AI‘에 들어간 국산 모델들은 해외 AI 평가 사이트 점수가 8~14점으로 챗GPT 최신 모델(64점)과 차이가 큰데 세차장이 50m 거리라며 차를 두고 걸어가라는 답이 나왔고 자전거 타는 펠리컨을 코드로 그려 준 건 톡톡박사 하나였어요. 첫날 써본 사람들 사이에선 ’왜 무료인지 알겠다‘는 반응까지 나왔지만 지어낸 답이 적다는 후기도 있어 활용할 곳은 따로 있어 보입니다 Edit: prompt_what Source: 모두의 "
+    },
+    {
+     "timestamp": "2026-12-15T06:02:30+0000",
+     "url": "https://www.instagram.com/reel/Dg9Vnvph98a/",
+     "type": "VIDEO",
+     "likes": 31,
+     "comments": 19,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "줄거리 한 줄만 보냈는데, 사람 손 없이 크리스마스 K 드라마가 나왔습니다 🎄 드리미나 캔버스를 클로드와 이어 주는 MCP & CLI를 켜 두고 줄거리만 보냈더니 인물과 장소 이미지부터 캔버스 배치, 드라마 한 편까지 알아서 만들어 줬어요. 드리미나엔 나노 바나나 3와 HappyWan, PixVerse V7까지 한곳에 모여 있어서 나노 바나나 3로 여러 스타일을 시도해 보고 가장 마음에 드는 그림을 HappyWan 영상으로 만들면 되는데, 720p 기준 1초에 0.048달러입니다. 지금 전용 링"
+    },
+    {
+     "timestamp": "2026-12-15T04:53:43+0000",
+     "url": "https://www.instagram.com/p/Dg9N0Ujkaty/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 382,
+     "comments": 238,
+     "multiple": 1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "휴대폰 홈 화면에 띄울 위젯, 이제 클로드가 대신 만들어 줍니다 📱 앤트로픽이 한국 시간 12월 15일 클로드 앱에 위젯 기능을 공개했는데 위젯은 날씨나 달력처럼 첫 화면에 붙여 두는 작은 창이라 원하는 내용과 모양을 설명하면 클로드가 아이폰·안드로이드용으로 만들어 줍니다. 공식 영상 속 회의 위젯은 24분 뒤 시작할 회의와 입장 버튼까지 보여 주고 한 유튜버는 공개 당일 구독자 수와 10만 명까지 남은 거리를 막대로 띄웠어요. 지금은 프로 이상 개인 유료 요금제에서 이용할 수 있고 고치고 싶은"
+    }
+   ]
+  },
+  {
+   "username": "ai_freaks.kr",
+   "followers": 139706,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 600,
+    "median_comments": 42
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-17T02:03:48+0000",
+     "url": "https://www.instagram.com/p/DhCD9kzE_Ly/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 50,
+     "comments": 4,
+     "multiple": 0.1,
+     "multiple_basis": "likes+comments",
+     "caption_start": "“불타 사라진 런던 수정궁, AI가 다시 세우다” 🏛️ 오픈 AI가 새로운 모델 GPT-6.3 아스트라를 공개했어요. 공개 직후부터 X에 놀라운 활용 사례가 쏟아지고 있는데요. 영상 속 움직임과 소리를 직접 알아듣는게 핵심이고, 한 작업을 최대 24시간 지속하고 스스로 고쳐가며 끝낼 수도 있죠. 참고 사진과 자료만으로 실제 같은 3D 공간을 만든 게 바이럴되고 있어요. 사라진 수정궁은 블렌더로, 〈슬램덩크〉 건널목은 약 30분 만에 브라우저 속 3D로 되살아났죠. 영상을 보는 눈도 남다른데요. "
+    },
+    {
+     "timestamp": "2026-12-16T11:59:08+0000",
+     "url": "https://www.instagram.com/reel/DhAjJZDMSmI/",
+     "type": "VIDEO",
+     "likes": null,
+     "comments": 12,
+     "multiple": 0.3,
+     "multiple_basis": "comments",
+     "caption_start": "“힉스필드에 Kling 4.5가 나왔어요” 🎬 같은 장면을 Kling 4.5와 Seedance 2.5, 두 모델로 각각 만들어 비교해 봤어요. 6초·1080p 기준으로 Kling 4.5 Preview는 할인 전 46.5크레딧, Seedance 2.5는 일반 화면 표기 96크레딧이에요. Kling 4.5는 영상을 최대 45초까지 만들 수 있고, 여러 장면을 한 영상에 담을 수 있으며 사운드도 함께 생성할 수 있어요. ‘나노바나나 3’로 첫 원화를 만들고, 클링 4.5에 시작과 끝 프레임을 넣는 과"
+    },
+    {
+     "timestamp": "2026-12-16T08:45:53+0000",
+     "url": "https://www.instagram.com/p/DhANLnZmn_X/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 874,
+     "comments": 504,
+     "multiple": 2.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "“검색 말고 이제 맡긴다, 네이버 AI 비서 버드” 🐦 네이버가 개인형 AI 에이전트 앱 ‘버드‘를 출시했어요. 정보를 찾아주는 데서 끝나지 않고, 예약과 구매까지 대신 처리해주는 AI 비서예요. 핵심은 네이버 서비스와의 연결이에요. 쇼핑·예약·지도·캘린더·메일을 자체 API로 묶어서, 앱을 오가지 않고 대화창 하나에서 일이 끝나요. 네이버 측정 기준, 최저가 비교나 객실 조회는 다른 에이전트보다 최대 8배 빨랐다고 해요. 쓸수록 취향과 생활 패턴을 익혀서, 미용실 예약 시기처럼 필요한 일을 먼"
+    },
+    {
+     "timestamp": "2026-12-16T02:19:17+0000",
+     "url": "https://www.instagram.com/reel/Dg_gZmVTncI/",
+     "type": "VIDEO",
+     "likes": 1574,
+     "comments": 47,
+     "multiple": 2.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "“파쇄기에 갈아버린 문서, 20분 만에 복원” 😨 지난주 공개된 오픈AI의 새 모델 ‘GPT-6.3 Astra’가 파쇄된 문서를 복원하는 영상이 X에서 조회수 800만 회를 넘겼어요. 영상을 올린 사람은 오픈AI 로보틱스 출신 개발자 thijs예요. 방법은 의외로 단순했어요. 문서 4장을 가로세로로 잘게 자르는 ‘십자형 파쇄기‘에 넣고, 조각들을 위에서 한 번 스캔해 Astra에 넘긴 게 전부였거든요. 문서 내용은 물론 몇 장인지도 알려주지 않았다고 해요. 결과는 20분 만에 4장 모두 완벽 복"
+    },
+    {
+     "timestamp": "2026-12-15T09:43:48+0000",
+     "url": "https://www.instagram.com/p/Dg9vA5vkyGC/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 306,
+     "comments": 56,
+     "multiple": 0.6,
+     "multiple_basis": "likes+comments",
+     "caption_start": "“첫날부터 시끄러운 ‘모두의 AI’, 대체 무슨 일이?” 🤔 전 국민이 무료로 쓰는 ‘모두의 AI’가 12월 15일 출시됐어요. SKT ‘에이닷올‘, 카카오 ‘톡톡박사‘, KT ‘이음큐브’ 세 서비스예요. 그런데 첫날 반응이 심상치 않아요. 접속이 몰리면서 답변 오류와 검색 제한이 이어졌고, AI에게 대신 전화를 맡겼더니 연결까지 15분이 걸렸다는 후기도 나왔거든요. 성능을 두고도 말이 엇갈렸어요. 정부는 ‘해외 유료 AI의 90% 이상‘이라고 했지만, 3사는 자체 평가 결과 ‘챗GPT 무료판의"
+    }
+   ]
+  },
+  {
+   "username": "ai.brief.kr",
+   "followers": 31788,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 36,
+    "median_comments": 1
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-16T10:19:39+0000",
+     "url": "https://www.instagram.com/p/DhAX6aLAQ3p/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 111,
+     "comments": 6,
+     "multiple": 3.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "피클 막고 2주, 네이버가 직접 비서를 냈어요 🐦 상위 1%를 위한 가장 빠른 AI 테크 브리핑입니다. AI 에이전트에게 예약이나 결제를 맡겨보신 분이라면, 지난 2일 오후 피클에서 네이버 로그인이 갑자기 막혀서 당황하셨을 거예요. 그리고 12월 16일, 네이버가 직접 만든 AI 비서 ‘버드’가 나왔어요. 쇼핑, 예약, 지도, 캘린더가 네이버 API로 바로 연결되는 AI 얼리버드예요. “우리 약속 금요일로 옮겨줘“라고 하면 둘 다 되는 시간을 찾아 식당 예약까지 바꿔주고, “가습기 싼 순서대로 "
+    },
+    {
+     "timestamp": "2026-12-15T10:02:12+0000",
+     "url": "https://www.instagram.com/p/Dg9xHqMgZmv/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 23,
+     "comments": 2,
+     "multiple": 0.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "🔥 발빠른 AI 시장, 따라가다 지치셨죠? 이번주 핵심 소식 8개를 저희가 다 모았어요 상위 1%를 위한 가장 빠른 AI 테크 브리핑입니다. 12월 둘째 주, 또 한 주가 정신없이 지나갔습니다. OpenAI는 GPT-6.3을 내놓자마자 하루 만에 3D 게임에 일본 전철역까지 만들어졌고, 메타는 뇌 신호만으로 본 영상을 복원했어요. 또 MS는 “AI끼리 사람이 모르는 말을 한다“며 경고하고 나섰죠. 절대 놓치면 안 되는 뉴스 8개만 추렸습니다. 👇 카드뉴스 넘기면서 뉴스 확인해보세요! 💡 AI"
+    },
+    {
+     "timestamp": "2026-12-15T05:59:38+0000",
+     "url": "https://www.instagram.com/reel/Dg9VNqQhsP2/",
+     "type": "VIDEO",
+     "likes": 9,
+     "comments": 1,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "구글이 진짜 비서 하나 붙여줬습니다. 이름은 ‘제미나이 에이전트’. 한국 포함 딱 4개국에 먼저 풀린 무료 AI 비서입니다. 아침마다 메일, 일정 확인하느라 정신없으셨죠? 🙋‍♀️ 이제 눈 뜨면 AI가 할 일부터 정리해서 알려줍니다. 놓친 신청서가 있다? 먼저 알려줍니다. “답장해줘” 하면 메일까지 알아서 챙깁니다. 일정이 한가하면 근처 공연을 찾아주고, 포스터 만들기부터 메일 발송, 알림 설정, 참석자 명단까지 대화 하나로 끝냅니다. 가장 중요한 사실은 이 모든 기능이 무료입니다! 아직 구글 "
+    }
+   ]
+  },
+  {
+   "username": "ai.ainow",
+   "followers": 80946,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 275,
+    "median_comments": 194
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-16T13:44:57+0000",
+     "url": "https://www.instagram.com/p/DhAvaBOnXJE/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 51,
+     "comments": 196,
+     "multiple": 0.9,
+     "multiple_basis": "likes+comments",
+     "caption_start": "📝카피·광고·SEO·가격까지, 마케팅 업무를 스킬로 통째로 넣는 저장소예요. 1. marketingskills → 마케팅 업무별 스킬 53개 묶음 한 줄 명령으로 클로드 코드에 전부 깔려요 2. product-marketing → 모든 스킬이 먼저 읽는 제품 설명 파일 제품·고객·차별점은 한 번만 적어요 3. marketing-psychology → 사고모델 72개를 6개 분류로 정리 가격표·상세페이지에 쓸 심리를 짚어 줘요 클로드 웹은 스킬별 ZIP 파일을 내려받아 올리는 방식이에요. 💬 아"
+    },
+    {
+     "timestamp": "2026-12-16T02:33:45+0000",
+     "url": "https://www.instagram.com/reel/Dg_h_ipP84s/",
+     "type": "VIDEO",
+     "likes": 35,
+     "comments": 45,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "📺이런 AI 드라마 영상 만드는 방법 이제 드리미나만 쓰면 돼요. 드리미나 마케팅 스튜디오에 들어가면 다양한 템플릿이 있어요. 여기서 선택해서 제작할 수 있고, 아니면 설정에서 플러그인 및 CLI를 선택하세요. 그리고 복사한 링크를 클로드코드에 불러와서 붙여넣기 하고 설치가 끝나면 이런 영상을 클로드와 대화하며 쉽게 만들 수 있어요. 이제 영상을 만들다 어디서부터 어떻게해야 될지 모르시는 분들은 꼭 드리미나 CLI를 활용해보세요! 💬 댓글에 ’드리미나‘ 남겨 주시면 바로 사용 가능한 링크와 왕"
+    },
+    {
+     "timestamp": "2026-12-15T10:15:55+0000",
+     "url": "https://www.instagram.com/p/Dg9ysN4Hbwp/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 71,
+     "comments": 125,
+     "multiple": 0.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "⌨️검색하고, 클릭하고, 입력하는 일까지 AI한테 넘길 수 있어요. 1. Browser Use → AI가 진짜 브라우저를 조작하는 오픈소스 운전면허 시험 예약까지 해낸 공식 데모가 있어요 2. browser-use CLI → 설치 문장 하나를 클로드 코드에 붙여 넣기 설치부터 내 브라우저 연결까지 알아서 해요 3. sensitive_data → 비밀번호를 정한 사이트에서만 입력 기록·결과엔 가린 값만 남아요(완벽한 차단은 아니에요) 파이썬 라이브러리는 무료(MIT)지만, 모델 사용료와 클라우드 브"
+    }
+   ]
+  },
+  {
+   "username": "mktg.with.ai",
+   "followers": 13508,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 37,
+    "median_comments": 3
+   },
+   "posts": [
+    {
+     "timestamp": "2026-12-15T09:06:20+0000",
+     "url": "https://www.instagram.com/p/Dg9qmGqFspP/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 11,
+     "comments": 0,
+     "multiple": 0.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "열심히 만든 정보 영상인데 조회수가 그대로라면, 정보가 아니라 포맷을 바꿔볼 때일지도 몰라요 🎥 유튜브 교육 채널 씽크미디어의 창업자 션 캐널은 \"사람들이 방법을 챗GPT에게 묻는 시대라, 방법만 알려주는 영상은 낡았다\"고 말해요. 대신 내가 해본 경험(How I), 고객·다른 사람의 사례(How they), 직접 해본 실험(I tried)으로 같은 주제를 다시 짜라고 제안합니다. 실제로 한 코칭 고객은 '사이드 프로젝트 8개 해봤다' 영상 하나로 6일 만에 평소의 10배 조회와 상담 예약 8건"
+    }
+   ]
+  },
+  {
+   "username": "ddalkkak.mag",
+   "followers": 746,
+   "ok": true,
+   "baseline": {
+    "posts": 25,
+    "median_engagement": 17,
+    "median_comments": 2
+   },
+   "posts": []
+  }
+ ]
+}

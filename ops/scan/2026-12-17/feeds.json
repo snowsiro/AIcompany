@@ -1,0 +1,812 @@
+{
+ "fetched_at": "2026-12-17T04:51:07.122Z",
+ "hours": 36,
+ "sources": [
+  {
+   "group": "global",
+   "source": "Reuters (Technology)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "global",
+   "source": "The Verge (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "You can talk to Muse on Meta’s AI smart glasses now",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+     "published": "2026-12-16T13:30:00-05:00"
+    },
+    {
+     "title": "Google scraps plan to force schools to allow AI summaries to use search",
+     "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+     "published": "2026-12-16T13:20:59-05:00"
+    },
+    {
+     "title": "OpenAI thinks AI agents need to get simpler",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+     "published": "2026-12-16T11:33:19-05:00"
+    },
+    {
+     "title": "Photoshop and Lightroom will let you disable generative AI",
+     "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+     "published": "2026-12-16T10:45:27-05:00"
+    },
+    {
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "published": "2026-12-16T08:13:06-05:00"
+    },
+    {
+     "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+     "published": "2026-12-16T08:00:00-05:00"
+    },
+    {
+     "title": "AI shopping is glitchy, messy, and maybe great for business",
+     "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+     "published": "2026-12-16T07:00:00-05:00"
+    },
+    {
+     "title": "Gemini’s computer use is now free on Mac",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+     "published": "2026-12-15T16:45:14-05:00"
+    },
+    {
+     "title": "The New York Times reaches AI licensing deal with Google",
+     "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "published": "2026-12-15T16:09:49-05:00"
+    },
+    {
+     "title": "AI is getting smarter — and better at hiding what it’s up to",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+     "published": "2026-12-15T14:00:00-05:00"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "TechCrunch (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+     "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "published": "Thu, 17 Dec 2026 01:09:22 +0000"
+    },
+    {
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "published": "Thu, 17 Dec 2026 00:21:58 +0000"
+    },
+    {
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "published": "Wed, 16 Dec 2026 22:01:11 +0000"
+    },
+    {
+     "title": "State AGs say they don’t need new laws to rein in frontier AI",
+     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+     "published": "Wed, 16 Dec 2026 20:48:54 +0000"
+    },
+    {
+     "title": "The unfolding Jensen Huang scandal: a timeline",
+     "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "published": "Wed, 16 Dec 2026 20:40:00 +0000"
+    },
+    {
+     "title": "Muse arrives on Meta AI glasses in the US",
+     "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+     "published": "Wed, 16 Dec 2026 20:38:07 +0000"
+    },
+    {
+     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+     "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+     "published": "Wed, 16 Dec 2026 19:13:34 +0000"
+    },
+    {
+     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+     "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+     "published": "Wed, 16 Dec 2026 18:00:00 +0000"
+    },
+    {
+     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "published": "Wed, 16 Dec 2026 17:39:53 +0000"
+    },
+    {
+     "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+     "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+     "published": "Wed, 16 Dec 2026 15:54:58 +0000"
+    },
+    {
+     "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+     "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+     "published": "Wed, 16 Dec 2026 15:34:04 +0000"
+    },
+    {
+     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+     "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+     "published": "Wed, 16 Dec 2026 14:00:00 +0000"
+    },
+    {
+     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+     "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+     "published": "Wed, 16 Dec 2026 03:42:00 +0000"
+    },
+    {
+     "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+     "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+     "published": "Tue, 15 Dec 2026 23:48:41 +0000"
+    },
+    {
+     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "published": "Tue, 15 Dec 2026 23:35:00 +0000"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "Ars Technica (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+     "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+     "published": "Wed, 16 Dec 2026 18:47:34 +0000"
+    },
+    {
+     "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+     "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+     "published": "Wed, 16 Dec 2026 17:49:10 +0000"
+    },
+    {
+     "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+     "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+     "published": "Wed, 16 Dec 2026 12:15:53 +0000"
+    },
+    {
+     "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+     "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+     "published": "Tue, 15 Dec 2026 18:49:20 +0000"
+    },
+    {
+     "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+     "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+     "published": "Tue, 15 Dec 2026 18:00:31 +0000"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "MIT Technology Review (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Bots have taken over the internet. The data confirms it",
+     "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+     "published": "Wed, 16 Dec 2026 14:00:00 +0000"
+    },
+    {
+     "title": "Modernizing enterprise infrastructure for AI",
+     "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+     "published": "Wed, 16 Dec 2026 13:30:00 +0000"
+    },
+    {
+     "title": "Making data security an advantage in the AI era",
+     "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+     "published": "Wed, 16 Dec 2026 13:00:00 +0000"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "VentureBeat (AI)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "rss: HTTP 429",
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "global",
+   "source": "Nikkei Asia (Technology)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "global",
+   "source": "South China Morning Post (Tech)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Sifted",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires",
+     "link": "https://sifted.eu/articles/the-2027-burn-list/",
+     "published": "Wed, 16 Dec 2026 10:40:07 GMT"
+    },
+    {
+     "title": "The DeepMind ethos reshaping London's tech scene",
+     "link": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
+     "published": "Wed, 16 Dec 2026 05:00:37 GMT"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Euractiv (Tech)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "rss: HTTP 403",
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Politico Europe (Technology)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "US trade chief dismisses UK leadership on AI at G20",
+     "link": "https://www.politico.eu/article/us-trade-chief-rejects-uk-ai-leadership-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "published": "Tue, 15 Dec 2026 18:52:31 +0000"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Tech.eu",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "MemStera raises €2.5M to tackle AI’s memory bottleneck with photonic memory",
+     "link": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+     "published": "Wed, 16 Dec 2026 12:30:00 +0000"
+    },
+    {
+     "title": "AI Clearing lands $32M Series B after near-sevenfold US revenue growth",
+     "link": "https://tech.eu/2026/12/16/ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth/",
+     "published": "Wed, 16 Dec 2026 11:30:26 +0000"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "The Next Web",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Gemini Notebook’s new audio summaries add music, sound effects and accents",
+     "link": "https://thenextweb.com/news/google-gemini-notebook-immersive-audio-overviews-beta",
+     "published": "Wed, 16 Dec 2026 20:27:16 +0000"
+    },
+    {
+     "title": "Google limits its Gemini Titanium hacking model to vetted defenders",
+     "link": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+     "published": "Wed, 16 Dec 2026 18:15:17 +0000"
+    },
+    {
+     "title": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
+     "link": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting",
+     "published": "Wed, 16 Dec 2026 18:09:02 +0000"
+    },
+    {
+     "title": "QMill CEO says AI could bring Q-day sooner as the start-up enters the UK",
+     "link": "https://thenextweb.com/news/qmill-uk-london-fabriq-iqm-quantum-hannu-kauppinen",
+     "published": "Wed, 16 Dec 2026 18:08:56 +0000"
+    },
+    {
+     "title": "Anthropic launches Sign in with Claude, but it won’t share your plan",
+     "link": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
+     "published": "Wed, 16 Dec 2026 17:59:39 +0000"
+    },
+    {
+     "title": "Google to pay $1B and let schools turn off AI search in FTC deal",
+     "link": "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini",
+     "published": "Wed, 16 Dec 2026 17:44:06 +0000"
+    },
+    {
+     "title": "Ramp raises $3B at $78B as it opens up its in-house AI tools",
+     "link": "https://thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools",
+     "published": "Wed, 16 Dec 2026 17:31:01 +0000"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "heise online (German)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt",
+     "link": "https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-17T05:04:00+01:00"
+    },
+    {
+     "title": "Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
+     "link": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T22:35:00+01:00"
+    },
+    {
+     "title": "Angst vor KI-Katastrophen: Vier US-Bundesstaaten verklagen KI-Konzerne",
+     "link": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T18:30:00+01:00"
+    },
+    {
+     "title": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
+     "link": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T17:13:00+01:00"
+    },
+    {
+     "title": "Bosgame M5 im Test: Potenter Mini-PC für lokale KI mit 128 GB RAM für 3000 Euro",
+     "link": "https://www.heise.de/bestenlisten/testbericht/bosgame-m5-im-test-potenter-mini-pc-fuer-lokale-ki-mit-128-gb-ram-fuer-3000-euro/m4szpdc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T16:00:00+01:00"
+    },
+    {
+     "title": "KI-Desaster: Prepper rüsten sich für Ausfälle",
+     "link": "https://www.heise.de/news/KI-Desaster-Prepper-ruesten-sich-fuer-Ausfaelle-11560059.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T15:57:00+01:00"
+    },
+    {
+     "title": "KI-Update kompakt: Gesundheits-KI, Skydive, College-Abschluss, Bücher für KI",
+     "link": "https://www.heise.de/news/KI-Update-kompakt-Gesundheits-KI-Skydive-College-Abschluss-Buecher-fuer-KI-11561918.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T15:00:00+01:00"
+    },
+    {
+     "title": "Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt",
+     "link": "https://www.heise.de/news/Sicherheitsexperte-knackt-Kopierschutz-mit-KI-Hilfe-HDCP-2-x-entschluesselt-11563248.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T14:38:00+01:00"
+    },
+    {
+     "title": "heise-Angebot: iX-Workshop: Security Assessments mit lokaler KI durchführen",
+     "link": "https://www.heise.de/news/iX-Workshop-Security-Assessments-mit-lokaler-KI-durchfuehren-11546903.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T14:00:00+01:00"
+    },
+    {
+     "title": "KI und Urheberrecht: New York Times schließt Abkommen mit Google",
+     "link": "https://www.heise.de/news/KI-und-Urheberrecht-New-York-Times-schliesst-Abkommen-mit-Google-11563062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T12:14:00+01:00"
+    },
+    {
+     "title": "AI-Hulud: Dieser neuartige Virus zielt auf KI-Coding-Agenten",
+     "link": "https://www.heise.de/news/AI-Hulud-Dieser-neuartige-Virus-zielt-auf-KI-Coding-Agenten-11563000.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T12:04:00+01:00"
+    },
+    {
+     "title": "Adobe bereitet Händlerwebseiten auf KI-Einkäufe vor",
+     "link": "https://www.heise.de/news/Adobe-bereitet-Haendlerwebseiten-auf-KI-Einkaeufe-vor-11562811.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T12:00:00+01:00"
+    },
+    {
+     "title": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
+     "link": "https://www.heise.de/news/Jetzt-erhaeltlich-Das-neue-c-t-Sonderheft-Lokale-KI-11560228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T12:00:00+01:00"
+    },
+    {
+     "title": "Versuch: Kein KI-Modell kann vereinfachte Universen komplett beschreiben",
+     "link": "https://www.heise.de/news/Princeton-laesst-16-KIs-erfundene-Universen-erforschen-die-meisten-versagen-11562488.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T10:47:00+01:00"
+    },
+    {
+     "title": "Lyria 4: Google baut seine Musik-KI zum Studioassistenten aus",
+     "link": "https://www.heise.de/news/Lyria-4-Google-will-KI-Musik-so-flexibel-machen-wie-KI-Bilder-11562654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-16T10:37:00+01:00"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Der Standard (Web, Austria, German)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Skydive: Neue ChatGPT-Funktion soll die Computernutzung von Grund auf revolutionieren",
+     "link": "https://www.derstandard.at/story/3000000354488/skydive-neue-chatgpt-funktion-soll-die-computernutzung-von-grund-auf-revolutionieren?ref=rss",
+     "published": "Wed, 16 Dec 2026 11:07:00 Z"
+    },
+    {
+     "title": "Staatsschutz wurde Ziel von KI-generierten Angriffen",
+     "link": "https://www.derstandard.at/story/3000000354618/staatsschutz-wuki-generierten-angriffen-betroffen?ref=rss",
+     "published": "Wed, 16 Dec 2026 15:04:54 Z"
+    },
+    {
+     "title": "Danke, KI: Russisches Weltuntergangsradio ist in Wahrheit eine Anwesenheitsliste",
+     "link": "https://www.derstandard.at/story/3000000354206/danke-ki-russisches-weltuntergangsradio-ist-in-wahrheit-eine-anwesenheitsliste?ref=rss",
+     "published": "Wed, 16 Dec 2026 04:00:00 Z"
+    },
+    {
+     "title": "Nvidia-Skandal: Nach Kalifornien ermittelt auch New York",
+     "link": "https://www.derstandard.at/story/3000000354657/nvidia-skandal-nach-kalifornien-ermittelt-auch-new-york?ref=rss",
+     "published": "Wed, 16 Dec 2026 20:19:25 Z"
+    },
+    {
+     "title": "Wanderer müssen gerettet werden, weil sie sich auf ChatGPT und Co verlassen",
+     "link": "https://www.derstandard.at/story/3000000354247/wanderer-muessen-gerettet-werden-weil-sie-sich-auf-chatgpt-und-co-verlassen?ref=rss",
+     "published": "Wed, 16 Dec 2026 08:00:00 Z"
+    },
+    {
+     "title": "Anthropic-CEO Amodei versteht, dass wir KI-Modelle nicht verstehen",
+     "link": "https://www.derstandard.at/story/3000000354236/anthropic-ceo-amodei-versteht-dass-wir-ki-modelle-nicht-verstehen?ref=rss",
+     "published": "Tue, 15 Dec 2026 19:00:00 Z"
+    },
+    {
+     "title": "KI bekommt in Österreich behördliche Aufsicht",
+     "link": "https://www.derstandard.at/story/3000000354567/ki-bekommt-in-oesterreich-behoerdliche-aufsicht?ref=rss",
+     "published": "Wed, 16 Dec 2026 12:26:50 Z"
+    },
+    {
+     "title": "Europäer wollen nationale KI, fürchten aber hohe Kosten und Kürzungen",
+     "link": "https://www.derstandard.at/story/3000000354457/europaeer-wollen-nationale-ki-fuerchten-aber-hohe-kosten-und-kuerzungen?ref=rss",
+     "published": "Wed, 16 Dec 2026 06:44:07 Z"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "European Commission (digital policy news)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "OpenAI",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "How Deutsche Telekom turns conversation into connection",
+     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+     "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+    },
+    {
+     "title": "How Brex is testing Daybreak to speed up security reviews",
+     "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+     "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+    },
+    {
+     "title": "Dynamic Weird Machine Programming",
+     "link": "https://openai.com/index/dynamic-weird-machine-programming",
+     "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+     "title": "The judgement bubble",
+     "link": "https://openai.com/index/the-judgement-bubble",
+     "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    }
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Anthropic",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Google DeepMind",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+     "published": "Wed, 16 Dec 2026 20:03:38 +0000"
+    },
+    {
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "published": "Wed, 16 Dec 2026 16:00:35 +0000"
+    },
+    {
+     "title": "Lyria 4: Evolving music generation into co-production",
+     "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+     "published": "Tue, 15 Dec 2026 18:01:30 +0000"
+    },
+    {
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+     "published": "Tue, 15 Dec 2026 17:53:30 +0000"
+    }
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Google (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "published": "Wed, 16 Dec 2026 16:00:00 +0000"
+    },
+    {
+     "title": "A more helpful creative agent in Google Flow",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+     "published": "Tue, 15 Dec 2026 18:00:00 +0000"
+    },
+    {
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+     "published": "Tue, 15 Dec 2026 17:30:00 +0000"
+    }
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Meta AI",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Microsoft",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Nvidia",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Mistral AI",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "DeepL",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "The Korea Times",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "Korea JoongAng Daily",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "The Korea Herald",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "Yonhap News (English)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Seoul stocks up late Thurs. morning on AI trade optimism",
+     "link": "https://en.yna.co.kr/view/AEN20261217004300320",
+     "published": "Thu, 17 Dec 2026 11:30:11 +0900"
+    },
+    {
+     "title": "(LEAD) Seoul stocks open sharply higher on revived hopes for AI trade",
+     "link": "https://en.yna.co.kr/view/AEN20261217001751320",
+     "published": "Thu, 17 Dec 2026 09:29:24 +0900"
+    },
+    {
+     "title": "Seoul stocks open sharply higher on revived hopes for AI trade",
+     "link": "https://en.yna.co.kr/view/AEN20261217001700320",
+     "published": "Thu, 17 Dec 2026 09:03:01 +0900"
+    },
+    {
+     "title": "(URGENT) Seoul stocks open sharply higher on revived hopes for AI trade",
+     "link": "https://en.yna.co.kr/view/AEN20261217001600320",
+     "published": "Thu, 17 Dec 2026 09:01:16 +0900"
+    },
+    {
+     "title": "Daily active users of AI agent Pickle surpasses 1.5 mln in S. Korea: data",
+     "link": "https://en.yna.co.kr/view/AEN20261216008900320",
+     "published": "Wed, 16 Dec 2026 16:36:54 +0900"
+    },
+    {
+     "title": "Gov't mulling integrating its free AI services with U.S. AI agent Pickle: science minister",
+     "link": "https://en.yna.co.kr/view/AEN20261216008400320",
+     "published": "Wed, 16 Dec 2026 15:52:55 +0900"
+    },
+    {
+     "title": "Global mobility company MVL launches AI agent-based taxi-hailing service in S. Korea",
+     "link": "https://en.yna.co.kr/view/AEN20261216007100320",
+     "published": "Wed, 16 Dec 2026 15:22:36 +0900"
+    },
+    {
+     "title": "S. Korean portal giant Naver launches AI agent Bird",
+     "link": "https://en.yna.co.kr/view/AEN20261216003900320",
+     "published": "Wed, 16 Dec 2026 10:11:13 +0900"
+    }
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "AI타임스",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "메타, AI 안경에 에이전트 '뮤즈' 탑재...음성으로 작업까지 수행",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218553",
+     "published": "2026-12-17 13:48:28"
+    },
+    {
+     "title": "구글, 아동 개인정보 문제로 1.3조 합의...학교에 AI 검색 선택권",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218542",
+     "published": "2026-12-17 13:40:58"
+    },
+    {
+     "title": "\"군은 통제·민간은 운영”…네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218556",
+     "published": "2026-12-17 13:34:39"
+    },
+    {
+     "title": "엔비디아 칩만 쓰겠다더니...스페이스X도 자체 AI 칩 개발 나서",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218547",
+     "published": "2026-12-17 13:32:35"
+    },
+    {
+     "title": "\"AI는 싸졌는데 기업 비용은 왜 늘까\"...노타, ‘2027 추론 경제 리포트’ 발간",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218552",
+     "published": "2026-12-17 13:24:38"
+    },
+    {
+     "title": "대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218554",
+     "published": "2026-12-17 13:21:28"
+    },
+    {
+     "title": "미국 4개 주, 미·중 AI 기업 제소...\"안전성 확인까지 개발 중단해야\"",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218541",
+     "published": "2026-12-17 13:02:13"
+    },
+    {
+     "title": "크라우드웍스, 'AI 가전 데이터 플랫폼' 정부 과제 수주",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218546",
+     "published": "2026-12-17 12:44:37"
+    },
+    {
+     "title": "브릴스, 카타르서 피지컬 AI 공급…에너지엑스와 AI 팩토리 협력",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218550",
+     "published": "2026-12-17 12:42:39"
+    },
+    {
+     "title": "오픈AI \"AI로 공격자보다 먼저 취약점 찾아야\"…국내 보안 인재 1000명 양성",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218543",
+     "published": "2026-12-17 12:40:33"
+    },
+    {
+     "title": "오픈AI, 내년 봄 상장 추진...은행들은 추가 대출에 난색",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218539",
+     "published": "2026-12-17 11:17:51"
+    },
+    {
+     "title": "공무원이 직접 만든 AI 프로그램 60종…전남광주, 행정 AX 본격화",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218531",
+     "published": "2026-12-17 11:05:48"
+    },
+    {
+     "title": "김치 발효부터 대중교통까지…전남광주, 생활 AI 실증과제 공모",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218528",
+     "published": "2026-12-17 09:40:00"
+    },
+    {
+     "title": "[AI리더의 서가] AI 시대에 개발자가 알아야 할 인프라 구성 배포 with 클로드 코드",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218282",
+     "published": "2026-12-17 09:00:00"
+    },
+    {
+     "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218503",
+     "published": "2026-12-16 18:02:12"
+    }
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "전자신문 (etnews)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "디지털타임스",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "ZDNet Korea",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  }
+ ]
+}
