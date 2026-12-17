@@ -2,7 +2,7 @@
   "id": "2026-12-17-openai-korea-cyber",
   "date": "2026-12-17",
   "category": "INDUSTRY",
-  "status": "ready",
+  "status": "published",
   "korean_refs": [],
   "cover": {
     "tag": "KOREA AI · INDUSTRY",
@@ -128,5 +128,9 @@
     "#AINews"
   ],
   "threads_caption": "OpenAI says it will train 1,000 AI cybersecurity professionals in Korea by next year.\n\nIts survey: 96% of 106 Korean security experts call defensive AI urgent, only 26% use it.\n\nSource: AI Times, \"OpenAI: \"We must find vulnerabilities with AI before attackers do\"... training 1,000 security professionals in Korea\" (in Korean). #OpenAI",
-  "notes": "Single-source risk: every fact is from one Korean outlet (AI Times); OpenAI original not read. Survey, the 'attackers faster' claim and the results are OpenAI's own and attributed so. Flags: (1) article gives no definition of Daybreak (Blue/Red), so called 'its Daybreak security tools' and Blue/Red left out; (2) Astra and Skydive named only as OpenAI's recent models, no specs; (3) Japan's NCO shown only as 'National Cyber Directorate'; (4) no cost, partners, curriculum, certification, trainee selection or date beyond 'by next year'; (5) no claim that OpenAI's tools beat rivals. Slide 3 and slide 5 attribute results and say details are undecided. Evening editor: Google's Titanium cyber model (TechCrunch, 12-16) is the same theme. Tag changed from the brief's SECURITY to INDUSTRY because lint only allows POLICY, INDUSTRY, ECONOMY, TOOLS, RESEARCH, STARTUPS. Image generation not attempted; image_url empty so the template background renders."
+  "notes": "Single-source risk: every fact is from one Korean outlet (AI Times); OpenAI original not read. Survey, the 'attackers faster' claim and the results are OpenAI's own and attributed so. Flags: (1) article gives no definition of Daybreak (Blue/Red), so called 'its Daybreak security tools' and Blue/Red left out; (2) Astra and Skydive named only as OpenAI's recent models, no specs; (3) Japan's NCO shown only as 'National Cyber Directorate'; (4) no cost, partners, curriculum, certification, trainee selection or date beyond 'by next year'; (5) no claim that OpenAI's tools beat rivals. Slide 3 and slide 5 attribute results and say details are undecided. Evening editor: Google's Titanium cyber model (TechCrunch, 12-16) is the same theme. Tag changed from the brief's SECURITY to INDUSTRY because lint only allows POLICY, INDUSTRY, ECONOMY, TOOLS, RESEARCH, STARTUPS. Image generation not attempted; image_url empty so the template background renders.",
+  "published_id": "17975302031962490",
+  "permalink": "https://www.instagram.com/p/DhDO_7_B0Ja/",
+  "threads_id": "18083171555729284",
+  "threads_permalink": "https://www.threads.com/@ai.news.company/post/DhDPDyQmz_h"
 }
