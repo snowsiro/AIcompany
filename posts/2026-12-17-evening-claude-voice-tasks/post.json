@@ -1,0 +1,146 @@
+{
+  "id": "2026-12-17-evening-claude-voice-tasks",
+  "date": "2026-12-17",
+  "category": "TOOLS",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "US AI · TOOLS",
+    "headline": [
+      "KEEP TALKING.",
+      "CLAUDE **WORKS**"
+    ],
+    "hook_options": [
+      [
+        "KEEP TALKING.",
+        "CLAUDE **WORKS**"
+      ],
+      [
+        "CLAUDE NOW TAKES",
+        "**ORDERS** BY VOICE"
+      ],
+      [
+        "DICTATE IN 60",
+        "**LANGUAGES**"
+      ]
+    ],
+    "hook_types": [
+      "reader-impact",
+      "claim",
+      "number"
+    ],
+    "hook_type": "reader-impact",
+    "hook_pick_reason": "The reader-impact hook answers 'what can I do now': give Claude a task by voice and keep talking while it works. Slide 2 delivers exactly that, and slide 3 adds the plans it covers. The claim option says the same with less on-screen payoff. The number hook is accurate (60 dictation languages) but dictation is only one of four features. A rivalry hook was skipped because the article gives only one sentence on OpenAI and Google.",
+    "image_prompt": "Cinematic scene of glowing golden sound waves flowing from the left and folding into floating translucent sheets, slides and spreadsheet grids that assemble in a dark studio space, soft volumetric haze, shallow depth of field, deep indigo and warm amber light. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "What's new",
+      "title": "Claude's voice mode can now do tasks",
+      "body": [
+        "Claude's voice mode was **largely for conversations**. Anthropic now lets you ask it to make a presentation, write a document or update a spreadsheet."
+      ]
+    },
+    {
+      "kicker": "The big change",
+      "title": "You keep talking while it works",
+      "body": [
+        "Users can **keep talking** while Claude works on the request. Task triggers work on the Pro, Max, Ultra and Team plans."
+      ]
+    },
+    {
+      "kicker": "Dictation",
+      "title": "Dictate, then refine with Quick Write",
+      "body": [
+        "Dictation in the Claude app works on **Free, Pro, Max and Ultra** plans. Quick Write drafts a message from a spoken command, then you ask Claude to change the style or make it shorter."
+      ]
+    },
+    {
+      "kicker": "Languages",
+      "title": "60 languages to dictate in",
+      "body": [
+        "Anthropic says you can dictate in **60 languages** and talk in voice mode in **50**. Live Translate, where two people go back and forth on one phone, is in beta for Pro, Max and Ultra on Android and iOS."
+      ]
+    },
+    {
+      "kicker": "Privacy",
+      "title": "What Anthropic says about your voice",
+      "body": [
+        "Anthropic says Claude **doesn't take screenshots** for this feature and asks permission to view on-screen text, unless you always allow it for an app or site. It says no audio is stored and the data is not used to train models."
+      ]
+    },
+    {
+      "kicker": "The race",
+      "title": "Everyone is racing on voice",
+      "body": [
+        "OpenAI launched its voice-powered **Skydive** feature and Google its first full-duplex model, TechCrunch says. Meta added Muse Realtime Voice, with more than 200 preset voices, to its developer API."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Claude already had a voice mode, but that was largely for conversations."
+    },
+    {
+      "source": 0,
+      "text": "With the update, users can give the assistant tasks like making a presentation, writing a document, or updating a spreadsheet."
+    },
+    {
+      "source": 0,
+      "text": "They can even keep talking while Claude works on the request."
+    },
+    {
+      "source": 0,
+      "text": "The task triggers with Claude work on Pro, Max, Ultra, and Team plans; the dictation feature works on the Free, Pro, Max, and Ultra plans."
+    },
+    {
+      "source": 0,
+      "text": "Quick Write lets users draft a message through a command and then refine it; users can select the generated text and ask it to change the style or make it shorter."
+    },
+    {
+      "source": 0,
+      "text": "Anthropic said users can now dictate in 60 languages and talk in voice mode in 50 languages."
+    },
+    {
+      "source": 0,
+      "text": "Live Translate: users hold the phone and go back and forth with another person, on Android and iOS, in beta for Pro, Max, and Ultra users."
+    },
+    {
+      "source": 0,
+      "text": "Anthropic mentioned that Claude doesn't take screenshots for this feature and asks for permission if it needs to view the text on the screen; it noted no audio is stored and the data is not used to train models."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI launched its Skydive computer use feature and Google launched its first full-duplex model."
+    },
+    {
+      "source": 1,
+      "text": "Meta's Muse Realtime Voice model comes with more than 200 preset voices; Meta released it for its API for developers."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "TechCrunch",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "date": "Dec 17, 2026",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Meta's Muse wants to be the voice of your app",
+      "date": "Dec 17, 2026",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    }
+  ],
+  "caption": "Anthropic's Claude can now take tasks by voice, and you can keep talking while it works.\n\nVoice mode used to be mostly for conversation. Now you can ask Claude to make a presentation, write a document or update a spreadsheet. Privacy claims below are Anthropic's own.\n\n→ Task triggers work on Pro, Max, Ultra and Team plans; dictation also works on Free\n→ Dictate in 60 languages, talk in voice mode in 50, plus Live Translate in beta (Pro, Max, Ultra)\n→ Anthropic says no audio is stored and the data is not used to train models\n\nWould you hand Claude a task by voice?\n\nSource: TechCrunch, \"Claude will now let you trigger tasks and write emails by voice\" (Dec 17, 2026); TechCrunch, \"Meta's Muse wants to be the voice of your app\" (Dec 17, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#Claude",
+    "#Anthropic",
+    "#VoiceAI",
+    "#AINews"
+  ],
+  "threads_caption": "Anthropic's Claude can now take tasks by voice: ask for a presentation, document or spreadsheet update and keep talking while it works.\n\nDictation covers 60 languages, voice mode 50. Privacy claims are Anthropic's own.\n\nSource: TechCrunch, \"Claude will now let you trigger tasks and write emails by voice\". #Claude",
+  "notes": "Article body was fetched; 'Skydive' and 'Google first full-duplex model' come from the article's intro (brief says 'earlier this week', article itself says only 'race ... before the holidays'; the slide avoids 'this week' attribution to dates except the title 'this week', consider softening). One line in the article says 'translations in 60 languages' but the detailed line says dictate in 60, voice mode in 50; the post uses the detailed line. No rivalry hook. Meta fact is the single context line. No Korea angle."
+}
