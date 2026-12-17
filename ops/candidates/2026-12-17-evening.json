@@ -1,0 +1,884 @@
+{
+ "date": "2026-12-17",
+ "run": "evening",
+ "excluded_repeats": [
+  {
+   "title": "Naver Bird",
+   "reason": "posts/2026-12-16-naver-bird (reference accounts ai_freaks 2.3x, ai.brief 3.3x, prompt_what 2.8x all cover it)"
+  },
+  {
+   "title": "GPT-6.3 Astra shredder demo",
+   "reason": "posts/2026-12-13-evening-gpt-6-3-astra"
+  },
+  {
+   "title": "State AGs sue AI labs",
+   "reason": "posts/2026-12-16-evening-state-ags-sue-ai-labs"
+  },
+  {
+   "title": "Pickle 1.5M DAU / Modu AI",
+   "reason": "posts/2026-12-14-korea-modu-ai and 12-04 pickle"
+  },
+  {
+   "title": "Mistral loan guarantee",
+   "reason": "dropped: search found no confirmed French government guarantee"
+  },
+  {
+   "title": "OpenAI Korea Cyber Action Plan 2.0",
+   "reason": "morning post posts/2026-12-17-openai-korea-cyber"
+  },
+  {
+   "title": "OpenAI IPO paperwork (AI타임스)",
+   "reason": "OpenAI / AI타임스 exclusion per instruction"
+  },
+  {
+   "title": "Chinese firms hunt for AI chips (Reuters 07:38Z), Trump on AI safeguards (Reuters), SCMP Nvidia halt, Yonhap Kakao agent 1M users",
+   "reason": "new but no readable original (Reuters/SCMP/Yonhap fetch blocked or not found); dropped"
+  },
+  {
+   "title": "Verge items (Claude Quick Write, agents liability)",
+   "reason": "Verge fetch 403; TechCrunch used instead"
+  },
+  {
+   "title": "Gemini Live Duplex 1, Perplexity $35B raise, Oracle/Microsoft GPUs, OpenAI Skydive",
+   "reason": "no readable original fetched or published before cutoff"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Anthropic launches Claude Conjectures: an open catalog of AI-generated biology ideas plus up to $100M in grants",
+   "region": "US/Global",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17 (exact time unknown; company page dated Dec 17, not seen in morning scan)",
+   "notes": "Original is Anthropic's own announcement; no outside coverage found yet. Anthropic last posted 12-10 (nscale pause), different topic.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Anthropic",
+     "title": "Introducing Claude Conjectures",
+     "date": "2026-12-17",
+     "url": "https://www.anthropic.com/conjectures"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Anthropic's molecular biology team worked with teams of Claude agents over the past two months to make tens of thousands of candidate discoveries in biology.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic is sharing a curated list of several hundred of these candidates as Claude Conjectures, an open catalog researchers can use to examine the evidence behind each one.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic is also starting a grant program providing up to $100 million in funding for scientists to pursue these conjectures.",
+     "article": 0
+    },
+    {
+     "text": "The conjectures include genetic codes read eight letters at a time rather than three, and a previously overlooked gene active in the human brain.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic uses 'conjectures' to mean statements supported by strong evidence but not yet confirmed by experiment.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic has preliminary lab evidence supporting four of the conjectures, including a new family of RNA-guided enzymes that cut DNA and a DNA-cutting enzyme in corals.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic's scientists said they would normally be lucky to come up with a handful of comparably strong ideas in a year.",
+     "article": 0
+    },
+    {
+     "text": "The agents analyzed publicly available genomics data, and teams of thousands of Claude agents ran across public genome and protein-structure data.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Senate Banking Committee asks Nvidia chairman and board members to testify publicly in January on chip smuggling to China",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T17:42:57Z",
+   "notes": "Related to but not the same as posts/2026-12-15-evening-nvidia-china-chip-pause and 12-05 Nvidia China GPUs; same company, so -5 same-company risk. Story involves an alleged affair and spy allegations about a named real person: brand-safety caution, stick to export-control facts. Same-day Lutnick hearing (article 1) adds a second angle.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Nvidia's board told to testify publicly about chip smuggling next year",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Lutnick testifies on Megaspeed delay as senators ask, 'Who knew what and when?'",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the company's advanced AI chips were smuggled into China.",
+     "article": 0
+    },
+    {
+     "text": "Senator Tim Scott, the Republican chair of the Senate Banking Committee, and Senator Elizabeth Warren, the Democratic ranking member, sent the letter to Nvidia's attorney.",
+     "article": 0
+    },
+    {
+     "text": "If the board members decline, the senators wrote that they will issue subpoenas to legally compel their attendance.",
+     "article": 0
+    },
+    {
+     "text": "The committee also wants public testimony from the three members of the board's new national security committee, and transcribed interviews with the rest of the board.",
+     "article": 0
+    },
+    {
+     "text": "The committee is also summoning Nvidia general counsel Tim Teter and Commerce Under Secretary Jeffrey Kessler.",
+     "article": 0
+    },
+    {
+     "text": "Advanced AI chips were generally restricted from export to China, but evidence is mounting that Nvidia customers diverted chips ostensibly bound for legal markets.",
+     "article": 0
+    },
+    {
+     "text": "Commerce Secretary Howard Lutnick testified before the same committee on Thursday morning as part of the probe.",
+     "article": 1
+    },
+    {
+     "text": "Lutnick said Commerce's Bureau of Industry and Security opened an investigation into Megaspeed in late 2024 and that Nvidia cut off Megaspeed's chip supply in June 2025 after BIS requested financial records.",
+     "article": 1
+    },
+    {
+     "text": "Lutnick said he expects Alice Huang and her associate Kang Wei to be indicted very soon.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Anthropic's Claude voice mode can now run tasks, dictate in 60 languages and add Quick Write and live translation",
+   "region": "US/Global",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T18:00:08Z",
+   "notes": "Part of a voice race this week: OpenAI Skydive, Google's full-duplex model, Meta Muse Realtime Voice (article 1 of the next entry). Could merge into one 'voice race' story.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Claude will now let you trigger tasks and write emails by voice",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Meta's Muse wants to be the voice of your app",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Anthropic is giving Claude's voice mode new powers, so users can give the assistant tasks like making a presentation, writing a document or updating a spreadsheet.",
+     "article": 0
+    },
+    {
+     "text": "Users can keep talking while Claude works on the request.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic is also letting users dictate using the Claude app, and adding a feature called Quick Write that drafts a message from a spoken command and lets users refine it.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic said Claude doesn't take screenshots for this feature, no audio is stored, and the data is not used to train models.",
+     "article": 0
+    },
+    {
+     "text": "Users can now dictate in 60 languages and talk in voice mode in 50 languages.",
+     "article": 0
+    },
+    {
+     "text": "Live Translate, where two people go back and forth using one phone, is in beta for Pro, Max and Ultra users on Android and iOS.",
+     "article": 0
+    },
+    {
+     "text": "Earlier this week OpenAI launched its voice-powered Skydive feature and Google launched its first full-duplex model.",
+     "article": 0
+    },
+    {
+     "text": "Meta added Muse Realtime Voice, a speech-to-speech model with more than 200 preset voices, to its API for developers.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Transluce report: frontier labs aren't giving outside testers the access they need to check chatbots for mental-health harms",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T15:21:16Z",
+   "notes": "Fits the state-AG theme of 12-16 evening, but it is a different story (independent testing access). Check angle is not too close.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Frontier labs aren't opening up AI chatbots for user safety testing",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A new report from Transluce, a nonprofit research lab, examined what external evaluators need to determine if chatbots exacerbate mental health crises and addiction.",
+     "article": 0
+    },
+    {
+     "text": "Evaluators want the ability to automate access to the same product surfaces used by consumers.",
+     "article": 0
+    },
+    {
+     "text": "That leaves the public to rely on AI chatbot developers' own testing of their products, at a time when more than a billion people use ChatGPT.",
+     "article": 0
+    },
+    {
+     "text": "Transluce was given access to frontier models by OpenAI and Anthropic last summer for a mental health evaluation, and that report found in-app safeguards did not make chatbots safer.",
+     "article": 0
+    },
+    {
+     "text": "Transluce wants developers to allow 'good faith independent evaluators' special access to their apps through technical and legal safe harbors.",
+     "article": 0
+    },
+    {
+     "text": "Stosz said he knows of no embedded evaluation or announced commitment by any developer covering child safety or mental health.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "EU fines TikTok $2B over addictive design, the largest Digital Services Act penalty so far",
+   "region": "Europe",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T15:14:50Z",
+   "notes": "Europe angle, hard number, but social-media design rather than AI per se; AI link weak (recommendation-driven feed). Use only if editor wants Europe.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "TikTok fined $2B by EU over harmful impact of its 'addictive design'",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "TikTok has been hit with a $2 billion (€1.91 billion) fine by the European Commission over the platform's addictive design.",
+     "article": 0
+    },
+    {
+     "text": "Regulators are demanding changes to features such as infinite scrolling and autoplay.",
+     "article": 0
+    },
+    {
+     "text": "The Commission says users can easily watch more than 500 videos per day, while approximately 15% of minors spend over four hours daily on the platform.",
+     "article": 0
+    },
+    {
+     "text": "TikTok must limit infinite scrolling, introduce effective screen-time breaks, and prevent minors from using the service at night.",
+     "article": 0
+    },
+    {
+     "text": "TikTok has until the end of May 2027 to submit an action plan.",
+     "article": 0
+    },
+    {
+     "text": "TikTok has 189 million users in the EU.",
+     "article": 0
+    },
+    {
+     "text": "It is the largest fine under the Digital Services Act so far, surpassing the €550 million fine handed to AliExpress in July.",
+     "article": 0
+    },
+    {
+     "text": "TikTok said it strongly disagrees and will appeal before the EU courts.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Pocket, the AI note-taking puck, says it has sold 600k devices and reaches $200M annualized revenue",
+   "region": "US/India",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T17:00:00Z",
+   "notes": "Smaller story; hard numbers. Backup.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Y Combinator-backed hardware startup Pocket says it has sold more than 600,000 devices, almost five times the number it shared in June.",
+     "article": 0
+    },
+    {
+     "text": "The device is a credit-card-style puck that magnetically attaches to the back of a phone and is sold in more than 25 countries.",
+     "article": 0
+    },
+    {
+     "text": "Pocket says its annualized run-rate revenue is $200 million, up from $100 million earlier this year.",
+     "article": 0
+    },
+    {
+     "text": "Software accounts for 30% to 40% of the company's revenue.",
+     "article": 0
+    },
+    {
+     "text": "More than 1,000 teams use its software after a team plan launched a few months ago.",
+     "article": 0
+    },
+    {
+     "text": "Pocket plans to unveil an agentic product at CES next month that can suggest actions such as drafting email and triaging Slack messages.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Suno launches Spin, a way to remix AI songs with sliders instead of prompts",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-17T17:30:00Z",
+   "notes": "Suno appeared in posts/2026-11-08-suno-elvis-eminem (older than 14 days, so not a repeat). Same theme as Google Lyria 4 carried-over story.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Suno's new Spin feature lets users remix AI music without writing prompts",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Suno is releasing a feature called Spin that lets users remix songs by adjusting instruments, musical style and lyrics.",
+     "article": 0
+    },
+    {
+     "text": "Users can adjust elements with a volume-style slider or a quadrant to change styles.",
+     "article": 0
+    },
+    {
+     "text": "Spin uses Suno's v6 models to generate a song from the user's selections and slider adjustments.",
+     "article": 0
+    },
+    {
+     "text": "Spin will be available on Android and iOS to all users, with an allowance separate from song-generation credits.",
+     "article": 0
+    },
+    {
+     "text": "Earlier this month Suno announced plans for a label distinguishing tracks created with more human involvement from fully AI-generated ones, which would likely apply to Spin tracks.",
+     "article": 0
+    },
+    {
+     "text": "Suno is involved in several lawsuits with different platforms.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Anthropic and Arm extend the Model Hardware Standard so AI agents can run robots and factory equipment",
+   "region": "US/Global",
+   "repeat_of_last_14_days": false,
+   "carried_over": false,
+   "first_published_utc": "2026-12-16 (Anthropic page dated Dec 16; AI타임스 Korean coverage 2026-12-17T07:02Z). Before the 04:45Z cutoff, so only a fallback.",
+   "notes": "Original read in full; Korean angle: AI타임스 covered it. Cutoff risk.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Anthropic",
+     "title": "Advancing the Model Hardware Standard with Arm",
+     "date": "2026-12-16",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Anthropic and HHMI Janelia Research Campus have worked with the compute platform company Arm for the past year to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots.",
+     "article": 0
+    },
+    {
+     "text": "MHS is a specification that allows AI agents to safely operate physical devices, and it is currently in research preview.",
+     "article": 0
+    },
+    {
+     "text": "Arm helped take MHS from single devices to large fleets, so on a factory floor an agent can coordinate robots and cameras from different manufacturers.",
+     "article": 0
+    },
+    {
+     "text": "MHS can run on the chip inside a temperature sensor so an agent can take readings without a separate relay computer.",
+     "article": 0
+    },
+    {
+     "text": "Infineon is making its chips compatible with MHS, and NXP Semiconductors is exploring building it into its AI software.",
+     "article": 0
+    },
+    {
+     "text": "Universal Robots has used MHS to let AI agents program its robots, with each robot's own safety limits in place.",
+     "article": 0
+    },
+    {
+     "text": "AWS is adding MHS support to Strands Agents, its open-source toolkit for building AI agents.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic, Arm and HHMI Janelia are preparing to make the standard open source.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "About 20 Korean companies incl. Korean Air, LG U+ and KakaoBank join Sierra and Meta's 'Poppy' personal AI agent standard",
+   "region": "Korea",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-17T04:21:28Z",
+   "notes": "Korean-language source (AI타임스), facts translated. Ties to Pickle (already in Korea posts) but new angle: open standard. Meta/Sierra company announcement not read. Related prior posts: 2026-12-04-pickle-agents, 2026-12-16-naver-bird (different angle, not repeat).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류",
+     "date": "2026-12-17",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218554"
+    }
+   ],
+   "facts": [
+    {
+     "text": "About 20 Korean companies, including Korean Air, LG Uplus and KakaoBank, will join a global standardization group connecting personal AI agents to company systems.",
+     "article": 0
+    },
+    {
+     "text": "Sierra, an enterprise conversational AI platform, said on the 17th the companies join as design partners of the 'Personal Agent Protocol (Poppy)', led by Sierra and Meta.",
+     "article": 0
+    },
+    {
+     "text": "In finance and insurance the partners include BC Card, KakaoBank, Hanwha General Insurance and Meritz Fire; in aviation and mobility Korean Air and Socar; in telecom and retail LG U+ and BGF Retail (CU).",
+     "article": 0
+    },
+    {
+     "text": "Poppy is an open technical specification that lets personal AI agents connect directly to company systems, authenticate, and handle tasks securely within seconds.",
+     "article": 0
+    },
+    {
+     "text": "It has five core elements: discovery, session, login, continuity and channel integration.",
+     "article": 0
+    },
+    {
+     "text": "Users log in directly on the company's own web page, and the agent does not access the password and acts only within the scope the user approved.",
+     "article": 0
+    },
+    {
+     "text": "One authentication token lets a task continue across a company's website, API and its own AI agent.",
+     "article": 0
+    },
+    {
+     "text": "Sierra announced on the 16th that Pickle had joined Poppy.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "SpaceX is developing its own AI chip with Broadcom, targeting production as early as mid-2028",
+   "region": "US/Korea coverage",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-17T04:32:35Z",
+   "notes": "Korean-language source (AI타임스) citing Reuters; Reuters not fetched. Reuters Google News unreadable.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "엔비디아 칩만 쓰겠다더니...스페이스X도 자체 AI 칩 개발 나서",
+     "date": "2026-12-17",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218547"
+    }
+   ],
+   "facts": [
+    {
+     "text": "SpaceX is reportedly working with Broadcom to develop its own AI semiconductor.",
+     "article": 0
+    },
+    {
+     "text": "Reuters reported on the 16th, citing sources, that production is targeted for as early as mid-2028; if design slips it could move to 2029.",
+     "article": 0
+    },
+    {
+     "text": "It is at an early stage of development.",
+     "article": 0
+    },
+    {
+     "text": "Production is planned to be outsourced to Taiwan's TSMC; the Terafab chip plant Tesla and SpaceX are building in Texas is not part of the plan.",
+     "article": 0
+    },
+    {
+     "text": "The chips will first go into ground-based data centers.",
+     "article": 0
+    },
+    {
+     "text": "On August 4, in SpaceX's first earnings report after listing, Elon Musk said SpaceX would use only Nvidia chips for AI infrastructure.",
+     "article": 0
+    },
+    {
+     "text": "On the 1st SpaceX signed a deal with an Apollo Global Management affiliate to lease Nvidia's next-generation Vera Rubin chips and equipment worth up to $51.3B.",
+     "article": 0
+    },
+    {
+     "text": "Google, Amazon, Microsoft, Meta and OpenAI are already developing their own AI chips.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google pays $1B in FTC settlement and will let schools switch off AI in Search",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-16T17:39:53Z",
+   "notes": "Biggest consumer-policy story of the day; also in TNW, Ars, heise (German: Kindern KI aufgezwungen) and AI타임스 (1.3 trillion won). Only TechCrunch read. Not posted before. Lower Asia/Europe angle, but heise/AI Times coverage gives international pull.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "date": "2026-12-16",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google announced Wednesday it will let K-12 school administrators choose a version of Google Search without AI features such as AI Overviews, AI Mode or Google Lens.",
+     "article": 0
+    },
+    {
+     "text": "That version of Search will only include tabs for web, images, videos, news and books.",
+     "article": 0
+    },
+    {
+     "text": "Google will also bring a similar set of features to parents so they can control whether their children have access to AI.",
+     "article": 0
+    },
+    {
+     "text": "The changes follow an agreement with the US Federal Trade Commission and will roll out in the months ahead.",
+     "article": 0
+    },
+    {
+     "text": "Google agreed to pay $1 billion, the largest settlement to date under the Children's Online Privacy Protection Act (COPPA), per Reuters; TikTok's $400 million FTC settlement was the previous record.",
+     "article": 0
+    },
+    {
+     "text": "The FTC accused Google of deceptively rolling out Gemini AI to users under 13 without parental consent and violating COPPA.",
+     "article": 0
+    },
+    {
+     "text": "In November Google had planned to essentially disable schools' access to Search if they restricted AI features, saying AI and Search were 'deeply integrated'.",
+     "article": 0
+    },
+    {
+     "text": "Google VP Chris Phillips wrote: 'we're giving schools and families more control.'",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model, to a small group of partners",
+   "region": "US/Global",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-16T22:01:11Z",
+   "notes": "Original: TechCrunch; Google blog (blog.google, deepmind.google) not fetched. Fits with OpenAI Korea cyber story (same theme, different company). Not posted before.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "date": "2026-12-16",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google launched Titanium, its first dedicated cybersecurity frontier model, to a small group of partner organizations, the company announced Wednesday.",
+     "article": 0
+    },
+    {
+     "text": "Titanium is designed for seven areas: vulnerability discovery, exploitation, penetration testing, bug patching, malware reverse engineering, security operations assistance and AI red teaming.",
+     "article": 0
+    },
+    {
+     "text": "Google says five cybersecurity researchers and research groups used it to uncover more than 100 zero-day vulnerabilities in 'critical systems across the internet' in just 48 hours.",
+     "article": 0
+    },
+    {
+     "text": "Google says Titanium outperforms OpenAI's GPT Astra and Anthropic's Claude Fable on benchmarks including WebExploitBench, SRE Bench and SEC-bench Pro.",
+     "article": 0
+    },
+    {
+     "text": "Google expanded its Fairwind trusted-partner program with a new tier, Fairwind Beacon, for critical infrastructure defense and specialized security testing.",
+     "article": 0
+    },
+    {
+     "text": "Participation in Beacon is limited to select government, red team parties and infrastructure operators.",
+     "article": 0
+    },
+    {
+     "text": "Titanium follows Gemini 4 Carbon, Google's most recent frontier model, released in late October.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Police stop theft of two truckloads of Nvidia chips worth over $200M in Southern California",
+   "region": "US/Europe coverage",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-17T04:04:00Z",
+   "notes": "German source (heise online) citing LA Times and AP; facts translated. Links to chip smuggling theme (prior posts 12-05 nvidia-china-desktop-gpus, 12-15 nvidia-china-chip-pause: different story, not repeat). Also see TechCrunch Jensen Huang scandal timeline (not read).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt",
+     "date": "2026-12-17",
+     "url": "https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html"
+    }
+   ],
+   "facts": [
+    {
+     "text": "In Southern California police recovered two stolen semi-trailers carrying Nvidia chips worth more than $200 million.",
+     "article": 0
+    },
+    {
+     "text": "The trucks were headed to a large logistics and warehouse site near Los Angeles.",
+     "article": 0
+    },
+    {
+     "text": "Two men were arrested, and authorities are still investigating to find others involved.",
+     "article": 0
+    },
+    {
+     "text": "Police chased a truck reported stolen; because two vehicles followed it, a special cargo theft task force from the Inland Empire region was called in and found a second semi-trailer nearby; a further man was arrested.",
+     "article": 0
+    },
+    {
+     "text": "heise writes that chip export bans have made chips a lucrative business for organized crime.",
+     "article": 0
+    },
+    {
+     "text": "heise says it has become clearer for weeks that China apparently long obtained Nvidia chips via Southeast Asia, that smuggling routes may now be shifting, and that AI chips reportedly now reach China via Europe.",
+     "article": 0
+    },
+    {
+     "text": "The two men describe themselves as innocent; bail was set at $100,000 and they appear in court next Monday.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google's Lyria 4 music model plans a song first, then lets you rewrite one section or swap one instrument",
+   "region": "US/Global",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-15T16:00:00Z",
+   "notes": "Carried over from 2026-12-16 morning/evening candidates (unused). Original: Google DeepMind blog (read). Not posted before. Reference accounts not covering it.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Google DeepMind",
+     "title": "Lyria 4: Evolving music generation into co-production",
+     "date": "2026-12-15",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Lyria 4 plans a song before it generates, builds around your own recordings, and lets you change a single section or instrument while keeping everything that already works.",
+     "article": 0
+    },
+    {
+     "text": "It is rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible Google AI Ultra subscribers.",
+     "article": 0
+    },
+    {
+     "text": "It creates a structured song outline with sections, BPM, instrumentation, styling and lyrics for tracks from 45 seconds up to five minutes.",
+     "article": 0
+    },
+    {
+     "text": "You can upload a single stem, a hummed melody or a 5-to-20-second style clip as an anchor.",
+     "article": 0
+    },
+    {
+     "text": "With lyric translation, a chorus or full song can be translated across English, Spanish, French, Italian, Portuguese and Japanese while keeping the singer's vocal timbre, melody and rhythmic cadence.",
+     "article": 0
+    },
+    {
+     "text": "Tracks render in 48kHz audio.",
+     "article": 0
+    },
+    {
+     "text": "Every generated or edited track carries an imperceptible SynthID audio watermark.",
+     "article": 0
+    },
+    {
+     "text": "If a prompt names an artist, the model takes that as broad inspiration.",
+     "article": 0
+    },
+    {
+     "text": "Lyria 4 is also in Dream Track for YouTube Shorts, rolling out now, and soon in Studio.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Adobe adds one setting to turn off all generative AI in Photoshop and Lightroom",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-16T18:09:02Z",
+   "notes": "Carried over from 2026-12-16 evening candidates (unused). Original read: TNW (Adobe blog not fetched). Also TechCrunch and Verge headlines.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Adobe says some users ‘prefer to create without generative AI’",
+     "date": "2026-12-16",
+     "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Adobe put one tick box, called 'Enable generative AI features', in charge of every generative AI tool in Photoshop and Lightroom; it sits in Preferences and can be switched at any time.",
+     "article": 0
+    },
+    {
+     "text": "Illustrator and InDesign get it in January, with Premiere and After Effects in the spring.",
+     "article": 0
+    },
+    {
+     "text": "The features are on by default.",
+     "article": 0
+    },
+    {
+     "text": "AI tools that do not generate content, such as Select Subject in Photoshop and Masking in Lightroom, stay available.",
+     "article": 0
+    },
+    {
+     "text": "Adobe VP Deepa Subramaniam said Generative Fill is one of Photoshop's five most-used features and nearly a third of Lightroom users use its generative AI tools.",
+     "article": 0
+    },
+    {
+     "text": "Turning it off does not strip AI metadata from existing files and does not disable generative AI in third-party plugins.",
+     "article": 0
+    },
+    {
+     "text": "Adobe adds C2PA metadata to anything made or changed with its generative AI tools.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Meta's Muse can now make images and videos with new Muse Video 2 and Muse Image 2 models",
+   "region": "US/Global",
+   "repeat_of_last_14_days": true,
+   "carried_over": true,
+   "first_published_utc": "2026-12-17T01:09:22Z",
+   "notes": "Related prior post posts/2026-12-11-meta-muse-korea (different angle, Korea adoption); mark as near-repeat of company/product. Also Muse on Meta AI glasses (Verge, AI타임스).",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+     "date": "2026-12-17",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Meta announced new image and video generation capabilities for its consumer agent Muse.",
+     "article": 0
+    },
+    {
+     "text": "Mark Zuckerberg revealed two new models, Muse Video 2 and Muse Image 2, both developed by Meta's Superintelligence Labs.",
+     "article": 0
+    },
+    {
+     "text": "The video model can only generate videos up to 30 seconds long, but Meta says it can string micro-videos into a longer narrative.",
+     "article": 0
+    },
+    {
+     "text": "Meta says Muse can generate consistent characters and settings across videos.",
+     "article": 0
+    },
+    {
+     "text": "Meta is marketing the features as a 'creative studio' for small businesses to create ads and for creators.",
+     "article": 0
+    },
+    {
+     "text": "Meta launched Muse this summer and recently launched Muse Charm, a small wearable, and integrated Muse with its smart glasses.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Ramp raises $3B at a $78B valuation, its third round of 2026",
+   "region": "US",
+   "repeat_of_last_14_days": false,
+   "carried_over": true,
+   "first_published_utc": "2026-12-16T17:31:01Z",
+   "notes": "Fintech with AI angle; lower fit. Backup story.",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Ramp raises $3B at $78B as it opens up its in-house AI tools",
+     "date": "2026-12-16",
+     "url": "https://thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Ramp raised $3B at a $78B valuation, led by Coatue with Thrive Capital, Founders Fund and TPG as co-leads.",
+     "article": 0
+    },
+    {
+     "text": "It is Ramp's third raise of 2026, after $750M at $44B in June and $1.85B at $60B in October.",
+     "article": 0
+    },
+    {
+     "text": "Ramp expects to end 2026 with more than $2.5B in annualised revenue, more than double a year earlier.",
+     "article": 0
+    },
+    {
+     "text": "It now serves 100,000 businesses, up from 85,000 in October.",
+     "article": 0
+    },
+    {
+     "text": "Its coding agent Inspect wrote 74% of code changes merged in the past month, the company said.",
+     "article": 0
+    },
+    {
+     "text": "Router, which picks an AI model for each task, cut Ramp's inference costs by 76% this year, it said.",
+     "article": 0
+    }
+   ]
+  }
+ ],
+ "cutoff_utc": "2026-12-17T04:45:00Z"
+}

@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-17
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 병합·게시
+3. 게시물: `2026-12-17-evening-claude-voice-tasks` (US AI · TOOLS, 훅 "KEEP TALKING. CLAUDE WORKS", 점수 7). Claude 음성 모드가 작업 실행·받아쓰기 60개 언어 지원. 소스 TechCrunch(리드, 최초 발표 18:00Z) + TechCrunch(Meta Muse). 나이 약 1.5시간(ready 시점)
+4. 검수: 1차에 fact 통과, hook 7 통과, brand 통과. 재작업 0. fact 지적(슬라이드 5 "항상 허용" 예외 누락)은 ready 전에 반영. hook-judge 제안: 태그를 VOICE로(lint 허용값 때문에 TOOLS)
+5. 예비: Claude Conjectures(Anthropic 자체 페이지 1건, 발행 시각 미확인, 같은 회사라 오늘 불가), Nvidia 상원 청문 요청(Nvidia 12-05·12-15 게시, 실존 인물 의혹 주의), Transluce, Suno Spin, Pocket. EU의 TikTok $2B 과징금은 AI 내용 없어 제외
+자세한 기록
+- 넘어온 ready 글 없음(아침 글 게시됨)
+- 후보 17개(신규 8 + 이월 9) `ops/candidates/2026-12-17-evening.json`. Reuters·SCMP·Yonhap·The Verge 읽기 불가. 아시아 소재 약함
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 및 node_modules 심볼릭 링크 필요(커밋 제외)
+
 ## [아침 보고] 2026-12-17
 처리 1건 (ready 1) · 실패 0건
 성과: 어제(12-16) 도달 2 · 팔로워 2 (변화 수치 없음) · 링크 클릭 0 · 최고 도달 12-16 evening state-ags (1)

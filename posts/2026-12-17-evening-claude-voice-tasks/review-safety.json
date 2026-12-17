@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "issues": [
+    "Non-blocking: cover.image_url is empty, so the cover will use the template's graphic background (allowed by DESIGN.md). The image_prompt itself asks for no text, logos or people. If an image is generated before render, re-check it for readable text and logos.",
+    "Non-blocking: I could not list the post folder or view rendered JPGs, so colors and fonts were checked only against post.json. It sets no color or font overrides. Template rendering is assumed to follow DESIGN.md.",
+    "Non-blocking: slide 6 and the Meta line come from a second TechCrunch article. Slide 6 attributes the OpenAI and Google claims to TechCrunch, which is fine. Consider crediting that article on the last slide's source block (sources lists both)."
+  ]
+}
