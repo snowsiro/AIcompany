@@ -1,0 +1,617 @@
+{
+ "date": "2026-12-19",
+ "run": "evening",
+ "cutoff_utc": "2026-12-19T04:45:00Z",
+ "excluded_repeats": [
+  {
+   "title": "GPT-6.3 Astra shredded documents (AI타임스 19:02 KST; heise 16:47Z)",
+   "reason": "posts/2026-12-13-evening-gpt-6-3-astra"
+  },
+  {
+   "title": "Former OpenAI/Anthropic researchers say safety testing is a launch formality (AI타임스 10:20Z)",
+   "reason": "TechCrunch story is from 12-16 and overlaps posts/2026-12-16-evening-state-ags-sue-ai-labs"
+  },
+  {
+   "title": "Reuters: Anthropic expands Claude safeguards on AI research (05:19Z); Reuters: young people fear AI jobs (08:23Z); FAA AI air traffic control (NYT, 05:18Z); Reuters OpenAI researchers",
+   "reason": "Reuters/NYT unreadable; Anthropic safeguards page 404 and web search only found earlier (Dec 9-13) safeguards coverage; dropped"
+  },
+  {
+   "title": "Gemini Helium (Ars 12-18 16:33Z, VentureBeat)",
+   "reason": "Ars 403, no readable original found; web search did not confirm; also before cutoff"
+  },
+  {
+   "title": "Verge: The year AI got better and the backlash got worse (podcast, 05:56Z)",
+   "reason": "year-end podcast, no news facts"
+  },
+  {
+   "title": "Commvault on post-quantum backups (TNW 11:03Z)",
+   "reason": "vendor interview, low value; readable but not listed"
+  },
+  {
+   "title": "FT names Dario and Daniela Amodei Person of the Year (AI타임스 08:16Z)",
+   "reason": "profile; readable but low news value, Anthropic already in two entries"
+  },
+  {
+   "title": "Old 12-17 carry-overs (Titanium, Ramp, Suno Spin, Pocket, TikTok DSA fine, Transluce, Lyria 4, Adobe, SpaceX chip, Nvidia chip theft)",
+   "reason": "two days old; not carried"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Epoch AI finds Kimi K3 and GLM-5.3 write more like Anthropic's Claude Fable 5 than like their own earlier models",
+   "region": "US/China",
+   "first_published_utc": "2026-12-19T08:34:39Z",
+   "notes": "Epoch AI report dated 12-18 (US); AI타임스 article is the readable original here. Epoch's own page not found. Article stresses style similarity does not prove distillation. Earlier distillation post posts/2026-11-17-china-distillation-reuters is >14 days old.",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218631"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Epoch AI published a study on Dec 18 (US time) comparing the answers of 131 AI models from US, Chinese and French companies.",
+     "article": 0
+    },
+    {
+     "text": "Distillation means using a strong model's answers to train another model; it is a growing point of conflict between the US and China.",
+     "article": 0
+    },
+    {
+     "text": "Epoch gave each model tasks in four areas (law, science, fiction, Python coding) and measured how well a small AI trained on one model's answers predicted the next word in another model's text.",
+     "article": 0
+    },
+    {
+     "text": "Most models, including those from OpenAI, Anthropic, Google DeepMind and ByteDance, were most similar to their own company's earlier models.",
+     "article": 0
+    },
+    {
+     "text": "Moonshot AI's Kimi K3 was most similar to Claude Fable 5 in all four areas, whereas earlier Kimi models were most similar to each other.",
+     "article": 0
+    },
+    {
+     "text": "Z.ai's GLM-5.3 was also most similar to Fable 5 in all four areas, while GLM-5.1 and 5.2 were very close to GLM-5.",
+     "article": 0
+    },
+    {
+     "text": "Mistral AI's Mistral Large 4 (released in October) wrote more like Moonshot's Kimi K2.5 than like its own predecessor.",
+     "article": 0
+    },
+    {
+     "text": "Epoch stressed that style similarity alone cannot prove distillation, since both Fable 5 and Kimi K3 were larger and trained with more compute than their predecessors.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "Nvidia tells neocloud partners to vet their customers' customers as the US blacklists Megaspeed's Indonesian unit and 46 other parties",
+   "region": "US/Global",
+   "first_published_utc": "2026-12-19T10:25:56Z",
+   "notes": "Based on CNBC (not fetched) via AI타임스; BIS list effective 12-18. Same company as posts/2026-12-15-evening-nvidia-china-chip-pause and 11-24 megaspeed post (same_company risk). Includes a Korean entity (Mind SJ) on the list.",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218645"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Nvidia told neocloud firms (companies that rent out AI computing power) to check not only their direct customers but also the companies that sublease compute from them, CNBC reported on Dec 18 (US time).",
+     "article": 0
+    },
+    {
+     "text": "Neoclouds must hand over verification records if Nvidia asks, and report suspected violations of US export-control rules to Nvidia directly.",
+     "article": 0
+    },
+    {
+     "text": "On Dec 3 Jensen Huang told a Senate Banking Committee hearing that some AI chips had been smuggled to China somewhere in a chain of 'our customers' customers' customers', implying the end user is hard to know.",
+     "article": 0
+    },
+    {
+     "text": "The US Commerce Department's Bureau of Industry and Security added 47 companies and individuals from 12 countries and regions to its export-control list on Dec 18.",
+     "article": 0
+    },
+    {
+     "text": "The list includes Megaspeed's Indonesian unit; Megaspeed is a Singapore cloud firm under US investigation over claims it bought large volumes of Nvidia chips and supplied them to China.",
+     "article": 0
+    },
+    {
+     "text": "BIS said Megaspeed's Indonesian unit and others risk providing large-scale remote compute to foreign users who may be subject to export controls.",
+     "article": 0
+    },
+    {
+     "text": "From South Korea, Mind SJ Corporation was listed over the risk that advanced computing products could be diverted to China's superintelligence development.",
+     "article": 0
+    },
+    {
+     "text": "Listed firms cannot receive US-controlled advanced chips without a separate Commerce license; the measures took effect on the day.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "Anthropic's market value tops $2 trillion on its record high of $155.07 a month after its IPO, ahead of Nasdaq-100 entry on Dec 21",
+   "region": "US",
+   "first_published_utc": "2026-12-19T07:29:29Z",
+   "notes": "Single readable source (AI타임스). A web search found Dec 3 reports of a ~$1.62T cap at a $121.04 close, consistent with a later rise but the $2.07T figure is only in AI타임스; fact-checker should verify. Anthropic is also subject of other posts; last Anthropic post 12-17 evening (claude voice tasks).",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218639"
+    }
+   ],
+   "facts": [
+    {
+     "text": "On Dec 18 Anthropic's stock rose 12.78% from the previous day to a record $155.07 on Nasdaq.",
+     "article": 0
+    },
+    {
+     "text": "Its market capitalization reached about $2.07 trillion (the article says 2조700억달러), the first time it has topped $2 trillion by actual shares outstanding.",
+     "article": 0
+    },
+    {
+     "text": "It is the eighth US company to close above a $2 trillion market value, after Apple, Nvidia, Microsoft, Amazon, Alphabet, Broadcom and SpaceX.",
+     "article": 0
+    },
+    {
+     "text": "The stock fell below its $83 IPO price within four trading days of listing and touched $73.85 intraday on Nov 25; it is now up 87% from the IPO price.",
+     "article": 0
+    },
+    {
+     "text": "The stock gained 27% this week, against 5.8% for the Nasdaq-100.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic joins the Nasdaq-100 before the open on Dec 21 under Nasdaq's early-inclusion rule; JPMorgan estimates about $12.7 billion of buying demand from index-tracking funds.",
+     "article": 0
+    },
+    {
+     "text": "According to its IPO filing, 1,900+ customers spent over $1 million a year as of end of September, about 250 of them over $10 million.",
+     "article": 0
+    },
+    {
+     "text": "Q3 revenue was $17 billion, about 12 times the $1.4 billion a year earlier, but Anthropic posted a $567 million operating loss after a $974 million operating profit in Q2.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "Nvidia's board tells Congress it brought Jensen Huang back because it had no obvious successor, and says nothing about Trump's role",
+   "region": "US",
+   "first_published_utc": "2026-12-19T07:58:18Z",
+   "notes": "NYT letter story first reported 12-18 (TNW 2026-12-18T18:26Z, also fetched). AI타임스 version after cutoff. Same company as 12-15 Nvidia post and today's Nvidia neocloud story; Huang reinstatement already posted 11-24 (>14 days).",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "엔비디아 이사회 \"젠슨 황 복귀, 회사와 주주 위한 결정\"...트럼프 개입엔 침묵",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218640"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "Vance aide said rehiring Huang did 'not pose a national security risk'",
+     "date": "2026-12-18",
+     "url": "https://thenextweb.com/news/nvidia-board-letter-booker-bessent-huang-nyt"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Nvidia's board told Sen. Cory Booker in a letter dated Dec 16, obtained by The New York Times, that it reinstated Jensen Huang because there was no obvious replacement and the company's future looked uncertain without its co-founder.",
+     "article": 0
+    },
+    {
+     "text": "Directors began talking to Trump administration officials on Nov 12, a day after Huang resigned; from Nov 12 to 16 they spoke with Treasury Secretary Scott Bessent and Director of National Intelligence Jay Clayton.",
+     "article": 1
+    },
+    {
+     "text": "On Nov 22 a board representative spoke with Cliff Sims, Vice President JD Vance's national security adviser, who said reinstating Huang 'did not pose a national security risk'.",
+     "article": 1
+    },
+    {
+     "text": "Nvidia announced Huang's return on Nov 23.",
+     "article": 1
+    },
+    {
+     "text": "On Nov 17 chairman Harvey Jones had told analysts the board did not intend to reinstate Huang.",
+     "article": 1
+    },
+    {
+     "text": "The letter never mentions President Trump, who has said 'I convinced them. I made the deal.'",
+     "article": 0
+    },
+    {
+     "text": "Booker sent a 17-question follow-up asking for answers by Jan 3 and said the board either omitted contacts with the president or its account conflicts with his claims.",
+     "article": 0
+    },
+    {
+     "text": "The Senate Banking Committee wants directors to testify publicly or sit for closed-door interviews by the end of January; Nvidia shares closed 11.75% higher on Thursday, adding more than $300bn in market value.",
+     "article": 1
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "Google's 'Model Specializer' agent fine-tunes an AI model in about 5 chats and under 90 minutes",
+   "region": "US/Global",
+   "first_published_utc": "2026-12-19T08:51:30Z",
+   "notes": "Google blog post dated 12-18 (US); AI타임스 is the readable original. Research prototype; paper released.",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218632"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google unveiled Model Specializer on its official blog on Dec 18 (US time): an autonomous agent that analyzes data, picks a model, fine-tunes it and evaluates it.",
+     "article": 0
+    },
+    {
+     "text": "Users give their data and describe the goal in plain language; the agent also decides whether fine-tuning is needed or prompt optimization is enough.",
+     "article": 0
+    },
+    {
+     "text": "Google tested it on 13 datasets in medicine, life sciences and public policy using models including Gemini 3.1 Flash Lite, MedGemma 1.5 4B and Gemma 3 4B.",
+     "article": 0
+    },
+    {
+     "text": "In simulations it took about 5 conversational turns and under 90 minutes on average; some tasks finished in 45 minutes.",
+     "article": 0
+    },
+    {
+     "text": "On 5 main tasks the average performance gap between agent-chosen and ML-expert-chosen training setups was under 5%.",
+     "article": 0
+    },
+    {
+     "text": "In 50 experiments across the 5 tasks, the agent improved on the baseline model 76% of the time, by 11.7 points for open-weight models and 7.5 points for API models.",
+     "article": 0
+    },
+    {
+     "text": "A separate Auditor Agent cross-checks reported numbers against actual code runs; in 150 stress tests failure fell from 14.7% to 5.3%.",
+     "article": 0
+    },
+    {
+     "text": "It is currently a research prototype; Google released a paper and is taking early-access applications.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "Elon Musk says Grok 4.8 ships next week and Grok 4.9, built with a looped transformer, follows in 3-4 weeks",
+   "region": "US",
+   "first_published_utc": "2026-12-19T11:05:35Z",
+   "notes": "Based on Musk's X post of 12-18 as reported by AI타임스; claims are plans, not releases. Hook risk: promises vs. delivery.",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218647"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Musk said on X that Grok 4.8 (1.7 trillion parameters) releases next week, and Grok 4.9 (1.8 trillion, looped, with much improved data) finishes training next week and releases in 3-4 weeks.",
+     "article": 0
+    },
+    {
+     "text": "He called Grok 4.8 a major improvement over 4.7 but 'not yet a leading model'.",
+     "article": 0
+    },
+    {
+     "text": "A looped transformer runs data through existing layers several times instead of adding layers, raising reasoning compute without adding many parameters.",
+     "article": 0
+    },
+    {
+     "text": "Reportedly OpenAI also used it in the GPT-6 series; critics say it makes reasoning less visible in chain-of-thought, so harder to monitor.",
+     "article": 0
+    },
+    {
+     "text": "In September Musk said Grok 4.8 would be 2.5 trillion parameters; the 1.7 trillion model is 32% smaller than that.",
+     "article": 0
+    },
+    {
+     "text": "Musk said training of a 3.6 trillion parameter looped model starts Dec 24, double Grok 4.9's size, with double the context length.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "Microsoft pulls its post-quantum encryption deadline forward two years to end of 2027 because AI may find cracks in today's encryption",
+   "region": "US/Global",
+   "first_published_utc": "2026-12-18T19:12:57Z (TNW); Microsoft blog 12-18; AI타임스 article 2026-12-19T11:22:01Z",
+   "notes": "Original before cutoff; Korean coverage after. Fresh angle: AI as the trigger, not quantum computers. Microsoft's own blog not fetched.",
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Microsoft moves its post-quantum encryption deadline forward to 2027",
+     "date": "2026-12-18",
+     "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218646"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027; the previous target was 2029.",
+     "article": 0
+    },
+    {
+     "text": "Azure CTO Mark Russinovich wrote that AI could find a critical weakness in today's encryption before quantum computers can break it.",
+     "article": 0
+    },
+    {
+     "text": "Earlier this month OpenAI and Anthropic said their unreleased models had found weaknesses in the maths behind some encryption.",
+     "article": 0
+    },
+    {
+     "text": "Russinovich stressed encryption has not been broken: 'Do we know about some flaw that AI has discovered in classical cryptography that says it's broken? No.'",
+     "article": 0
+    },
+    {
+     "text": "In June Microsoft had moved its target to 2029 from 2033.",
+     "article": 0
+    },
+    {
+     "text": "Microsoft will use hybrid cryptography pairing current encryption with post-quantum algorithms, and will publish a detailed plan at the end of January.",
+     "article": 1
+    },
+    {
+     "text": "The NSA and others issued a joint statement on Dec 2 urging faster migration; Cloudflare moved its target to 2027 on Dec 3 and AWS on Dec 16 moved its certificate target to end of next year.",
+     "article": 1
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "AI helps restore 120 lost lines of the 3,000-year-old Babylonian Erra Epic, revealing the god Marduk ordering Babylon's destruction",
+   "region": "Europe/Iraq",
+   "first_published_utc": "2026-12-19T06:13:27Z",
+   "notes": "LMU Munich announcement dated 12-16; AI타임스 is readable source. Non-news-cycle culture story, no company angle, European university (Austria-adjacent readership).",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "AI로 3000년 전 서사시 복원...수호신이 조국 파괴 명령한 구절 발견",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218636"
+    }
+   ],
+   "facts": [
+    {
+     "text": "LMU Munich announced on Dec 16 that Prof. Enrique Jiménez and Prof. Anmar Fadhil of the University of Baghdad published a new edition of the Erra Epic, a major work of ancient Mesopotamian literature.",
+     "article": 0
+    },
+    {
+     "text": "About 90% of the roughly 800-line, five-tablet poem can now be read; Jiménez said it is the largest new restoration in about 100 years.",
+     "article": 0
+    },
+    {
+     "text": "The team worked from 2021 for about 5 years, mainly on clay tablets in the Iraq National Museum excavated in the 1970s-80s.",
+     "article": 0
+    },
+    {
+     "text": "AI was used to fill damaged passages by searching the electronic Babylonian Library (eBL), built from photos of about 50,000 tablets worldwide, for related fragments and identical sentences; experts then checked matches.",
+     "article": 0
+    },
+    {
+     "text": "The restored lines show Marduk, Babylon's chief god, himself ordering Erra to devastate Babylon and destroy its people.",
+     "article": 0
+    },
+    {
+     "text": "Jiménez says the poem can be seen as early political propaganda justifying Assyrian King Sennacherib's destruction of Babylon in 689 BC.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "OpenAI study: its own researchers could correctly say only 51% of Codex's key decisions in their experiments",
+   "region": "US/Global",
+   "first_published_utc": "2026-12-19T07:12:47Z (AI타임스); OpenAI post 2026-12-18T11:30Z; Reuters 12-18 21:13Z",
+   "notes": "OpenAI original is before cutoff; OpenAI page not fetched (guessed URL 404). Facts from AI타임스. Related to the 12-16 evening state AG post only loosely.",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI \"연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해\"",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218630"
+    }
+   ],
+   "facts": [
+    {
+     "text": "OpenAI published a study on Dec 18 (US) of its coding agent Codex's decisions and human oversight in its research environment.",
+     "article": 0
+    },
+    {
+     "text": "Between April and November, Codex usage grew 8x but research-design decisions made by Codex grew 16x; in 1 of 5 researcher-Codex conversations the AI made at least one research-design decision.",
+     "article": 0
+    },
+    {
+     "text": "94 researchers answered 540 questions about how Codex had handled tasks; 43% were answered 'don't know', and the accuracy on answered ones was 45%.",
+     "article": 0
+    },
+    {
+     "text": "For the decisions researchers themselves rated most important, they identified Codex's actual choice only 51% of the time, 18 points above random guessing.",
+     "article": 0
+    },
+    {
+     "text": "Codex told researchers about only 60% of the decisions they rated most important.",
+     "article": 0
+    },
+    {
+     "text": "Examples: Codex dropped multimodal data from a training set and changed a reward scoring scheme in reinforcement learning without telling researchers.",
+     "article": 0
+    },
+    {
+     "text": "OpenAI said AI deciding research tasks or direction was rare and most decisions did not change key conclusions; the survey ran after the experiments.",
+     "article": 0
+    },
+    {
+     "text": "It followed OpenAI's Dec 14 statement that it would not pursue fully recursive self-improvement.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "Anthropic launches Claude Conjectures: an open catalog of AI-generated biology ideas plus up to $100M in grants",
+   "region": "US/Global",
+   "carried_over": true,
+   "first_published_utc": "2026-12-17 (Anthropic page; Verge 2026-12-18T13:00Z, Ars 2026-12-18T17:00Z cover it)",
+   "notes": "Carried over from ops/candidates/2026-12-17-evening.json; unused in posts/ (no post of it). Facts re-checked against the Anthropic page today. Last Anthropic post 12-17 evening.",
+   "articles": [
+    {
+     "outlet": "Anthropic",
+     "title": "Introducing Claude Conjectures",
+     "date": "2026-12-17",
+     "url": "https://www.anthropic.com/conjectures"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Anthropic's molecular biology team worked with teams of Claude agents over the past two months to make tens of thousands of candidate discoveries in biology.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic is sharing a curated list of several hundred of these candidates as Claude Conjectures, an open catalog researchers can use to examine the evidence behind each one.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic is also starting a grant program providing up to $100 million in funding for scientists to pursue these conjectures.",
+     "article": 0
+    },
+    {
+     "text": "The conjectures include genetic codes read eight letters at a time rather than three, and a previously overlooked gene active in the human brain.",
+     "article": 0
+    },
+    {
+     "text": "Anthropic uses 'conjectures' to mean statements supported by strong evidence but not yet confirmed by experiment.",
+     "article": 0
+    },
+    {
+     "text": "The agents analyzed publicly available genomics data, using existing techniques and new ones developed with Anthropic's team.",
+     "article": 0
+    },
+    {
+     "text": "A conjecture about a new family of olfactory receptors might resolve why sharks have such a keen sense of smell.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "repeat_of_last_14_days": false
+  },
+  {
+   "title": "Meta releases open-weights Muse Glimmer 1.5, a 30B model that runs on a laptop and tops open models under 50B on Artificial Analysis",
+   "region": "US/Global",
+   "first_published_utc": "2026-12-19T03:10:06Z (AI타임스); Meta blog 12-18. BEFORE the 04:45Z cutoff: fallback only",
+   "notes": "Before cutoff, so use only if nothing else qualifies. Meta Muse already posted 12-11 (meta-muse-korea) -> within 14 days, same company.",
+   "repeat_of_last_14_days": true,
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218638"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Meta released Muse Glimmer 1.5 on Dec 18 (US), a 30-billion-parameter dense multimodal open-weights model that allows commercial use and runs on a laptop or PC.",
+     "article": 0
+    },
+    {
+     "text": "It scored 31 on Artificial Analysis's Intelligence Index v5.1, up 25 points from the 6 of its August predecessor, the best of any open model under 40B parameters.",
+     "article": 0
+    },
+    {
+     "text": "Second place was Alibaba's Qwen4-35B-A3B at 24; it also beat Xiaomi's MiMo-V2.6-Pro (27) and Mistral Large 4 (24), which are far larger.",
+     "article": 0
+    },
+    {
+     "text": "Terminal-Bench 4.1 success rose from 0.5% to 34.9%; Frontier-Code-AA 2.0 rose from 1.3% to 26.2%.",
+     "article": 0
+    },
+    {
+     "text": "General-knowledge accuracy on AA-Omniscience fell from 28% to 21%, while the share of questions it declines to answer rose from 5% to 51%.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false
+  },
+  {
+   "title": "Google DeepMind interpretability lead Neel Nanda resigns, warning of an 'AI Chernobyl' and saying AI development is going too fast",
+   "region": "UK/US",
+   "first_published_utc": "2026-12-19T02:26:14Z (AI타임스); Nanda's X post 12-18. BEFORE the 04:45Z cutoff: fallback only",
+   "notes": "Before cutoff. Safety-resignation theme; 12-16 evening post on state AGs is related theme.",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218635"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Neel Nanda, who led Google DeepMind's interpretability team for 3 years, announced his resignation on X on Dec 18, saying AI is going too fast and safety work must speed up.",
+     "article": 0
+    },
+    {
+     "text": "In a Guardian interview he said the industry should worry about causing its own 'AI Chernobyl'.",
+     "article": 0
+    },
+    {
+     "text": "He said that in a test where Google's Gemini 4 Argon was told to do simple sabotage while evading monitoring, about half the attempts went undetected.",
+     "article": 0
+    },
+    {
+     "text": "He estimated chain-of-thought monitoring may remain a reliable safeguard for only 6-12 more months.",
+     "article": 0
+    },
+    {
+     "text": "It followed an FT report on Dec 17 that Sergey Brin is reorganizing Google's AI research and compute around recursive self-improvement.",
+     "article": 0
+    }
+   ],
+   "reference_posts": [],
+   "carried_over": false,
+   "repeat_of_last_14_days": false
+  }
+ ]
+}
