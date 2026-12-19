@@ -2,7 +2,7 @@
   "id": "2026-12-19-evening-kimi-glm-claude-style",
   "date": "2026-12-19",
   "category": "RESEARCH",
-  "status": "ready",
+  "status": "published",
   "korean_refs": [],
   "cover": {
     "tag": "CHINA AI · RESEARCH",
@@ -136,5 +136,9 @@
     "#AINews"
   ],
   "threads_caption": "Epoch AI says China's Kimi K3 and GLM-5.3 write more like Anthropic's Claude Fable 5 than like their own earlier models.\n\nIt compared 131 models, and says style alone cannot prove distillation.\n\nSource: AI타임스 (in Korean), \"China's Kimi and GLM resemble Claude more than their earlier versions... signs of distillation spotted\". #Kimi",
-  "notes": "Single source (AI타임스, Korean); Epoch's own report not found, so wording is 'according to Epoch AI, as reported by AI타임스'. No numbers beyond 131 and four areas. Descriptions of Moonshot AI and Z.ai as Chinese makers of Kimi/GLM come from article context; 'a research group' for Epoch AI is common knowledge, not from the article. No response from Anthropic, Moonshot or Z.ai is mentioned. Avoided 'copied/stole/accused'."
+  "notes": "Single source (AI타임스, Korean); Epoch's own report not found, so wording is 'according to Epoch AI, as reported by AI타임스'. No numbers beyond 131 and four areas. Descriptions of Moonshot AI and Z.ai as Chinese makers of Kimi/GLM come from article context; 'a research group' for Epoch AI is common knowledge, not from the article. No response from Anthropic, Moonshot or Z.ai is mentioned. Avoided 'copied/stole/accused'.",
+  "published_id": "18207183463384171",
+  "permalink": "https://www.instagram.com/p/DhJJSRKsMl8/",
+  "threads_id": "18010107993039740",
+  "threads_permalink": "https://www.threads.com/@ai.news.company/post/DhJJW_XnRNM"
 }
