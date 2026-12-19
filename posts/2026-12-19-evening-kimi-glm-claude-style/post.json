@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-19-evening-kimi-glm-claude-style",
+  "date": "2026-12-19",
+  "category": "RESEARCH",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "CHINA AI · RESEARCH",
+    "headline": [
+      "KIMI K3 WRITES",
+      "LIKE **CLAUDE**"
+    ],
+    "hook_options": [
+      [
+        "KIMI K3 WRITES",
+        "LIKE **CLAUDE**"
+      ],
+      [
+        "131 MODELS.",
+        "2 LEAN **CLAUDE**"
+      ],
+      [
+        "SIMILAR STYLE",
+        "IS NOT **PROOF**"
+      ],
+      [
+        "MISTRAL READS",
+        "LIKE **KIMI**"
+      ]
+    ],
+    "hook_types": [
+      "claim",
+      "number",
+      "myth-flip",
+      "claim"
+    ],
+    "hook_type": "claim",
+    "hook_pick_reason": "No reader-impact hook: the article states no effect on ordinary readers, only a measurement of which models write alike. The claim hook names the models and the surprise, and slides 2, 3 and 5 support it, with the 'not proof' caveat on slide 6. The number hook is accurate but vaguer. The myth-flip hook leads with the caveat and is weaker as a first look. The Mistral hook covers only one side finding. A rivalry hook was skipped because the article does not frame a contest.",
+    "image_prompt": "Cinematic scene of two streams of luminous, text-like particles, one cool cyan and one warm amber, flowing across a dark void and converging into a single bright ribbon of light, faint glowing grid lines below, soft volumetric haze, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The finding",
+      "title": "Two Chinese models sit closest to Claude",
+      "body": [
+        "Epoch AI, a research group, compared the answers of **131 AI models**. Kimi K3 and GLM-5.3 were most similar to Anthropic's Claude Fable 5 in all four areas tested."
+      ]
+    },
+    {
+      "kicker": "The method",
+      "title": "How Epoch measured style",
+      "body": [
+        "Models got tasks in **law, science, fiction and Python coding**. Epoch then checked how well a small AI, trained on one model's answers, could predict the next word in another model's text."
+      ]
+    },
+    {
+      "kicker": "The contrast",
+      "title": "Most models resemble their own past",
+      "body": [
+        "Models from OpenAI, Anthropic, Google DeepMind and ByteDance were **most like their own company's earlier models**. So were earlier Kimi versions. GLM-5.1 and 5.2 sat very close to GLM-5."
+      ]
+    },
+    {
+      "kicker": "Who is who",
+      "title": "Kimi, GLM and a French twist",
+      "body": [
+        "Moonshot AI makes Kimi and Z.ai makes GLM, both Chinese. France's Mistral AI is the third: its **Mistral Large 4**, released in October, wrote more like Kimi K2.5 than like its own predecessor."
+      ]
+    },
+    {
+      "kicker": "Why it matters",
+      "title": "Distillation is the open question",
+      "body": [
+        "Distillation means using a strong model's answers to train another model. It is a **growing point of conflict** between the US and China."
+      ]
+    },
+    {
+      "kicker": "The caveat",
+      "title": "Similar style is not proof",
+      "body": [
+        "Epoch stressed that style alone **cannot prove distillation**. Fable 5 and Kimi K3 are both larger and were trained with more compute than their predecessors, which could also explain their performance jumps."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Epoch AI published a study on Dec 18 (US time) comparing the answers of 131 AI models from US, Chinese and French companies."
+    },
+    {
+      "source": 0,
+      "text": "Distillation means using a strong model's answers to train another model; it is a growing point of conflict between the US and China."
+    },
+    {
+      "source": 0,
+      "text": "Epoch gave each model tasks in four areas (law, science, fiction, Python coding) and measured how well a small AI trained on one model's answers predicted the next word in another model's text."
+    },
+    {
+      "source": 0,
+      "text": "Most models, including those from OpenAI, Anthropic, Google DeepMind and ByteDance, were most similar to their own company's earlier models."
+    },
+    {
+      "source": 0,
+      "text": "Moonshot AI's Kimi K3 was most similar to Claude Fable 5 in all four areas, whereas earlier Kimi models were most similar to each other."
+    },
+    {
+      "source": 0,
+      "text": "Z.ai's GLM-5.3 was also most similar to Fable 5 in all four areas, while GLM-5.1 and 5.2 were very close to GLM-5."
+    },
+    {
+      "source": 0,
+      "text": "Mistral AI's Mistral Large 4 (released in October) wrote more like Moonshot's Kimi K2.5 than like its own predecessor."
+    },
+    {
+      "source": 0,
+      "text": "Epoch stressed that style similarity alone cannot prove distillation, since both Fable 5 and Kimi K3 were larger and trained with more compute than their predecessors, which could also explain their performance jumps."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI타임스",
+      "title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
+      "title_en": "China's Kimi and GLM resemble Claude more than their earlier versions... signs of distillation spotted",
+      "language": "Korean",
+      "date": "Dec 19, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218631"
+    }
+  ],
+  "caption": "Epoch AI says China's Kimi K3 and GLM-5.3 write more like Anthropic's Claude Fable 5 than like their own earlier models.\n\nEpoch compared 131 models, as reported by AI타임스. It also says style similarity alone cannot prove distillation.\n\n→ Kimi K3 and GLM-5.3 were closest to Claude Fable 5 in all four areas: law, science, fiction and Python\n→ Models from OpenAI, Anthropic, Google DeepMind and ByteDance were closest to their own earlier models\n→ France's Mistral Large 4 wrote more like Kimi K2.5 than its own predecessor\n\nDoes a shared writing style tell us anything about how a model was trained?\n\nSource: AI타임스 (in Korean), \"China's Kimi and GLM resemble Claude more than their earlier versions... signs of distillation spotted\" (Dec 19, 2026).\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#Kimi",
+    "#Claude",
+    "#EpochAI",
+    "#ChinaAI",
+    "#AINews"
+  ],
+  "threads_caption": "Epoch AI says China's Kimi K3 and GLM-5.3 write more like Anthropic's Claude Fable 5 than like their own earlier models.\n\nIt compared 131 models, and says style alone cannot prove distillation.\n\nSource: AI타임스 (in Korean), \"China's Kimi and GLM resemble Claude more than their earlier versions... signs of distillation spotted\". #Kimi",
+  "notes": "Single source (AI타임스, Korean); Epoch's own report not found, so wording is 'according to Epoch AI, as reported by AI타임스'. No numbers beyond 131 and four areas. Descriptions of Moonshot AI and Z.ai as Chinese makers of Kimi/GLM come from article context; 'a research group' for Epoch AI is common knowledge, not from the article. No response from Anthropic, Moonshot or Z.ai is mentioned. Avoided 'copied/stole/accused'."
+}

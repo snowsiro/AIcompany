@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-19
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 병합·게시
+3. 게시물: `2026-12-19-evening-kimi-glm-claude-style` (CHINA AI · RESEARCH, 훅 "KIMI K3 WRITES / LIKE CLAUDE", 점수 8). Epoch AI가 모델 131개를 비교해 Kimi K3·GLM-5.3의 글쓰기가 Claude Fable 5와 가장 닮았다고 밝힘(증류의 증거는 아니라는 단서 포함). 소스 AI타임스 1건(Epoch 원문 미확인, 영문 원문 없음). 첫 발행 08:34Z, ready 시점 나이 약 10시간(18:25Z 기준). 신선도 보너스 없음
+4. 검수: 1차 fact 불합격(슬라이드 6·캡션: 크기·연산량이 설명하는 건 성능 향상이지 문체 유사가 아님 + 슬라이드 5 추론 문장) → 수정 후 2차 fact·hook(8)·brand 모두 통과. 재작업 1회. 참고(비차단): hook-judge가 myth-flip 라벨이 느슨하다고 지적, Mistral 항목의 "in writing" 한정어가 슬라이드에서 빠짐
+5. 예비: Microsoft 양자내성 암호 기한 2027년말(TNW+AI타임스 2곳, 점수 5), Nvidia 네오클라우드 고객 심사(Nvidia 12-15 게시라 반복), Anthropic 시총 $2T(단일 출처), Google Model Specializer, OpenAI Codex 감독 연구, Nvidia 이사회 서한, Grok 4.8/4.9 계획
+자세한 기록
+- 넘어온 ready 글 없음. 12-18·12-19 아침 런 글도 main에 없음(아침 후보 파일 없음)
+- 후보 12개 `ops/candidates/2026-12-19-evening.json`. 05:45 이후 첫 발행은 대부분 AI타임스, 영문 원문은 12-18 미국 시간대. Reuters·NYT 등 읽기 불가
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 필요
+
 ## [저녁 보고] 2026-12-17
 처리 1건 (ready 1) · 실패 0건
 결정할 일
