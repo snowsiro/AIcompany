@@ -1,24 +1,44 @@
 {
- "fetched_at": "2026-12-19T04:47:57.634Z",
+ "fetched_at": "2026-12-19T09:03:20.550Z",
  "hours": 48,
  "accounts": [
   {
    "username": "ai.trend.kr",
-   "followers": 300933,
+   "followers": 301072,
    "ok": true,
    "baseline": {
     "posts": 25,
-    "median_engagement": 691.5,
-    "median_comments": 180
+    "median_engagement": 586,
+    "median_comments": 171
    },
    "posts": [
+    {
+     "timestamp": "2026-12-19T08:50:07+0000",
+     "url": "https://www.instagram.com/p/DhH8DNCkSSy/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": null,
+     "comments": 1,
+     "multiple": 0,
+     "multiple_basis": "comments",
+     "caption_start": "챗GPT의 자비스 ’스카이다이브‘, 이제 윈도우에서도 돼요. 🖥️ 오픈AI가 지난 14일 맥에서 먼저 공개한 컴퓨터 조작 AI 스카이다이브가 18일 윈도우용 ChatGPT 데스크톱 앱에도 들어왔습니다. 말로 시키면 AI가 화면을 실시간 영상처럼 보면서, 사용자 대신 마우스와 키보드를 직접 움직이는 방식이에요. 맥 출시 나흘 만의 윈도우 지원이라 이례적으로 빠른 편인데요. 그만큼 오픈AI가 밀고 있는 제품이라는 뜻이겠죠? 공개 영상도 GPT-6.3 Astra가 직접 제작했다고 합니다. 플러스 요금"
+    },
+    {
+     "timestamp": "2026-12-19T07:24:34+0000",
+     "url": "https://www.instagram.com/p/DhHyQrykbjk/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 136,
+     "comments": 246,
+     "multiple": 0.7,
+     "multiple_basis": "likes+comments",
+     "caption_start": "AI로 앱을 만들다 하나 고치면 다른 데가 고장 난 적 있나요? 🧹 버튼 하나 고쳐 달라고 했는데 잘 되던 로그인이 안 되는 건, AI가 고칠 때마다 코드를 덧붙이기만 해서 속이 엉켰기 때문이에요. 이럴 땐 또 고쳐 달라고 하지 말고 전체를 다시 정리시켜야 해요. OpenAI와 미드저니에서 AI를 연구하던 가브리엘이 지금까지 쓴 프롬프트의 요령을 하나로 모아 공개한 마스터 프롬프트가 그 일을 시켜요. 에디터가 연습용 카페 주문 앱에 넣어 봤더니 593줄이던 코드가 362줄로 짧아졌고, 같은 주문"
+    },
     {
      "timestamp": "2026-12-19T01:05:25+0000",
      "url": "https://www.instagram.com/p/DhHG3vHiGvH/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 112,
-     "comments": 115,
-     "multiple": 0.3,
+     "likes": 144,
+     "comments": 156,
+     "multiple": 0.5,
      "multiple_basis": "likes+comments",
      "caption_start": "매주 500달러 크레딧도 주는 클로드의 에이전트 듀엣 듀엣은 시키기 전에 먼저 할 일을 찾는 에이전트예요. 메일과 캘린더를 연결하면 아침마다 오늘 챙길 일을 정리하고, 앱을 닫아도 계속 일해요. 메일을 보내기 전에는 승인을 물어보고요. 클로드 유튜브 담당자 조시는 촬영장 예약 날짜가 잘못된 걸 듀엣 덕분에 알았어요. 정정 메일까지 써 둬서 승인만 했더니 한 시간 안에 날짜가 바뀌었죠. 유료 요금제라면 한국 시각 1월 9일 오후까지 듀엣을 열 때 500달러가 자동으로 들어와요. 남은 금액은 매주 사"
     },
@@ -26,9 +46,9 @@
      "timestamp": "2026-12-18T10:47:13+0000",
      "url": "https://www.instagram.com/reel/DhFklFqxxTW/",
      "type": "VIDEO",
-     "likes": 184,
-     "comments": 147,
-     "multiple": 0.5,
+     "likes": 202,
+     "comments": 171,
+     "multiple": 0.6,
      "multiple_basis": "likes+comments",
      "caption_start": "“중간에서 보자” 해놓고, 꼭 한 명만 멀리 오지 않나요? 📍 연말 모임 장소 정할 때 쓰시라고 에트매거진에서 직접 만들어봤어요. 친구들이 출발하는 역이나 학교, 장소를 넣으면 가장 공평한 만남 장소를 찾아주는 웹 앱 ‘어디서 만날까’입니다. 지도 한가운데를 찍어주는 게 아니에요. 실제 도로를 따라가며, 가장 멀리 오는 사람의 거리가 제일 짧아지는 곳을 찾아요. 홍대입구, 강남, 잠실, 노원에서 출발하는 넷을 넣었더니 답은 제기동역 근처. 모두 9.6~10.5km만 이동하면 되더라고요. 서울과 "
     },
@@ -46,9 +66,9 @@
      "timestamp": "2026-12-18T04:52:16+0000",
      "url": "https://www.instagram.com/p/DhE8CWoEaGF/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 387,
-     "comments": 149,
-     "multiple": 0.8,
+     "likes": 403,
+     "comments": 156,
+     "multiple": 1,
      "multiple_basis": "likes+comments",
      "caption_start": "메타가 생성형 AI를 만들면 뭐가 다를까요? 🤔 에디터가 직접 만들어 보고 활용 사례를 가져왔어요. 새 영상 모델 뮤즈 비디오 2가 힉스필드에 출시되었어요. 🏆 성능: AI 영상 블라인드 순위 1위 💸 가격: 씨댄스 2.5보다 7배 저렴 (12/22까지) 🗣️ 대사: 더빙 없이 한국어로 말해요 📱 릴스: 폰으로 찍은 듯한 세로 영상 🎭 인물: 같은 얼굴로 6가지 감정 연기 🎥 카메라: 크레인·FPV 무빙에 멀티컷까지 스타터 이상 구독한 모든 신규 사용자는 7일간 뮤즈 비디오 2를 무료"
     },
@@ -56,9 +76,9 @@
      "timestamp": "2026-12-18T02:50:21+0000",
      "url": "https://www.instagram.com/p/DhEuFZ1EUf4/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 479,
-     "comments": 1104,
-     "multiple": 2.3,
+     "likes": 500,
+     "comments": 1143,
+     "multiple": 2.8,
      "multiple_basis": "likes+comments",
      "caption_start": "무료 앱 하나로 챗GPT, 클로드, 에이전트가 같은 기록을 읽게 하는 방법 클로드랑 한참 맞춰 둔 일을 챗GPT로 옮기면 처음부터 다시 설명하게 되죠. 에이전트까지 부르면 같은 말을 한 번 더 하고요. 무료 노트 앱 옵시디언에 내 소개와 하던 일을 적어 뒀어요. 챗GPT와 클로드에서 그 폴더를 열면 다른 AI가 남긴 기록을 보고 이어서 일할 수 있어요. 옵시디언 공식 커넥터를 더하면 AI가 노트를 더 잘 다뤄요. 폴더를 열 수 없는 앱에는 필요한 부분만 복사해 넣으세요. 쓰던 대화창에 한 줄만 넣"
     },
@@ -66,9 +86,9 @@
      "timestamp": "2026-12-17T11:39:17+0000",
      "url": "https://www.instagram.com/p/DhDF0idke8k/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 346,
-     "comments": 448,
-     "multiple": 1.1,
+     "likes": 352,
+     "comments": 462,
+     "multiple": 1.4,
      "multiple_basis": "likes+comments",
      "caption_start": "클로드로 영상 분석할 때, 이거 꼭 깔아두세요 🎬 릴스 분석을 맡겨도, 똑같은 영상을 만들어 달라고 해도 클로드는 사실 영상을 보지도, 듣지도 못해요. 제목이랑 설명만 읽고 답하니 결과가 뻔할 수밖에 없어요. 찾고, 받고, 보고, 듣고, 만드는 것까지 툴 5개만 깔면 클로드가 영상을 제대로 다룰 수 있어요. 5개 모두 클로드 코드에서 쓰는 툴이에요. 댓글에 ’영상‘이라고 남겨주시면, 툴 5개 링크와 설치 방법을 바로 보내드려요! Editor ・ zxhxe Source ・ GitHub (Panni"
     },
@@ -81,32 +101,12 @@
      "multiple": 0,
      "multiple_basis": "comments",
      "caption_start": "설마 내년 다이어리에도 ‘다이어트 성공하기’ 또 적으실 건가요? 🫣 성수 쎈느에서 열리는 ‘ChatGPT 닷생본부’는 올해 못 지킨 결심을 털어내고, 2027년 목표를 새로 정해보는 체험형 팝업이에요. ‘닷생’은 ChatGPT의 dots와 함께하는 갓생을 뜻합니다. 작심삼일 반품센터에서 지난 결심을 dot 캐릭터 메모지에 적어 붙이고, dot Lab에서 나만의 dot과 새 목표 미션을 해보는데요. ChatGPT 무료 사용자라면 현장에서 Plus 1개월 구독권도 받을 수 있고, 미션을 마치면 받은"
-    },
-    {
-     "timestamp": "2026-12-17T08:53:16+0000",
-     "url": "https://www.instagram.com/p/DhCy0likYu4/",
-     "type": "CAROUSEL_ALBUM",
-     "likes": null,
-     "comments": 40,
-     "multiple": 0.2,
-     "multiple_basis": "comments",
-     "caption_start": "이제 사장님들을 위한 뮤즈 세팅법이 왔어요. 궁금하다면 댓글에 ‘힘들다’ 남겨주세요. 렌탈 스튜디오를 운영하는 에디터가 뮤즈로 예약 DM을 반자동화해 봤어요. 문의가 오면 뮤즈가 캘린더에서 빈 시간을 찾고, 가게 규칙에 맞춰 답장 초안을 써 둬요. 양식이 오면 금액 계산과 계좌 안내까지 이어집니다. 네일숍, 꽃집, 케이크집처럼 DM으로 예약받는 가게라면 양식만 바꿔 써도 됩니다. 연결한 건 인스타 DM과 구글캘린더, 딱 두 개입니다. 외부 플랫폼 예약도 캡처만 보내면 같은 캘린더로 모을 수 있어요"
-    },
-    {
-     "timestamp": "2026-12-17T06:55:21+0000",
-     "url": "https://www.instagram.com/reel/DhClOK0xk84/",
-     "type": "VIDEO",
-     "likes": 155,
-     "comments": 252,
-     "multiple": 0.6,
-     "multiple_basis": "likes+comments",
-     "caption_start": "인스타 하는 사람이라면 뮤즈에 무조건 넣어야 하는 필수 프롬프트 15개 📌 인스타와 바로 연결되는 요즘 핫한 메타의 AI 에이전트, 뮤즈. 그런데 막상 깔고 나면 뭘 시켜야 할지부터 막히죠. 그래서 인스타 운영에 바로 쓰는 프롬프트 열다섯 개를 골라, 복사해서 붙여 넣기만 하면 되게 정리했어요. 계정 진단, 잘된 글 분석, 비슷한 계정 비교로 지금 내 계정을 먼저 보고, 협업 DM 찾기와 밀린 DM 답장, 댓글 답글로 쌓인 일을 덜어요. 릴스 대본과 첫 문장, 캡션, 캐러셀 문구, 프로필 소개글"
     }
    ]
   },
   {
    "username": "sdk.kim.builds",
-   "followers": 77647,
+   "followers": 77681,
    "ok": true,
    "baseline": {
     "posts": 25,
@@ -115,12 +115,22 @@
    },
    "posts": [
     {
+     "timestamp": "2026-12-19T08:01:52+0000",
+     "url": "https://www.instagram.com/reel/DhH2cNpCEnp/",
+     "type": "VIDEO",
+     "likes": 11,
+     "comments": 2,
+     "multiple": 0.2,
+     "multiple_basis": "likes+comments",
+     "caption_start": "엔비디아 CEO가 개빡쳤어요 ① Colibri라는 오픈소스 도구예요. ② 한 번 세팅해두면 인터넷 없이도 완전히 돌아가고요. → OpenAI 호환 API로도 쓸 수 있어요. 그래서 내 앱에 바로 연결해서 쓸 수 있어요. ③ 대신 느립니다. → 보통 노트북이면 답이 몇 분씩 걸려요. 로컬 AI 세팅 전에 다시 보시게 저장해 두세요. . . . #콜리브리 #Colibri #로컬AI #오픈소스 #AI모델 #노트북 #CPU #AI개발 #API #로컬모델 #개발도구 #인공지능 #AI활용 #모델설치 #낭만빌"
+    },
+    {
      "timestamp": "2026-12-18T12:04:38+0000",
      "url": "https://www.instagram.com/reel/DhFtYzsMVWi/",
      "type": "VIDEO",
-     "likes": 19,
-     "comments": 26,
-     "multiple": 0.6,
+     "likes": 21,
+     "comments": 28,
+     "multiple": 0.7,
      "multiple_basis": "likes+comments",
      "caption_start": "#광고 마크 저커버그가 콘텐츠 판을 통째로 박살냈어요 메타가 처음 낸 AI 영상 모델, Muse Video 2 on Higgsfield. '1970년대 도쿄 거리' 한 줄로 필름 그레인, 그 시절 옷, 왼쪽으로 달리는 차까지 나오고, 프롬프트 하나 더 넣으면 그 장면 촬영 현장까지 만들어 줘요. Higgsfield Muse 2는 처음 가입하면 7일 동안 무료로 써 볼 수 있어요. 나중에 따라 해 보시려면 저장해 두세요. higgsfield.ai #HiggsfieldCreator #higgsfiel"
     },
@@ -128,9 +138,9 @@
      "timestamp": "2026-12-18T08:01:51+0000",
      "url": "https://www.instagram.com/reel/DhFRobQvp0R/",
      "type": "VIDEO",
-     "likes": 438,
-     "comments": 198,
-     "multiple": 8.6,
+     "likes": 505,
+     "comments": 245,
+     "multiple": 10.1,
      "multiple_basis": "likes+comments",
      "caption_start": "PDF부터 QR까지 무료 도구 한곳에 ① 구글에서 맨날 찾아 쓰던 도구들, 그게 여기 다 모여있어요. ② 마감 전에 PDF 합치거나 용량 줄이기, 서류 올리려고 사진 크기 줄이기, CSV를 차트로 만들기, 청구서 만들기, QR코드 만들기요. ③ 페이지에 아무거나 올리거나 붙여넣으면 얘가 뭔지 알아내서 맞는 도구를 띄워줘요. → 가입도 필요 없고 결제할 필요도 없어요. 다음에 파일 손볼 때 다시 찾으시게 저장해 두세요. . . . #젤리킷 #JellyKit #무료도구 #웹도구 #PDF합치기 #PDF"
     },
@@ -138,31 +148,21 @@
      "timestamp": "2026-12-18T04:03:51+0000",
      "url": "https://www.instagram.com/p/DhE2Z8sirAq/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 117,
-     "comments": 200,
-     "multiple": 4.3,
+     "likes": 124,
+     "comments": 212,
+     "multiple": 4.5,
      "multiple_basis": "likes+comments",
      "caption_start": "제 세팅 훔쳐가세요. 무료 디자인 도구 다섯 개를 정리했어요. 화면을 진단하는 Impeccable, 글꼴을 바꾸는 Allo, 움직이는 아이콘을 만드는 Kubai Icons, 스크롤 효과를 넣는 Anime.js, 버튼과 표를 가져다 고치는 shadcn/ui예요. 전부 한꺼번에 넣을 필요는 없어요. 영문 제목의 글꼴 하나를 바꾸거나 버튼과 표의 모양을 맞추는 것부터 시작해 보세요. 소개한 공개 스킬과 서체, 아이콘, 코드 자체는 무료예요. 클로드 코드나 코덱스의 사용료는 별도예요. 도구를 넣었다고 화"
-    },
-    {
-     "timestamp": "2026-12-17T08:01:53+0000",
-     "url": "https://www.instagram.com/reel/DhCs4g7hIHh/",
-     "type": "VIDEO",
-     "likes": 396,
-     "comments": 1095,
-     "multiple": 20.1,
-     "multiple_basis": "likes+comments",
-     "caption_start": "옵시디언 모든 AI를 연결 ① 그리고 볼트, 그냥 내 컴퓨터 폴더 하나예요. → 안에 원본, 위키, 결과물 세 개로 나눠서 두고요. ② 제일 많이 쓰는 AI한테 나에 대해 아는 걸 다 쏟아내게 해서 원본에 넣고요. ③ 그 다음 Claude 코드가 그걸 연결된 위키로 만들어주고요. → 안드레이 카파시의 LLM 위키 프롬프트로요. 볼트 세팅할 때 다시 꺼내 보시게 저장해 두세요. . . . #옵시디언 #Obsidian #볼트세팅 #클로드 #ChatGPT #클로드코드 #AI에이전트 #LLM위키 #지식관"
     }
    ]
   },
   {
    "username": "moodmode.ai",
-   "followers": 174309,
+   "followers": 174412,
    "ok": true,
    "baseline": {
     "posts": 25,
-    "median_engagement": 956,
+    "median_engagement": 968,
     "median_comments": 11
    },
    "posts": [
@@ -170,8 +170,8 @@
      "timestamp": "2026-12-19T03:33:09+0000",
      "url": "https://www.instagram.com/p/DhHXxvdEVPz/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 70,
-     "comments": 2,
+     "likes": 126,
+     "comments": 3,
      "multiple": 0.1,
      "multiple_basis": "likes+comments",
      "caption_start": "5060은 점점 구분하기가 어려워지는 AI 영상광고.. 흰 가운 입은 의사가 건강 비법을 알려 주고, 영상 끝엔 즙이나 영양제 링크가 붙어 있어요. 이 말만 믿고 비슷한 제품보다 두 배 비싼 석류즙을 산 엄마 이야기가 커뮤니티에서 70만 번 넘게 읽혔어요. 한두 집 얘기가 아니에요. AI 가짜 의사 광고 하나로 81억 원어치가 팔렸고, 연예인 얼굴을 쓴 가짜 투자 광고로 노후 자금을 잃는 일도 늘고 있어요. 그런데 AI 가짜 인물을 알아볼 수 있다는 60대는 43%뿐이에요. 기억할 건 하나예요. "
@@ -190,8 +190,8 @@
      "timestamp": "2026-12-18T09:47:47+0000",
      "url": "https://www.instagram.com/reel/DhFdya0RMYP/",
      "type": "VIDEO",
-     "likes": 209,
-     "comments": 32,
+     "likes": 225,
+     "comments": 37,
      "multiple": 0.3,
      "multiple_basis": "likes+comments",
      "caption_start": "이건 못참지.. 과연 최강자는 누구일까 나혼렙 성진우와 원펀맨 사이타마를 AI 애니메이션으로 붙여 놓은 팬 영상이에요. 처음엔 도심 한복판에서 둘이 마주 보는 걸로 시작하는데, 그림자 군단이 쏟아져 나오면서 판이 점점 커져요. 공식 예고편은 아니고, 두 작품을 좋아하는 팬이 상상으로 만든 장면이에요. 끝까지 보시고 누가 이긴다고 보시는지 댓글로 알려 주세요. Original by emperorai.official #나혼자만레벨업 #원펀맨 #AI애니메이션"
@@ -200,9 +200,9 @@
      "timestamp": "2026-12-18T08:30:01+0000",
      "url": "https://www.instagram.com/p/DhFU-FrEcWL/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 381,
-     "comments": 986,
-     "multiple": 1.4,
+     "likes": 429,
+     "comments": 1121,
+     "multiple": 1.6,
      "multiple_basis": "likes+comments",
      "caption_start": "광고가 맛있어지는 마케팅 노하우 스킬 모음 받아 가세요 광고의 아버지 데이비드 오길비가 1982년 신문 광고 한 장에 팔리는 광고 원칙 38개를 직접 정리해 뒀어요. 사람들은 본문보다 제목을 다섯 배 더 읽는다, 제목에서 못 팔면 광고비 80%를 버린 거다 같은 것들이요. 40년이 지났는데 인스타 캡션이랑 상세페이지에 그대로 맞아요. 이 38개를 쉬운 한국어로 옮겨서 클로드 스킬로 묶었어요. 한 번 설치해 두면 그다음엔 글만 붙여 넣으면 돼요. 동네 빵집 소개글을 넣어 봤더니 정성을 다한다는 흔한"
     },
@@ -220,9 +220,9 @@
      "timestamp": "2026-12-18T02:43:09+0000",
      "url": "https://www.instagram.com/reel/DhEtMn6xI5a/",
      "type": "VIDEO",
-     "likes": 6895,
-     "comments": 110,
-     "multiple": 7.3,
+     "likes": 7284,
+     "comments": 113,
+     "multiple": 7.6,
      "multiple_basis": "likes+comments",
      "caption_start": "저승사자가 데리러 온 건 태어난 지 얼마 안 된 아기였는데.. 병원 침대에 누운 아기 앞에서 저승사자가 낫을 들었어요. 그런데 아기는 무서워하지 않고 방긋 웃으며 말해요. 숨바꼭질 할래요? 100까지 세줘요! 그리고 저승사자가 숫자를 세기 시작해요. 대사 한 줄 없는 45초짜리 애니메이션인데, 전 세계에서 2,000만 번 가까이 재생됐어요. 처음엔 무서운 이야기인 줄 알았다가 끝에서 다들 울었다는 댓글이 수만 개 달렸어요. 클링 4.5로 만든 AI 애니메이션이에요. 마지막 장면까지 보고 나서, 여"
     },
@@ -235,37 +235,17 @@
      "multiple": 4.4,
      "multiple_basis": "comments",
      "caption_start": "아무 댓글 → Vivix 바로 써볼 수 있는 링크 DM으로 보내드릴게요 📩 #광고 같은 프롬프트 10개를 세 모델에 똑같이 넣고 한 화면에 쌓아 봤어요. 위는 Seedance 2.5(720p), 가운데는 Vivix W1.2(2K), 아래는 HappyWan(1080p)이에요. 화질은 Vivix W1.2가 2K로 제일 높은데, 가격은 제일 쌌어요. 10초 영상 한 편 기준으로 Vivix W1.2 2K는 0.15달러, HappyWan 1080p는 1.65달러, Seedance 2.5 720p는 2.3"
-    },
-    {
-     "timestamp": "2026-12-17T08:46:07+0000",
-     "url": "https://www.instagram.com/p/DhCyAOxESjt/",
-     "type": "CAROUSEL_ALBUM",
-     "likes": null,
-     "comments": 2,
-     "multiple": 0.2,
-     "multiple_basis": "comments",
-     "caption_start": "#광고 1월에 세운 결심, 12월까지 살아남은 게 몇 개인가요.. chatgptkorea ChatGPT가 성수에 팝업 ’닷생본부‘를 열어요. 올해 이루지 못한 결심을 털어내고, 2027년에 이루고 싶은 목표를 새로 정해보는 체험형 팝업이에요. 현장에서는 이런 순서로 체험해요. 올해 이루지 못한 결심을 떠올리고 그 결심을 포스트잇에 적어 반품센터 벽에 붙이며 털어내고 새해에 이루고 싶은 목표를 정해요 마지막에는 닷랩에서 나만의 dot을 설정하고, 그 dot과 함께 2027년 목표를 세우는 미션에 참"
-    },
-    {
-     "timestamp": "2026-12-17T07:39:38+0000",
-     "url": "https://www.instagram.com/reel/DhCqSdDRBIj/",
-     "type": "VIDEO",
-     "likes": null,
-     "comments": 1,
-     "multiple": 0.1,
-     "multiple_basis": "comments",
-     "caption_start": "드라마 한 편, 클로드한테 말로만 시켜서 만들었어요 Dreamina 왼쪽 메뉴 MCP·CLI에서 설치 문구를 복사해 Claude에 붙여넣으면 연결 끝이에요. Nano Banana 3로 두 배우 얼굴을 만들고, 같은 얼굴로 장면 5컷을 뽑은 뒤 HappyWan으로 영상까지 만들었어요. 캔버스 모션 캡처를 쓰면 원본 영상에서 사람 동작만 뽑아 원하는 동작을 따라 하게 할 수 있어요. Nano Banana 3, HappyWan, PixVerse까지 좋은 모델을 Dreamina 안에서 바꿔 가며 쓸 수 "
     }
    ]
   },
   {
    "username": "trenddalkak.ai",
-   "followers": 68582,
+   "followers": 68596,
    "ok": true,
    "baseline": {
     "posts": 25,
-    "median_engagement": 237,
-    "median_comments": 63
+    "median_engagement": 239,
+    "median_comments": 65
    },
    "posts": [
     {
@@ -282,8 +262,8 @@
      "timestamp": "2026-12-18T08:39:00+0000",
      "url": "https://www.instagram.com/reel/DhFV3SKBvoR/",
      "type": "VIDEO",
-     "likes": 133,
-     "comments": 28,
+     "likes": 147,
+     "comments": 32,
      "multiple": 0.7,
      "multiple_basis": "likes+comments",
      "caption_start": "뮤즈영상 모델한테 ”혹시 방구 꼈어?“ 10가지 버전으로 연기시켜봤습니다.. 배우 오디션 단골 과제인 ’같은 대사 다양하게‘를 Meta 뮤즈2(Muse Video 2)로 그대로 해봤어요. 친밀하게, 적대적으로, 경멸하면서, 믿기지 않게… 같은 얼굴 하나가 감정 10개를 전부 연기해요. 표정 변화는 0.1초 단위로 프롬프트에 적었고, 경멸하는 눈빛, 갈라지는 목소리, 한숨까지 영상이랑 같이 생성됐어요. 📌 원작: leeleeleese 같은대사 다른연기 챌린지로 유명한 배우 이승은님의 연기 챌린지 "
@@ -292,41 +272,51 @@
      "timestamp": "2026-12-18T05:21:35+0000",
      "url": "https://www.instagram.com/reel/DhE_TkcAcqI/",
      "type": "VIDEO",
-     "likes": 4883,
-     "comments": 41,
-     "multiple": 20.8,
+     "likes": 5404,
+     "comments": 42,
+     "multiple": 22.8,
      "multiple_basis": "likes+comments",
      "caption_start": "볼드모트가 마법을 관두고 회사에 취직했습니다 🪄 Featured Artist: moza.cgi 영화 〈해리포터〉와 미국의 인기 시트콤 〈더 오피스(The Office)〉를 결합한 패러디 영상이 공개됐습니다. 2월 17일에 올라왔고 조회수 906만 회, 좋아요 40.9만 개, 댓글 1,028개를 기록했습니다. 〈더 오피스〉는 미국의 작은 종이 판매 회사 ‘던더 미플린’에서 벌어지는 직장인들의 일상을 다큐멘터리 형식으로 담아낸 코미디 드라마인데요. 눈치 없는 상사, 승진에 집착하는 직원, 그런 동료"
-    },
-    {
-     "timestamp": "2026-12-17T08:57:24+0000",
-     "url": "https://www.instagram.com/p/DhCzS1kFv6k/",
-     "type": "CAROUSEL_ALBUM",
-     "likes": 222,
-     "comments": 276,
-     "multiple": 2.1,
-     "multiple_basis": "likes+comments",
-     "caption_start": "메타 Muse Video 2가 영상 평가에서 1위를 했다고 합니다 🎬 지난 7월 첫 영상 모델을 공개한 메타가 5개월 만에 후속 모델을 냈어요. 최대 30초 분량의 영상과 대사·효과음을 한 번에 생성하고, Higgsfield에도 함께 탑재됐습니다. 어떤 평가에서 1위인가요? Artificial Analysis 영상 블라인드 평가에서 소리를 함께 만드는 텍스트 영상 부문 1,260점을 기록했습니다. 2위 PixVerse V7(1,209점)보다 51점 높은 점수예요. 영상 편집 부문도 1,255점으"
     }
    ]
   },
   {
    "username": "prompt_what",
-   "followers": 285126,
+   "followers": 285290,
    "ok": true,
    "baseline": {
     "posts": 25,
-    "median_engagement": 482,
-    "median_comments": 66
+    "median_engagement": 253,
+    "median_comments": 41
    },
    "posts": [
+    {
+     "timestamp": "2026-12-19T08:20:44+0000",
+     "url": "https://www.instagram.com/p/DhH4r_tEdqS/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 86,
+     "comments": 14,
+     "multiple": 0.4,
+     "multiple_basis": "likes+comments",
+     "caption_start": "구글 새 모델 제미나이 헬륨, 클로드 오퍼스와 같은 점수에 값은 3분의 1 💎 12월 18일 공개된 헬륨은 한 달 전 나온 하이드로젠의 다음 모델인데 외부 평가에서 가장 깊게 생각하는 단계로 55점을 받아 오퍼스 5.5와 같았고 과제 하나 비용은 3.80달러로 오퍼스의 11.99달러보다 훨씬 적었습니다. 지어내는 비율은 기본값 high가 16%로 가장 낮았고 high보다 생각을 줄이면 값은 싸지지만 가장 가벼운 단계에선 절반 넘게 지어냈어요. 제미나이 앱 무료 사용자도 자동 모델 선택으로 질문에"
+    },
+    {
+     "timestamp": "2026-12-19T06:38:13+0000",
+     "url": "https://www.instagram.com/p/DhHs9O0kUh2/",
+     "type": "CAROUSEL_ALBUM",
+     "likes": 477,
+     "comments": 618,
+     "multiple": 4.3,
+     "multiple_basis": "likes+comments",
+     "caption_start": "클로드·챗GPT·코덱스·커서까지, 내가 쓰는 AI 전부 노트 하나로 연결하는 법 📒 무료 노트 앱 옵시디언이 AI 앱에 붙이는 공식 커넥터를 공개했는데 클로드와 챗GPT에 플러그인으로 추가하면 내 노트를 찾아 읽고 고쳐 줍니다. 노트는 가입 없이 내 컴퓨터에 파일로 남아서 말투와 진행 상황을 한 번 적어 두면 연결해 둔 AI 어디서든 그 기록부터 이어지고 챗GPT용 커넥터 하나는 코덱스와 상시 비서 닷츠에서도 함께 작동해요. 다만 AI가 읽은 노트는 그 대화 내용으로 넘어가서 비밀번호나 개인 정"
+    },
     {
      "timestamp": "2026-12-19T02:54:45+0000",
      "url": "https://www.instagram.com/p/DhHTYb8kald/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 65,
-     "comments": 109,
-     "multiple": 0.4,
+     "likes": 97,
+     "comments": 156,
+     "multiple": 1,
      "multiple_basis": "likes+comments",
      "caption_start": "챗GPT가 내 1년 치 고민을 읽고 2027년 계획을 끝내 줍니다 📝 새해 계획을 세우려고 한 해를 돌아봐도 정작 뭘 고민했는지 기억나지 않는데 챗GPT는 메모리를 켜 두면 지난 대화를 참고해서 답할 수 있어서 첫 프롬프트를 보내면 올해 제일 많이 한 고민을 담은 ‘2026 나 성적표’가 나오고 같은 대화창에 두 번째 프롬프트를 보내면 1월에 바로 시작할 일 세 개를 골라 줍니다. 설정 › 개인 맞춤 설정의 ‘메모리 활성화’가 꺼져 있으면 성적표가 비어서 나오니 프롬프트를 보내기 전에 스위치부터"
     },
@@ -336,7 +326,7 @@
      "type": "VIDEO",
      "likes": 19,
      "comments": 5,
-     "multiple": 0,
+     "multiple": 0.1,
      "multiple_basis": "likes+comments",
      "caption_start": "AI 에이전트에게 줄거리만 말했더니 스키장 로맨스가 나왔습니다 ⛷️ 드리미나 캔버스에 등장인물 사진과 배경 사진을 먼저 저장해 두고 장면을 만들 때마다 그 사진을 선으로 이어 주면 스키장에서 실내로 장소가 바뀌어도 얼굴과 옷이 처음 그대로 따라와요. 긴 프롬프트는 드리미나에 연결해 둔 AI 에이전트가 줄거리만 듣고 대신 작성해 주고 제품 사진만 바꿔 달라고 하면 같은 드라마가 제품마다 한 편씩 광고로 나옵니다. 곧 공개될 새 영상 모델 Seedance 2.6도 드리미나에서 가장 먼저 만나볼 수 있"
     },
@@ -344,37 +334,17 @@
      "timestamp": "2026-12-17T11:31:28+0000",
      "url": "https://www.instagram.com/p/DhDE7T1kT61/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 968,
-     "comments": 905,
-     "multiple": 3.9,
+     "likes": 980,
+     "comments": 911,
+     "multiple": 7.5,
      "multiple_basis": "likes+comments",
      "caption_start": "사고 크게 친 메타 뮤즈, 이제 영상 업계까지 흔들고 있어요 🎬 AI 영상을 블라인드로 비교하는 Artificial Analysis 순위표에서 메타가 12월 16일 공개한 뮤즈 비디오 2가 글로 만드는 영상과 편집 부문 1위에 올랐고 1분 가격도 4.80달러로 두 부문 2위 모델보다 저렴합니다. 편집은 원래 영상에 내 사진을 함께 넣고 나를 넣어 달라고 적기만 하면 수영장에 뛰어드는 사람이 내가 되는 식인데 메타는 이런 사례 12개를 프롬프트 원문과 함께 공개했어요. 공식 사례 12개의 프롬프트"
-    },
-    {
-     "timestamp": "2026-12-17T08:44:04+0000",
-     "url": "https://www.instagram.com/p/DhCxxI9kWZk/",
-     "type": "CAROUSEL_ALBUM",
-     "likes": 175,
-     "comments": 23,
-     "multiple": 0.4,
-     "multiple_basis": "likes+comments",
-     "caption_start": "작게 만들어 키우던 AI 영상, 씨댄스 2.6은 처음부터 4K로 만듭니다 🎬 바이트댄스가 12월 16일 상하이 화산엔진 행사에서 공개한 새 버전으로 완성본용 플래그십과 빠른 초안용 Flash 두 가지로 나왔는데 캡컷 웹·데스크톱·모바일에 가장 먼저 들어간다고 발표했습니다. API 가격표를 보면 720p 5초 한 편이 플래그십 약 1.22달러, Flash 약 0.80달러이고 4K는 플래그십에서만 만들 수 있어요. 발표 전 돌던 45초 이야기와 달리 한 번에 만드는 길이는 그대로 4~30초인데 같은"
-    },
-    {
-     "timestamp": "2026-12-17T06:02:50+0000",
-     "url": "https://www.instagram.com/reel/DhCfRESJGx3/",
-     "type": "VIDEO",
-     "likes": 66,
-     "comments": 41,
-     "multiple": 0.2,
-     "multiple_basis": "likes+comments",
-     "caption_start": "#광고 AI 영상, 재생성 없이 색감과 소리만 고쳐 보세요 🎬 AI 영상 제작 툴 뉴테이크는 만든 영상을 Editor Studio에서 바로 편집할 수 있는데 색감 필터인 LUT 프리셋을 하나 얹으면 원본 화질은 그대로 두고 분위기만 바뀝니다. 목소리와 배경음, 효과음도 따로 떼어 낼 수 있어서 시끄러운 현장 소음만 줄인 다음 음악과 자막까지 이어서 붙일 수 있어요. ※ 뉴테이크와 함께한 유료 광고이며, 영상 속 인물과 장면은 AI로 생성했습니다. 생성부터 편집까지 한 화면에서 이어지는 뉴테이크 "
     }
    ]
   },
   {
    "username": "ai_freaks.kr",
-   "followers": 140302,
+   "followers": 140353,
    "ok": true,
    "baseline": {
     "posts": 25,
@@ -386,9 +356,9 @@
      "timestamp": "2026-12-18T10:07:12+0000",
      "url": "https://www.instagram.com/p/DhFgE6qk4ra/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 126,
-     "comments": 41,
-     "multiple": 0.3,
+     "likes": 134,
+     "comments": 46,
+     "multiple": 0.4,
      "multiple_basis": "likes+comments",
      "caption_start": "“메타 요즘 폼 좋다? 신규 영상 모델 공개” 🎬 메타가 새 영상 모델 ‘Muse Video 2’를 힉스필드에 출시했어요. ’뮤즈 비디오 2’의 강점은 짧은 프롬프트도 보정해준다는 점! ‘1970년대 도쿄의 거리’라고만 적어도, 필름 질감 / 옷차림 / 왼쪽으로 달리는 자동차까지 구현해요. 이 뿐만 아니라 실사, 애니메이션 등 다양한 영상 형식도 잘 만들어내죠. 한 장면을 두고 다른 카메라 앵글을 요청하면 시점도 바꿔 보여주기도 해요. 신규 사용자는 7일 동안 무료로 써볼 수 있으니, 카드를 넘"
     },
@@ -396,8 +366,8 @@
      "timestamp": "2026-12-18T02:55:12+0000",
      "url": "https://www.instagram.com/p/DhEuo2jk2jq/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 1285,
-     "comments": 86,
+     "likes": 1325,
+     "comments": 92,
      "multiple": 2.9,
      "multiple_basis": "likes+comments",
      "caption_start": "“내 차에서도 AI 주행, 오픈파일럿 1.0” 🏎️ 스타트업 콤마AI에서 ‘오픈파일럿 1.0’을 정식 공개했어요. 2016년 첫 공개 이후 10년 만에 나온 정식 버전인데요. 구조는 생각보다 간단해요. 무료 소프트웨어를 ‘콤마 포’라는 전용 기기에 깔고, 블랙박스처럼 앞유리에 달면 돼요. 설치된 AI가 카메라로 도로를 보면서 핸들과 속도를 대신 조절해주죠. 기존에는 가속·브레이크 제어가 베타 단계였는데요, 이제는 AI 모델 하나가 조향부터 가속, 브레이크까지 전부 맡아요. 빨간불에 서고 커브에서"
@@ -406,7 +376,7 @@
      "timestamp": "2026-12-17T09:15:03+0000",
      "url": "https://www.instagram.com/p/DhC1UGcE5Hr/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 57,
+     "likes": 58,
      "comments": 30,
      "multiple": 0.2,
      "multiple_basis": "likes+comments",
@@ -416,7 +386,7 @@
   },
   {
    "username": "ai.brief.kr",
-   "followers": 31816,
+   "followers": 31817,
    "ok": true,
    "baseline": {
     "posts": 25,
@@ -428,7 +398,7 @@
      "timestamp": "2026-12-18T10:00:11+0000",
      "url": "https://www.instagram.com/p/DhFfRlzgRST/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 19,
+     "likes": 20,
      "comments": 0,
      "multiple": 0.6,
      "multiple_basis": "likes+comments",
@@ -438,7 +408,7 @@
   },
   {
    "username": "ai.ainow",
-   "followers": 81067,
+   "followers": 81070,
    "ok": true,
    "baseline": {
     "posts": 25,
@@ -450,9 +420,9 @@
      "timestamp": "2026-12-19T00:32:52+0000",
      "url": "https://www.instagram.com/p/DhHDJR6nfwP/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 12,
-     "comments": 29,
-     "multiple": 0.1,
+     "likes": 13,
+     "comments": 45,
+     "multiple": 0.2,
      "multiple_basis": "likes+comments",
      "caption_start": "💻쇼츠 한 편에 대본·녹음·자막·편집을 따로 붙잡고 있다면, 주제 한 줄로 끝내는 도구부터 써 보세요. 1. 주제 한 줄 → 완성 쇼츠 대본부터 음악까지 한 번에 붙어요. 2. AI 에이전트 → 말로 시키기 설치와 생성을 대신 진행해요. 3. 일괄 생성 → 최대 100편 만든 뒤 바로 올릴 수도 있어요. 기본으로 든 배경음악은 출처가 불분명하니 직접 고른 음악으로 바꿔 쓰세요. 💬 아무 댓글 남겨 주시면 가이드북 링크 바로 보내 드릴게요. #ai #자동화"
     },
@@ -460,9 +430,9 @@
      "timestamp": "2026-12-18T02:57:43+0000",
      "url": "https://www.instagram.com/p/DhEu7S0HeWr/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 24,
-     "comments": 40,
-     "multiple": 0.2,
+     "likes": 25,
+     "comments": 46,
+     "multiple": 0.3,
      "multiple_basis": "likes+comments",
      "caption_start": "📌클로드에게 웹사이트 내용을 읽히려고 아직 복사·붙여넣기를 하고 있다면, 이 도구 하나를 붙여 보세요. 1. scrape → 페이지 하나를 마크다운으로 AI가 바로 읽는 깔끔한 글이 나와요. 2. crawl · map → 사이트 통째로 페이지마다 파일 하나씩 저장돼요. 3. firecrawl-cli init → 클로드에 연결 말로 검색·수집을 시켜요. 가입 없이 한 달 1,000크레딧까지 써 볼 수 있어요. 💬 아무 댓글 남겨 주시면 가이드북 링크 보내 드릴게요. #ai #클로드 #자동화"
     },
@@ -470,9 +440,9 @@
      "timestamp": "2026-12-17T15:37:38+0000",
      "url": "https://www.instagram.com/p/DhDhGSXHYqt/",
      "type": "CAROUSEL_ALBUM",
-     "likes": 70,
-     "comments": 156,
-     "multiple": 0.8,
+     "likes": 72,
+     "comments": 164,
+     "multiple": 0.9,
      "multiple_basis": "likes+comments",
      "caption_start": "📚생성형 AI를 처음부터 차근차근 배우고 싶다면, 마이크로소프트가 공개한 무료 강의부터 열어 보세요. 1. Learn 강의 → 개념부터 프롬프트 기초부터 미세 조정까지 차례로 익혀요. 2. Build 강의 → 직접 만들기 채팅·검색·이미지 앱을 코드로 만들어 봐요. 3. 17강 AI 에이전트 → 마지막 단계 내 에이전트를 만드는 데까지 이어져요. 한국어 번역판이 있어 영어가 부담돼도 시작할 수 있어요. 💬 아무 댓글 남겨 주시면 가이드북 링크 보내 드릴게요. #ai #마이크로소프트 #gemin"
     }
@@ -480,7 +450,7 @@
   },
   {
    "username": "mktg.with.ai",
-   "followers": 13546,
+   "followers": 13547,
    "ok": true,
    "baseline": {
     "posts": 25,
