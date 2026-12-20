@@ -1,0 +1,10 @@
+{
+  "pass": false,
+  "issues": [
+    {
+      "where": "caption, bullet 2",
+      "problem": "Caption says delay under 300 ms \"for 90% of the measured time\". The article says 90% or more (90% 이상), and slide 4 correctly says \"at least 90 percent\". The caption drops \"at least\".",
+      "fix": "Write \"for at least 90% of the measured time\"."
+    }
+  ]
+}

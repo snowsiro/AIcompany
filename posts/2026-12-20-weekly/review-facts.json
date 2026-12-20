@@ -1,0 +1,10 @@
+{
+  "pass": false,
+  "issues": [
+    {
+      "where": "cover hook_options[3] \"SURVEY: ONLY 26% USE AI DEFENSE\"",
+      "problem": "The 26% comes from an OpenAI-commissioned survey of 106 security experts in Korea (Korea University team). The hook drops both the Korea scope and the OpenAI-commissioned attribution, so it reads as a general finding. The weekly story slide for the lead story does not mention the survey or 26% at all, so the body does not back this hook.",
+      "fix": "Remove this option, or reword it to keep the scope, e.g. 'KOREA SURVEY: ONLY 26% USE AI DEFENSE'. If kept, the lead slide must state the survey and 26%. Also hook_pick_reason says the survey option rests on the lead facts, which is true only for the facts list, not the slide."
+    }
+  ]
+}

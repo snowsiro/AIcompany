@@ -1,0 +1,239 @@
+{
+  "id": "2026-12-20-weekly",
+  "date": "2026-12-20",
+  "kind": "weekly",
+  "category": "WEEKLY",
+  "status": "ready",
+  "cover": {
+    "tag": "GLOBAL AI · WEEKLY",
+    "headline": [
+      "OPENAI TO TRAIN",
+      "1,000 **DEFENDERS**"
+    ],
+    "hook_options": [
+      [
+        "OPENAI TO TRAIN",
+        "1,000 **DEFENDERS**"
+      ],
+      [
+        "OPENAI SAYS: FIND",
+        "BUGS **FIRST**"
+      ],
+      [
+        "DEFENDERS VS",
+        "**ATTACKERS**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "claim",
+      "rivalry"
+    ],
+    "hook_type": "number",
+    "image_prompt": "Cinematic wide shot of a vast glowing digital fortress wall made of interlocking hexagonal light panels standing over a futuristic Seoul-like night skyline, streams of red fragmented light probing the wall while blue light threads weave the gaps shut, volumetric haze, shallow depth of field. Main subject in the upper half, lower third in deep shadow. No text, no letters, no logos, no people.",
+    "image_url": "",
+    "hook_pick_reason": "Opens with the lead story and its one hard number (1,000 security professionals in Korea), which the lead slide states. The claim and rivalry options rest on the lead story but are less direct. No reader-impact hook: the lead story states no effect on ordinary readers."
+  },
+  "slides": [
+    {
+      "kicker": "Story 1",
+      "from": "2026-12-17-openai-korea-cyber",
+      "tag": "KOREA AI · INDUSTRY",
+      "title": "OPENAI TRAINS 1,000 **DEFENDERS**",
+      "body": [
+        "OpenAI says it will train 1,000 AI cybersecurity professionals in Korea by next year."
+      ],
+      "sources": [
+        0
+      ]
+    },
+    {
+      "kicker": "Story 2",
+      "from": "2026-12-17-evening-claude-voice-tasks",
+      "tag": "US AI · TOOLS",
+      "title": "KEEP TALKING. CLAUDE **WORKS**",
+      "body": [
+        "Anthropic's Claude can now take tasks by voice, and you can keep talking while it works."
+      ],
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "kicker": "Story 3",
+      "from": "2026-12-16-evening-state-ags-sue-ai-labs",
+      "tag": "US AI · POLICY",
+      "title": "4 STATES SUE 9 AI **COMPANIES**",
+      "body": [
+        "Four US states just sued Anthropic, OpenAI, Meta, Google and five other AI companies over safety."
+      ],
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "kicker": "Story 4",
+      "from": "2026-12-15-meta-whatsapp-cma",
+      "tag": "EUROPE AI · POLICY",
+      "title": "META CUT RIVALS. UK SAID **STOP**",
+      "body": [
+        "The UK's competition regulator just ordered Meta to keep rival AI agents running on WhatsApp."
+      ],
+      "sources": [
+        5
+      ]
+    },
+    {
+      "kicker": "Story 5",
+      "from": "2026-12-15-evening-nvidia-china-chip-pause",
+      "tag": "CHINA AI · INDUSTRY",
+      "title": "REPORT: NVIDIA PAUSES 4 **CHIPS**",
+      "body": [
+        "Nvidia is reportedly pausing some AI chip shipments to China, even though US law still lets it sell them."
+      ],
+      "sources": [
+        6
+      ]
+    },
+    {
+      "kicker": "Story 6",
+      "from": "2026-12-16-naver-bird",
+      "tag": "KOREA AI · TOOLS",
+      "title": "NAVER: UP TO 8X **FASTER** AI AGENT",
+      "body": [
+        "Naver just launched its AI agent Bird in Korea, and says it is up to 8x faster than other agents."
+      ],
+      "sources": [
+        7
+      ]
+    },
+    {
+      "kicker": "Story 7",
+      "from": "2026-12-14-korea-modu-ai",
+      "tag": "KOREA AI · POLICY",
+      "title": "3 GIANTS. 1 FREE **NATIONAL** AI",
+      "body": [
+        "Korea's government-backed Modu AI, a free AI service for all citizens, launches Dec 15 through three consortia: SK Telecom, KT and Kakao."
+      ],
+      "sources": [
+        8,
+        9
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "OpenAI will train 1,000 AI cybersecurity professionals in Korea by next year, through a program to find and fix vulnerabilities before attackers do."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI announced 'Korea Cyber Action Plan 2.0' at a press conference titled 'Defenders' Time' at the Grand InterContinental Seoul Parnas on the 17th."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI Chief Strategy Officer Jason Kwon said that as models like the recently released 'Astra' and 'Skydive' grow more capable, 'attackers are also finding and exploiting vulnerabilities faster.'"
+    },
+    {
+      "source": 0,
+      "text": "Kwon said defenders are better placed because they know their own systems and can edit source code directly, but their time is shrinking as attacker capability rises."
+    },
+    {
+      "source": 0,
+      "text": "In a survey OpenAI commissioned from a Korea University graduate school of information security team, 96% of 106 security experts said adopting defensive AI is urgent, but only 26% said their security teams use it in practice."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI gave Daybreak Blue and Red to the Korean government first in May; the vulnerability notification period fell from up to a month to within a week, and a critical PHP vulnerability was found before disclosure."
+    },
+    {
+      "source": 0,
+      "text": "On the 15th OpenAI signed an agreement with Japan's national cyber office (NCO) to share undisclosed vulnerability information and is supporting local financial and medical institutions with about $5M worth of Daybreak."
+    },
+    {
+      "source": 0,
+      "text": "Headcount and schedule of the Korean program are still to be decided."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI Times (AI타임스)",
+      "title": "오픈AI \"AI로 공격자보다 먼저 취약점 찾아야\"…국내 보안 인재 1000명 양성",
+      "title_en": "OpenAI: \"We must find vulnerabilities with AI before attackers do\"... training 1,000 security professionals in Korea",
+      "language": "Korean",
+      "date": "Dec 17, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218543"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "date": "Dec 17, 2026",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Meta's Muse wants to be the voice of your app",
+      "date": "Dec 17, 2026",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    },
+    {
+      "outlet": "CNBC",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "date": "Dec 16, 2026",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    },
+    {
+      "outlet": "NPR",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "date": "Dec 16, 2026",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+    },
+    {
+      "outlet": "The Next Web",
+      "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+      "date": "Dec 14, 2026",
+      "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "date": "Dec 15, 2026",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    },
+    {
+      "outlet": "AI Times (AI타임스)",
+      "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
+      "title_en": "Naver launches AI agent 'Bird', entering the agent war with its ecosystem",
+      "language": "Korean",
+      "date": "Dec 16, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218501"
+    },
+    {
+      "outlet": "Yonhap News (via Korean Center)",
+      "title": "SKT·KT·카카오 3개 컨소시엄 서비스 공개 공공·민간 서비스 연계…예약·결제 등 지원",
+      "title_en": "SKT, KT and Kakao: three consortia unveil services linking public and private services, supporting bookings and payments",
+      "language": "Korean",
+      "date": "Dec 9, 2026",
+      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451854"
+    },
+    {
+      "outlet": "Byline Network",
+      "title": "전국민 AI 서비스 '모두의 AI' 15일 출시…\"KTX 예매도 이용 가능\"",
+      "title_en": "Nationwide AI service 'Modu AI' launches on the 15th: 'KTX booking available too'",
+      "language": "Korean",
+      "date": "Dec 2, 2026",
+      "url": "https://byline.network/2026/12/2-504/"
+    }
+  ],
+  "caption": "This week in AI: OpenAI says it will train 1,000 AI cybersecurity professionals in Korea by next year.\n\n→ Anthropic's Claude can now take tasks by voice, and you can keep talking while it works.\n→ Four US states just sued Anthropic, OpenAI, Meta, Google and five other AI companies over safety.\n→ The UK's competition regulator just ordered Meta to keep rival AI agents running on WhatsApp.\n→ Nvidia is reportedly pausing some AI chip shipments to China, even though US law still lets it sell them.\n→ Naver just launched its AI agent Bird in Korea, and says it is up to 8x faster than other agents.\n→ Korea's government-backed Modu AI, a free AI service for all citizens, launches Dec 15 through three consortia: SK Telecom, KT and Kakao.\n\nSources:\n1. AI Times (AI타임스), \"OpenAI: \"We must find vulnerabilities with AI before attackers do\"... training 1,000 security professionals in Korea\" (in Korean)\n2. TechCrunch, \"Claude will now let you trigger tasks and write emails by voice\"; TechCrunch, \"Meta's Muse wants to be the voice of your app\"\n3. CNBC, \"Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns\"; NPR, \"States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks\"\n4. The Next Web, \"UK orders Meta to keep rival AI agents on WhatsApp during its probe\"\n5. TechCrunch, \"Nvidia reportedly pauses AI chip shipments to China\"\n6. AI Times (AI타임스), \"Naver launches AI agent 'Bird', entering the agent war with its ecosystem\" (in Korean)\n7. Yonhap News (via Korean Center), \"SKT, KT and Kakao: three consortia unveil services linking public and private services, supporting bookings and payments\" (in Korean); Byline Network, \"Nationwide AI service 'Modu AI' launches on the 15th: 'KTX booking available too'\" (in Korean)\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#OpenAI",
+    "#Claude",
+    "#AIPolicy",
+    "#Meta"
+  ],
+  "threads_caption": "This week in AI: 7 stories from around the world. Sources: AI Times, TechCrunch, CNBC, NPR, The Next Web, Yonhap News, Byline Network. Details on each card."
+}
