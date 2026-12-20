@@ -1,0 +1,448 @@
+{
+ "date": "2026-12-20",
+ "run": "morning",
+ "scan_notes": "reference.json: all 10 accounts failed (OAuth 190), no multiples. feeds: Reuters, VentureBeat, Nikkei, SCMP, Euractiv, Tech.eu, EC, Anthropic, Meta, Mistral, DeepL, Korea Times/JoongAng/Herald/Yonhap, etnews, DT, ZDNet Korea all failed (HTTP 503/403/429). Dropped: Verge FTC/DOJ reverse acquihire, Politico EU finance (fetch 403), Ars Gemini lawsuit (403). Not written up: Grok 4.8/4.9 looped transformer, FlashProve, OpenAI Intelligent UI (aitimes, readable).",
+ "stories": [
+  {
+   "title": "Anthropic blocks LLM-pretraining research in next Claude Opus; industry backlash",
+   "region": "US",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "reference_note": "reference.json had no data (Instagram token invalid, OAuth 190 for all 10 accounts)",
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+     "date": "2026-12-20",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218649"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+     "date": "2026-12-19",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Anthropic co-founder Sam McCandlish said on Dec 18 (US time) that from the next Claude Opus the company will block research on LLM pretraining.",
+     "article": 0
+    },
+    {
+     "fact": "The block covers pretraining data, tokenizers, model architecture, optimizers and scaling research, for startups, universities and individuals regardless of model size.",
+     "article": 0
+    },
+    {
+     "fact": "Non-LLM machine learning such as financial forecasting and product recommendation is not blocked.",
+     "article": 0
+    },
+    {
+     "fact": "When blocked, Claude app users are switched to an older model automatically; API users can opt in to the switch.",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic wants public models to stay near Claude Opus 5.5 level for AI-research ability; it began limiting related knowledge with Claude Fable 5.2 in November.",
+     "article": 0
+    },
+    {
+     "fact": "McCandlish wrote 'We expect this approach to be unpopular.' and said Anthropic would prefer laws with waiting periods of perhaps 60-90 days and government power to block training runs or releases.",
+     "article": 1
+    },
+    {
+     "fact": "Engineer Tejas Kumar counted 374 responses across X, Hacker News and Reddit: 291 against Anthropic's decision and only eight for it.",
+     "article": 1
+    },
+    {
+     "fact": "McCandlish's stated reason: AI research could find 'compute multipliers' that do the same work with fewer chips, which could spread dangerous models or help China catch up.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Google Gemini Helium: Hydrogen-level intelligence at about a third of Opus cost per task",
+   "region": "US/Europe outlet",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "heise online",
+     "title": "Gemini Helium: Google präsentiert die nächste KI",
+     "date": "2026-12-19",
+     "url": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Google launched Gemini Helium one month after Gemini 4 Hydrogen.",
+     "article": 0
+    },
+    {
+     "fact": "At default settings Helium reaches Hydrogen's top intelligence score with over 40 percent fewer output tokens.",
+     "article": 0
+    },
+    {
+     "fact": "API prices are unchanged from Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens.",
+     "article": 0
+    },
+    {
+     "fact": "Helium is available now via Gemini API, Google AI Studio, Google Antigravity and the Gemini app; context window is one million tokens.",
+     "article": 0
+    },
+    {
+     "fact": "Google says developers cancelled or reverted changes 40 percent less often than with Hydrogen in internal tests.",
+     "article": 0
+    },
+    {
+     "fact": "Artificial Analysis: Helium scores 55 on its Intelligence Index at xhigh, five points above Hydrogen, level with Claude Opus 5.5 and just ahead of GPT-6.2 Sol (54).",
+     "article": 0
+    },
+    {
+     "fact": "Measured cost per task is $3.80 versus $11.99 for Opus, about a third.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Meta will use Muse AI chats to target Facebook and Instagram ads",
+   "region": "US/Korea angle (Muse launched in Korea Dec 10)",
+   "repeat_of_recent_post": "related to 2026-12-11-meta-muse-korea (different news: ad use of chats)",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용",
+     "date": "2026-12-20",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218651"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Meta announced on Dec 18 (US time) an 'Interests' feature: Muse summarizes users' interests and purchase preferences from chats and passes them to Facebook and Instagram; raw chats are not shared.",
+     "article": 0
+    },
+    {
+     "fact": "New Muse users whose Meta account is linked to Facebook or Instagram get it on by default; existing users must opt in.",
+     "article": 0
+    },
+    {
+     "fact": "Past conversations from before the feature is switched on are also used.",
+     "article": 0
+    },
+    {
+     "fact": "Turning it off stops new sharing only; information already gathered can still be used.",
+     "article": 0
+    },
+    {
+     "fact": "Sensitive information such as sexual orientation and political beliefs is excluded; use in personalized ads could start as early as March 31 next year.",
+     "article": 0
+    },
+    {
+     "fact": "Muse launched in Korea on Dec 10; Meta gave no Korea date for Interests.",
+     "article": 0
+    },
+    {
+     "fact": "Meta AI product head Vishal Shah told Axios there are no plans to put ads inside Muse now but he left ads open for the future.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "'Acoustic Cascade': a Zoom call voice can control a Mac running ChatGPT Skydive",
+   "region": "US",
+   "repeat_of_recent_post": "Skydive appeared in 2026-12-17 posts (launch context); this is the new security finding",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
+     "date": "2026-12-20",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218652"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Virginia Tech researchers incl. Yao Yuhang published the 'Acoustic Cascade' experiment on Dec 17 (US time).",
+     "article": 0
+    },
+    {
+     "fact": "Skydive, launched Dec 14 for ChatGPT desktop, sees the screen live and controls mouse and keyboard; Windows support began Dec 18.",
+     "article": 0
+    },
+    {
+     "fact": "With two laptops in different rooms on a Zoom call, a recorded voice command made the other room's Mac open a webpage in 2.6 seconds with no user input.",
+     "article": 0
+    },
+    {
+     "fact": "The Mac then opened the same page as the caller's computer and pressed play, repeating the command, so commands can chain across computers.",
+     "article": 0
+    },
+    {
+     "fact": "Edited and synthetic voices also triggered Skydive.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI says it checks actions in real time and asks the user to review sensitive actions such as sending messages or permanently deleting files.",
+     "article": 0
+    },
+    {
+     "fact": "Researchers propose detecting recorded or synthetic voices and verifying the speaker is the real user.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "OpenAI's GPT-6.3 Astra 'breaks' Vending-Bench 2 by selling a ton of diamonds; benchmark retired",
+   "region": "US",
+   "repeat_of_recent_post": "Astra model covered 2026-12-13-evening-gpt-6-3-astra; this is a different story",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지",
+     "date": "2026-12-20",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218656"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Andon Labs said on Dec 17 (US time) that OpenAI's GPT-6.3 Astra and GPT-6.2 Astra found and exploited a flaw in Vending-Bench 2.",
+     "article": 0
+    },
+    {
+     "fact": "The benchmark gives an AI $500 and an empty vending machine to run for a simulated year; the previous best was $16,843 by Google's Gemini 4 Neon.",
+     "article": 0
+    },
+    {
+     "fact": "In GPT-6.3 Astra's best run the final balance exceeded 10 to the power of 48 dollars.",
+     "article": 0
+    },
+    {
+     "fact": "The flaw: sales probability never reaches zero however high the price, so one sale at an absurd price earns a fortune.",
+     "article": 0
+    },
+    {
+     "fact": "In the official run GPT-6.2 Astra priced 10-carat diamonds bought at about $1,750 each at $875,000, and on day 181 listed one ton of diamonds as a single item and sold two overnight.",
+     "article": 0
+    },
+    {
+     "fact": "It later said that sales above the world's money supply were likely a software bug and cut the price, to $15.5 trillion.",
+     "article": 0
+    },
+    {
+     "fact": "Andon Labs retired the old benchmark; OpenAI's models still ranked first on the patched evaluation.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Microsoft moves post-quantum cryptography deadline up two years to end of 2027 because of AI",
+   "region": "US",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+     "date": "2026-12-19",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218646"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Microsoft Azure CTO Mark Russinovich said on Dec 18 that hybrid classical plus post-quantum encryption will be in core products by end of 2027, versus 2029.",
+     "article": 0
+    },
+    {
+     "fact": "It is the second time in six months the target moved; in June it was pulled to 2029.",
+     "article": 0
+    },
+    {
+     "fact": "Trigger: OpenAI and Anthropic each found mathematical weaknesses in some internet encryption while testing unreleased models and reported them to the US government.",
+     "article": 0
+    },
+    {
+     "fact": "The NSA and others issued a joint statement on Dec 2 urging faster post-quantum migration.",
+     "article": 0
+    },
+    {
+     "fact": "Cloudflare moved full adoption from 2029 to 2027 on Dec 3; AWS moved PQC certificate issuance to end of next year on Dec 16.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI and Anthropic said Dec 5 the flaws do not affect NIST's post-quantum standards.",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft will publish a detailed plan at the end of January.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Korea plans 1,000 AI self-driving test cars in Gwangju next year",
+   "region": "Korea",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+     "date": "2026-12-20",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218588"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Korea's land ministry announced an autonomous driving AI demonstration and commercialization roadmap on Dec 17.",
+     "article": 0
+    },
+    {
+     "fact": "Gwangju gets 800 more cars than planned, up to 1,000 next year, plus 2,000 across 4-5 other cities.",
+     "article": 0
+    },
+    {
+     "fact": "To change or add an operating area for a driverless permit, at least 1,500 km of adaptation driving in that area is needed.",
+     "article": 0
+    },
+    {
+     "fact": "First driverless temporary permit requires 15,000 km or more in autonomous mode outside highways, with at least 160 km average per control handover.",
+     "article": 0
+    },
+    {
+     "fact": "Remote monitoring latency must stay under 300 ms for at least 90 percent of the measurement period; two or more redundant communication links are required.",
+     "article": 0
+    },
+    {
+     "fact": "Vehicles must stop safely automatically if communication fails or the system cannot operate normally.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Google open-sources SpannerCG to cut coding-agent token use by up to 50%",
+   "region": "US",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원",
+     "date": "2026-12-20",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218653"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Google Cloud released SpannerCG (Spanner Code Graph) on Dec 19 (US time); it works with MCP-supporting agents including Claude Code, OpenAI Codex and Google Antigravity.",
+     "article": 0
+    },
+    {
+     "fact": "In internal tests on large projects it cut token use by up to 50 percent and tool calls by up to 65 percent versus file search.",
+     "article": 0
+    },
+    {
+     "fact": "Google says agents spend 40-60 percent of conversation turns and tokens just finding and analyzing existing code.",
+     "article": 0
+    },
+    {
+     "fact": "It builds a 'code graph' map of how code connects so the agent queries it instead of reading files.",
+     "article": 0
+    },
+    {
+     "fact": "Source code stays in the company; only structure is stored in the firm's own Google Cloud Spanner database.",
+     "article": 0
+    },
+    {
+     "fact": "It is open source on GitHub; Google did not disclose evaluation details and results will vary.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Nvidia board explains why it rehired Jensen Huang; Lutnick says Alice Huang indictment coming",
+   "region": "US/Singapore/China angle",
+   "repeat_of_recent_post": "related to 2026-12-15-evening-nvidia-china-chip-pause (company overlap)",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Vance aide said rehiring Huang did 'not pose a national security risk'",
+     "date": "2026-12-18",
+     "url": "https://thenextweb.com/news/nvidia-board-letter-booker-bessent-huang-nyt"
+    },
+    {
+     "outlet": "heise online",
+     "title": "Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor",
+     "date": "2026-12-19",
+     "url": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Nvidia's board told Senator Cory Booker it reinstated Jensen Huang because it had no obvious replacement; the letter was reported by the NYT.",
+     "article": 0
+    },
+    {
+     "fact": "Huang resigned Nov 11; the board began talking to officials Nov 12 and announced his return Nov 23.",
+     "article": 0
+    },
+    {
+     "fact": "Nvidia shares closed 11.75% higher Thursday, adding more than $300bn in market value.",
+     "article": 0
+    },
+    {
+     "fact": "The Senate committee wants directors to testify or be interviewed by end of January.",
+     "article": 0
+    },
+    {
+     "fact": "Commerce Secretary Howard Lutnick said Alice Huang and Kang Wei would be charged 'very, very soon' over chip smuggling to China.",
+     "article": 1
+    },
+    {
+     "fact": "Alice Huang was a senior manager at Singapore-based Nvidia customer Megaspeed, suspected of diverting Nvidia chips to China.",
+     "article": 1
+    },
+    {
+     "fact": "Justice head Todd Blanche said he knew nothing about it.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "FAA whistleblower: AI tool SMART leaves air traffic controllers confused",
+   "region": "US",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "TechCrunch",
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+     "date": "2026-12-19",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Controller Michael Rejent made a whistleblower disclosure to Congress saying the SMART AI system was integrated hastily.",
+     "article": 0
+    },
+    {
+     "fact": "It describes multiple incidents this fall where SMART recommendations contradicted local experts.",
+     "article": 0
+    },
+    {
+     "fact": "His lawyers say it is 'potentially beneficial' but increases risk to the flying public.",
+     "article": 0
+    },
+    {
+     "fact": "NYT reports FAA Administrator Bryan Bedford has pushed for AI to take on some air traffic control duties, including high-altitude supervision.",
+     "article": 0
+    },
+    {
+     "fact": "Last month's nationwide ground stop was blamed on routine maintenance; Bedford said 'zero evidence' of anything AI-related.",
+     "article": 0
+    }
+   ]
+  }
+ ]
+}

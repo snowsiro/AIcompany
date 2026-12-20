@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-20-gemini-helium",
+  "date": "2026-12-20",
+  "category": "TOOLS",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "US AI · TOOLS",
+    "headline": [
+      "GEMINI: **$3.80**",
+      "VS OPUS $11.99"
+    ],
+    "hook_options": [
+      [
+        "GEMINI: **$3.80**",
+        "VS OPUS $11.99"
+      ],
+      [
+        "GEMINI **TIES**",
+        "OPUS 5.5 AT 55"
+      ],
+      [
+        "**40%+** FEWER",
+        "OUTPUT TOKENS"
+      ],
+      [
+        "SAME PRICE,",
+        "**FEWER** TOKENS"
+      ]
+    ],
+    "hook_types": [
+      "rivalry",
+      "rivalry",
+      "number",
+      "claim"
+    ],
+    "hook_type": "rivalry",
+    "hook_pick_reason": "It names the new model and the rival and gives the two numbers a reader can compare, which slide 5 backs: Artificial Analysis measured $3.80 per task for Helium versus $11.99 for Opus. Slide 5 also says this is a measured cost per task, not a price list, since token prices equal Hydrogen's. The tie hook (55) needs the Artificial Analysis and xhigh qualifiers that only slide 4 can carry. The 40%+ hook is true only at default settings and when reaching Hydrogen's top score, so the cover alone would invite a 40%-cheaper reading. No reader-impact hook: the article states API token prices and a developer-side cost measurement, not a change in what ordinary readers pay or can do in the Gemini app.",
+    "image_prompt": "Cinematic macro scene of a glass vessel filled with softly glowing pale-blue light, suspended in a dark futuristic laboratory, with a single stream of luminous droplets rising upward in a narrow, efficient spiral while a much larger, dim, tangled cloud of droplets sits unused below. Cool teal and violet haze, thin beams of white light, polished reflective surface, shallow depth of field. Abstract and unmarked. Main subject in the upper half, lower third fading into deep black shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The launch",
+      "title": "Gemini Helium is here",
+      "body": [
+        "Google has launched **Gemini Helium**, one month after Gemini 4 Hydrogen, heise online (a German IT news site) reports. It is available now via the Gemini API, Google AI Studio, Google Antigravity and the Gemini app, with a context window of **one million tokens**."
+      ]
+    },
+    {
+      "kicker": "Fewer tokens",
+      "title": "Same score, fewer tokens",
+      "body": [
+        "At default settings, Helium reaches Hydrogen's top intelligence score with **over 40 percent fewer output tokens**, Google says in its announcement. Tokens are the small chunks of text a model reads and writes."
+      ]
+    },
+    {
+      "kicker": "The price",
+      "title": "The price list is unchanged",
+      "body": [
+        "API prices are the same as Hydrogen's: **$1.50** per million input tokens and **$7.50** per million output tokens. The rates did not drop. Any saving would come from Helium using fewer output tokens."
+      ]
+    },
+    {
+      "kicker": "Independent score",
+      "title": "55 on the Index",
+      "body": [
+        "Artificial Analysis, an AI analysis site that benchmarks models, scores Helium **55** on its Intelligence Index at xhigh. That is five points above Hydrogen, level with Claude Opus 5.5 and just ahead of GPT-6.2 Sol, which scores **54**."
+      ]
+    },
+    {
+      "kicker": "Cost per task",
+      "title": "$3.80 vs $11.99",
+      "body": [
+        "Artificial Analysis also measured cost per task: **$3.80** for Helium versus **$11.99** for Opus, about a third. That is a measured cost per task, not a price list: Helium's token prices equal Hydrogen's."
+      ]
+    },
+    {
+      "kicker": "Google's claim",
+      "title": "40% fewer reverts",
+      "body": [
+        "In internal tests, Google says developers cancelled or reverted changes **40 percent less often** than with Hydrogen. That is Google's own claim from its own tests, not an independent measurement."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Google launched Gemini Helium one month after Gemini 4 Hydrogen. heise online is a German IT news outlet."
+    },
+    {
+      "source": 0,
+      "text": "Helium is available now via the Gemini API, Google AI Studio, Google Antigravity and the Gemini app; the context window is one million tokens."
+    },
+    {
+      "source": 0,
+      "text": "Per Google's announcement (as relayed by heise online), at default settings Helium reaches Hydrogen's top intelligence score with over 40 percent fewer output tokens. This is Google's claim. The gloss on tokens is the writer's plain-words explanation."
+    },
+    {
+      "source": 0,
+      "text": "API prices are unchanged from Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens. The sentence that any saving would come from fewer output tokens is the writer's inference from unchanged rates plus fewer tokens."
+    },
+    {
+      "source": 0,
+      "text": "Artificial Analysis: Helium scores 55 on its Intelligence Index at xhigh, five points above Hydrogen, level with Claude Opus 5.5 and just ahead of GPT-6.2 Sol (54). Artificial Analysis is described only as an AI analysis site that benchmarks models."
+    },
+    {
+      "source": 0,
+      "text": "Measured cost per task is $3.80 versus $11.99 for Opus, about a third. It is a measured cost, not a price list; token prices equal Hydrogen's. The article gives no direct per-token price comparison with Opus."
+    },
+    {
+      "source": 0,
+      "text": "Google says that in internal tests developers cancelled or reverted changes 40 percent less often than with Hydrogen. This is Google's claim, not third-party measured."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "heise online",
+      "title": "Gemini Helium: Google präsentiert die nächste KI",
+      "title_en": "Gemini Helium: Google presents the next AI",
+      "language": "German",
+      "date": "Dec 19, 2026",
+      "url": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html"
+    }
+  ],
+  "caption": "Google's new Gemini Helium costs $3.80 per task versus $11.99 for Opus as measured by Artificial Analysis, with API prices unchanged.\n\nHelium launched one month after Gemini 4 Hydrogen, according to heise online. The per-task figure is measured by Artificial Analysis; it is not a price list, since Helium's token prices equal Hydrogen's.\n\n→ Google says that at default settings, Helium reaches Hydrogen's top intelligence score with over 40 percent fewer output tokens; prices stay at $1.50 per million input tokens and $7.50 per million output tokens\n→ Artificial Analysis scores Helium 55 on its Intelligence Index at xhigh, five points above Hydrogen and level with Claude Opus 5.5\n→ Google says developers cancelled or reverted changes 40 percent less often than with Hydrogen in its internal tests; that is Google's own claim\n\nDoes cost per task matter more to you than the price per token?\n\nSource: heise online, \"Gemini Helium: Google presents the next AI\" (in German), Dec 19, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#Gemini",
+    "#GoogleAI",
+    "#GeminiHelium"
+  ],
+  "threads_caption": "Google's Gemini Helium costs $3.80 per task vs $11.99 for Opus as measured by Artificial Analysis, with API prices unchanged.\n\nGoogle says that at default settings it reaches Hydrogen's top score with over 40 percent fewer output tokens.\n\nSource: heise online, \"Gemini Helium: Google presents the next AI\" (in German). #Gemini",
+  "published_id": "",
+  "permalink": ""
+}

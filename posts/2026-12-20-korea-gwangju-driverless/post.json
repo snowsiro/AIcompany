@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-20-korea-gwangju-driverless",
+  "date": "2026-12-20",
+  "category": "POLICY",
+  "status": "blocked",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · POLICY",
+    "headline": [
+      "PROVE **15,000 KM**",
+      "TO GO DRIVERLESS"
+    ],
+    "hook_options": [
+      [
+        "PROVE **15,000 KM**",
+        "TO GO DRIVERLESS"
+      ],
+      [
+        "KOREA'S DRIVERLESS",
+        "TEST: **300 MS**"
+      ],
+      [
+        "GWANGJU TESTS",
+        "**1,000** AI CARS"
+      ],
+      [
+        "NEW DRIVERLESS",
+        "AREA? **+1,500 KM**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "No reader-impact hook: the article is about Korea's testing roadmap and permit rules and states no effect on what ordinary readers pay, use or risk. The 15,000 km hook is the strongest the slides fully support: it is the first and biggest hurdle for a driverless permit, slide 3 states it, and the line answers the angle 'what must you prove to drive without a driver'. The 300 ms hook covers only one test, the 1,000-car hook is a fleet-size story rather than the permit rules, and the 1,500 km hook covers only the area-change rule. No rivalry, myth-flip or quote hook: the article has no competing parties, no common belief to flip and no quotable statement.",
+    "image_prompt": "Cinematic wide shot of an empty modern city boulevard at blue dusk, a sleek unmarked white autonomous car with glowing cyan sensor arrays gliding along the road, thin beams of light sweeping from it across wet asphalt, rows of softly lit streetlights and distant towers fading into mist. A faint luminous grid of data lines traces the road ahead. Main subject in the upper half, lower third falling into deep black shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The roadmap",
+      "title": "Korea scales up self-driving tests",
+      "body": [
+        "On Dec 17, Korea's land ministry published a roadmap for testing and commercializing autonomous driving AI. According to AI Times, Gwangju, a southwestern city, gets up to **1,000** cars next year, **800** more than planned."
+      ]
+    },
+    {
+      "kicker": "Other cities",
+      "title": "Plus 2,000 cars elsewhere",
+      "body": [
+        "The roadmap also covers **2,000** cars across 4 to 5 other cities, in addition to Gwangju's 1,000."
+      ]
+    },
+    {
+      "kicker": "The first permit",
+      "title": "15,000 km in autonomous mode",
+      "body": [
+        "A first temporary driverless permit requires **15,000 km** or more in autonomous mode outside highways. The average must also be at least **160 km** per handover of control back to a human."
+      ]
+    },
+    {
+      "kicker": "Remote watch",
+      "title": "Under 300 ms, with backups",
+      "body": [
+        "Remote monitoring delay must stay under **300 milliseconds** for at least 90 percent of the measured period. The car also needs two or more redundancy methods for communication."
+      ]
+    },
+    {
+      "kicker": "New zones",
+      "title": "A new area means 1,500 km more",
+      "body": [
+        "Changing or adding a driverless operating area needs at least **1,500 km** of adaptation driving there, for the same system as an already-permitted vehicle. If a communication fault stops normal operation, the car must stop safely on its own."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Korea's land ministry announced an autonomous driving AI demonstration and commercialization roadmap on Dec 17. The gloss 'Gwangju, a southwestern city' is the writer's explainer."
+    },
+    {
+      "source": 0,
+      "text": "Gwangju gets 800 more cars than planned, up to 1,000 next year, plus 2,000 across 4-5 other cities."
+    },
+    {
+      "source": 0,
+      "text": "First driverless temporary permit requires 15,000 km or more in autonomous mode outside highways, with at least 160 km average per control handover."
+    },
+    {
+      "source": 0,
+      "text": "Remote monitoring latency must stay under 300 ms for at least 90 percent of the measurement period; two or more redundant communication links are required."
+    },
+    {
+      "source": 0,
+      "text": "To change or add an operating area for a driverless permit, at least 1,500 km of adaptation driving in that area is needed. This applies to the same system as an already-permitted vehicle."
+    },
+    {
+      "source": 0,
+      "text": "Vehicles must stop safely automatically if communication fails or the system cannot operate normally (a communication fault stops normal operation)."
+    },
+    {
+      "source": 0,
+      "text": "The permit criteria come from a guideline set in July, before the Dec 17 roadmap."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI Times",
+      "title": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+      "title_en": "Gwangju expands AI self-driving demonstrations... changing a driverless zone requires 1,500 km more verification",
+      "language": "Korean",
+      "date": "Dec 20, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218588"
+    }
+  ],
+  "caption": "Korea's driverless permit guideline, set in July, has hard numbers, and Gwangju gets up to 1,000 test cars next year.\n\nAccording to AI Times, Korea's land ministry published a self-driving roadmap on Dec 17 that adds 800 more test cars in Gwangju than planned.\n\n→ First temporary driverless permit: 15,000 km or more in autonomous mode outside highways\n→ Remote monitoring delay under 300 ms for 90% of the measured time, with two or more redundancy methods\n→ A new operating area needs 1,500 km more of adaptation driving\n\nWould these numbers be enough for you to trust a driverless car?\n\nSource: AI Times, \"Gwangju expands AI self-driving demonstrations... changing a driverless zone requires 1,500 km more verification\" (in Korean), Dec 20, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#KoreaAI",
+    "#SelfDriving",
+    "#Gwangju"
+  ],
+  "threads_caption": "Korea's driverless permit guideline (set in July) has hard numbers: 15,000 km in autonomous mode for a first temporary permit, and 1,500 km more to change or add an operating area.\n\nGwangju gets up to 1,000 test cars next year, per AI Times.\n\nSource: AI Times, \"Gwangju expands AI self-driving demonstrations... changing a driverless zone requires 1,500 km more verification\" (in Korean). #KoreaAI"
+}

@@ -2,6 +2,22 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-20
+처리 3건 (ready 2 · blocked 1) · 실패 0건
+성과: 수집 안 됨 (ops/metrics/2026-12-20.json 없음. 12-19 파일 기준 어제 도달 0 · 팔로워 2)
+결정할 일
+1. **커버 이미지 필요**: Higgsfield 잔액 0.5크레딧(커버 2크레딧 필요)이라 생성 못 함. `cover.image_url` 비워 두고 템플릿 배경으로 렌더. 오늘 커버 크레딧 0/6. 충전 필요
+2. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 점검이 병합·게시. 주간 모음은 09:57 게시 대상이라 그 전에 병합돼야 함. 놓치면 게시 안 됨
+3. 게시물(단일): `2026-12-20-gemini-helium` (US AI · TOOLS, 훅 "GEMINI: $3.80 / VS OPUS $11.99", 점수 5). heise online 1건(구글 원문 미확인). 1차 fact 불합격(출처 표현: 구글 주장 vs heise, Artificial Analysis 설명) → 수정 후 2차 fact·hook(7)·brand 통과. 한국·아시아·유럽 차별점 없는 날(점수 5 < 6). 참고(비차단): 커버에 "per task" 없음
+4. **blocked**: `2026-12-20-korea-gwangju-driverless` (KOREA AI · POLICY, 훅 "PROVE 15,000 KM / TO GO DRIVERLESS", 점수 8). 3차 fact에서 불합격: 캡션 "for 90% of the measured time"을 "for at least 90% of the measured time"으로 고치면 되는 한 단어 문제(기사: 90% 이상). 나머지 숫자·날짜·출처는 전부 일치, hook(8)·brand 통과. 재작업 2회 규칙으로 blocked. 캡션 한 단어를 고치고 status를 ready로 바꾸면 게시 가능 (한국 소재라 가치 있음)
+5. 주간 모음 `2026-12-20-weekly` (7개 글, 대표 openai-korea-cyber, 훅 "OPENAI TO TRAIN / 1,000 DEFENDERS"): 첫 검수에서 fact가 훅 1개("SURVEY: ONLY 26%...", 범위 누락)를 지적해 그 옵션을 삭제. 이후 별도 재검수는 안 함(삭제만이라). hook 7·brand 통과. 참고: brand가 슬라이드 6 제목 "NVIDIA PAUSES 4 CHIPS"의 "4"가 본문에 없다고 지적(원래 12-15 글 제목 그대로). 참고: hook-judge가 대표로 4개 주 소송이 더 큰 뉴스일 수 있다고 제안
+6. 환경: 참고 계정 10곳 전부 OAuth 오류 190(토큰 문제)라 `reference.json` 비어 있음. 토큰 점검 필요. 12-20 아침 스캔이 main에 없어 morning-scan 워크플로를 직접 실행함
+자세한 기록
+- 넘어온 ready 글 없음
+- 후보 9개 `ops/candidates/2026-12-20.json`. Reuters, VentureBeat, Nikkei, SCMP 등 다수 소스 503/403/429. AI타임스·TechCrunch·heise·TNW만 읽힘
+- 1순위 주제: 광주 자율주행 시험차 1,000대(AI타임스 단일 소스, 영문 원문 없음). 예비: Meta Muse 광고 활용(`posts/_backlog/`), Anthropic 사전학습 연구 차단(TechCrunch+AI타임스), Microsoft 양자내성 암호, SpannerCG
+- 렌더에 CHROMIUM_PATH=/opt/pw-browsers/chromium 및 npm ci 필요
+
 ## [저녁 보고] 2026-12-19
 처리 1건 (ready 1) · 실패 0건
 결정할 일
