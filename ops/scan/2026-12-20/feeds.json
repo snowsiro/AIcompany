@@ -1,0 +1,487 @@
+{
+ "fetched_at": "2026-12-20T04:50:32.568Z",
+ "hours": 36,
+ "sources": [
+  {
+   "group": "global",
+   "source": "Reuters (Technology)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "global",
+   "source": "The Verge (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "The year AI got better, and the backlash got worse",
+     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "published": "2026-12-19T10:00:00-05:00"
+    },
+    {
+     "title": "Of course AI can’t make GTA VI",
+     "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+     "published": "2026-12-19T09:00:00-05:00"
+    },
+    {
+     "title": "Our favorite Installer things of 2026",
+     "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+     "published": "2026-12-19T08:00:00-05:00"
+    },
+    {
+     "title": "ChatGPT’s Skydive voice control is now on Windows",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "published": "2026-12-18T18:04:08-05:00"
+    },
+    {
+     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+     "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "published": "2026-12-18T17:37:33-05:00"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "TechCrunch (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "published": "Sat, 19 Dec 2026 20:43:28 +0000"
+    },
+    {
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "published": "Sat, 19 Dec 2026 20:05:57 +0000"
+    },
+    {
+     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+     "published": "Fri, 18 Dec 2026 23:43:27 +0000"
+    },
+    {
+     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "published": "Fri, 18 Dec 2026 22:19:44 +0000"
+    },
+    {
+     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "published": "Fri, 18 Dec 2026 20:48:26 +0000"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "Ars Technica (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+     "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+     "published": "Fri, 18 Dec 2026 21:59:31 +0000"
+    },
+    {
+     "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+     "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+     "published": "Fri, 18 Dec 2026 17:59:32 +0000"
+    },
+    {
+     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+     "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "published": "Fri, 18 Dec 2026 17:00:22 +0000"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "MIT Technology Review (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "global",
+   "source": "VentureBeat (AI)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "rss: HTTP 429",
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "global",
+   "source": "Nikkei Asia (Technology)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "global",
+   "source": "South China Morning Post (Tech)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Sifted",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "europe",
+   "source": "Euractiv (Tech)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "rss: HTTP 403",
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Politico Europe (Technology)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+     "link": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "published": "Fri, 18 Dec 2026 17:42:50 +0000"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Tech.eu",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "rss: HTTP 403",
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "The Next Web",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%",
+     "link": "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67",
+     "published": "Fri, 18 Dec 2026 18:46:10 +0000"
+    },
+    {
+     "title": "Nvidia’s board spoke to Bessent a day after Huang quit, NYT reports",
+     "link": "https://thenextweb.com/news/nvidia-board-letter-booker-bessent-huang-nyt",
+     "published": "Fri, 18 Dec 2026 18:26:39 +0000"
+    },
+    {
+     "title": "NOL8 CEO says AI governance stalls at risk sign-off, not compute",
+     "link": "https://thenextweb.com/news/nol8-jason-brushe-ai-governance-guardrails-interview",
+     "published": "Fri, 18 Dec 2026 17:58:44 +0000"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "heise online (German)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor",
+     "link": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-19T12:56:00+01:00"
+    },
+    {
+     "title": "Gemini Helium: Google präsentiert die nächste KI",
+     "link": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-19T12:02:00+01:00"
+    },
+    {
+     "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+     "link": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-19T10:00:00+01:00"
+    },
+    {
+     "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
+     "link": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-18T20:00:00+01:00"
+    },
+    {
+     "title": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
+     "link": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-18T19:05:00+01:00"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Der Standard (Web, Austria, German)",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "europe",
+   "source": "European Commission (digital policy news)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "OpenAI",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Anthropic",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Google DeepMind",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Google (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Meta AI",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Microsoft",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Nvidia",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Mistral AI",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "DeepL",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "The Korea Times",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "Korea JoongAng Daily",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "The Korea Herald",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "Yonhap News (English)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "rss: The operation was aborted due to timeout",
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "AI타임스",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218652",
+     "published": "2026-12-20 12:55:06"
+    },
+    {
+     "title": "앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218658",
+     "published": "2026-12-20 12:35:59"
+    },
+    {
+     "title": "오픈AI \"기존 답변 형식이 AI 활용에 걸림돌\"...UI 생성 기술 공개",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218657",
+     "published": "2026-12-20 12:00:49"
+    },
+    {
+     "title": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218653",
+     "published": "2026-12-20 11:36:25"
+    },
+    {
+     "title": "AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218656",
+     "published": "2026-12-20 10:58:06"
+    },
+    {
+     "title": "메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218651",
+     "published": "2026-12-20 10:28:42"
+    },
+    {
+     "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218654",
+     "published": "2026-12-20 09:56:07"
+    },
+    {
+     "title": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218588",
+     "published": "2026-12-20 09:25:00"
+    },
+    {
+     "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218650",
+     "published": "2026-12-20 07:52:22"
+    },
+    {
+     "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+     "published": "2026-12-20 07:28:20"
+    },
+    {
+     "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+     "published": "2026-12-19 20:22:01"
+    },
+    {
+     "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+     "published": "2026-12-19 20:05:35"
+    },
+    {
+     "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+     "published": "2026-12-19 19:20:00"
+    },
+    {
+     "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+     "published": "2026-12-19 18:31:38"
+    },
+    {
+     "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+     "published": "2026-12-19 17:51:30"
+    }
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "전자신문 (etnews)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "디지털타임스",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "ZDNet Korea",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: HTTP 503"
+   ]
+  }
+ ]
+}
