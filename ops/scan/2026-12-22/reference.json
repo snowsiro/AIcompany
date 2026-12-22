@@ -1,65 +1,65 @@
 {
- "fetched_at": "2026-12-22T04:47:21.532Z",
+ "fetched_at": "2026-12-22T10:01:15.998Z",
  "hours": 48,
  "accounts": [
   {
    "username": "ai.trend.kr",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AWMYNmKpOCVuPG_rc6yFRC-]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AcyRaYOWYFoxJ0DYhjRTIL7]",
    "posts": []
   },
   {
    "username": "sdk.kim.builds",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AvX32pSFK92Fqua7vplWfnB]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace At357V-mQsxkvqjbhEAdkXJ]",
    "posts": []
   },
   {
    "username": "moodmode.ai",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AmPtcfZEpVpWCODCCrGKKti]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace Ais_1k3e2orzPkLqNuVUZcD]",
    "posts": []
   },
   {
    "username": "trenddalkak.ai",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AaSzB6vLdKJKTk7R44EL_Dw]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace ABbwCfi9HinIUaICK8Dmd1M]",
    "posts": []
   },
   {
    "username": "prompt_what",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AXiNN5Vt_zfJhoZnrpcnomd]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AB5AUbmM5FVvttv-CfmFZDk]",
    "posts": []
   },
   {
    "username": "ai_freaks.kr",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace ACXotHq1D14AAUS5uS7OlDi]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace Ap-V5W9pxTXYKbyo89--B3k]",
    "posts": []
   },
   {
    "username": "ai.brief.kr",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AyGMYOig3YmmhaQNseSo-Tz]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AGsp8T3wTKRsnWoyXFwMMbk]",
    "posts": []
   },
   {
    "username": "ai.ainow",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AhJdI9RwM1P1mtsfu4u3rqY]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace A3pkffJeVjrX4RhMPrH0oCr]",
    "posts": []
   },
   {
    "username": "mktg.with.ai",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AnnRQ7a38brKtH2IH4t_Z5f]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AZ-3T8X7xxISj3Pp5pejzLe]",
    "posts": []
   },
   {
    "username": "ddalkkak.mag",
    "ok": false,
-   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace A_duRNGunsu4ozA8BnSTjj5]",
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AOWEnK6vc46tp6wpgpUlTP5]",
    "posts": []
   }
  ]
