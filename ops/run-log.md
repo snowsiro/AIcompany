@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-22
+처리 0건 (새 글 없음) · 실패 0건
+성과: 수집 안 됨 (ops/metrics/2026-12-22.json 없음. 12-19 파일 기준 계정 도달 0 · 팔로워 2)
+결정할 일
+1. **IG 토큰 재발급 필요 (최우선)**: publish 워크플로가 12-21 12:57·19:57·20:19 연속 실패. 원인 OAuthException 190 (세션 무효화). 이 때문에 `2026-12-20-gemini-helium`이 3일째 main에서 `ready` 미게시. 참고 계정 수집도 같은 토큰 문제
+2. **넘어온 글로 13:57 채움** (`2026-12-20-gemini-helium`, 플레이북 -1단계). 새 글 없음, 커버 크레딧 0 사용. 토큰을 고치기 전에는 게시되지 않음. 뉴스가 이틀 지났으니 게시 전 가치 판단 필요
+3. 정리 필요: `2026-12-20-weekly`는 main에서 `ready`지만 09:57 대상 일요일 건이라 게시 안 됨. 열린 PR #155·#156·#157 병합 대기
+4. blocked `2026-12-20-korea-gwangju-driverless`: 캡션 "for 90% of the measured time" → "for at least 90% of the measured time" 한 단어 수정 후 ready로 바꾸면 게시 가능
+5. 커버 이미지: 12-20 기준 Higgsfield 잔액 부족 (0.5크레딧). 이 런은 생성 안 함
+자세한 기록
+- 넘어온 ready 글 확인 → 신규 작성 없음, 서브에이전트 미실행
+- 12-22 스캔이 main에 없어 morning-scan 워크플로 직접 실행, 약 30초 뒤 `ops/scan/2026-12-22/` 도착 (feeds, reference). metrics 파일은 도착 안 함
+- IG_USER_ID·IG_ACCESS_TOKEN은 이 환경에 없음 (참고 계정 직접 조회 안 함)
+
 ## [아침 보고] 2026-12-20
 처리 3건 (ready 2 · blocked 1) · 실패 0건
 성과: 수집 안 됨 (ops/metrics/2026-12-20.json 없음. 12-19 파일 기준 어제 도달 0 · 팔로워 2)
