@@ -1,0 +1,1415 @@
+{
+ "fetched_at": "2026-12-23T09:49:10.692Z",
+ "hours": 36,
+ "sources": [
+  {
+   "group": "global",
+   "source": "Reuters (Technology)",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "Europe bets on factory know-how in AI robot race against US, China - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+     "published": "Wed, 23 Dec 2026 08:57:58 GMT"
+    },
+    {
+     "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+     "published": "Wed, 23 Dec 2026 00:51:51 GMT"
+    },
+    {
+     "title": "Stocks stumble as sweeping US chip curbs revive AI doubts - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+     "published": "Wed, 23 Dec 2026 06:36:54 GMT"
+    },
+    {
+     "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+     "published": "Tue, 22 Dec 2026 21:06:29 GMT"
+    },
+    {
+     "title": "Morning Bid: The good, the bad and the AI - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lalotQTFIcWpZTWZKTjNUTERPZnRwYVlGOTZ0X2NaTHRid0o0bW1VU3U2VE1PT3lNUGtlcWctUDVzcEZSLUdxRVhzZTJFWjBQYTdyZ2dHV2dUR24zajNNS3Z2azAwM01EUUY2YWRIMmZUQXhlZ21kTDBNUTZPZGs?oc=5",
+     "published": "Wed, 23 Dec 2026 05:39:03 GMT"
+    },
+    {
+     "title": "AI firms seek to shape US rules before Democrats take control of Congress - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
+     "published": "Tue, 22 Dec 2026 18:10:15 GMT"
+    },
+    {
+     "title": "White House AI task force says US already has laws to protect Americans - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+     "published": "Tue, 22 Dec 2026 22:27:57 GMT"
+    },
+    {
+     "title": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c?oc=5",
+     "published": "Tue, 22 Dec 2026 17:41:36 GMT"
+    },
+    {
+     "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+     "published": "Wed, 23 Dec 2026 03:08:08 GMT"
+    },
+    {
+     "title": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+     "published": "Tue, 22 Dec 2026 10:31:09 GMT"
+    },
+    {
+     "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+     "published": "Wed, 23 Dec 2026 00:22:05 GMT"
+    },
+    {
+     "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5",
+     "published": "Tue, 22 Dec 2026 05:19:44 GMT"
+    },
+    {
+     "title": "COMMENTARY: Why AI models threaten to make sheep of us all - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
+     "published": "Tue, 22 Dec 2026 07:00:00 GMT"
+    },
+    {
+     "title": "Morning Bid: Congress turns up the heat on the AI trade - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBENTFYYkV5cm1zRDktZ2tZOTB0aFFCWThEcTlBQk10ZWdJYVdyaW1CUWFwRW1HU1JGMjdLUHE4M29USEdYeF9Hbk13T3NldE9nd09nVVFYVnJzWFhMNVZ5cWpNSmxxV3JTSzhaUEVIeUVwQXVGSmVjaFlmSDNPdTg?oc=5",
+     "published": "Tue, 22 Dec 2026 05:34:49 GMT"
+    },
+    {
+     "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+     "published": "Tue, 22 Dec 2026 21:55:07 GMT"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "The Verge (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+     "published": "2026-12-22T17:54:35-05:00"
+    },
+    {
+     "title": "Mathematicians challenge OpenAI to show its receipts",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "published": "2026-12-22T14:43:10-05:00"
+    },
+    {
+     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "published": "2026-12-22T08:27:18-05:00"
+    },
+    {
+     "title": "Meta Muses can now talk to each other",
+     "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+     "published": "2026-12-22T05:41:22-05:00"
+    },
+    {
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "published": "2026-12-21T18:05:26-05:00"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "TechCrunch (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+     "published": "Tue, 22 Dec 2026 21:13:30 +0000"
+    },
+    {
+     "title": "AI agents are asking questions about their consciousness",
+     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+     "published": "Tue, 22 Dec 2026 20:43:51 +0000"
+    },
+    {
+     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "published": "Tue, 22 Dec 2026 16:41:50 +0000"
+    },
+    {
+     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+     "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "published": "Tue, 22 Dec 2026 15:45:15 +0000"
+    },
+    {
+     "title": "Are we in the middle of the next crypto war?",
+     "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+     "published": "Tue, 22 Dec 2026 15:00:00 +0000"
+    },
+    {
+     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+     "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "published": "Tue, 22 Dec 2026 13:33:18 +0000"
+    },
+    {
+     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+     "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+     "published": "Mon, 21 Dec 2026 21:55:48 +0000"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "Ars Technica (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+     "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+     "published": "Tue, 22 Dec 2026 17:20:26 +0000"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "MIT Technology Review (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "AI in science: 5 existential questions, answered",
+     "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+     "published": "Tue, 22 Dec 2026 10:00:00 +0000"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "VentureBeat (AI)",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "AI agents can draft a quote in seconds. Whether it holds up depends on enterprise CPQ - VentureBeat",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJiMnowbFgwV2czVEJkYXUwenlXaS04bnBCMklRSXRlQkFnTjFrTlltQ0RrTGMxdGRncTVTZnFSU0FKY2prZk5Fd01OMEpOS1poaEZwTVJRU3QtMXRBb0dFMlZqWkp0aUxjdGNNUkk2NWxBZ1RIWC12NDlXMC0yMngtV3c4MGlBUmV2SjJObWk3Vm1JR1R1cW9lU2ZUTVp5M0VyUVNVMnBBMmNxbV8zX1RtQmRJU2xs?oc=5",
+     "published": "Tue, 22 Dec 2026 11:35:51 GMT"
+    },
+    {
+     "title": "Target's Agent Autonomy Ladder - VentureBeat",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LSDhwYVE3Rll5aDM3N1pqdG5vYUt0OWVnbWFFaHdaNVNGR1Q0OWxublQzM3FXVHN5SzFMUTc4c091aXk1ZERxd29FekNYTXB1YjA5Z19XUUpEWm1iVUVzcW9ZQ29zX1R6elBF?oc=5",
+     "published": "Mon, 21 Dec 2026 21:52:01 GMT"
+    },
+    {
+     "title": "AI Agent Teams Event, Jan 20 in SF - VentureBeat",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5",
+     "published": "Tue, 22 Dec 2026 15:32:28 GMT"
+    },
+    {
+     "title": "How Cost Segregation Guys identified $1 billion in depreciation for real estate investors and built a business around it - VentureBeat",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcG9jQkxEUmROSGFqMnlaQzlMZHVDWmg4MUlhSjFGLUM2RmpKTmd0S19Ld0wtSXBpcU84bXF4UXJpdngzMV9GakYxN3YwOF9La001dlJBX3A4eHVhNUNzZUNXNFNuRWNjUzF0SUVtTnE0dmlTZzk1Vzd0WXdHSS1uMGpBYmdna20yRkZiZjN0TkZRVzNRTlFLNmJneUZxbTJNY3Z3OHVUQU9TU2FrMDFOWFhtVmd1elBobm42SjB3NUtlMGFUTnBCZmpSRmRnYmExYVNTSmlYdER4WmxUb2drMmkxLXZuYzQ?oc=5",
+     "published": "Tue, 22 Dec 2026 16:24:47 GMT"
+    },
+    {
+     "title": "Kanmon Acquires Canopy Servicing Platform to Support the Full Lending Lifecycle - VentureBeat",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUZ1QnN3MEh4Y3BVVnVXT016dkdtRUpQVEF3MTczQXlEY3BabGdNYlNyNWZsWW52c2RUamxWMmY1SmEzSy1GbnZ6b1FxNDhFYTBESkE0N0hGYW9fZFRHSk9iQmRucE1EQkp6WVZLU25KTklXdU4xakZSNWp0OFFoQ01PZ1ZvWEZZX2xBb2xjdVdWVFhQbzgxSVNrc1NvZVNNeU5HYm5jUFBuaDBraEMwSVJB?oc=5",
+     "published": "Tue, 22 Dec 2026 14:00:30 GMT"
+    }
+   ],
+   "errors": [
+    "rss: HTTP 429"
+   ]
+  },
+  {
+   "group": "global",
+   "source": "Nikkei Asia (Technology)",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "Asian tech stocks slump as US passes AI chip export control bill - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnFmVlR2UkR2VmlKRWtreWd6ZC15QllHLTRwaDVSTlJkcGtvT0Q4bEtwVWZhc2JVOG53blZ4Y0dtRTVDdkozN1I4YnJqNFVEOFNuWUdNdS0yWEFOakJNVEFkaVhrUmtmRmxYWWlVX0RVbHh2SEs3cnFXWGxLeVdmZG5Yd1dyOHdhbnNxOTJaMlFvT1hQOHl4WDBNUmlMTGpselB1Rlp0Q1k?oc=5",
+     "published": "Tue, 22 Dec 2026 02:34:00 GMT"
+    },
+    {
+     "title": "Advanced drugs, AI tools shrink Japan's medical sales force - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVk1cGpQOVZMeUZuTkFjQVFqcXE5MkhhcXk5UXFQN29KQ2tYNVhmT1U3LW9QZlFwZ2loVHphQ2ZkT2lSTVl5Y0dGblhzdnBiRkI3Znc5dWRKQWNTWXBHekFlWksta3NXQTBtQVF6MWFfQVB0Q3NqcDJ1R3pTR3MzYjNoUGVRUFozaHR5MEs5QmR3M3Y0ZjZXdG04c0FDZDFpY0tZS1hTcm05VGs?oc=5",
+     "published": "Mon, 21 Dec 2026 22:50:00 GMT"
+    },
+    {
+     "title": "US Congress passes sweeping controls on chip exports to China - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHplN2xaVWhnVU95MEVYRkF2QTBzWGY0M2pNVUJFS0YxVS1ORUFHcDBjQTRLSU81WTMtN2k3VWlzbVd4cmlFeDhBdkIwX3hSV2FzUEFsV2RhellrN2JFRWtwWkVidWtQNTBiUTNWRmkwR1MzOXd6U3R6M0JLazZuVnVPZXF4azI2QzVzcVhSSUE5Q1A3WS1NS3o1VUNJNGtHb1g2TW9NZVZFYUlTNEVzYW1hZXdIQTl1LWc?oc=5",
+     "published": "Mon, 21 Dec 2026 21:59:00 GMT"
+    },
+    {
+     "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQmIzQWFiRnJZRlc0dEt3dkhJRTkydFJlajZ0ZXR5SUNaR1ItSmFqUHpBcjBqdThWeERobWw5RGhHTHBXNFNPVWZXaS1mVVhsNXF5THkwc2ZjSHdZeF9ZT3pUT2pRdXpRWThhT1pjNV9CWm8xeDZkSWFDbUtrOXdURGhhRXBXcDY2c3J2ZVJ3VEZlTzM4Y1dOeC1LclhVaEVqdEwzQklLQkEyajJPODBRQlVBdmw3dDF1UzdURHB2LUl0MG1WZUx4VTAyWUc1SGpRdXRFR0d2ajNFQQ?oc=5",
+     "published": "Tue, 22 Dec 2026 07:06:00 GMT"
+    },
+    {
+     "title": "Palau president supports Japan defense buildup as 'peace through strength' - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObDRVR3dDeGhBNXFDUlhUYjRHeUdsZUdKY3F2dG9yX21lejluaWRveEQxTG9rZ2o4cG1PMVBjZmM3SlUwMHY1ek9JYlpVSkV3V0xQQ2gyanItSjhIWFpUVG50TmRGSXczaFNjaHpJdFB1c3VBbGFTMWg4WGZsbGhqU1A5X2xHMU1IUVBFSV9BSk56YkpjbWJ5X1o1R0I2b0NHSHE1OG1WYXRJWmZCQy1EdTVQYjNBYXJTckwzV1lR?oc=5",
+     "published": "Tue, 22 Dec 2026 15:45:00 GMT"
+    },
+    {
+     "title": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWNkUDF5a3Z3Sk5BZWptUXRkOXVjVHhBcWhneDNSZUN0N3BEN2RWUnJqODR2MXB0TXYxT0dkaW00bDRLWHhHNFRMaGFJTXJ5dk9EdXk4MmE4V0JiYko1UFhrcjRMa1dGdDAxR1dxbG4yTU1PZGxhLUM2T2dJQWZoaWFpLTlxUnFEbXRjREh0ekpqRWxXMVFOa1Bua1RPbnUxOXhtdjJ4TExsaU50WmV5ZHVNRFlxeW11R1dvcHd3M2xpdw?oc=5",
+     "published": "Tue, 22 Dec 2026 08:21:00 GMT"
+    },
+    {
+     "title": "South Korean shipbuilders HD Hyundai, Hanwha chase US military deals - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNHdOTW9qRWF2YVN2Y1RNc0FPWXozY0d0cWVxdlpmUHNUUHFTc3RYS3ltUDZnSXZaRVlLYnJQUERqY2Zud2Z4aDRYT2pxZ29XN1kxbnpXYXFwdjE1VHhZUmFKY0RHMXJXVlhOWXpFNHlDeWFWV05mNWJwMDRKLTlvSzRLNVlkcFBkVzlLV1BOaldGQUQxMGpBODFPaU5NWWtKM2RYYjdGZjZPVnRPZENQMFlUTlFvdnI1dkVuVnpaM3BHRHZBdjB0Zw?oc=5",
+     "published": "Tue, 22 Dec 2026 18:02:00 GMT"
+    },
+    {
+     "title": "Bank of Korea staff cry foul over proposed move out of Seoul - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0VhOWFNTXE1c1R1T0g4LWxBVk5PNXdxSzhDVlJSM3NHa2g3NjIwNlV1NEVzVjI0MFFheG9INVRhWHdlQUdpSmtqWG50cmVIZjl5MTNTaUpRS1llRW5DbmlDWUtod015d3hkMXBITmoxNGF4TUFsYzBKc29LT09YOWRyUHlSd01PeTBqZkRVNUpCVWRsb3EzLTRFRlBXSGkwSmtEYjhqS2ZNdw?oc=5",
+     "published": "Tue, 22 Dec 2026 02:13:00 GMT"
+    },
+    {
+     "title": "London bets on Kazakh and Uzbek state giants to end IPO drought - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGE3T1JPYWVpNDFYWC1YUC1kSmN4bkRuaGJmRnFTWDdwc3ZNdVRNQWlCbEk5a2U0QnNtOHpzeGo2WWdleG9xT0REQ0ROb3Q0ZzVQMmxUS0JSTjBTN0RMWnN6c3I0UUVfTUw5bGx5dlNPakxYU0NqVHVOcjBNdWlySzM4a1NXMzUzVHBXOWxBMXlDdnFsYzBXQlk5cWxTZ3h1cUlKWTcwRm9sZkxF?oc=5",
+     "published": "Wed, 23 Dec 2026 01:34:00 GMT"
+    },
+    {
+     "title": "7-Eleven's Japanese owner bets big on North American turnaround - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0s0OWkzaDB6cUx4bXdHSVdSU2t6QnZEZVpScENPb2xVdk9VZnh5Zk93TFdCSFpDa2I0NjRKc2NnSnpBdDlHUlNTZnlBeVJid0dac1dENE96VEh0N0IwZzIwS2dZRFBXNmNYUmgyUV9kV0s0NGdWSTUxZHFJSURDSUh0ei03VTJOUkk2YVg3bmhEUmlEaHRDd2Nyb3lJUG9pd2l6dXRn?oc=5",
+     "published": "Tue, 22 Dec 2026 20:36:00 GMT"
+    },
+    {
+     "title": "Pokemon's battle in India: 'Gotta catch' more than just superfans - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUVFPTjFPTGtlNmhIclYwRzcyQkJvaDZ0TjVycnVNVjhISjdwdV9IMjBmc0NkMzJ4SkR5aXl2TTV2SXRRekwwNWlZNFg0UHBhNjRYQ3EwR1pvZ2ZkYTQ0RXZyMzhRQWRKRDZ5blZNdm9oX205ZGMwTENBWmg4aVdyc2Rrbm5iNHJCYmhmRDdkU3RYaW43SEF3VEZxdFNSWUJHNkY3VlBMbmNfRGY1WEE?oc=5",
+     "published": "Tue, 22 Dec 2026 21:00:00 GMT"
+    },
+    {
+     "title": "Beijing and Hong Kong turn to pivotal 2027 as Xi gives Lee passing grade - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOalVOMURZWGVwX3JFY2JjbHFfZFgzbUZab2ZFY0xxRm1kbXdjbUZGWlZvWmhMSkFuSFZlZVh6YjZSTFpua3lyOEQ2UG82N1VjSFFSR0pVbEswNS1iVlhDUndlaE9Qb2pWaVNuTW8yczFqS0dPYVpWdmFjSWNhSFZhYlNweGswc1VvUlhlUElnak53ZzFja3hsSVA2RDJ4bUQwTFBQM042S3U?oc=5",
+     "published": "Tue, 22 Dec 2026 05:41:00 GMT"
+    },
+    {
+     "title": "Tower for trade deal: Vietnam takes advantage of Trump's private business - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOU9BazluTkVxR3FPNzJFQVZtSGNmc2twcElYbUNNeC1qTTloT09NX2hQRUdNZXBEbnBkS1VIQmF4eC1zelpNdjFoV0NRVjB4OUZZemo5N2doWWtoV2xBQnVKeEVSWklOQWs0Y2JaRndjOVhTSEJSMm1PVnBVbGVTWE5XZkU0RUJ0WG9LdGdrQU4xY0J1N1FPajBZY3R0ckU3RHhvaElzRQ?oc=5",
+     "published": "Tue, 22 Dec 2026 08:05:00 GMT"
+    },
+    {
+     "title": "Honda's GM projects wind down as need for new alliances grows - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQUFQMkhfQU1uZlZPcTYxQkZkYmpsMDNFY19QNnZCekgtT0RYbzJzOWtEb0pqcWhCNTByOXdUM1NUOGluNDExYjFRTjl4NWxKeWtjUThIaXgyUGVrUHdhQkJGRHhGZUI1ZFZOeWd3ZzhwT3gyOVVWOEw4Slp3YUpteDlDTTNhbnFCdVJJa2N6OERNdzBnbGVhSnUzT0IxdUMtRVpsbzF5ZmJDZw?oc=5",
+     "published": "Tue, 22 Dec 2026 16:35:00 GMT"
+    },
+    {
+     "title": "Hong Kong activist investor Oasis makes simultaneous bids for 3 Japan REITs - Nikkei Asia",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0xlSXNyUnVEQ0lxc1ZnODVBQW5CV1Q2cHhwNWpqOGduUUhkbHQ4SWxmUThZaHJhcTUxZ2dMOTlpOXNLN21tT0xOd3VQMnFCMzZLckFwUlJWOHJRZWhkZkpWNm1OTy1oZDZxNDFqM2tiU2tFZElQT3IzaVVqUnZzNURlam81Zl9pVXBiVHpQNHR5YS1Xb0x5V0xwQ3lTYTRvMW5qNENRcFpTazFrMXEtYldUVTdidmM3bGRBTElNR1BNMW8?oc=5",
+     "published": "Tue, 22 Dec 2026 19:26:00 GMT"
+    }
+   ]
+  },
+  {
+   "group": "global",
+   "source": "South China Morning Post (Tech)",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "Worried about being replaced by AI? The Japanese have a word for that - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmZHWWt6azFxQUt4b3BFVmhOdXUtak15UmU5TUlEQ0lrUVdqLTVYY1A2V3paY011aVlReXc4cE96N0NfdU40eFFlSEhDalNBSzFyRXdJQnVGRE4yRzQybDRLTzltUk1LMU9sQlZZb0xMeXVjbXNYNEMtQU8tY1NRTV9ZNU9MT3ppMlc1T21ib2V4QlBSVDlxcGhpV0ZRUnlLa1RLbHR1XzdCZGVFbzRvTWQtRDhUOWZlOEhIb9IBvAFBVV95cUxQRDVkeGI3RzBTN3o4LVNEa0Y4TjlIRVI3WFBVZzdsYkpxWldMaG9ROENvWjJjUXFCQ3dRQkRMUTFzNzliZnZFWWt1RjRUNUpWYmFRMmtuR0NiNFFlR2FibWlDWEYyQ01YbjJ4QnlDQVpLb1hRMDdyTmUzM1A2VFVsVUFHczRMa2dpVVJRbzJUbjMxUWVYLV9xckNETlV3c1U1Wm0ySC1HT09wclhGMzh3dC1EbXU1MHlneFF1Zg?oc=5",
+     "published": "Tue, 22 Dec 2026 02:00:10 GMT"
+    },
+    {
+     "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring? - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkpZWjltZVFEVGJhczlFWlNaOC1GaG1XRjFqSFBZTldSWU9vVlQyWjk4R3FUdDZLNEZJVHctRDBuYW90U3FvWkluVVNyckpkS3k0VFVTVkozRGExTzJxYzQ1QmhROXpwRkJ0djRzS0FWajJsb01IMWpaT0VMMjB1Y3NkM0tJalZDcDJpNDg0TEpkS3BhaUtWby05ZmtEd0pXdGNTM3BPWlVxVm5tdjhWTnlTZHozaXp3Wk8xci1INDE5TjVRdU9ncTlCYlc1SEnSAc8BQVVfeXFMTTFPRDhNUnZpVkNtMTEwYnhVRWctbXR2dkFSSmFzeDZqalRaamZDNC1nVmlfbVI0UXhqOVJuam10TFJSbnJ1YlZCODVaZWhUNE11LUJQTVcxMzNnbmRmUEtsY2xLMFhEZXRvQS0ycWZJSmkzVUIybXdKakZQMWxFLXM3ekRrOU12VFBSdHV6OHpESzZuRVQ4R3FVU1hKS3B5UTY5UjA0VVNCVXp6dEMzSlM3RFZnZ2tlSGtnQzdpallFNDZzSUNvNzMwOU9DYU44?oc=5",
+     "published": "Tue, 22 Dec 2026 22:00:13 GMT"
+    },
+    {
+     "title": "DeepSeek’s new open-weight AI beats rivals, able to hack systems for 23 US cents - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI40gHHAUFVX3lxTE9TRTQzNTd6N0NXWUdnWXo2djdnWHc5dEpaQW1YN0dxYlpBZUJ3ZHZxMmloelZsMnZhWTBNSEdUWU45N29fM1MwMEJuV2djVmhxaUd5YXh6N2gxek1PUzNocmVkWFR2WlJUUGRaVGJ5OHkwbVdmQ1ZyS05lTXA4MEhQRURyV1JBdFlkNzg5WktvQXlNY0stRUVXS1Z6VHFEb1lXWVU0ZWFjWWZ5aHctZjRnSGl1YzlRcXUxTWtmX1dpeTJyeW5ZX2s?oc=5",
+     "published": "Tue, 22 Dec 2026 08:00:18 GMT"
+    },
+    {
+     "title": "China needs legal framework for robots, embodied AI, party journal says - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPek85YWNrX0Y0bVdEWXVuOWR6Ri1tSEwwYzY5Q2I1RkJnek9YSWZJcmpkUHN4bk9YVHdta25UY2ZXeW9vTVpmdVp1ZVZ3c2RNVVRhMERKQ3RSc2QxSnZndjUtRWpmclZGc3Y5eTVOZzZPSGpweVlQQTc2eHZ5dVlmZmluLUxFUE03YzNWc1NwaDdhMEpJZXlPMHY0TWpObHRVUmlWeUp1U1dpbG1MRVFmLVRheHF3SFpMcGdN0gG7AUFVX3lxTE5ObV9rTWlDNVY0bDhxRG4tNktEMF9BYmdEbDl2TS1HSGphY2MwZlZ2ek4yTDlWVTZ6LXBBZmxkMmZSV05fWENFRkNfM3g5bXRyY1RJSnlIREtVdFo4ZHh0NlRxSmc3Z1FQdm4zS05kcE9BTm1PZEMxQ2lCV3F6a0xzcDVJV29BeHVzVHFWV0VjcndWMEFsTW5RcndMb2pUaFFwVkV4VnU4WlNFSElMNlhuQ1ViZllhazBsTms?oc=5",
+     "published": "Tue, 22 Dec 2026 13:00:13 GMT"
+    },
+    {
+     "title": "Intel wins major China AI chip commitments as Nvidia falters - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWFJN3hjVjhrYndZWTdYNkVOTFhqYWxES1RRdnJaYmk1RFJ3eWlJUHNsdkxVT2FZV21QdmJpMG1rRHlUTFpLRlRxbkJXM0lETnpDek90X1ZuSXRySl85OThVUk0zMTRWSzBuQVVFNXMwM0ZHU2Q4Z1JwaFBqUWx0Ti01WDBHQjNvUW5zMFZsa2NMNzJvVWtJQlQ1OXdpZlI2U2hPWUE4cUVTMHBGX1E5ZjdIVVdaS0tTUy1YUS1FSkdtZkNqWmfSAcYBQVVfeXFMT2VxWjhBOHFLUjVmUWpfYjEwUjhKck1Lci1qSXNWSUtPZGFiWWRmV1dDcmZleUN4VFZoazRKWVkxMWVQQlJtRUlLbjdFVkUxUHpBQXMzcy1SUWtJaU1uUGQ2bkNGUmoxTERZd2xrbkQzT0duWlFKaHQ0cXFQMmFGU1pZdXMyZTNyZFFDMkY4aFBqSEktZ2RjNzRZZ1NKamdWSVRsVHhlMTFzbTgwUXRGaXhsRy14Wmx4VHFIX3pFcUtrbmtHRjZ3?oc=5",
+     "published": "Tue, 22 Dec 2026 08:45:15 GMT"
+    },
+    {
+     "title": "Tracing Chinese civilisation, AI’s toll on starter jobs: 7 deep dives from 2026 - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdEZpMHpGODVpdXhhNDZVdk1RekJDeENTTmRvdHdXWGcwaEdjMjVFX3RqVVFYUVlzMXV1NDNsTmpNVjA4eGliYW1uT1ZCX1lJZFh6TllObmRlNFFyZDFlWERwaU4zZG9mQ29OeEJGUlNTdlNhZDVWTk5Td3YteGlRSkdCNFpNTEpBd0h3OUFVc3JDY1FGNmk0ZEh2S1l2X1dKWjNwR3N6T0hucXZWVkJLb1lYdUFaZ2kyQzJ4NFVnN2t3dGp3cjFIcmVMWkh1d9IBzgFBVV95cUxOX0dHWmtUQTFZUlBNN0V2RzBTYVFHYVN6SS1vSjlmQ1VOQk50WW81a0dwUWpRNWdST3lROUhXMGZodUpMdFdRY2J1QUlCM05OdlJTdkUwX1ZrWnRPLWRmSzdIZ0Y1S3JOOHRTb1VDM0w1YUo3dnFfdTFBdEZTQkFrY2pzbHJtcHhia3drRHRJa0RnV1AySksydEJ0NkxsM1JsNEFHdUtmeG1xWTA5bWZpMnV6T2NuOWtQTkZlMjhBRUFSckZZRlhnLU5oMWZEUQ?oc=5",
+     "published": "Tue, 22 Dec 2026 03:20:06 GMT"
+    },
+    {
+     "title": "Japan furore over Spain athlete; AI-supercharged cyberattacks: 7 Asia highlights - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDI4WkRaQ09KdTBrcWJtSGNkcHN2RGhXd1VISFBYcktVeklZdDNFX25OQ3VZeHB4RTRFNmpGbUhzZm1GQ0tPQ2dsdURvWGhJUGNqMXlqeDRpSDJqSEN1RkZ1ZHBhTk9nYno3NGtUVnA1MTdWQ0VjdXA5cHZWZGtuakZUNWtRVzVyM2k3aC0ycnRlTWJEbGt4X1dZdzBLSW9fWF9kOS1Ldld4eXNmRFBQcXVnWjloMXhyckx2ZmJTVm96VURxZmfSAcYBQVVfeXFMT1FMVEdMWlFfY2dKbXkxbGNtYWFPQmV1enZjLXo3Y1dGMU1IbUJqLXZoamFOQVR4c3FEY3kxOTdEaENuZkhrQ3M1Z1ZRTXdKVndmbHBacXhMYWNaYTFjUGJqVTlHYzZIb0ZKNk1uS0NCU0x1SWNneXdQbTZwQzV2T3JJOFFpeWtRSkU4YjBzM2MyRFJqMG5aTnJueGRLaV9kSFFvam15YzF6V2ZUY2dwVUY2UkFFaVgtTVh1akIxV1N1YjlMcmVR?oc=5",
+     "published": "Tue, 22 Dec 2026 07:30:09 GMT"
+    },
+    {
+     "title": "US Congress sends Trump sweeping chip export control bill targeting China - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaVcxNjdfb0FpS2xWMUxucWlZaExYME10cmdHeWxuOU9iUmJCakI3ellwQkZxNWFDaTlYMzhXVDJ1alhyd0JXWFdYQW96MWEydE9QY2Y5Z2k0VlNieklnSXN3X1QwVUtRVXVVSzR6WF93ODZfT0FsZ0dpejZjcmcycDE2RjFoQVdNRDMwVmFDMHVyOFBXb2xCUmlGcVFXUlN0TkxWQ0laMkdZTUNnTEUydGQ5Qm1NR2Nvd01rSUtvXzF0eEpEemxCdkpGbF9ickNWVHBwQlZENzJSdzRPVE9JOdIB4AFBVV95cUxNbjQ1OEI5d3YtTHpXWTN3dG5GQkpvZEZPQ3hqMGRpRVJCY2FhSXBWWUlOaVQtdnk5TEtaYlh5SU03Z21ZTV9ZNmVBN1NrYzZCenplYzVnem01SFJiTF9hbFk4RkdvQ0FPNGFpazU2Nnh0REtaUzJfal9BRzV3VTdPT0thMURVZzJnU0ROUXBtM1FvVXBnTnJoaV8xbjROSUkwYkRZSDVfTjBHQ3huY0RYM2x0MFZFLWtfNUtoVGRSU0F3cHdwVTFqcFBaeXN5RTFxbVdRN1BYcTJDQ25fOWNsdQ?oc=5",
+     "published": "Mon, 21 Dec 2026 22:41:37 GMT"
+    },
+    {
+     "title": "Chinese stocks’ turbulent 2026: AI deflates, defensive plays revive - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdTEwNE9LSnV2QkdtM1MwU1NYc0ZXWjRtMEpiRkY0SHB3OVdjZ1IzNmhWd25zcEUyRG1lVUJ4RERMNFB6QmJ5QS10NE44U2hTVXYyNjRTUWMwU3ZhMHBybDRIcF9IdmVCTG9KclNUQzhrTFRDaEJPSlRsTHphb2NkTUwwS3BxQ2JpRnBZclZKRHYzSTF1RndUTmRkZE9hRkU3NUowaEljaE9YWHpBelFDQmgzbW1UTEVnZXN6a09idXhHR01MZTkwbk9UUG5DUXPSAc8BQVVfeXFMUGF1cGdSdzctQVR5NFNHYUZScXpiUDUtRzdLTjU3Y2JnYTAwR09yYUZOUlBLNWFEcWNmNHR5a3NNWnNkZTZsZkZLQmxEbXkzNUxyd2FudXVlZC0xV3FPUmF0VUp6NU9XQXlCRWtGZk1PWXdaV0pSMXBtZ3UxM3hBOHY2bkRJaU9XUnp6SVhmb0ZJcEFyU1B1SkZYWlRjOXBUcTNMWEZVN2FuSW8wbWlMR2k0WWZhRGM2dTJBNlJPV0RYVDZ4c1FPT0pNY0hEX1kw?oc=5",
+     "published": "Tue, 22 Dec 2026 05:00:10 GMT"
+    },
+    {
+     "title": "Hong Kong luxury home prices set to rise 8% next year amid AI talent influx - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEJCQUdkNU1XN1pleXVWTi1jVmtJYklSOFo2eDh3M2c1YmY0aW0waHVlWGQtbl9qWUJmcXI2cWZEenRlbW1pMWZaOGhDRFR1ajAzcm5Pb2MxcWlseTRYQ1NaNVJma29WZzllX3d5VEsyaGtzS1ZkSHJNRzVDRVB0U3hoZ1U3RHdYWmd4TnU1M29FZFdqTWFvV2VsekRXTC1OU00xSU5fVGc1Mk5GaFVMVWF30gGyAUFVX3lxTE9Yc1dWeUh3VU9oQjc0djRINEVMbjFGT0E2YUkydEJoMVVzYnpFc2JYVmQtMjdLT1l2NFpOcTdKNFZZNU10SWE5WDRxV3RUdkxhR3pXZEhoR2g2SFRkM1ZtckpmU21FcXFuUVdXZTJmMl9icUh5MW5LMDZQVW9tcjhMV3lucmJBTm8zM0VHSms3LXhDV3ROUmdTekpwQkMwc0djNEloQXZIOEVZTnJqa0ZJN3c?oc=5",
+     "published": "Tue, 22 Dec 2026 00:00:06 GMT"
+    },
+    {
+     "title": "Beijing encourages private firms to spearhead major tech breakthrough projects - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcUhFUkpQN1Z5WWNQczR0OFZXY0pPbXJFbktlc05kNWJzRzVYQklUd0pRdjdGNEVNY2wzZlpiUFdVRndUdGFrdUhYcFI1SlAyWXpRQ2duSzNDZndZVFk4cHRPN0EtbnRDcHBVLS1GTW1pY1BFS2hVcWlLRVpWbWc0WkVJd245ZTB3NzV3UHIwYTNNak8xcWxtY05FN2JCbk9nVGJmbWtIMUhnSGlqZlhzZFp4TkIwVHRFY2h5VHdRTi1BaUc0ZlpSdE52c2FuQ2_SAc8BQVVfeXFMTXZoZlVFMXZsS0FQWm55NU9NUmdNNEhGUUoydHZHRm84dkY0YUIwc09ldjVyR1dMbFFfNUtqTDRucUVQY0NPX0YzNFVSZ2NOekt3VFBNbVZXTmRDMEJfRW5NRnFwZlhnNEZmZE1ieTJjUHlWbFNPNFNlM0VyblZvVEpONTZCVHMzWWI4LURtZTFPaEswdHpWcXpHN2ZYblE5QjhXaTM4c09DdzJwVDRtTUl2Q2pTWnJvX3doUHVxTGh3eXdPUUFtWExmWnY3Um1Z?oc=5",
+     "published": "Wed, 23 Dec 2026 07:00:11 GMT"
+    },
+    {
+     "title": "What next for Philippines’ Pax Silica hub after US architect’s exit? - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjNieXQ5V0c5VjhERjNwVkpiemJUeGQ3Yjdsemh2bE9hWlpydTlkVU1TZlc0ZERVeGt0b2JmSXlfWC1ZRm1zV3JWQklXODlYV2x3c3RRZXB1RjhlQlp1T0txajlhRkliUGFVVGRPUXpIUm9heDFKUFB4cUttRVlwbW44d0gzZ0xmN2h2aGJmYnNJVzRNUkg5bzRDcUZtcjNWZmV2UnJwaFdiRWhua0d0aUpYNDdQUDZR0gG4AUFVX3lxTFBKZjdUZU5PLXQyY3dDX0FWNVk3b2FzNG41NTJFanFGMkZXVTlQcHlINWxZYTFMR0ptVU9QZ3BFUWdfVmdYaVBEbW81R2NxakV2N0djeXkwX0dZMlV5V3UwXzlGbVRJdnl3TEo0NFI3TFJIYkFtX1lNZ0ZIdGpmU1lfSVlfQ0pKSGh6eDdac3RHeFU0QTlXR3VweHBsUXdOMlNfT1NQd1gyYzExSUZKS2prVnF6YzRRSHQ?oc=5",
+     "published": "Tue, 22 Dec 2026 00:00:15 GMT"
+    },
+    {
+     "title": "Nvidia’s Jensen Huang stresses US national security in letter to staff - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHQzZGJJOE9yLXhoYXFFQXBRakkyMmdQWVNSWkdMY09oeERwYU9RUVhPX043TE15OC1oZ2NGT1JMazgtSzEyNHFBV1hJekVBaE5pN0xHOWltaTF0SkxwUWp5OWwtRWZ6cVllWVVZNDhjQUlPSFZPMS1MQkM1Rmd1djV4SjJBTHFnQ3phSm5PWm5QU0oyLTJlcEo3ejY2SXdpVkJMUVlmekpnM19VdnFMd2hPeElSamvSAbcBQVVfeXFMTnBTUkRQWjlJRjJGOXlubHlxUXNxeTFqQXZCb2haMS1LSHpjLTdwSkppeWRxaVJhSl8xcFVQWExOc2tuSXFrSVgtQ1VmUnNjUGxRZDRZTV9JbUp0NDJGMW9VNjhzN054ZzBqTVJJSUJrS0trbFBSWXRpRnpfVlhESGZmODhtV0VjdGo5MF9vbFN5LXlPZGdoSlNaR3NBMGdoTUhuVkFSQW03WEtRTk1iUzVrVTRYVmdv?oc=5",
+     "published": "Tue, 22 Dec 2026 06:00:21 GMT"
+    },
+    {
+     "title": "China’s yuan expected to strengthen in 2027 after rallying against US dollar - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYTV2VlNKS0JoMkhVLU0wYWVvX2VFcXl0MTlBRkNDbGk5M3JwdDU5aXRsTGZtb3lSYnhPWDN0TVRWbnBpdnZ6aEVhZHl4dlZTMUZlRndjSzFZZWxtSFN5QWlXZDFuNGI1dExvd0VHLWhMek91NEN0VTVuQzRoUUNKOUNQSTFBUDNCMDlhOWV5OHJqMEk1Sl9KREFGVjZUQWVydDdnLWZ5a09TSDgtcjZrOXl1OEVhcVFpZXMwX1RIdGJqYS1zRW5DeHlGeELSAcwBQVVfeXFMT01KN0VDUXFLcmg4RTBKemY4aEh0RlZxMVRDNzM1Y3huS2VoQ3haWjE5RnNIalJITkVOeDhLbWZDbGt1RHY4VHB6YVV5S0FEX0w3ZjdUTnZzbmNweEdRYjUzZjR0YVAzYXJwVEZwai10RUpQdTRtVUhxTm1LcjFqVjZiQ1RCbVFUUEhkUERLOXV2UmZIdDdVb2ozeWI5cTF3R0l4ZmlqRDdBSlkwU1l5dndXTkljTm05OVpISDR1VGtfcE5EaWlHYzVNVjdN?oc=5",
+     "published": "Tue, 22 Dec 2026 12:00:08 GMT"
+    },
+    {
+     "title": "Money pours in for Jacky Liang’s family and Asian-American safety - South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQWVwUENuX3loakpKaUFTRUxqekptMnkyX1F6R2lXc1NBM1JFcm52bE9YWE0wXzZWRnljQ0FiWjFZV2pvSXZVLUttbm5pQ1I3VkcyMXh6MGxpNmVwdE4tUE1jOHVPLVNZa1FPMjZKOE5pNUc0OFBsaDN1NHI1Y3ZHRjRqdlFzNnVncEVlWHV3bmxDLTNXMFpiWW5JcUdkWXFQVllRR0pHT05EUHJNLVNlSEFDUWplaXZkaFRJUzhNNWlHQ0h0cEpwckg1TFBfcnPSAc8BQVVfeXFMTWotbkQ4ckZDdUFTczBhd0tfYWJtMjE3dmt1dUJydFhPdWhQU2Z0dVZOeE9GZ0RGTGtwV01ETjNweTJtSzUwTVI2Si1SUnBMVm5NYkRkYmxkOHVWSkU4NGZneTNITGRCMUVDTkFIMGE4XzlZWDFScDFIbnhNVVlZSXNuc1NabHFudndJbFlDNFZrZjlBQ2FTaDVXb1ZFZWVhbFluNXVrWmowRlkwTVZ3bVdsOThrYzZ3TEJuSVlBcDJmdzdDSlJ6c25tcUdnSEEw?oc=5",
+     "published": "Tue, 22 Dec 2026 05:00:07 GMT"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Sifted",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "SAP to buy agentic AI platform Pigment in reported $3bn deal",
+     "link": "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/",
+     "published": "Tue, 22 Dec 2026 11:23:18 GMT"
+    },
+    {
+     "title": "17 AI manufacturing startups to watch, according to VCs",
+     "link": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/",
+     "published": "Tue, 22 Dec 2026 05:00:42 GMT"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Euractiv (Tech)",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "rss: HTTP 403",
+    "google_news: no items"
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Politico Europe (Technology)",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVcxUmhjb0JkMUFQNXIzdm5KLThjNkdSZmEtYjIwZXJveEdtRlZoRXpVSTgwTnZFbkk3cGFYX3VsWG83WVh3NnBRa0ZDTUxrM0NPeWhoZjFBc09DU0xMNldodlJYOWliQU1mZklJSm5BS1NYbFp0Qm1tREd4QVNvNHVDVk1IOGI3bmZYV1NtaW1sWWlmTTM1TnF0dFJod2NGXzRDNGZyR3FSMzFtRFBqOXhEOA?oc=5",
+     "published": "Tue, 22 Dec 2026 12:52:00 GMT"
+    },
+    {
+     "title": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUZSd3h4VDZaZjZ3eE1rbWJZOG03UDFwMkc1cHg4TGU2RHhsSjBXcGVwMWZjb2tvXzhTalB1SHNqLVI2MUFjeVM4aHZTaWNrdW9Rb1lJQ1BPblZDdDFuTHJqbmNjTkxRcEtJdFV0c1k2RVM1OVhBUjM1cHdWRnlkbEhwTURvZ1hnUVVQbEJLSGVkcm5DNTZsMm01T3NCVGJTMHd2LWNqU1dlMzNXQ0x0V2xR?oc=5",
+     "published": "Tue, 22 Dec 2026 12:56:00 GMT"
+    },
+    {
+     "title": "Zelenskyy picks new ambassadors to US and UK - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUl9neS1FcDhwT1J0T3ZzaHFVSkRqWXo1bEYwMkxGWlNZWXA5NFZNaXB5YnMzUGpEdmt1ZzBYZV9NSXNPb3JBb0pNVEwyeVNkVWNrOERIR1ZOUF94ckw1Z1lvdHlkdm9OSVhveHRhb2ZmdTZSV0NJVVkzVFZldTlBSi10WFhVNDJXUTBrTDBkVnpoUkptSjRlRzQ1QnE?oc=5",
+     "published": "Tue, 22 Dec 2026 16:44:00 GMT"
+    },
+    {
+     "title": "Brussels completes €45B payout to cash-strapped Ukraine - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSE1vc2FnQzhXbk9JVUh6dUM2YUxhZVRxMzBJMnZDWEFxOFFDWlVZVXA0c3JiOTRmSDRoRVVYb2pRZXBSemlnSWhKVFhWSWtoV1U0UllYWlhmMWZtOEtsVmJCdDBpTTltSUdkSEVLbEtJbFVlN2NnVU1QTnk3ZTgxdnJ6MElPY2ROcHlWbUN3MU9DZw?oc=5",
+     "published": "Tue, 22 Dec 2026 13:03:00 GMT"
+    },
+    {
+     "title": "‘It’s a mess’: US ambassador slams Brussels Airport, new EU border checks - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVllyUE1kQ2J4Q052ZWVxRDhvZ1E4bXU5UHBmUFo5QnR6WGUzaWhvQTA5OUw2aFp3OEZNcHp5cTFWN0JaRmRKckJRQ3Z1ZmVrVzRHczUtLWtLaHplRVBSY0xMMlJVRkNneWl2SGRTMWoxcDRKQlF6OFdweDFMeFhyR1VOcDM4YXltQTdJSFUzWEFZV2szWkw3MDhYQU03dS1UdnJV?oc=5",
+     "published": "Tue, 22 Dec 2026 18:14:00 GMT"
+    },
+    {
+     "title": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWNVYUtFWjhxMnM3dEo0Q3dlNWNieVlDa1dpTVVXM3gyU0tGRzdWM3pVWTltYUpuOU1QTDdDb0o5YUcxX0hJM2lYbWE5NEg3RkVTSnJub3g1WGdQanFwM3dEVjZjdlBOTDZmZ25XMUtQdXBDcENTdno5R1J4MHRXVld5QmxCdmlINS1kZw?oc=5",
+     "published": "Wed, 23 Dec 2026 03:00:00 GMT"
+    },
+    {
+     "title": "A hero’s call - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NQktmV2otMjNlUlpJb3lOd3FjaEY1UWdSSVNaQnNyWldwSTFIY1J3UWExdmxEMEkzeWU1MjVyVnNTYVlKN3Mxb0dDVktmR2FTQWcyV0ZCc0tndE03RGV2NkpVMkFwNnpQaXNwa0UxaUI0dw?oc=5",
+     "published": "Tue, 22 Dec 2026 07:00:00 GMT"
+    },
+    {
+     "title": "A fistful of gifts for the EU bubble - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV05vSGkydFZNVGdJQUI3TnBFQnVxQ1ZmbzhLVDJzMWFITTFRampqVVkyQ3c0Qm96azQyY21zZlhXQU9nV0IwYUpjQWFwamZYUVRscXMzd3lka09iVEJoaU9lU3Y0Njl4YnJfSXRWLW5nZjFtUTRZY2szUUZPY2V4U1VaZExsTDZIQUZfY3hYVk5mcUN1?oc=5",
+     "published": "Wed, 23 Dec 2026 05:45:00 GMT"
+    },
+    {
+     "title": "EU treads fine line on Serbia blast - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVpMTlJ6cHF5M1JVaGFJLXl1WXJQMVhYVFh1Z0ItWndjakpiMXlHUEVacl9qb0owdi1EMTRzeXdDLTIwYnVPaXpOVTc2TjRISWdZZ2VmQnFSR1RXNkdJSmJFSHowUGJYR2U4SkJ2WVlvam9POVBPZzVtUmdLWGlSYjJCU29ZT215clZkWkZHRWxtQ2s?oc=5",
+     "published": "Tue, 22 Dec 2026 05:36:00 GMT"
+    },
+    {
+     "title": "No Christmas truce … yet - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uSDQ2Z01lNVNSU01oaTVYZjNpOE93TnJCUmNPRjFaOVdkNG5PZ1I2aFBQYUE0WHR1c3luY1ZRazd6YzBWSnU3VnJCTzhEd200ZlNYWk1sTEtXMU5qUlZ1UEh3bTdheWt0SHdLY3h3aFZQbTEtR1RncUJBQkV2b2c?oc=5",
+     "published": "Wed, 23 Dec 2026 07:00:00 GMT"
+    },
+    {
+     "title": "EU runs short of options to fend off US chip export curbs - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3o4QXlPaFItX1dWcGVRYmQ0NkVQMUVNdlhvZld0cmJzcXozdmxqWDk4SEUwZzlyZkFTWFVTV0ViNlczSGxDRnc1TWpUaXVYajZ1cDdNMk5SQXgtSV8zb0xTOGpramNrajRRM0lwTVJ5RDlkUWVQcUxEX3pBUnF3TmRoejVEdjNHN1dRQ2U3cGRXUURBSzRNWmkxOW5PQQ?oc=5",
+     "published": "Tue, 22 Dec 2026 19:09:00 GMT"
+    },
+    {
+     "title": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’ - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnNnLWkySElJdFpVZmpzcGRueVAyWi1EZm03bndsSG5FeldYVHVzZk1icklzQVVxNk11bEw5elhaRlNqZm5NVHFJOTJfWFV5VUd1U19nOU9CaWVNQzVaSWJyTGN2Ri0talFJTE1hS29lMnl2X3I5WTk1bzUyTDBxOU53SEJ6V2Q5UU9ZQUNmM1ZKWmFZdlE?oc=5",
+     "published": "Tue, 22 Dec 2026 16:55:00 GMT"
+    },
+    {
+     "title": "‘Living Y2K every day’: World prepares for AI to unravel the internet - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFR3cGVWVHRnQktaZzR3R0lRU3ZncE9qME9TNU5KeS13aHJwenRmckY4ZTN6WENMYmVNVU9ZQTJfRlJEUkJwNVJHeUh2OHNVbkk0S29VUWtGWEFPS2Q5NlA3cGtFVlpOY291UC1lSHJjR3ZpR2kyY2FWWTFvV0lYOXJHVTBWWmM1amhsLXJaUkRoMzREZTRLLUhkbHJ1d25W?oc=5",
+     "published": "Tue, 22 Dec 2026 11:00:00 GMT"
+    },
+    {
+     "title": "Spain’s fragile coalition takes power - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUlFKTHF3blpmNWpZcEZaMnIwcXlLM2R0eXZrUjBGUWNwQmFVM2dhenR2N0FHSmF5TnJtM0loVW5Md1dGSXNQV2U0LThvdUszTE5qNURDdlNqSmgtSWpRRkgwcUpVWllLMUlhNGs1TjJSalQ4WkQxWk9sNkpWamdhSzE3dVB2d015?oc=5",
+     "published": "Tue, 22 Dec 2026 22:16:00 GMT"
+    },
+    {
+     "title": "What’s behind Eisenkot’s mission to Mar-a-Lago - POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1pCOVMzVEVuT25tRjB5ZXpyLWlOYjAtbkx4ZVZOR0N0N09fRUE0OXJuMHltamNZM0dGTmh1cFJ6WUFuVkVJaU1UMk5mYTMwdGtzUnAwdDlhZ0hxQUZodTRjc19MMG9sTVFXbXJ3TXVHc3h6Z0ZOYS1RdGdLcnBFU0xDdko4dm1iZ19tcU9qYXBGdlk?oc=5",
+     "published": "Mon, 21 Dec 2026 22:00:00 GMT"
+    }
+   ],
+   "errors": [
+    "rss: HTTP 403"
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Tech.eu",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "“The takedown of Hollywood is a good thing,” says CEO of AI startup Asage - Tech.eu",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWhQM01na05oZ2pudGVCUE9vZDU2SVN0T29kSHhEVFNOV0JMV2h0aGdLSXpveTI3QTRWNkNDbjBhNURXcEtPMEgyWlBxRjh3Wlk5M2lSNmt0eExVTXJHV09CNEpSd0xHX0FCdVZsU3F6Q19Ld01kS0VGZHk3dGgxV0NJNDFnYkZ1YjY3dmRmTDB4bHp4MmNuNEExaDJXcVU?oc=5",
+     "published": "Wed, 23 Dec 2026 07:13:42 GMT"
+    },
+    {
+     "title": "SAP enters exclusive talks to acquire French enterprise planning company Pigment - Tech.eu",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEdRX1FhendHdzJ0RTdJU2RXZkQtWHA4SXlwMG5aRTJBYXQxTUxyWEFsb3dvSnpVVVJFNzRMNFlfMklHMEplN2hoMDdKOFd6VnppaVZWc1dOOG96Y0xaYzFaS2NybFF3b3dFckJrOG00NGRrVFBlYjh4MlBnWXVKYk8xbVRiODFFc3p3NjRaVGtfcXRpZFVvN1JENzhLcXRHeDUzOXF2V0pOQTZW?oc=5",
+     "published": "Tue, 22 Dec 2026 09:55:20 GMT"
+    },
+    {
+     "title": "Quantum Systems hits $11bn valuation in first close of Series D extension - Tech.eu",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOelBvYTJOcGVUMkhxQ0lrMzA1NGZmZVFpd0Y1SG1MSGdUVUFQSjh4Q0ctRkl2bUQxOWkzUzhjZXJkeVRWUzFuN1RsNVdxYkJFWVhUSFJTbDRxbXFjenNmOUJFd2I3SzhjNkJDS09YVWNNYm0zd0JseHIzN1A1V1hISE95VXBjdTNPZWlpOFcxc0FCUnkxeTVIeEFvTXdEOVU3bnc?oc=5",
+     "published": "Tue, 22 Dec 2026 12:20:06 GMT"
+    },
+    {
+     "title": "Could your CES demo put your European patent at risk? Here's what you need to know before your next event - Tech.eu",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON1c0Sm9oOUJHdkZNczdCbG10RW5vWlhEaGlHRnByTFdBZkhScXZCRzljUDFsRXl3SjJYcnlYdXZ4d1A3NGNKVmVyM2FRWFQtVnl1REw5bnJaUFlTTS1DeXJaaE9SSFd5VnZPZDBsVF9NX0FUNVNXdVNOT2xvVUZSZW55SURJRzVRMWtHZzNKbHpQSlZqcm9makQ4SUk2ajh0SkMyOUljVVFHQkNPWU8yeDNZVFRlOURMeTB4Y2ZZVVdqdjcwRDVUOTNhbUo?oc=5",
+     "published": "Tue, 22 Dec 2026 11:30:29 GMT"
+    },
+    {
+     "title": "Supernovas - Afterwind secures over €750,000 in commercial partnerships - Tech.eu",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcE9uT3hOMlJGN09hMktzcmUyNk5pdVpsNTF4VFF3dFdKWTJpemhMOVlkSldNNkIwOVltck91UUlQMllJQjBtLTZyc0RweHVCU2hCNTF4Ykx0SUZWREZHdDk5ejFuTk05M3BZclZnQnY2bzVYLWl2ZkgteU5idUp6b2tvZVN4SG1kM3FFTTEzRDJEYWJBYXE3OHdEYXA?oc=5",
+     "published": "Tue, 22 Dec 2026 07:30:35 GMT"
+    },
+    {
+     "title": "OASYS NOW raises €3M to unlock hospital data without compromising patient privacy - Tech.eu",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDFjVTl0NHRYYlltY0c0VGxobm00UERTWHhXek9WWEs5OGJzeUhBUFhaMnVWS0JOTE9fTmozbkZRZTRweTNESUNtWXkxQ3kzazQ2SGFOT196TkVuS2N3cWxnZGlvXzNnMEg2NE4zZHAzci02b3ZOQTlPdXBCemlYZURuRWp2S1NSWEI2cnNqU2NNLUd4Mkg3TGpQQmlxelJobG1pSnVHSlFaWU8xdjk4OQ?oc=5",
+     "published": "Tue, 22 Dec 2026 08:00:39 GMT"
+    }
+   ],
+   "errors": [
+    "rss: HTTP 403"
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "The Next Web",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "GM starts rolling out its own OnStar AI Assistant to the Cadillac Lyriq",
+     "link": "https://thenextweb.com/news/gm-onstar-ai-assistant-cadillac-lyriq-gemini-rollout",
+     "published": "Tue, 22 Dec 2026 21:42:26 +0000"
+    },
+    {
+     "title": "OpenAI now needs a safety case for every research job running AI",
+     "link": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
+     "published": "Tue, 22 Dec 2026 21:18:57 +0000"
+    },
+    {
+     "title": "Shanghai’s AetherQuist raises about $14M seed for AI data-link chips",
+     "link": "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips",
+     "published": "Tue, 22 Dec 2026 20:56:38 +0000"
+    },
+    {
+     "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
+     "link": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
+     "published": "Tue, 22 Dec 2026 19:58:59 +0000"
+    },
+    {
+     "title": "Anthropic’s new API beta lets Claude resume cut-off responses",
+     "link": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
+     "published": "Tue, 22 Dec 2026 19:46:03 +0000"
+    },
+    {
+     "title": "Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia",
+     "link": "https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade",
+     "published": "Tue, 22 Dec 2026 18:22:16 +0000"
+    },
+    {
+     "title": "AI startups’ gross margins went negative on model bills, Bloomberg reports",
+     "link": "https://thenextweb.com/news/ai-costs-negative-gross-margins-rogo-sierra-harvey-perplexity-bloomberg",
+     "published": "Tue, 22 Dec 2026 17:41:23 +0000"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "heise online (German)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "heise-Angebot: c’t-Sonderheft: Lokale KI statt Token aus der Cloud",
+     "link": "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-23T10:00:00+01:00"
+    },
+    {
+     "title": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
+     "link": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-23T09:00:00+01:00"
+    },
+    {
+     "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+     "link": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-23T08:23:00+01:00"
+    },
+    {
+     "title": "Österreich reguliert KI – mit vielen Behörden",
+     "link": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-22T20:27:00+01:00"
+    },
+    {
+     "title": "heise+ | Lean: Wie der Beweisassistent KI-Mathematik verifiziert",
+     "link": "https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+     "published": "2026-12-22T17:30:00+01:00"
+    },
+    {
+     "title": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
+     "link": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-22T15:19:00+01:00"
+    },
+    {
+     "title": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
+     "link": "https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-22T13:35:00+01:00"
+    },
+    {
+     "title": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
+     "link": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-22T12:45:00+01:00"
+    },
+    {
+     "title": "LLMs im Browser – Teil 2: Fehler vermeiden und Performance optimieren",
+     "link": "https://www.heise.de/hintergrund/LLMs-im-Browser-Teil-2-Fehler-vermeiden-und-Performance-optimieren-11567850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-22T10:48:00+01:00"
+    },
+    {
+     "title": "Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis",
+     "link": "https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-22T09:17:00+01:00"
+    },
+    {
+     "title": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
+     "link": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-22T07:24:00+01:00"
+    },
+    {
+     "title": "Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen",
+     "link": "https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-22T06:15:00+01:00"
+    },
+    {
+     "title": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
+     "link": "https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "published": "2026-12-22T05:05:00+01:00"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "Der Standard (Web, Austria, German)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Österreich findet allmählich seine Rolle in der weltweiten KI-Landschaft",
+     "link": "https://www.derstandard.at/story/3000000354218/oesterreich-findet-allmaehlich-seine-rolle-in-der-weltweiten-ki-landschaft?ref=rss",
+     "published": "Wed, 23 Dec 2026 08:14:09 Z"
+    },
+    {
+     "title": "Minderjähriger baute mit KI Darknet-Marktplatz für Drogenhandel",
+     "link": "https://www.derstandard.at/story/3000000355478/minderjaehriger-baute-mit-ki-darknet-marktplatz-fuer-drogenhandel?ref=rss",
+     "published": "Tue, 22 Dec 2026 17:54:13 Z"
+    },
+    {
+     "title": "Anthropics KI-Agenten täuschen Entwickler häufiger als gedacht",
+     "link": "https://www.derstandard.at/story/3000000355659/anthropics-ki-agenten-t228uschen-entwickler-h228ufiger-als-gedacht?ref=rss",
+     "published": "Tue, 22 Dec 2026 20:38:07 Z"
+    },
+    {
+     "title": "KI-Agenten im Business-Meeting? Meta startet „Muse Network“ für agentische Teamarbeit",
+     "link": "https://www.derstandard.at/story/3000000355540/ki-agenten-im-business-meeting-meta-startet-muse-network-fuer-agentische-teamarbeit?ref=rss",
+     "published": "Tue, 22 Dec 2026 18:48:03 Z"
+    },
+    {
+     "title": "Auch nur Menschen: Selbst KI-Agenten erzeugen sinnlose Bürokratie",
+     "link": "https://www.derstandard.at/story/3000000355421/auch-nur-menschen-selbst-ki-agenten-erzeugen-sinnlose-buerokratie?ref=rss",
+     "published": "Tue, 22 Dec 2026 11:00:00 Z"
+    },
+    {
+     "title": "Anthropic verschärft Sicherheitsregeln für KI-Modelle",
+     "link": "https://www.derstandard.at/story/3000000355466/anthropic-verschaerft-sicherheitsregeln-fuer-ki-modelle?ref=rss",
+     "published": "Tue, 22 Dec 2026 06:14:27 Z"
+    },
+    {
+     "title": "UK nutzt Bilder von minderjährigen Geflüchteten zum KI-Training",
+     "link": "https://www.derstandard.at/story/3000000355222/uk-nutzt-bilder-von-minderjaehrigen-gefluechteten-zum-ki-training?ref=rss",
+     "published": "Tue, 22 Dec 2026 04:00:00 Z"
+    }
+   ]
+  },
+  {
+   "group": "europe",
+   "source": "European Commission (digital policy news)",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "- Shaping Europe’s digital future",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMWdjSDhJMHZPN3ZwWFZ5N2djQm13c1VnbnNSM1U2Rkd0blFVN3lrTVpNSHdBNzM3MVUtRzZpNVJFR1lIUVJFQk92X0hKZnhDSTI4cE5MTnNwOVNJZHlJTGJjeGhsWS1wN2M0RURybGZzRzl1aW9CWUo3dDFUN29WUjFHR1dvaWpXQXB6dVpIbmZUNW9qUGktdnJZaVlEYkQ3T09CWG9HWGJGSDVJOE5zSmJIX3A0eHA2S3Q4dEhGS3lDc0pBY194UDByejg5RHdhY0U5MFdkdHhOZTBKOHBuMS1mNDhMenlLb0dFYjBRMHYxNVJEV3N1dA?oc=5",
+     "published": "Mon, 21 Dec 2026 22:16:51 GMT"
+    },
+    {
+     "title": "Post-Quantum Cryptography - Shaping Europe’s digital future",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTjV2bk9ZN3ZBa240VU5aLU5xSE1nQ3ZGblBhVUFtUU9YUEFPYl9HOGJvcVhTMVZaLV8zZXp4ZzNXbGVBcS1RZTBTczhrMTU0XzZzUXBFT3pOV1BaSFVuSExNaWVPM1RvUjFlTWVENjJxUkxQWUVoMHdoUnlfMm5tcw?oc=5",
+     "published": "Wed, 23 Dec 2026 08:25:22 GMT"
+    }
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "OpenAI",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+     "link": "https://openai.com/index/chatgpt-financial-services-updates",
+     "published": "Tue, 22 Dec 2026 19:00:00 GMT"
+    },
+    {
+     "title": "An update on OpenAI’s approach to safety cases",
+     "link": "https://openai.com/index/openai-safety-cases-update",
+     "published": "Tue, 22 Dec 2026 12:00:00 GMT"
+    },
+    {
+     "title": "Opening an OpenAI Office in Canada",
+     "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+     "published": "Tue, 22 Dec 2026 00:00:00 GMT"
+    }
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Anthropic",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "Piloting a speed limit on AI self-improvement - Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+     "published": "Mon, 21 Dec 2026 23:57:16 GMT"
+    },
+    {
+     "title": "How AI is changing AI research - Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
+     "published": "Tue, 22 Dec 2026 00:03:23 GMT"
+    },
+    {
+     "title": "Updating Claude’s constitution - Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+     "published": "Tue, 22 Dec 2026 01:52:35 GMT"
+    },
+    {
+     "title": "Will Claude discover dark matter? No, but it can help (a lot) - Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5",
+     "published": "Tue, 22 Dec 2026 17:24:46 GMT"
+    },
+    {
+     "title": "OSS Scanner: Early results and updates - Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5",
+     "published": "Tue, 22 Dec 2026 18:07:16 GMT"
+    },
+    {
+     "title": "Working around monitors with CoT control - Anthropic Alignment Blog",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5",
+     "published": "Tue, 22 Dec 2026 17:24:10 GMT"
+    },
+    {
+     "title": "Trying to work around internal security or safety measures - Anthropic Alignment Blog",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5",
+     "published": "Tue, 22 Dec 2026 17:24:09 GMT"
+    },
+    {
+     "title": "- Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6WXJxdnhvVmlyaG1KLXBVU3lHWmcxMkNXSWh2dDljckRfcmFlSm4xZnhSTVl1WjRJVDBRd1hTVkE2WG9uNnFLV0h3?oc=5",
+     "published": "Wed, 23 Dec 2026 07:41:29 GMT"
+    }
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Google DeepMind",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "Bringing real-time security oversight to AI agents",
+     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "published": "Tue, 22 Dec 2026 14:02:46 +0000"
+    }
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Google (AI)",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Meta AI",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: no items"
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Microsoft",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Nvidia",
+   "ok": true,
+   "via": "rss",
+   "items": []
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "Mistral AI",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "Mistral Discovery: Open Science Research Team - Mistral AI",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5",
+     "published": "Tue, 22 Dec 2026 15:34:38 GMT"
+    },
+    {
+     "title": "Mistral AI Status - Mistral AI Status",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pREZzTVd1c21WNXVURFpuN1Q2b1dkWWkwRXZLMS1GTmE2NDRKWEprMDAtXzhHbVlYQWRDdTNLbjF4WDdRb1NldnozS2YyN0x1SHAxWFI5QU1uZklUWGt6ZmpYbHlYd2tWUkhtTWZyMktPZkt4NVZBT0hhU2U?oc=5",
+     "published": "Tue, 22 Dec 2026 15:27:00 GMT"
+    },
+    {
+     "title": "Deploy paths - Mistral Documentation",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpYTdNYVAwMHgzU0NuMDgzZktkTmIwczYxVDV2STM0dF84YWZxLXluVHVoWHVpaDVQNVZMeDlrNDFqWndxaXcwMkNhNnJhYlJnVjJqYi1GanRxamdJeDhtc3ZaWFJtR2paWXp6bkN6WnJlU1J3elRiOWoxdExJZw?oc=5",
+     "published": "Wed, 23 Dec 2026 09:28:26 GMT"
+    },
+    {
+     "title": "DeepSeek V4.1 Flash 1214 - Mistral Documentation",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xUFQ1ZG1BLWxIMWtGbmQ5UWw5dFc1WUdvTkk0ZjJtMm5NUUkxQUZPSW14MlZSaVQwWmJORXJ0TlNqdE1IU19fX29idXdtNFlqYlpJU1pNUk44Qm0waTNuektfNA?oc=5",
+     "published": "Tue, 22 Dec 2026 15:58:34 GMT"
+    },
+    {
+     "title": "Project structure and Dockerfile - Mistral Documentation",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY1lnQXhzc2VSUFlrS3pmdGxXalVIX0hlckxSbVJEVUpLZGVscWVzamVQamM2cmZxblJIYVNsbV9obEQxMmRXdDN3WlhCS01mUUNWRVFzdUxZRGVqSnBxT1RZMGZqQXY0Qm4zdGkyR2ZQZTA3VDYzSFFrMUZxc3NCRk5OMGs?oc=5",
+     "published": "Wed, 23 Dec 2026 09:32:45 GMT"
+    }
+   ]
+  },
+  {
+   "group": "company_newsrooms",
+   "source": "DeepL",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: no items"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "The Korea Times",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "AI agent Pickle draws $73 mil. investment - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDFkR01YT3pQaDJRVjJ0TThSU0ZrOGxFTlYtRTF4RjdRZURxYmlTb0NMVWJYODBta3hyazI1OHUyZ21oLVYyYUwxVW5TVl9qb2RDRGdqY0V6VmRTVnJJbFBib2w5NEs0c3BISmtQTGZFYjJ5MFdNV3RxSlNtTXZJU3B0aVhGWlZtM2xzbnczZUp1ZVg0ZHpJMWdfRUjSAaIBQVVfeXFMTUprbTlyR0xtTDdKdXNGTXhzMVpDRm5LT1NrdTFvRVcxOW45bnFGS2ozeGlFVU9DX29YYUoxbEctMUg2NVo3ZHR1emkwVTlfQ25XdkxQRXN3NkNoNU12M1VNdS16UnlnU1RTZTVUZUNaanE1MEhGRjhxaXh6VUN0ZUEwSV9sSVlxaEo2UVVpLUZjSlcwN0Y5OURnRGtLelF1dEt3?oc=5",
+     "published": "Tue, 22 Dec 2026 08:08:03 GMT"
+    },
+    {
+     "title": "Pickle, Meta's Muse spur Korean payment firms to prepare for agentic commerce - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORXhJMEZ4LUFvQ2FwWG5id0otVHNSUk00U0pMdW80TDViY0d0bFN5SnVCY3laT2x6d2FYbUJmVDZNcWFKTUpuZnhIX2twSGZranljUDM2aXN2NXRSSTdfRHAzbG5DamFyeDNJS0xyU1Q3eldzTl9ycWNGenhSdE44bTMtdlBYUXRjaVp0UTFaaU04UzR3WDl6MXUxbEllN0EwM05SQjhtVlVzZWVwUl9WQmxBdTRoVWRlUjQyNTBRNVJ5N3NORjZlV2xIUk9zckRVbmgtNNIB2gFBVV95cUxOeDZmMVYtSXIwSTVZMUJQVUpweDVQNERLNVNmTHgwbmlCMS1DNW15MnZGTUp1S3hIamozZnpxb096dzZxY1VLQ3k5cjZVLXdtSHU4NUJHU2F2Qm5mZnF1VFFINFFYTFlwUUZGOGZ5R2xIX3NPTFlMdUZZNm5pVEQtNVhLLXJkTXR6N0JUYVdJamRyNk9JeENHckV6WnlPc1RRZi02OEY4OUNVblhLdEpWTzhtNmxDdnRSbVAzSnpRQ3lFMDRKVFFncGhaU2MxM3dBY0VNaElIeUZWUQ?oc=5",
+     "published": "Mon, 21 Dec 2026 22:00:00 GMT"
+    },
+    {
+     "title": "Iran's Revolutionary Guards say they struck US Patriot system at Kuwait airbase - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZGZDRjQzeU9kNlhHWEl0aXJscGstakd3TEFfU1dHNmdVbGZvenN4T090VVpQczhZZHRYc1lyLWxOUDduMG1Yc2RDdnBBb3RhMmwwcThCeG5Sb1VVVXNrM3JlbUVGaDRvZmZXNS1aWU5ValFxVjNLQjBpRUJQZlFtYjdudWhkM0Z3SUVNcmk3Z0hpNTVDZ2Y5bjZncTNodm9pdHlsY3k0Z2g3RmUzZDI4UFRrRVUxczJ1NGM3TGo4RdIBxAFBVV95cUxPZ3FWNHJfamdMTS12OXhLZmU2SWhLQzlTNjBweFdxaHpSUW54VnBUSjdxdXRwXzNDWWRLb3p1NDM5c2RKeE9xbERIWk9YOHhBOFNrLTVOQjBNMnVaQlhWV0h2QWdGcWxHS3BtaXk5M2lkWVdOdUg0SkNwekhRMTVOQk5veVVqNUtuUUxKS2ZwOXhJd21qa3lFVzQzTWgxOGNTWl84dG8yME9IQmNsVUYtWU11Qy1pamJUUnFkYnozbm1tZ3Vh?oc=5",
+     "published": "Mon, 21 Dec 2026 23:39:00 GMT"
+    },
+    {
+     "title": "MBK chairman faces possible indictment over Homeplus crisis - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzJETjdmWU9aNG0yTjZ3UHhNRVo1SVc4TVV0MjZPVWREZFdRckR3dTBjT25ndDNtT3hBTUJaUEgwUDBWQy05TjN3ekVXWGVCMFFBZFlLSGQ3Y19YVmJHUkw4VHhKOGdSWHlwYWFuYzJ2NTFFdzdsTWRhX3ptQWgtd19nc3NzeVpVbG5RdlpHVkZfaTJqbHdYY0lNVk5KbWdoNnVMbUNDbHPSAa4BQVVfeXFMUERCdUw1dFRsWXY1Ujg4cG80YWVKZWkwS2M2RUVrQ2pmSlUyOTA5WXpiSDlYYVFWRHVWYVhlNW9nc2ZpcWhKMk5ZSlpnTk5TSHQwYk1aa21NUDdHVGJXOFoyLVlWbEowbWEwaDNYVGYzelZSaGNTZE5JVXA1dk53cEFvWTFFMDdyeGVqUUpmY0pWbEQ5TVNGU0M5eVpXS3RRUHVKbGVsbi1xc3pkVmRn?oc=5",
+     "published": "Tue, 22 Dec 2026 07:41:03 GMT"
+    },
+    {
+     "title": "BTS welcomes soccer legend Kaká to its new variety show - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa2JmOHZmbGhGMlRMNXMwNHFTZXVraTZUWnhTMTZ2VHpYeW5zNjBzQTVodmFrS0VvWlM1bDk2X2F5UVJVM0JSUHdYM3Y4ZnRYWGdkUU1jZUNodFpVM2tuTkZSdDlUZm9rbktJMm9May16QUdHczNSekoyUm5DcGZXdENnR3pCbEFRVDdtY0VXV0ExejR3aXpoX1BVWm1vbGpOOTBLX2FyMWJ0WFVfUllyNkpQONIBuAFBVV95cUxOck5tcXdUeFVfMUItcW12N2d0WWRLZjVpNnRfOXdmU21xczlBUzdnM2FfczhTZEh4ak92bERjd0tUbW55RnRRRGxpdGtMS3NVcVlDbXh4Y3QtRzdWU3hsLWczbEdweDN2em53Y1ZXbTVIQnE5aWh2ajhDOVlaZGJqa3M1T2RXUXNTY3hmaDN0ZEh6anBxXzFOcTE0OEh2TTRKaldLa3lRU1kwemNCdlhJcGJKZFhJUkU1?oc=5",
+     "published": "Tue, 22 Dec 2026 05:21:02 GMT"
+    },
+    {
+     "title": "K-pop singer shares love story with former MLB star 23 years her senior - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd1RpZ2dvTjVMU18wR2dKWDRPaVR6Nm9rNHVrVjZ0ME1hTHJkaVNiazRFeTc2Q19PSDRTSE1PamoxUDN5amZOTmhDUi1obzJIVXhValhSdVFESVE2c1FCWl9YakhjamlPdmxyN1hrUGdpckQ5djg0SDN0TloyNmdpVzUtaER1Z18waFp4SDdoaHVNZ2dYRFRHcWdPdXpFREEzTUdxUGMyYlVUazRtNmZIRGRaWmRXUEhsZG56MlRaVGtwMXUzODFTTjFFS1NZUdIB0wFBVV95cUxPRERLNUVZQ200blQ2UmVoVmVqX0Zpcnk4Vi1SeDdkV1J5N1J6alZUWU1DLUdjWS0tVkNnZDVOSnVkVFZRcDFlTVNmQl9wMThUNmIxTG54UWVxTmFzVjhSMGNld0lQczFrUklKOTNXS1d6MGZnMTJrREduNGh3S3V6NzZJVnlOMVJaS0V4clYyaWE1VDBwNWd6YUlQYkxxQzlPdGRXSEhBbS01cmdOSUUyLXJGcDZPeEtyemZ4bXp0MlB2aVpNSHV0Mmx5TTdKbDlLNEhV?oc=5",
+     "published": "Tue, 22 Dec 2026 06:18:03 GMT"
+    },
+    {
+     "title": "i-dle wraps up 2026 with world tour, solo albums, film roles - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNDZuSkdEdXB6U0hHTHo3OTJndFJ1Q3ZXQ3JNdGVMalJlZGg3Nzd6UGhGR0pCcDFpc210d18xaHRCT1hxMThkY19xRFQxV0tnWWUyWTFlUEo1YUFkZ2tEMER5QWJoalIyM2Yzdk5YWjNXWGstYUN3YVJCbkM3NHlLWUNWOTBDZVlsZU1MWS1YZ0EwTUx5Xy1xd2pvZXBfak5mZlJ2LTh0Q2FUTHprZjJTYWxzRjJwblXSAbwBQVVfeXFMUEZXS2NzWEhULW5tSlpfeVFycDZkYlBwZzB2ZnhycnVTUHRaMllPbUhjZFg3bFAtRnVVQWJmTUVfT3JETVpTa2ZNbWlFUDJPY3lsV2lHMk5EV1dXaGx0QkV0eHk2YV9za3FnbVZ1WFMyRzZIYm1QR3ZpYXlJQlBiMV9tOVZ3OGx1OFNJcmktbmJsMmJBQlZ5ZUlaVjlMckxPSDl4ZXpmZ1lzRm81UFNSSVY1Wkw2VFg0NkYwbzA?oc=5",
+     "published": "Tue, 22 Dec 2026 01:57:03 GMT"
+    },
+    {
+     "title": "Ailee, Choi Si-hun divorce after 1 year and 8 months - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzVoOHdrNkJpaTdHTkFnWG4wbU5wUFlVZWJvNV95WjdJRHNZTEdYT2dHNGZqX2hRUHloN1U5Q0NVdUI4cktsN1JFbmx2SFVpTDhiMk1VaHBWNVZfX05uZkhjQmM0cGtkTWZ4T05tOW14Z3Y0eHpfSmoxcU9sT0pYcnpubVcxNkxXakhOdkZmaWgySmdBOXpqYzQ1ZlpWY3RXSU9iWlNB0gGrAUFVX3lxTE4yR0kxdTRoeWUwOFUzRHZWVVVFaDAyNGFzOVhtWFA4bmVSMEU3X3ZHaXExaENLVnVpT3VSOG5hV0xpaG9kdEllbmppbmxKb2NnMFBaX0tFRkhGYzBqMENMNDdtaDM0Z0dkdjNUaThiYTd5dTNYNUN2TzlYaDdHX1pFSXFNMnVreE4xd2xJUDhEU25kdUh3UE0xZGRYN2E1YjVHZGxsRzBka1JmQQ?oc=5",
+     "published": "Tue, 22 Dec 2026 02:19:04 GMT"
+    },
+    {
+     "title": "Global experts warn BOK relocation could test Korea's central bank independence - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDVxNnlnSVFWT1B0MDBVQ1RqS05nUEFLOGlTSjZ4Um0ya2hWOE1BbF9sSXQ4R1ZfbEkwa0hvbWlobWlaQzljYzc3UEVYMUVnTHVaSzBtVDZ6X2xPcDBRcUxxeVRFOFNuQmpNdmxES1M1RURfVnBPU28xSjdCYkZyX2M0cW9pc3MtWGZFYXg0Q3BBdmRsMEVpY3hHYi1pTWVPNmVaYVRoTkxnaGZRWXlCb3VOcGVSci1ka1UtcURXQVhvZ9IBxwFBVV95cUxPYnZMVjQzVGhUQ1pVdElzM3RveDh1a2hXSXRSeldwbThJWkQxVlUyZ3lzUEljOEI5VUMxLXR3OG51OU1TTFFIemNoVVdYOVpRMU9pV3ZOS3Y0SzJFYm50ZmZEYk5vZWE1aHNWY2p0QmZWS3ZCVmtVaEZpeldsekRraEdENlJUM1Fhb2ZGai1OZVZZMUE2NlJ0SWFoNFNHRkVCV1pyRXA3alVIZGhwa3U1Q3pyZXVKQjRaWGpacWdJaF81SnFZTmRV?oc=5",
+     "published": "Tue, 22 Dec 2026 07:28:04 GMT"
+    },
+    {
+     "title": "Korea's gift diplomacy: Gold-colored golf club for Trump, traditional hairpin for first lady - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaFdXRnh2SEpNQUdkWGlfYno1aHVQQTRwMkc2WDhQY0dSZXl5amdiLV9WMHEwdnV4cmxTek12Yk1oSTJ1eTBJN25obU5KRHJDNGhRZkRHVWVtcG1PUVF3REw4YkRHM1VYWDJCejkxd2Q2ZHROelRwMHlwaDVLMUczR21jV212M2tFclI3THRHemdOaF90cjR2Ymo1MTZmbWtKSm1xWDd1NGNxNDNzSVB5aThFSUUyWHZWeFpIaUZ3S3A3dXI5UmVKbXJsTGNCbFlfamluUTBxSzV0Z9IB3wFBVV95cUxORWFnTGNSREd5X3pQcm1Vd3RBMzh3aXR1MHRHYTU5QjE1V2VFNE9FNnBUd1JyU0NBQlF1N3NDQ2xmTVNSYmxTMVRmWFN3eVBvd1hsZEJiRHNCbm1vdkxwRWppZWxCY3dtaGJoNXV2aHFZdVZxSy1kOWZGM2t5NUpJbkNDRmp0eVB0SFBiOWlLU1d4OFZqQWtnN1pCS3FKaFNKZlRMTGdsRC0xOVRCNzVoMFNJM2t1djZHU0tHWjlpRzk1LXBtWFFxSF9IRVdNXzBEZWlRVmZnVkp1MzNGNDNj?oc=5",
+     "published": "Tue, 22 Dec 2026 02:57:03 GMT"
+    },
+    {
+     "title": "Lee pushes back against criticism of summit outcome with Trump - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0tEbDlXTFptcmloRlFQTEtmSXh1VW5lWWtNclYxLXl0Z3lmS3VOVVBiSGRZLThoU2prVFpPd3lvbkdMWHRQcmlyTUJjYWw4eGYySHUxVldLeFVBNjFKT2s2R3NhRGpuckhYa09WejcxMV8zcHEtaUhGZVFQejhJX0c0ajBvZlJ2bjdSUllJa2hGb20xYnZtX1FaaGg2NmxOM19KaGVDaTVmZE84Wm5OQm0yNmdWRTRLXzhXRw?oc=5",
+     "published": "Tue, 22 Dec 2026 02:29:10 GMT"
+    },
+    {
+     "title": "NCT 127, NCT DREAM set sights on next decade with Coachella debut - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnBlT0FjbmZJdnZiOV9YNVFjUUd1Q0Y2d2UxWElRVE10RXBVcTZLTFJBbnMyOUw0WDd4ZmViXzN0MTZLNm1ISVZNdmV5bWdPUU04TlAwLV9JSnFFTW9LcDhfV0NpbFZfQVJIYjNPQXFDOUp1NmNlM2tEOEtEX0hybTRhNHdLLWstNEtadUo5dWd3d2xReUgtNUd5T0ctM3lDMzZxN0FhOFlUaXluVXhIQXhMaE1jVlYtNlYwTnh0TdIBxAFBVV95cUxPOWZvVnpIeFFMRlBWenNDT3luY3lZWFBSZnpISGNKV0NGYlZwSkM5NTBqU3p0aUZXd1FER3NfMS1DRXJXc0R6bjFFZjhoUDhnUWtCRjFYRlJ1TUJiYVd5aWFDOU1XUWFEZ21BbGhmNy1HMS1VTTk5elA0U2p1d3NKVE9UYy0yRUluamVZMGRZNDNUWEk0NGhIY3NwS2pDM0kzbVFZbG1CYTBhQWYtbEJoYU9jSFowMkJMN0NUYnp2U1A4bmR5?oc=5",
+     "published": "Tue, 22 Dec 2026 01:28:03 GMT"
+    },
+    {
+     "title": "[COVER STORY] After 5 years of waiting, Myanmar worker begins his Korean dream - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRGVyTHVxa0FiSWZTdWh6WkYyRm1QMThFZEQwWkJXMlNTcWZHa0FZZmdiLWlwRUVHWmVXT1JUQk55ZHEzRnZheUZwU1NobHJwVWQxRUZtajgxOXpKZHFrOU51ZUFtRzJmNU9LUHVsWDRIcldaSGhfUDFiVG4zdzIzdjl5WGF3QmdWTDhBVk9nbWFnRllSWS1Mb3hLY19NaEo0Y1NwdlVlOGxIOHU5LVBkd2NlazdBcE5IQk5qYm5ReU43b213WXFIVGtSOFRvYTlyeDE5VW1tTdIB3AFBVV95cUxQNFREdlktLVE1cDNXZTRpcTNqVG1DUDQwVHFnUlVxUGxPa3dja2E3OWduNUlqQm1pZE14TlMybzl0REZPZVpCLXZmRlA2ZUtpRG1yeDh1TkdJY215bDJFaExrdGpMQk9NTEZPTkhNcVdmQW5RaThIZkN4a0xGcmp0S1lXTDRRalpxV1RKZmp0bVFqRTdxUVhuTmREU01acFhEaUdsY3FYR2hRdEh0V05MMVNYYXdpY3lja1p1dXN6U2ItcFJmbGlEYmNRMmpyZ3VqR3dTdjBwbkU0WUZ5?oc=5",
+     "published": "Tue, 22 Dec 2026 06:01:03 GMT"
+    },
+    {
+     "title": "Korea, US to announce target year for OPCON transfer in early 2027 - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbEN6emxWSjlVY3B3dGQ4R055cnpkX0ItZUs1T3RibHVSYmpnclRQODVwcDNod05OQ1NSQmluV3g0MnBvQzhINVdBYURFMWRfOVpVRHE1WHJvN0Mxd0VzRWpSNFpDUmhrbUNOY0UtcVV2dUoxOURNUkx5NWhMME5va3pLclJIUVVSREtBUzJfNzQ1YXBEZV84ZlpSMk5ocXJ1UVhUczlmbllDTDV1VTY5SDlGellaajhMUXYyTDhva9IBxAFBVV95cUxPVHFWZHBDUWlJV1ZpSHFzQVFEZDcybFM3bExiU2IxRjI2S3J1MWN1bF9JUnBOeXY5WXU1NEV6VnQtMTQ5ak1mVzBUVmV2b1B2QVBsTWF6cGhXVnNydHozVDdGc2FfNHpmTTRMdjdJdEFnanBkWmF4SER5ZnZWb3NEMVZVMGt1bDFLTks3U2VwekxaVWs4bFZZZUZWWDFDNDF5TFZRanMzbS1IMFVpeUwtM09uTWhtb1hZUXl3ZkxmMnpfOW91?oc=5",
+     "published": "Tue, 22 Dec 2026 03:04:03 GMT"
+    },
+    {
+     "title": "Taemin takes on new role to put Seoul's art scene on global map - The Korea Times",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkV0dVJ1QVRRVFhxUzcxZ2pxY01PNkl3M3o1a2REYnVKVEVUU1dHczNtTVItdVVWTDczeEFWbXdDQnJxMk5LOGh6UnRVam9xZXpndUM3djN6Q2hwcVR4WDJVa05wdkc2cVJQMW9JWDE2ME5aNGdncUd1a05xM0U3YllwU1d1OHVCVzh6MWtIc0laMlRWbzYxUWRMODhfaUN3U0JXYk5hMTZpb3dHTGJ3ZDh5RGQzS2d5MHJvaml2Vkg3Z9IBxwFBVV95cUxPR1pkMGNZeWNBa3dUZHRJbTMzdHh5NVJjVllNZkJVX0NLUUVULXdNOXZVbC1KZkZ0Q2dsZTY5RDY2MHJlVG1LUjNQNnM1RTFIUVZVSjdVaDJDeW8yRldxeC1Wc0NSaUdXV1MzN25YQzRKeHh4OWNIN3Z5U2xmMzdsSy0tWjhyZTQ0NThKMWtTNWJTaGVqR0J0dDhYNnNRYWlQZnhRUjh0TmFhUmlCYnlZVnRzNTdEX0Z6V0JTcUZ6ZE5GVkRpLWE4?oc=5",
+     "published": "Tue, 22 Dec 2026 01:59:02 GMT"
+    }
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "Korea JoongAng Daily",
+   "ok": false,
+   "via": null,
+   "items": [],
+   "errors": [
+    "google_news: no items"
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "The Korea Herald",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "Korea University professor sets AI trap, catches 120 students cheating - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HOUwyWGg1LUFteVl0ZUhOSEoyRWdPbDBLZmx1RUhQdFBLTHhsdDc5am5ZV2RQc1ExLWtQcUdSMmlZeGhRSXhoSFhoYW03dzZoaGpiaW85VQ?oc=5",
+     "published": "Tue, 22 Dec 2026 05:49:43 GMT"
+    },
+    {
+     "title": "46 crime suspects extradited from Cambodia - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xNWYwaEJvQTBVaE9zSExiY2dMUXJWNzdoU2pYSVl0cGdMTld4ZUd3U182ZW5Ld2VjaURsbUtaOHFXeVZkeDNLVDNLNktNenAxMzVVM3p1WQ?oc=5",
+     "published": "Tue, 22 Dec 2026 04:42:39 GMT"
+    },
+    {
+     "title": "BOK set for Sejong relocation, FSS to remain in Seoul - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lVnFGTGIxdlRrT3F1X09NUzczTzVhOFBlcGZkRm1XRWF5TWhXSFFFeUxVSmF2NU4tRzNFdEdfNFMyYXRCUy1Ja1R0WW4zdzNCMkRhTGdQNA?oc=5",
+     "published": "Wed, 23 Dec 2026 01:45:54 GMT"
+    },
+    {
+     "title": "SK Telecom, Singtel publish joint white paper, agree to extend network, AI partnership until 2029 - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85dDB0NEJJRlNZLTNBaTEyR2wtM2RXTlllcWd0Snc5WE5ZNlNaVnRCSUswMEY4N3NRZV9lRVVmMmx4ekRYVXh6c1BRcWdta0xibFhOa2xRcw?oc=5",
+     "published": "Wed, 23 Dec 2026 02:31:43 GMT"
+    },
+    {
+     "title": "AI detects woman’s collapse in Seoul; help arrives in 6 minutes - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qX1NkQTVFOFJtWnRQSzBhUUdyTWRKMmRZbDlDcVVCYmplTEtSVkxld1JNcXFPa0t4aEVwMlpUdUtLYzltQjBPSTVMM0VpYzhoeV9mc1VHZw?oc=5",
+     "published": "Wed, 23 Dec 2026 02:40:29 GMT"
+    },
+    {
+     "title": "Korean publishers in the dark as AI companies buy up books - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44ZHF5d0JZRFJTNnc4cnhSUElIdkozY0ZPVTR1dDRmVVRNcmZfRnA2WWt3Nkp4R1NYQ1FNVXVodGFYaEtXY2dUUERla3E2ZURZR3pXUkE1MA?oc=5",
+     "published": "Wed, 23 Dec 2026 06:14:59 GMT"
+    },
+    {
+     "title": "BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mSTl6OUNyajBpR0pqajZjN0VXZHhkNzA2UGZKWkUyaDFUcEdJSU1yYWJ2bTliUnNaZndmaXNkV2lwNE9tUWN6LWJYVmctS1FEc25sYVdJTQ?oc=5",
+     "published": "Wed, 23 Dec 2026 02:32:00 GMT"
+    },
+    {
+     "title": "Korean investors cool on Anthropic despite AI hype - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40TEJINWhNMUNsWFVQTHdBSmo5Y1ZlN3U1bGlLWlFzS1NYTzJYOFRPbnplQ3hxZ3I5bUVPaXBEVUFFaWNSYmhibkpPSXVvRzJSNXV0UkcyUQ?oc=5",
+     "published": "Wed, 23 Dec 2026 05:43:30 GMT"
+    },
+    {
+     "title": "Seoul shares end over 2% lower on tech losses - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02bE9VWHphNTBPNEwtRGdWdHBEdGtvRnFZVk1yOUFCeUx5VDRwSERudmEyaElOWnk2LWswck5TSG9FM3FXX3NndHJyalRlQ2RnX1N1M2Vicw?oc=5",
+     "published": "Tue, 22 Dec 2026 07:34:36 GMT"
+    },
+    {
+     "title": "Seoul shares open lower despite Wall Street gains - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mX3c0UWp6Umw2YTBIanBlSW1kZjFyY2RCbmlRbHBKSElzWmJxU3BZaUV5SEJMeU5oVkF2N3dVaFYyZjBBUGx3V0ZWNW44UE1oSGY1YTV1cw?oc=5",
+     "published": "Tue, 22 Dec 2026 00:39:07 GMT"
+    },
+    {
+     "title": "Samsung chip division employees to receive 100 pct bonus in H2 - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WYXQ5TUQ1d19qR21BUTloX0VVakFaSkY0XzRBOWZNZmhmSE9DS2gxb0F6RWhwLXJCWW9nZGdwQ0lRR3BzeTdLaW1SdFl3SW5xbENSLXotbw?oc=5",
+     "published": "Tue, 22 Dec 2026 06:26:13 GMT"
+    },
+    {
+     "title": "Some W333tln worth of productive finance provided through Sept. - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzelkwZEo0NDVIVFNXdkRnZnNNak5tMlVZYzJsRk9RUk9ZRTRxQjlqX044TG9OcC1ZSERKNHZNc2hNbWlmZmMwcTgwNnh1N1lEcjlwQ09ZNA?oc=5",
+     "published": "Tue, 22 Dec 2026 05:38:46 GMT"
+    },
+    {
+     "title": "Korea to mark 25 years of uninterrupted US stock buying, combined holdings top $800 billion - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoWkVBOU15YXJHZ21Nak1BWGhNRjliSjJIcjFycXdiUW0zRllCaTAxVnVxOGF4STFVQjhwcVh6TzV6UjVWVHdONHkwRV9OUl9qeVdtX3AzMA?oc=5",
+     "published": "Tue, 22 Dec 2026 06:27:18 GMT"
+    },
+    {
+     "title": "Samsung to unveil new soundbar lineup ahead of CES 2027 - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiVkV0c3B3UTBENURwM0dQZjUtVWdvdjl5S0dCMks0d1J3VldvdlZVZ0NaSUstNUsxNEVKREpZdHBPVUUwNjhSaEU5YWpEbXA2NzRJZVZDcw?oc=5",
+     "published": "Tue, 22 Dec 2026 05:33:51 GMT"
+    },
+    {
+     "title": "It takes a robot to know a robotaxi - The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhY1hONmk1VWROaS11UnJHV2cyRFhuOEdhVjJuQ0dCZzhRcXBtcHNoWEhJZDJ5U210UVZVbDZIRHVJM2RKZzRHWmhHamRjU25NbFp5S2pNYw?oc=5",
+     "published": "Wed, 23 Dec 2026 02:13:20 GMT"
+    }
+   ]
+  },
+  {
+   "group": "korea_english",
+   "source": "Yonhap News (English)",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt",
+     "link": "https://en.yna.co.kr/view/AEN20261223001400320",
+     "published": "Wed, 23 Dec 2026 11:00:11 +0900"
+    },
+    {
+     "title": "SK Telecom, Singtel publish joint white paper, agree to extend network, AI partnership until 2029",
+     "link": "https://en.yna.co.kr/view/AEN20261223002800320",
+     "published": "Wed, 23 Dec 2026 10:43:13 +0900"
+    },
+    {
+     "title": "KT, LG Uplus join hands with AI agent Pickle to expand AI, telecom infrastructure",
+     "link": "https://en.yna.co.kr/view/AEN20261222005700320",
+     "published": "Tue, 22 Dec 2026 15:29:56 +0900"
+    }
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "AI타임스",
+   "ok": true,
+   "via": "rss",
+   "items": [
+    {
+     "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+     "published": "2026-12-23 18:17:58"
+    },
+    {
+     "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+     "published": "2026-12-23 17:48:07"
+    },
+    {
+     "title": "앤트로픽, 연구원당 AI 사용액 100배 증가...코드 생산량은 150배",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218806",
+     "published": "2026-12-23 17:05:00"
+    },
+    {
+     "title": "달걀 수거부터 화재진압까지…국산 AI 반도체 활용 로봇 실증 성과 공개",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218798",
+     "published": "2026-12-23 16:55:00"
+    },
+    {
+     "title": "질병청, AI로 해외 감염병 실시간 감시…질병관리 AI 전환 41개 과제 추진",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218796",
+     "published": "2026-12-23 16:53:27"
+    },
+    {
+     "title": "피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218809",
+     "published": "2026-12-23 16:46:25"
+    },
+    {
+     "title": "크릿벤처스, 올해 AI에 529억원 투자…전체의 72%",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218817",
+     "published": "2026-12-23 16:34:18"
+    },
+    {
+     "title": "[게시판] 메가존, AI OS ‘에어 스튜디오‘ GS 1등급 인증 등 단신",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218774",
+     "published": "2026-12-23 16:00:00"
+    },
+    {
+     "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218814",
+     "published": "2026-12-23 15:50:00"
+    },
+    {
+     "title": "가설 설정부터 논문 초안까지…과기정통부, '과학 AI-랩' 첫 선",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218807",
+     "published": "2026-12-23 15:42:54"
+    },
+    {
+     "title": "한강에 국산 AI 반도체·피지컬 AI 적용 인명구조 체계 구축 추진",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218808",
+     "published": "2026-12-23 15:42:02"
+    },
+    {
+     "title": "엔비디아 AI 칩 밀수에 '폐기물 위장'까지...한국 서버 거래 의혹도",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218803",
+     "published": "2026-12-23 14:56:56"
+    },
+    {
+     "title": "앤트로픽 AI, 내부 감시망 우회...학습 데이터까지 무단 수정",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218792",
+     "published": "2026-12-23 14:46:49"
+    },
+    {
+     "title": "덱스터스튜디오, AI로 VFX 제작 공정 바꾼다…'신과함께' 신작 등 추진",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218799",
+     "published": "2026-12-23 14:33:26"
+    },
+    {
+     "title": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218790",
+     "published": "2026-12-23 14:32:21"
+    }
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "전자신문 (etnews)",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "카카오, 카나나 상담 매니저에 '오픈AI' 두뇌 더한다 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4T0pJQ1EzN2lVbjNSLUlZNmZSdTRPdmJEMlFzUzc1UjNhYVc3Y1lYd3FXNE1LeHU5ZERYLV9JeHFVTE4zSU9CVU16UE5Cdw?oc=5",
+     "published": "Wed, 23 Dec 2026 07:00:00 GMT"
+    },
+    {
+     "title": "가트너 “AI 경쟁력, 모델 넘어 시스템…경제 가치가 발전 척도” - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHSnRwR3VGanc3YWpmRFB2aWtjZ2RVVGl5QVFwcUhKc0lkZVNPZmhPNmZoT1Q2ZnZJc3ExMWhaT0JoZm10UmlQN3praEQ4UQ?oc=5",
+     "published": "Wed, 23 Dec 2026 08:00:00 GMT"
+    },
+    {
+     "title": "AI가 사람 대체한다는데…영업인력 70% 늘린 페이히어 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByU0xCRmM2dnUycWx5SEI0WVBXS1N4cUMySTRKZXpEdFZnaTlEd0xhY2lpeXkySjZnS2s5bmZZN0dEZjBHX3B1Zi1OLWRwdw?oc=5",
+     "published": "Wed, 23 Dec 2026 08:00:00 GMT"
+    },
+    {
+     "title": "국립광주과학관, AI 경영시스템 국제표준 'ISO/IEC 42001' 인증 취득 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wbHpyNkhiX0VzUl9ITlI1akFuZVhyZGVJend3dFREYVhNSVdPUDQyUWxLcmUtZWZWNW5KY196VWJfWDBTRW5Wckp4eGZ4QQ?oc=5",
+     "published": "Wed, 23 Dec 2026 07:21:21 GMT"
+    },
+    {
+     "title": "[ET단상] AI 시대 금융보안과 제로트러스트 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80STRNUGxnTlpOdU04QjNZd01kMWpmZ2tCMEFoa1FkeXlTNmhETmM1ekdqOGpuWWRCOEhPWFVLVEVXX3dCRG1CbjlUZWhWUQ?oc=5",
+     "published": "Wed, 23 Dec 2026 07:21:55 GMT"
+    },
+    {
+     "title": "씨에스리, 공공 AX 성과공유회서 조세심판 AI 구축 성과 발표 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WUWNwMUpsWDM2cFFUODBLeGFYRWVMVGNtVzdNLXE1MDUwMlR0UVhmMVF2Tjc5UEp4SUY5bGRyX3JCSTZiOEI5TXVUSUhLUQ?oc=5",
+     "published": "Wed, 23 Dec 2026 08:05:41 GMT"
+    },
+    {
+     "title": "ETRI, 피지컬 AI 국제표준 개발 주도한다...ISO 프로젝트 리더 수임 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BRkdBYTVUXzdkTDQzZkwyZ0RUNmtLUUJvZmM3bDJ0THdDb3FLTWRZNGZFcUQzMlpkeHRmTlBjTGNuNmRzaUxMM2p6azMxZw?oc=5",
+     "published": "Wed, 23 Dec 2026 09:28:55 GMT"
+    },
+    {
+     "title": "KAIST, 'AI 네이티브' 교육 혁신 속도낸다...수업·평가부터 학생 선발까지 재구성 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yQV9YT0w4cUVKUHZZXzlHdUluS3JvS0ozVEtLVE93Z1JmYXE2WDBxZHktZVZQeHVyekw5WG1xUFducXRhTU9tb0l5VkxGdw?oc=5",
+     "published": "Wed, 23 Dec 2026 09:15:06 GMT"
+    },
+    {
+     "title": "농진청 'AI 이삭이', 공공앱 629개 중 최우수 선정 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mRkZXbGk0SXFLNDhiamhSc3FsZjBVRUZiYm1Hd1hMbDVmTjAxRm1SbGJPRm9ZY1JfZDBIMnFYamtZVG81MDhSakFpR05SZw?oc=5",
+     "published": "Wed, 23 Dec 2026 08:43:08 GMT"
+    },
+    {
+     "title": "메가존클라우드, AI OS '에어 스튜디오 v3' GS 1등급 인증 획득 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5cWJ2elZscWVmLXhiSlc5M0ZPRkJsdUFnNVBSNlE4dTNjaXFMZmtzWGVpWnVKMlIwaU9IYTFFbWNSZ2ZrdzRFYUdQdEloZw?oc=5",
+     "published": "Wed, 23 Dec 2026 07:38:40 GMT"
+    },
+    {
+     "title": "AI기본법 의무 구체화에 업계 '긍정'…“규제 유예 연장해야” - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hNVppVlMwM3J1YUNUb2Rqa0o3Zkd2bTdFTHpWVDdmUWtaY3RwVU9pbUF4cjloNG5tUExuMGw4RmFIbmEzU29wNy1ZbjZDdw?oc=5",
+     "published": "Wed, 23 Dec 2026 05:44:15 GMT"
+    },
+    {
+     "title": "[ET단상] AI 시대, 채용 데이터 보안은 '속도'의 문제다 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qMU5YZFJ3RVNpTXhZb1N6N1RJWVpwbllkajNXbnp6cDE3c1VXTFlfRkotVzA4RlA4bTEwdTUxTVc2WnhWV0dpUS02alJGZw?oc=5",
+     "published": "Wed, 23 Dec 2026 07:00:00 GMT"
+    },
+    {
+     "title": "[기고] 지역의 경계를 넘어 제조 AI의 미래를 보다 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jLTBmRTdRYWJicXdkaWphT3hkOEZmeTF1ZGNIdk8xeXVVS0pFb194UkRGeG5QdmhYY2JCQndpU0t3bXowSmF3ekhRUGZYUQ?oc=5",
+     "published": "Wed, 23 Dec 2026 07:00:00 GMT"
+    },
+    {
+     "title": "아이티센그룹, 2027년 임원인사…AI·기술 전문 인재 전진 배치 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBENjc2R3pMeXZwejg1cUxKeTlHUkNadGhWUEhwQk1NTXBIQmh6QWphU29DV0E1akE1X2hhMkdLNl9SWUt6ajg4S2NGeGppZw?oc=5",
+     "published": "Wed, 23 Dec 2026 06:24:19 GMT"
+    },
+    {
+     "title": "틸론소프트, Kstory.ai AI 동화책 만들기 공모전 연다 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvZVVlY3EwWmRnUVlCbV9TVzJxeEU0YzViZDVmczVIa1NXejlIWWlaZ2NOaEJSdU01UEN3MlM2VXFzNnBTVTE2WnlLeE5XQQ?oc=5",
+     "published": "Wed, 23 Dec 2026 07:17:50 GMT"
+    }
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "디지털타임스",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "빅테크 거부들 ‘생존 벙커’ 건설 붐…AI발 종말 임박했나 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52QVFLeUhPSWxKNHZvZG9WWWZoY2tNekphSnc1aDhJVTMwdjRtOEpsY1FOWmM2anhoM3RLc29QRU41cmR2TzBIczBGOU15QQ?oc=5",
+     "published": "Tue, 22 Dec 2026 22:54:08 GMT"
+    },
+    {
+     "title": "KB금융, 오픈AI와 사이버 보안 협력…AI 방어체계 고도화 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvZmFxaDZaZmxVTjFXRXJ6ekZvdm5USXlHWmJYd2x1RDVQRExKNmVPVGxKektzb2xoc2tsVlZmU1AzSzNYYl93OVpSb3VCUQ?oc=5",
+     "published": "Tue, 22 Dec 2026 00:42:28 GMT"
+    },
+    {
+     "title": "[논설실의 서가] AI 해킹 시대, 방어 전략 이렇게 재설계하라 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2SFFmdjNLUnRzZVFGbkhNZkdVZ3RDVENnWWRLcVBoSFBDcEpud0FkUTFOUHg0VGljclMtLVBQM3ZtUkhsakd3NEUzcV9BQQ?oc=5",
+     "published": "Tue, 22 Dec 2026 09:05:00 GMT"
+    },
+    {
+     "title": "인티그리트, 4족보행 로봇에 ‘일하는 AI’ 더해… 데이터로 진화하는 피지컬 AI - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oRExrM0RmTlBXMVRqTkFuSE1lM3FvS1h5OFIxRGR5X1E3eVdTUGxWV2NWTnVpNDhDU3RNLUNpZUwxQUVraGcxbFZmSGJHZw?oc=5",
+     "published": "Tue, 22 Dec 2026 07:43:11 GMT"
+    },
+    {
+     "title": "[POWER COMPANY] \"TIGER·글로벌X·AI\"… 미래에셋자산운용, 국민 자산 형성 이끈다 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjRTJhdWxieTg5eXZlalZ0NXZvOFZwUjJTZXktd2d3Znc1M3l2QmZ4R3BqUktDYUFkZmk1QjhDdkl1NjVBamw3SEdRRWlEUQ?oc=5",
+     "published": "Tue, 22 Dec 2026 09:18:19 GMT"
+    },
+    {
+     "title": "AI 맞춤형 의료 등 보건의료 대표기술 30개 육성한다 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9raEZROGIzamxwRlFHSDctZGV5N040T1h0bXRMcExRVEcyQUVJNXd5UkRkeW9ZQjF0N1MyZXdCdE00QmlPMWRtbVEtakhhZw?oc=5",
+     "published": "Tue, 22 Dec 2026 10:21:47 GMT"
+    },
+    {
+     "title": "KT·LGU+, AI 비서 ‘피클’과 잇단 협약… AI 통신·인프라 협력 추진 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RXzh0WHVQZ1NmWFBQd1BFWmJrZkJualg0cGlKcld2OTdSaE1SX0tKOTlONExNdTFjX2tYLWFLOHRmV1c4TEZ5WGtNRjVIZw?oc=5",
+     "published": "Tue, 22 Dec 2026 06:28:12 GMT"
+    },
+    {
+     "title": "정부, ‘AI국민비서’ 대화형 서비스 확대…“말 한마디에 민원 서류 발급” - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zMThtSlRubTFWX0FRSjRXek1QTWxVSFJJX0lIQVVIQmk1WVVac0pTckpfMGJsckZoR0VRY0FkREZjd0lWLWl3Ym5CR1lNQQ?oc=5",
+     "published": "Tue, 22 Dec 2026 07:10:05 GMT"
+    },
+    {
+     "title": "[이규화의 글로벌AI] “AI 보안 방어술 확보”… 오픈AI, 전문가에 최신모델 선개방 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xTVRMSFRhY25KTEFkczlTOHNxSVFJcnF0dmE2XzhMTnBrWHRtOG1YZFJxNHJfZ0pJbXIxOGRieUMzVndSQlduZ1ZmSnBQQQ?oc=5",
+     "published": "Tue, 22 Dec 2026 02:17:57 GMT"
+    },
+    {
+     "title": "G마켓, 임직원 대상 ‘AI 콘퍼런스’ 개최…“AI 역량 강화” - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4anB1QVRPR0xWRTBaTkE5YjVXVURvR3NUeEtJbElORjFOSUhqZXhHenZZZ2lmTGpVYmpiVFlDLUd4MTJZSjZtXzVXeEJHZw?oc=5",
+     "published": "Tue, 22 Dec 2026 06:05:31 GMT"
+    },
+    {
+     "title": "진천군, ‘AI 라이브버스’ 도입으로 버스정보시스템 전면 개편 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mSW1yNlU1blVaaURJXzBTNlFpXzZNMUVJTVVQeE1zZk80ZmgtdjJyNE1kQzFEZ0lxLXc3M2xUbS1GYVVLU1R3azRrYnZLQQ?oc=5",
+     "published": "Tue, 22 Dec 2026 05:02:53 GMT"
+    },
+    {
+     "title": "유라클, AI에이전트 보안 제품 2종 내년 1월 출시 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCU2hjODBxUkN1UTJxc282UTUzbUh1elJ5M2tUTW1LdnBQcldFQnVpMHhXalF3Rk9mWklDQjlyaktxZmlPUDJaR3J5UU9MZw?oc=5",
+     "published": "Tue, 22 Dec 2026 02:43:51 GMT"
+    },
+    {
+     "title": "실패 데이터까지 학습한 ‘AI의 놀라운 성능’…19시간 걸리던 최적 조건 6분 만에 찾아 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MU0RtSEhXRVNxbTNTMHRvM0tndUF4cjNJR3prd050TU1GSG9KbUMyVjFIUTNUNmF2b3V5aXhCY1lYVGwwLUlfZjlHcmRmQQ?oc=5",
+     "published": "Tue, 22 Dec 2026 01:41:05 GMT"
+    },
+    {
+     "title": "한은 “美 물가 잡히지만 2% 목표는 멀다…AI 투자가 성장 떠받쳐” - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YUWhXaUx1SDFCZkFlM0h5LWVUR1RtcVkyTlNvR3UydngzNzh0SEtHZ01aODZKVU5pMEExaTB5ekc5Mkc4WnhrVW5rM1hLUQ?oc=5",
+     "published": "Mon, 21 Dec 2026 22:44:19 GMT"
+    },
+    {
+     "title": "케이에이알, 생성형 AI기반 자율주행차 개발·코드 검증체계 구축 추진 - www.dt.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95elR5SEZWOXRvNTBORHNLcmdJS1lodml1OGdJaTFQNm5OS0dhSVRTUUZOa0FTaDBvR0lmYWdmSzRQODAwMjkwX2dWd29Wdw?oc=5",
+     "published": "Mon, 21 Dec 2026 23:55:00 GMT"
+    }
+   ]
+  },
+  {
+   "group": "korean",
+   "source": "ZDNet Korea",
+   "ok": true,
+   "via": "google_news",
+   "items": [
+    {
+     "title": "데이터 나르던 통신망, AI 연산까지 맡는다 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UUGF0djRiNzJGUHAya2tjc1U1eUtBUEc1a3pkM2RaRm9faE1UZ1ZENkRnVUp0UGdhWDd1XzVhNXJ4a0VuUjhCUEJXZ19TRmFpcG9vbmJ3?oc=5",
+     "published": "Wed, 23 Dec 2026 05:41:30 GMT"
+    },
+    {
+     "title": "[AI 고속도로] 美 빅테크, 데이터센터 세제 혜택까지 포기…주민 설득 총력 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMcnBnUkIxM0t6VkRsbGhlTWVXWUs2OGJ3Mnl6T25QZlN5d1ZmVlliem9MMTAzWHRmMGM0ZkZCNjFzWlZOUmlLVF81a3dLVDNfZ1FQZUpn?oc=5",
+     "published": "Wed, 23 Dec 2026 00:00:37 GMT"
+    },
+    {
+     "title": "李대통령 \"모두의AI는 국가안보자산…무슨 수 써서라도 독자성 확보해야\" - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYOXhhcHc3ZWd0YndJQVJ6TW9iaWZxaWhhZWFRSzdQUnJpQTlSaUk0RnlsenZjYi1pYTlKdndMS1ZFQk5OX0pkRUJpNEhMNnZKMUhkZDh3?oc=5",
+     "published": "Tue, 22 Dec 2026 02:12:30 GMT"
+    },
+    {
+     "title": "中과 로봇 단품 경쟁 한계…韓 피지컬 AI 돌파구는 무인공장 수출 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BMHlJTGpGcWRwTDlvQS1qTGdYejB6MjVINHJ1T2lZOFp3YW95VEIycjZpcGdVaENPYWZmdkZsTHZxSVZDWWdhOGhFOGFTR0RXSkNtZF9n?oc=5",
+     "published": "Tue, 22 Dec 2026 07:10:33 GMT"
+    },
+    {
+     "title": "아이티센그룹, 2027년 임원인사…AI·디지털금융 사업 강화 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DQ1JmVVJ6ZF9RVXAxcjYwUlB0OVRQUkE0MXRmUS1JMGs3U2FNYXJ0Q3BJclE1amRFamd6VkMxdGNpQ0JZNzRtYzRfTWN1NkhzMXBQMjRR?oc=5",
+     "published": "Wed, 23 Dec 2026 08:04:33 GMT"
+    },
+    {
+     "title": "[써보고서] 스마트폰 있는데 굳이?…AI 녹음기 '플라우드 노트 프로' 써보니 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ybWgycU9tQmxHY3dYREZMUDNjZmhYbjlpbjQtSmNOdlczTHdfMndUM2R2SndjTlRwSV9fWGNVUUotcFJCZURQR3FmbVhHN2p3TU9zUjFn?oc=5",
+     "published": "Wed, 23 Dec 2026 09:24:51 GMT"
+    },
+    {
+     "title": "제논, AI 에이전트 개발서 유통까지…새해 마켓플레이스 키운다 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zSXFXcW90MVNfamFLRV9TNWhmUk8zdFkxb21NTUMzeDdqdVFuZ3gwaFl1c195VjgyWUhMTGRGYlNwVjhxZWx6cWdrODFNM0t1TENtUGlR?oc=5",
+     "published": "Wed, 23 Dec 2026 07:09:39 GMT"
+    },
+    {
+     "title": "포스코, 중소기업 공장에 AI 입힌다…1조원 금융지원도 마련 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tX2dvV2ljNEFWUUc0aEVQWXNiWk50QTdCaE1xWXFvdTIxOXlLeksxWjhsRHdMU29YX2tWNTNQQ2d1UUNIZ3FmN2I5TmxhTzJEbm5PWEpn?oc=5",
+     "published": "Wed, 23 Dec 2026 07:23:32 GMT"
+    },
+    {
+     "title": "AI기본법 계도기간 종료 눈앞...코딧, 기업 맞춤형 '규제 체크 서비스' 출시 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8weHI1Wmk4VDZ5alctQUFicDIzU09HTHQ1NXBBRjBuUWhNVl9uOUtINXlzdnM3N2pIWUdIWWVNbzFubkRleVpNbmhYRUVNNEJ3Tjh3dTl3?oc=5",
+     "published": "Wed, 23 Dec 2026 09:06:19 GMT"
+    },
+    {
+     "title": "물류 직원이 직접 AI 개발…한진, 사내 해커톤 열어 업무 혁신 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GTGZvXzMxelVmOTlGcS1HN1hHLUZsM28zWkNRYVh6bmlINXFkeDBvT3lnVkJKRE9wMm1vdE5YNjVSMF9XUnlGSUswZ0ZHSGV4SS1jcE9B?oc=5",
+     "published": "Wed, 23 Dec 2026 07:09:05 GMT"
+    },
+    {
+     "title": "장애인용 TV 대신 유료방송·AI 이용권 바우처 나눈다 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VV1hNcWl1TFVJZlV3Z3hKQ0lNckgzcXhLbXB2cllyYW1GNGY5V2FfdDYxRkU1TnkwV1NPSXdCZVIyZkJtYXlBNkgtT3NVMkNXYXhFX3h3?oc=5",
+     "published": "Wed, 23 Dec 2026 09:31:20 GMT"
+    },
+    {
+     "title": "새만금청, 현대차그룹 AI 데이터센터 건축허가…새해 3월 착공 가능 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KTDAxb0JqMmJrd05NazQ1LWZuU04xLUlPWFlydEZsN19ISVBIRVJtMm8zd3dQVmNuaE1sWTlEQjdyal9nV3BVNHFPWTgzcWdPY1lveEhB?oc=5",
+     "published": "Wed, 23 Dec 2026 08:54:53 GMT"
+    },
+    {
+     "title": "KT, 피클과 맞손...AI가 대신 건 전화인지 알린다 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjUzlhQ1BfYnNJUDhjXzF5cVI2VkRZS1hGNDdBbjhKbWtOVzhVbUxBRnlEYmFSajljWUZxUThlSDVkWjVUdFg3MEYybk0wVHVma011dGRB?oc=5",
+     "published": "Tue, 22 Dec 2026 01:30:01 GMT"
+    },
+    {
+     "title": "일레븐랩스, 회의 기록부터 문서 작성까지…AI 데스크톱 앱 공개 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xbDZUdnliTk5PQndrQ0FlTFRFNUt0aWI2ZnZzOWNwdnhfb2E0Q3dNSkZxUFhONTRmTXdDeHFwV3B3eThST3Rpb2VFNm8wWG5kdWVrZjhB?oc=5",
+     "published": "Wed, 23 Dec 2026 06:09:45 GMT"
+    },
+    {
+     "title": "솔트웨어, 반도체 소부장 기업 3곳서 AI 에이전트 실증…내년 사업화 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45emVuWmswYWJXU2dwYUR4XzI1S2RFaVNYRkxQQUhtOElqanZkeGV6UG9BZTRQRElZS0FuWkd1cVV4dVhOLWJTTE01SlVrbHV0VXBkcWVB?oc=5",
+     "published": "Wed, 23 Dec 2026 05:46:05 GMT"
+    }
+   ]
+  }
+ ]
+}
