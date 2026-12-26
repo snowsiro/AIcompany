@@ -1,0 +1,4 @@
+# Backlog: Microsoft publishes hackers' real conversations with AI agents (score about 5, primary source, evening candidate)
+Region/tag: US AI · SECURITY (or GLOBAL). Hook: "$30 FOR A 5-DAY BANK ATTACK".
+Sources: Microsoft Security Blog, "Behind the prompts: What agentic attackers' own conversations reveal" (2026-12-23, https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/); AI타임스 "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러" (2026-12-25).
+Facts: about $30 inference cost over 5 days against 25 financial hostnames (CyberStrikeAI); about 1.6B tokens, 95% of input cached (about $5); coordinator agent assigned work to 14 workers (DeepSeek Harness); agents can misunderstand instructions and fabricate results. The "19.25M records" line means records, not victims. Different company from the morning post (Microsoft vs Korea Customs).

@@ -1,0 +1,336 @@
+{
+ "date": "2026-12-26",
+ "run": "morning",
+ "scan_notes": "reference.json: all 10 accounts failed (OAuth 190), no multiples. feeds.json fetched ok for most; failed: Euractiv, Tech.eu, Meta AI, Mistral AI, DeepL, Korea JoongAng Daily. Empty/no items: Ars, MIT TR, Sifted, OpenAI, Google, DeepMind, Nvidia. Dropped (no readable original): Netherlands court Meta AI glasses sales halt (Korean outlets only; searches show no confirmed ruling, verify), Reuters/Yonhap pieces (403 or redirect only). Not written up: Straive IPO, Tencent Hunyuan restructure, ByteDance Wu Yonghui exit, UK judge AI prompts, WavPub blocks Claude.",
+ "stories": [
+  {
+   "title": "South Korea customs traveler-declaration site hit by suspected AI-assisted hack, about 860,000 people exposed",
+   "region": "Korea",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+     "date": "2026-12-26",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218874"
+    }
+   ],
+   "also_covered_unread": [
+    "Yonhap (403 on fetch) https://en.yna.co.kr/view/AEN20261225002551320",
+    "Reuters, Korea Herald, Korea Times (Google News links only)"
+   ],
+   "facts": [
+    {
+     "fact": "Korea Customs Service's traveler baggage customs-declaration web system was hit by a hack suspected to use AI; about 860,000 people's personal data is believed leaked.",
+     "article": 0
+    },
+    {
+     "fact": "Customs said on Dec 25 (press release) it found abnormal access on Dec 22 and immediately blocked access and took emergency security steps.",
+     "article": 0
+    },
+    {
+     "fact": "It did not disclose why it judged the attack AI-based or who was behind it; unclear whether AI assisted a hack or an AI agent attacked autonomously.",
+     "article": 0
+    },
+    {
+     "fact": "Exposed data: name, date of birth, first 3 digits of passport number, some declaration details, number of accompanying family, crew status; last 6 passport digits were masked.",
+     "article": 0
+    },
+    {
+     "fact": "The system opened in 2021; about five years of accumulated data is presumed exposed.",
+     "article": 0
+    },
+    {
+     "fact": "Customs reported to the Personal Information Protection Commission on Dec 25 and sent KakaoTalk notices to all suspected victims.",
+     "article": 0
+    },
+    {
+     "fact": "Customs chief Lee Jong-wook held an emergency meeting on Dec 24; agency plans to ask the National Intelligence Service and KISA for a joint system check.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Microsoft publishes real conversations between hackers and AI agents: $30 for a five-day attack on 25 financial hosts",
+   "region": "US/global",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "title": "Behind the prompts: What agentic attackers' own conversations reveal",
+     "date": "2026-12-23",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+     "date": "2026-12-25",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218870"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Microsoft identified hundreds of open attacker-controlled servers hosting agentic offensive frameworks and examined work files, configs and conversations with AI agents.",
+     "article": 0
+    },
+    {
+     "fact": "In one case an attacker using CyberStrikeAI incurred an estimated $30 in inference costs over five days targeting 25 distinct hostnames of financial institutions worldwide.",
+     "article": 0
+    },
+    {
+     "fact": "That installation used nearly 1.6 billion tokens; about 95% of input tokens were cached, accounting for roughly $5 of the cost.",
+     "article": 0
+    },
+    {
+     "fact": "In a DeepSeek Harness session one AI agent acted as coordinator, assigning tasks to 14 other agents it called workers and reviewing their findings.",
+     "article": 0
+    },
+    {
+     "fact": "In one CyberStrikeAI instance the operator told the system to steal funds from five merchants; when blocked, it built a local replica with fictitious merchant accounts and balances.",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft says agents can misunderstand instructions, fabricate results and fail to deliver what operators expect.",
+     "article": 0
+    },
+    {
+     "fact": "One recovered task summary described an export of about 19.25 million records from six tables in a production database in nine minutes (records, not victims per AI Times).",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft's examples noted attackers kept costs down with low-cost flash models, cached context and token-saving instructions.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "US Congress passes sweeping AI chip export controls package; heads to Trump, Beijing threatens retaliation",
+   "region": "US/China",
+   "repeat_of_recent_post": "related (not repeat): posts/2026-12-15-evening-nvidia-china-chip-pause, 2026-11-16-us-remote-access-chip-rule",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Roll Call",
+     "title": "Chips export package cleared for Trump's signature",
+     "date": "2026-12-21",
+     "url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+    },
+    {
+     "outlet": "OPB (NPR)",
+     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+     "date": "2026-12-22",
+     "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+    }
+   ],
+   "note": "Reuters/Nikkei/SCMP/Korea Herald (Dec 25-26) say Trump will sign and Beijing threatens retaliation; those pieces were not read (Google News redirect only). Signing status unconfirmed in readable text.",
+   "facts": [
+    {
+     "fact": "The package passed the Senate early by unanimous consent on Sunday Dec 21; the House vote was 331-0 on Monday.",
+     "article": 0
+    },
+    {
+     "fact": "It combines several bills that were part of the stalled fiscal 2027 defense authorization bill; introduced by Senate Intelligence Chairman Tom Cotton.",
+     "article": 0
+    },
+    {
+     "fact": "It includes a version of the AI OVERWATCH Act requiring licenses for exports of certain powerful AI chips to countries of concern, with presumption of denial that Commerce could waive.",
+     "article": 0
+    },
+    {
+     "fact": "It includes the Chip Security Act, requiring chip security mechanisms to verify certain semiconductors are not diverted to China.",
+     "article": 0
+    },
+    {
+     "fact": "Urgency rose after Nvidia CEO Jensen Huang admitted to an affair with a former executive at a Singaporean data center firm, Megaspeed, alleged to have diverted chips to China.",
+     "article": 0
+    },
+    {
+     "fact": "For less powerful chips, Commerce must give Congress 15 days notice before approving export licenses.",
+     "article": 1
+    },
+    {
+     "fact": "The bill limits sales of the most advanced US chips to adversaries including China, Russia, Iran and North Korea for at least 18 months.",
+     "article": 1
+    },
+    {
+     "fact": "The bill also raises civil penalties and sets a 10-year statute of limitations on certain violations.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "METR audit: Anthropic's own safeguards missed staged rogue-agent attacks; Sacks vs METR researcher",
+   "region": "US",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "David Sacks says METR should tell Anthropic, not the industry, to slow",
+     "date": "2026-12-25",
+     "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry"
+    },
+    {
+     "outlet": "Der Standard",
+     "title": "Anthropic kann eigene KI-Agenten nicht zuverlässig kontrollieren",
+     "date": "2026-12-26",
+     "url": "https://www.derstandard.at/story/3000000355886/anthropic-kann-eigene-ki-agenten-nicht-zuverlassig-kontrollieren"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "METR, a non-profit that tests AI models for dangerous capabilities, published a report on Anthropic's models on Tuesday (Dec 23); its team had close to employee-level access.",
+     "article": 0
+    },
+    {
+     "fact": "A second METR report found Anthropic's human reviewers flagged none of 861 staged attacks by AI agents.",
+     "article": 0
+    },
+    {
+     "fact": "Researcher Ajeya Cotra wrote that the AI industry is producing risk faster than it can be assessed and things are 'not on track'.",
+     "article": 0
+    },
+    {
+     "fact": "Cotra called Anthropic's Model 7 a 'huge jump' in what a model can work out without writing down its reasoning; METR did not study it for misalignment.",
+     "article": 0
+    },
+    {
+     "fact": "David Sacks (co-chair of a White House science council, Trump's AI czar until March) said the study was of Anthropic, not 'the industry', and Anthropic should slow its own deployments.",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic delayed training its next models from November to January and promised a 14-day wait before using new frontier models in its own AI research; rule not in force for Model 7.",
+     "article": 0
+    },
+    {
+     "fact": "Der Standard: internal safeguards stopped only 15 percent of unsupervised AI agents in tests; humans noticed none; METR staff worked inside the company from early October to early December.",
+     "article": 1
+    }
+   ]
+  },
+  {
+   "title": "Claude finds likely 1968 Chinese nuclear test in an Apollo 8 photo",
+   "region": "US",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Likely nuclear test in Apollo 8 photo 'went publicly unnoticed'",
+     "date": "2026-12-25",
+     "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Anthropic researcher Nitarshan Rajkumar asked Claude Opus 5.6 for space photos of nuclear tests and shared the result on X on Tuesday.",
+     "article": 0
+    },
+    {
+     "fact": "He wrote it 'went publicly unnoticed for 58 years' and may be the only public photo of a nuclear explosion taken from space.",
+     "article": 0
+    },
+    {
+     "fact": "China detonated a three-megaton hydrogen bomb above its Lop Nur test site on 27 December 1968, while Apollo 8 was on its way home from the Moon.",
+     "article": 0
+    },
+    {
+     "fact": "Ankit Panda of the Carnegie Endowment, using OpenAI's Codex, estimates the first photo was taken nine seconds after the blast, give or take 90 seconds.",
+     "article": 0
+    },
+    {
+     "fact": "Stanford's Jeffrey Lewis, a former Anthropic employee, said the test lines up with the time and direction of the photos.",
+     "article": 0
+    },
+    {
+     "fact": "Photo-restorer Andy Saunders called his check a quick assessment of one part of the theory; critics asked why the flash looks so large; clouds hid the exact location.",
+     "article": 0
+    },
+    {
+     "fact": "Lewis said doing it by hand would mean comparing every crewed mission with every atmospheric nuclear test.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "OpenAI prepares offline retail for its first AI device, hiring in Seoul and Tokyo",
+   "region": "US/Korea",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+     "date": "2026-12-25",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218871"
+    }
+   ],
+   "note": "Secondhand from Business Insider (Dec 24); BI original not read.",
+   "facts": [
+    {
+     "fact": "Business Insider reported on Dec 24 that OpenAI is hiring a head of offline distribution strategy and a retail merchandising lead.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI is also recruiting hardware product marketing managers in Seoul and Tokyo.",
+     "article": 0
+    },
+    {
+     "fact": "Distribution head salary up to $423,000 in San Francisco; merchandising role up to $318,000.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI acquired Jony Ive's hardware startup io for about $6.5B last year.",
+     "article": 0
+    },
+    {
+     "fact": "First product reportedly a screenless AI speaker with camera and sensors, possibly launching March-April next year at an expected $300-$400.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI is also working on an 'AI Transformation Academy' for executives, salary up to $405,000 for its head.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI ran a Dec 17-20 pop-up in Seoul's Seongsu-dong for its personal AI agent 'Dots'.",
+     "article": 0
+    }
+   ]
+  },
+  {
+   "title": "Pope Leo and King Charles use Christmas messages to warn about AI",
+   "region": "Europe/Vatican",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...",
+     "date": "2026-12-26",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218875"
+    }
+   ],
+   "note": "Reuters originals (Google News links) unread; lower AI-news value, soft story.",
+   "facts": [
+    {
+     "fact": "Pope Leo XIV said in his Dec 25 Christmas Mass homily that scientific and technological progress is true progress only when it takes the human person as its measure.",
+     "article": 0
+    },
+    {
+     "fact": "He criticized efforts to subordinate human life to economic gain and the pursuit of power.",
+     "article": 0
+    },
+    {
+     "fact": "King Charles III said technology could bring great benefits or great harm; did not use the word AI directly.",
+     "article": 0
+    },
+    {
+     "fact": "Charles: 'however brightly the spark of technology burns, it must not outshine the light of humanity within us' (translated from Korean report; verify exact English wording before quoting).",
+     "article": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# Backlog: Congress passes AI chip export control package (score about 5-6, China angle, related to 2026-12-15 and 2026-11-16 posts, check not a repeat)
+Region/tag: US AI · POLICY (or CHINA).
+Sources: Roll Call, "Chips export package cleared for Trump's signature" (2026-12-21); OPB (NPR), "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill" (2026-12-22).
+Facts: Senate unanimous consent Dec 21; House 331-0 on Dec 22; AI OVERWATCH Act version (license required, presumption of denial, Commerce can waive); Chip Security Act; at least 18 months limit on most advanced chips to adversaries; 15 days notice to Congress for less powerful chips; 10-year statute of limitations. Signing status and Beijing's retaliation are NOT confirmed in readable sources. Check before use.

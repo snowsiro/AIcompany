@@ -2,6 +2,21 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-26
+처리 1건 (ready 1) · 실패 0건
+성과: 수집 안 됨 (ops/metrics/2026-12-26.json 없음, 최신 파일은 12-19)
+결정할 일
+1. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 전에 병합돼야 게시됨
+2. **환경**: 참고 계정 10곳 전부 OAuth 오류 190(IG 토큰 무효), 환경에 IG_USER_ID/IG_ACCESS_TOKEN 없음. 뉴스 소스만으로 선정. 토큰 점검 필요
+3. 게시물: `2026-12-26-korea-customs-ai-hack` (KOREA AI · POLICY, 훅 "860,000 BELIEVED EXPOSED IN KOREA", hook 7). 관세청 여행자 신고 시스템 AI 해킹 추정 공격, 약 86만명 정보 유출 추정. 소스는 AI타임스 1건뿐(Yonhap·Reuters 등 못 읽음, 영문 원문 없음). 1차 fact 불합격(공동점검 "계획" → "요청할 계획", 노출 항목 "추정" 누락) → 수정 후 2차 fact·hook(7)·brand 통과. 참고(비차단): 훅에 AI 언급이 없어 AI 뉴스 독자 호기심은 약함, 카테고리 SECURITY 미지원이라 POLICY 사용
+4. 커버 크레딧: 오늘 2/6 (Higgsfield 잔액 1000크레딧으로 복구됨, 12-20 이후 충전된 듯)
+5. 예비 주제(저녁 런용): Microsoft "Behind the prompts" 공격자·AI 에이전트 대화 보고서(Microsoft 블로그 1차), 미 의회 칩 수출통제 패키지(서명 여부 미확인, 11-16·12-15 글과 관련). 파일: `posts/_backlog/2026-12-26-*.md`
+6. 12-20 주간 모음 ready 상태가 main에 남아 있음(게시 시점 지남, 게시 안 됨). 12-20 blocked 글 `2026-12-20-korea-gwangju-driverless`는 캡션 한 단어 수정 필요
+자세한 기록
+- 넘어온 ready 단일 글 없음. 12-26 스캔이 main에 없어 morning-scan 워크플로를 실행, 약 5분 내 도착
+- 후보 7개 `ops/candidates/2026-12-26.json`. 실패 소스: Euractiv, Tech.eu, Meta AI, Mistral, DeepL, JoongAng Daily, Yonhap(403). Reuters·Korea Herald·Korea Times는 원문 못 찾음
+- 주제 선정: 관세청 해킹(점수 8). 차순위 Microsoft(5)
+
 ## [아침 보고] 2026-12-20
 처리 3건 (ready 2 · blocked 1) · 실패 0건
 성과: 수집 안 됨 (ops/metrics/2026-12-20.json 없음. 12-19 파일 기준 어제 도달 0 · 팔로워 2)
