@@ -2,6 +2,20 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-26
+처리 2건 (ready 1 · blocked 1) · 실패 0건
+결정할 일
+1. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 `render` 체크 커밋을 기다려 병합·게시
+2. 게시물: `2026-12-26-evening-microsoft-agentic-attackers` (GLOBAL AI · RESEARCH, 훅 "EST. $30 AI VS / 25 FINANCE SITES", hook 7). Microsoft Security Blog 1차 원문(2026-12-23 22:22 UTC 게시, ready 시점 기준 약 2.9일 전). 해커가 AI 에이전트로 금융기관 25곳 호스트를 겨냥하는 데 추정 $30(5일). 1차 fact 불합격(은행→금융기관, "only", "blocked", 캡션 "worked" 표현) → 수정 후 2차 fact·hook(7)·brand 전부 통과. 카테고리 SECURITY 미지원이라 RESEARCH 사용. 참고(비차단): 커버에 공격자·해커 언급 없음("AI VS finance sites"가 방어로 읽힐 수 있음), 독자 영향 훅 없음
+3. **blocked**: `2026-12-26-evening-minimax-m4-chip-design` (CHINA AI · RESEARCH, MiniMax M4 칩 설계 주장). hook-judge가 2회 연속 6점 불합격(1차 "CHIP SCORE" 모호, 2차 "6% of what?"). fact·brand는 통과. 판정이 권한 대안: 훅 "4.3M GATES, DESIGNED BY AI?"(옵션 1). 훅만 바꾸고 재검수하면 게시 가능. 커버 이미지는 이미 생성됨(2크레딧 사용)
+4. 커버 크레딧: 오늘 저녁 4 (MiniMax 2 + Microsoft 2), 아침 2 → 오늘 합계 6/6 (한도 도달)
+5. 환경: 참고 계정 10곳 OAuth 오류 190으로 reference.json 비어 있음(아침과 같음). 새 소식 거의 없어 후보 대부분 12-22~23 원문, 오늘 새로 나온 건 AI타임스 보도뿐. fresh_within_6h 가점 적용 대상 없음. 이전 보고의 12-20 주간 모음 ready·광주 자율주행 blocked 건은 아직 미처리
+자세한 기록
+- 19:16 시작, 넘어온 ready 단일 글 없음(아침 글 published)
+- 후보 9개 `ops/candidates/2026-12-26-evening.json` (신규 3, 이월 6). 실패 소스: Reuters(구글 뉴스 리다이렉트), Windows 관련 TechSpot·Neowin 403
+- 1순위: MiniMax M4 칩 설계(점수 8) → hook 2회 불합격으로 blocked
+- 2순위 재시도: Microsoft agentic attackers (editor 추정 6~7). 칩 수출 패키지(8)는 서명 여부 미확인이라 제외. 예비 주제는 `posts/_backlog/`의 12-26 파일 두 개 그대로
+
 ## [아침 보고] 2026-12-26
 처리 1건 (ready 1) · 실패 0건
 성과: 수집 안 됨 (ops/metrics/2026-12-26.json 없음, 최신 파일은 12-19)
