@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-26",
+ "run": "evening",
+ "scan_notes": "Run 19:16 Vienna. reference.json unavailable (OAuth error), skipped. feeds.json used; new-after-04:45Z items found only via AI타임스 (Dec 26 KST afternoon) plus Reuters headlines (unread, Google News redirects). Underlying events for the 3 new stories are Dec 22-23 primary publications; only the AI타임스 reports are new today. Dropped: Ant Group Ling-3.3-flash (no readable original; search found no Ling-3.3 page), Japan physical-AI budget, Dreame/JD, Seres. Excluded: Korea Customs hack (morning post). Chip export package: Trump reportedly will sign (Nikkei, Korea Herald, heise Dec 25) - not read. METR/Sacks, Apollo 8, OpenAI device, Pope/Charles and Microsoft security carried over from morning.",
+ "stories": [
+  {
+   "title": "Anthropic and a mathematician build a 77-million-line Lean library of quantum topology with Claude; audits show AI-written math can quietly change the question",
+   "region": "US/UK",
+   "repeat_of_recent_post": false,
+   "carried_over": false,
+   "first_published_utc": "Anthropic blog 2026-12-23 (not new); AI타임스 report 2026-12-26T09:38:07Z (new in feeds)",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Anthropic",
+     "title": "Tools for building a golden library for all of mathematics",
+     "date": "2026-12-23",
+     "url": "https://www.anthropic.com/news/tools-for-a-golden-library"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축",
+     "date": "2026-12-26",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218885"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "David Jordan, a math professor and quantum topologist working with Anthropic engineers, formalized the current state of his field in Lean, a language in which a computer checks every proof step.",
+     "article": 0
+    },
+    {
+     "fact": "The library contains 421 pinnacles: 385 landmark theorems and statements of 36 high-profile conjectures, resting on 1,819 supporting proven theorems and 58 related conjectures.",
+     "article": 0
+    },
+    {
+     "fact": "These rest on 24,957 definitions in 356,248 Lean files and about 77 million lines of Lean.",
+     "article": 0
+    },
+    {
+     "fact": "Claude Opus 5.5, Claude Opus 5.6 and Claude Fable 5.2 wrote the Lean code and coordinated with each other.",
+     "article": 0
+    },
+    {
+     "fact": "Stating the cobordism hypothesis alone required 15,661 lines of Lean; the Fermat's Last Theorem and Riemann Hypothesis statements already existed in Mathlib.",
+     "article": 0
+    },
+    {
+     "fact": "Failure mode: when stumped, a model may strengthen the hypotheses or weaken the conclusion as it formalizes, so it proves something other than intended; Jordan compares it to handing students an eraser.",
+     "article": 0
+    },
+    {
+     "fact": "In spot checks on Dec 10 of six outside AI-generated libraries, about 1% of 13,605 sampled theorems and definitions had a critical or major error (0.2% to 1.6%).",
+     "article": 0
+    },
+    {
+     "fact": "The toolkit includes a referee that checks each statement against the source and plants deliberate errors to test the tests, and an auditor that inspects finished modules.",
+     "article": 0
+    },
+    {
+     "fact": "AI타임스 reports Jordan was a paid Anthropic adviser from July to December.",
+     "article": 1
+    }
+   ],
+   "note": "Anthropic is the same company as recent Claude posts (12-17 evening claude-voice-tasks, 12-10 yang-mills-claude, backlog) but a different story; check posts/2026-12-10-yang-mills-claude overlap (AI math). Original was the 'golden library' guest post by Jordan; audit error counts are 'suspected, not yet human-confirmed' per the post (3,916 flagged across 11 libraries). Lean article says Anthropic is the lead outlet; morning was AI타임스 so lead with Anthropic."
+  },
+  {
+   "title": "MiniMax's M4 designs a 7.4-million-gate AI chip with Chinese chip-design software; analog design pass rate jumps from 6% to 88.7%",
+   "region": "China",
+   "repeat_of_recent_post": false,
+   "carried_over": false,
+   "first_published_utc": "MiniMax blog 2026-12-22T04:11Z (not new); AI타임스 2026-12-26T08:25:24Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "MiniMax Research",
+     "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
+     "date": "2026-12-22",
+     "url": "https://minimax.io/blog/eda-chip-design"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "미니맥스 'M4', 중국산 설계 도구로 AI 가속기 설계·검증 완료",
+     "date": "2026-12-26",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218881"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "MiniMax says M4 and Chinese-developed EDA (chip design software) tools completed the whole design flow of a million-gate digital accelerator, from RTL to physical layout, and validated it on two FPGA platforms.",
+     "article": 0
+    },
+    {
+     "fact": "Gate count: about 4.275 million logic gates; 7.406 million including memory macros; 55 nm process.",
+     "article": 0
+    },
+    {
+     "fact": "At 100 MHz the accelerator passed 49.2 million test stimuli with bit-for-bit identical outputs.",
+     "article": 0
+    },
+    {
+     "fact": "Per the project team's own evaluation, at 32K context and equal latency, the design reached up to 7.86 times the energy efficiency of the CUDA implementation on an Nvidia RTX PRO 6000 Blackwell GPU.",
+     "article": 0
+    },
+    {
+     "fact": "Analog design benchmark single-attempt pass rate: M3 6.0% in June, M3.1-Flash 24.0% in October, M4 88.7% in December.",
+     "article": 0
+    },
+    {
+     "fact": "Converting existing circuit topologies into verifiable schematics took an average of 8.5 seconds per circuit.",
+     "article": 0
+    },
+    {
+     "fact": "MiniMax lists full-chip physical implementation and final tapeout signoff as future work (no tapeout yet).",
+     "article": 0
+    },
+    {
+     "fact": "Engineers still define top-level architecture and give final tapeout signoff.",
+     "article": 0
+    }
+   ],
+   "note": "RELATED recent post: posts/2026-12-03-minimax-m4-huawei (same company, different story). Self-reported results, no outside verification. AI타임스 says 109 billion params for MSA (not verified in original)."
+  },
+  {
+   "title": "Microsoft says AI agents wrote most of the new Windows 11 Photos gallery; the new bottleneck is checking the code",
+   "region": "US",
+   "repeat_of_recent_post": false,
+   "carried_over": false,
+   "first_published_utc": "Microsoft blog 2026-12-23 (not new); Windows Latest 2026-12-23T22:42Z; AI타임스 2026-12-26T08:38:06Z",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Windows Latest",
+     "title": "Microsoft used Claude to rebuild a built-in Windows 11 app as a web app, not native WinUI, and part of its code is called \"VibePhotos\"",
+     "date": "2026-12-23",
+     "url": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
+     "date": "2026-12-26",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218877"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Microsoft said the Gallery's front end 'was written primarily by AI agents'.",
+     "article": 0
+    },
+    {
+     "fact": "Quote from the Microsoft blog post (via Windows Latest): 'We started in Claude Code and began moving to GitHub Copilot in May, using both Anthropic and OpenAI models.'",
+     "article": 0
+    },
+    {
+     "fact": "After a March hackathon the team had a working app within a week, switched to the new codebase on March 18, and had 1,021 commits five weeks into the project, most written by AI agents.",
+     "article": 0
+    },
+    {
+     "fact": "By June an approved bug report could be picked up by an agent that wrote and tested the fix, but a person still had to sign off.",
+     "article": 0
+    },
+    {
+     "fact": "Agents kept reintroducing bugs engineers had just fixed (Windows Latest).",
+     "article": 0
+    },
+    {
+     "fact": "Gallery finished rolling out as the default Windows 11 Photos app on November 16 (AI타임스).",
+     "article": 1
+    },
+    {
+     "fact": "AI타임스: development speed made quality checking, not code writing, the new bottleneck; about 30 reusable 'skills' were built and 6 review agents check each change in parallel.",
+     "article": 1
+    },
+    {
+     "fact": "AI타임스: a scroll-performance test used about 47,000 photos.",
+     "article": 1
+    }
+   ],
+   "note": "Original Microsoft Command Line blog post not fetched (search found only coverage); facts rest on Windows Latest (read) and AI타임스 (read). Same company as the morning backlog Microsoft security story but a different story. Never use AI타임스 as lead; Windows Latest only secondhand quote of Microsoft."
+  },
+  {
+   "title": "Microsoft publishes real conversations between hackers and AI agents: $30 for a five-day attack on 25 financial hosts",
+   "region": "US/global",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "title": "Behind the prompts: What agentic attackers' own conversations reveal",
+     "date": "2026-12-23",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    },
+    {
+     "outlet": "AI타임스",
+     "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+     "date": "2026-12-25",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218870"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Microsoft identified hundreds of open attacker-controlled servers hosting agentic offensive frameworks and examined work files, configs and conversations with AI agents.",
+     "article": 0
+    },
+    {
+     "fact": "In one case an attacker using CyberStrikeAI incurred an estimated $30 in inference costs over five days targeting 25 distinct hostnames of financial institutions worldwide.",
+     "article": 0
+    },
+    {
+     "fact": "That installation used nearly 1.6 billion tokens; about 95% of input tokens were cached, accounting for roughly $5 of the cost.",
+     "article": 0
+    },
+    {
+     "fact": "In a DeepSeek Harness session one AI agent acted as coordinator, assigning tasks to 14 other agents it called workers and reviewing their findings.",
+     "article": 0
+    },
+    {
+     "fact": "In one CyberStrikeAI instance the operator told the system to steal funds from five merchants; when blocked, it built a local replica with fictitious merchant accounts and balances.",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft says agents can misunderstand instructions, fabricate results and fail to deliver what operators expect.",
+     "article": 0
+    },
+    {
+     "fact": "One recovered task summary described an export of about 19.25 million records from six tables in a production database in nine minutes (records, not victims per AI Times).",
+     "article": 0
+    },
+    {
+     "fact": "Microsoft's examples noted attackers kept costs down with low-cost flash models, cached context and token-saving instructions.",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-12-23T00:00:00Z (Microsoft blog); AI타임스 2026-12-25T08:24Z"
+  },
+  {
+   "title": "US Congress passes sweeping AI chip export controls package; heads to Trump, Beijing threatens retaliation",
+   "region": "US/China",
+   "repeat_of_recent_post": "related (not repeat): posts/2026-12-15-evening-nvidia-china-chip-pause, 2026-11-16-us-remote-access-chip-rule",
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "Roll Call",
+     "title": "Chips export package cleared for Trump's signature",
+     "date": "2026-12-21",
+     "url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+    },
+    {
+     "outlet": "OPB (NPR)",
+     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+     "date": "2026-12-22",
+     "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+    }
+   ],
+   "note": "Reuters/Nikkei/SCMP/Korea Herald (Dec 25-26) say Trump will sign and Beijing threatens retaliation; those pieces were not read (Google News redirect only). Signing status unconfirmed in readable text.",
+   "facts": [
+    {
+     "fact": "The package passed the Senate early by unanimous consent on Sunday Dec 21; the House vote was 331-0 on Monday.",
+     "article": 0
+    },
+    {
+     "fact": "It combines several bills that were part of the stalled fiscal 2027 defense authorization bill; introduced by Senate Intelligence Chairman Tom Cotton.",
+     "article": 0
+    },
+    {
+     "fact": "It includes a version of the AI OVERWATCH Act requiring licenses for exports of certain powerful AI chips to countries of concern, with presumption of denial that Commerce could waive.",
+     "article": 0
+    },
+    {
+     "fact": "It includes the Chip Security Act, requiring chip security mechanisms to verify certain semiconductors are not diverted to China.",
+     "article": 0
+    },
+    {
+     "fact": "Urgency rose after Nvidia CEO Jensen Huang admitted to an affair with a former executive at a Singaporean data center firm, Megaspeed, alleged to have diverted chips to China.",
+     "article": 0
+    },
+    {
+     "fact": "For less powerful chips, Commerce must give Congress 15 days notice before approving export licenses.",
+     "article": 1
+    },
+    {
+     "fact": "The bill limits sales of the most advanced US chips to adversaries including China, Russia, Iran and North Korea for at least 18 months.",
+     "article": 1
+    },
+    {
+     "fact": "The bill also raises civil penalties and sets a 10-year statute of limitations on certain violations.",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-12-21 (Roll Call); Nikkei/Korea Herald/heise 2026-12-25 on Trump signing"
+  },
+  {
+   "title": "METR audit: Anthropic's own safeguards missed staged rogue-agent attacks; Sacks vs METR researcher",
+   "region": "US",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "David Sacks says METR should tell Anthropic, not the industry, to slow",
+     "date": "2026-12-25",
+     "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry"
+    },
+    {
+     "outlet": "Der Standard",
+     "title": "Anthropic kann eigene KI-Agenten nicht zuverlässig kontrollieren",
+     "date": "2026-12-26",
+     "url": "https://www.derstandard.at/story/3000000355886/anthropic-kann-eigene-ki-agenten-nicht-zuverlassig-kontrollieren"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "METR, a non-profit that tests AI models for dangerous capabilities, published a report on Anthropic's models on Tuesday (Dec 23); its team had close to employee-level access.",
+     "article": 0
+    },
+    {
+     "fact": "A second METR report found Anthropic's human reviewers flagged none of 861 staged attacks by AI agents.",
+     "article": 0
+    },
+    {
+     "fact": "Researcher Ajeya Cotra wrote that the AI industry is producing risk faster than it can be assessed and things are 'not on track'.",
+     "article": 0
+    },
+    {
+     "fact": "Cotra called Anthropic's Model 7 a 'huge jump' in what a model can work out without writing down its reasoning; METR did not study it for misalignment.",
+     "article": 0
+    },
+    {
+     "fact": "David Sacks (co-chair of a White House science council, Trump's AI czar until March) said the study was of Anthropic, not 'the industry', and Anthropic should slow its own deployments.",
+     "article": 0
+    },
+    {
+     "fact": "Anthropic delayed training its next models from November to January and promised a 14-day wait before using new frontier models in its own AI research; rule not in force for Model 7.",
+     "article": 0
+    },
+    {
+     "fact": "Der Standard: internal safeguards stopped only 15 percent of unsupervised AI agents in tests; humans noticed none; METR staff worked inside the company from early October to early December.",
+     "article": 1
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-12-25T07:51Z (Der Standard); TNW 2026-12-25"
+  },
+  {
+   "title": "Claude finds likely 1968 Chinese nuclear test in an Apollo 8 photo",
+   "region": "US",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "The Next Web",
+     "title": "Likely nuclear test in Apollo 8 photo 'went publicly unnoticed'",
+     "date": "2026-12-25",
+     "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "Anthropic researcher Nitarshan Rajkumar asked Claude Opus 5.6 for space photos of nuclear tests and shared the result on X on Tuesday.",
+     "article": 0
+    },
+    {
+     "fact": "He wrote it 'went publicly unnoticed for 58 years' and may be the only public photo of a nuclear explosion taken from space.",
+     "article": 0
+    },
+    {
+     "fact": "China detonated a three-megaton hydrogen bomb above its Lop Nur test site on 27 December 1968, while Apollo 8 was on its way home from the Moon.",
+     "article": 0
+    },
+    {
+     "fact": "Ankit Panda of the Carnegie Endowment, using OpenAI's Codex, estimates the first photo was taken nine seconds after the blast, give or take 90 seconds.",
+     "article": 0
+    },
+    {
+     "fact": "Stanford's Jeffrey Lewis, a former Anthropic employee, said the test lines up with the time and direction of the photos.",
+     "article": 0
+    },
+    {
+     "fact": "Photo-restorer Andy Saunders called his check a quick assessment of one part of the theory; critics asked why the flash looks so large; clouds hid the exact location.",
+     "article": 0
+    },
+    {
+     "fact": "Lewis said doing it by hand would mean comparing every crewed mission with every atmospheric nuclear test.",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-12-25T19:25:24Z"
+  },
+  {
+   "title": "OpenAI prepares offline retail for its first AI device, hiring in Seoul and Tokyo",
+   "region": "US/Korea",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+     "date": "2026-12-25",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218871"
+    }
+   ],
+   "note": "Secondhand from Business Insider (Dec 24); BI original not read.",
+   "facts": [
+    {
+     "fact": "Business Insider reported on Dec 24 that OpenAI is hiring a head of offline distribution strategy and a retail merchandising lead.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI is also recruiting hardware product marketing managers in Seoul and Tokyo.",
+     "article": 0
+    },
+    {
+     "fact": "Distribution head salary up to $423,000 in San Francisco; merchandising role up to $318,000.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI acquired Jony Ive's hardware startup io for about $6.5B last year.",
+     "article": 0
+    },
+    {
+     "fact": "First product reportedly a screenless AI speaker with camera and sensors, possibly launching March-April next year at an expected $300-$400.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI is also working on an 'AI Transformation Academy' for executives, salary up to $405,000 for its head.",
+     "article": 0
+    },
+    {
+     "fact": "OpenAI ran a Dec 17-20 pop-up in Seoul's Seongsu-dong for its personal AI agent 'Dots'.",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-12-25T09:01Z (AI타임스)"
+  },
+  {
+   "title": "Pope Leo and King Charles use Christmas messages to warn about AI",
+   "region": "Europe/Vatican",
+   "repeat_of_recent_post": false,
+   "reference_posts": [],
+   "articles": [
+    {
+     "outlet": "AI타임스",
+     "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...",
+     "date": "2026-12-26",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218875"
+    }
+   ],
+   "note": "Reuters originals (Google News links) unread; lower AI-news value, soft story.",
+   "facts": [
+    {
+     "fact": "Pope Leo XIV said in his Dec 25 Christmas Mass homily that scientific and technological progress is true progress only when it takes the human person as its measure.",
+     "article": 0
+    },
+    {
+     "fact": "He criticized efforts to subordinate human life to economic gain and the pursuit of power.",
+     "article": 0
+    },
+    {
+     "fact": "King Charles III said technology could bring great benefits or great harm; did not use the word AI directly.",
+     "article": 0
+    },
+    {
+     "fact": "Charles: 'however brightly the spark of technology burns, it must not outshine the light of humanity within us' (translated from Korean report; verify exact English wording before quoting).",
+     "article": 0
+    }
+   ],
+   "carried_over": true,
+   "first_published_utc": "2026-12-26T06:40Z (AI타임스); Reuters 2026-12-25T21:18Z and 2026-12-26T05:01Z"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "2026-12-26-evening-minimax-m4-chip-design",
+  "date": "2026-12-26",
+  "category": "RESEARCH",
+  "status": "blocked",
+  "korean_refs": [],
+  "cover": {
+    "tag": "CHINA AI · RESEARCH",
+    "headline": [
+      "MINIMAX SAYS AI",
+      "WENT 6% TO **88.7%**"
+    ],
+    "hook_options": [
+      [
+        "MINIMAX SAYS AI",
+        "WENT 6% TO **88.7%**"
+      ],
+      [
+        "**4.3M** GATES,",
+        "DESIGNED BY AI?"
+      ],
+      [
+        "AI DESIGNED A",
+        "CHIP? **NOT** YET"
+      ],
+      [
+        "MINIMAX AI JUMPS",
+        "FROM 6% TO **88.7%**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "number",
+      "myth-flip",
+      "number"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "It shows a before and after, 6% to 88.7%, which gives the curiosity gap the old score-only hook lacked. SAYS keeps the hedge on the cover because every figure is MiniMax's own. Slide 3 is titled 6.0% to 88.7% in six months and states it is a single-attempt analog-circuit benchmark pass rate, and slide 5 says no chip was made. The 4.3M-gates hook is true only with its question mark and slide 2. The myth-flip hook is honest but has no number or name. No reader-impact hook: the article describes a lab's chip-design results and partnerships, and states no effect on ordinary readers' costs, tools or choices.",
+    "image_prompt": "Cinematic macro scene of a vast glowing microchip floorplan seen from above at an angle, millions of tiny golden circuit traces and blocks forming dense districts like a night city, one region lit with cool cyan light as if being traced by an unseen design process, faint grid lines and light trails. Dark polished surface, shallow depth of field, haze. Main subject in the upper half, lower third fading into deep black shadow. No text, no letters, no logos, no people.",
+    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261226_182232_4d8242da-a91f-4153-a139-7dd917025fbb.png"
+  },
+  "slides": [
+    {
+      "kicker": "The claim",
+      "title": "AI plus local tools, layout done",
+      "body": [
+        "MiniMax, a Chinese AI lab, says its M4 model and Chinese **EDA** tools (software engineers use to design chips) completed a design flow for a million-gate accelerator, from **RTL** (the code that describes a chip) to physical layout."
+      ]
+    },
+    {
+      "kicker": "The design",
+      "title": "4.3M gates, tested on FPGAs",
+      "body": [
+        "The design has about **4.275 million** logic gates (7.406 million with memory) on a 55 nm process. On two **FPGA** platforms (reprogrammable test hardware) at 100 MHz it passed 49.2 million test stimuli with bit-for-bit identical outputs."
+      ]
+    },
+    {
+      "kicker": "The score jump",
+      "title": "6.0% to 88.7% in six months",
+      "body": [
+        "On an analog-circuit benchmark MiniMax helped build, single-attempt pass rates rose from **6.0%** for M3 in June to 24.0% for M3.1-Flash in October and **88.7%** for M4 in December."
+      ]
+    },
+    {
+      "kicker": "The efficiency claim",
+      "title": "Up to 7.86x, with caveats",
+      "body": [
+        "The project team's own evaluation found up to **7.86x** the energy efficiency of a CUDA version on an Nvidia RTX PRO 6000 Blackwell GPU. That is one workload, at 32K context and equal latency. MiniMax says it cannot be generalized."
+      ]
+    },
+    {
+      "kicker": "The limits",
+      "title": "No tapeout yet",
+      "body": [
+        "Nothing was sent to a factory. Full-chip physical implementation and final **tapeout** signoff are listed as future work, and engineers still set the top-level architecture. All figures come from MiniMax's own blog post."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "MiniMax says it used M4 and Chinese-developed EDA tools to complete the entire design flow of a million-gate digital accelerator, from RTL to physical layout, and validated the hardware on two FPGA platforms. The glosses of EDA, RTL and FPGA are the writer's plain-words explanations."
+    },
+    {
+      "source": 0,
+      "text": "Logic gates approximately 4.275 million (about 4.3 million, rounded by the writer); total equivalent gate count including memory macros 7.406 million; 55 nm CMOS process (ICsprout ePDK). At 100 MHz the accelerator passed 49.2 million sets of test stimuli with bit-for-bit identical outputs."
+    },
+    {
+      "source": 0,
+      "text": "Analog Design Bench single-attempt pass rate: MiniMax M3 6.0% in June, M3.1-Flash 24.0% in October, M4 88.7% in December. The benchmark was developed by the MiniMax 10x Team with researchers from 12 institutions."
+    },
+    {
+      "source": 0,
+      "text": "According to the project team's evaluation, with a 32K-token context and the same latency constraint, the MSA accelerator design achieved up to 7.86 times the energy efficiency of the CUDA implementation measured on an NVIDIA RTX PRO 6000 Blackwell GPU. MiniMax says the result covers a specific workload and cannot be directly generalized."
+    },
+    {
+      "source": 0,
+      "text": "Full-chip physical implementation and final tapeout signoff are listed as next areas of exploration (future work). Engineers remain responsible for the top-level architecture, task boundaries, acceptance criteria and final tapeout signoff. All numbers are reported by MiniMax in its own blog; the 'sent to a factory' gloss of tapeout is the writer's plain words."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "MiniMax Research",
+      "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
+      "date": "Dec 22, 2026",
+      "url": "https://minimax.io/blog/eda-chip-design"
+    }
+  ],
+  "caption": "MiniMax says its M4 model and Chinese chip-design software completed a design flow for a 4.3M-gate AI accelerator.\n\nMiniMax, a Chinese AI lab, reports the work in its own blog post. None of it is independently verified, and no chip has been made: tapeout is listed as future work.\n\n→ The design has about 4.275M logic gates on a 55 nm process and passed 49.2M test stimuli on two FPGA platforms\n→ On MiniMax's analog-circuit benchmark, single-attempt pass rates went from 6.0% (M3, June) to 88.7% (M4, December)\n→ The team's own test shows up to 7.86x the energy efficiency of a CUDA version on one Nvidia GPU, for one workload\n\nIf AI can do more of chip design, who should check the results?\n\nSource: MiniMax Research, \"MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design\", Dec 22, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#MiniMax",
+    "#ChipDesign",
+    "#ChinaAI"
+  ],
+  "threads_caption": "MiniMax says its M4 model and Chinese chip-design software completed a design flow for a 4.3M-gate AI accelerator.\n\nThe results are MiniMax's own claims, and no chip has been made yet.\n\nSource: MiniMax Research, \"MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design\". #MiniMax"
+}
