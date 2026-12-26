@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-26-korea-customs-ai-hack",
+  "date": "2026-12-26",
+  "category": "POLICY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "KOREA AI · POLICY",
+    "headline": [
+      "**860,000** BELIEVED",
+      "EXPOSED IN KOREA"
+    ],
+    "hook_options": [
+      [
+        "**860,000** BELIEVED",
+        "EXPOSED IN KOREA"
+      ],
+      [
+        "A SUSPECTED **AI**",
+        "HACK HIT KOREA"
+      ],
+      [
+        "**AI** HACK? KOREA",
+        "WON'T SAY WHY"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "claim",
+      "claim"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "It leads with the one hard number in the article, about 860,000 people, and keeps the hedge on the cover with BELIEVED, so it never states the AI claim as fact. Slide 1 backs the number and slide 2 the exposed fields. The AI hook needs slide 4 to carry the open question about why customs suspects AI, and the third hook is true only because slide 4 says customs gave no reason. No reader-impact hook: the article describes data exposed from a Korean customs system and notices sent to affected travelers, but states no effect on ordinary readers' costs, tools or choices.",
+    "image_prompt": "Cinematic scene of an abstract airport passport-control gate at night, a glowing blue checkpoint archway with a faint grid of light, fractured by a bright digital glitch of amber and cyan shards that scatter across the frame like shattered data. Dark polished floor with reflections, cool haze, shallow depth of field. Main subject in the upper half, lower third fading into deep black shadow. No text, no letters, no logos, no people.",
+    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261226_045241_2b10c077-69a3-44ab-b75f-67815874ebd8.png"
+  },
+  "slides": [
+    {
+      "kicker": "The breach",
+      "title": "A customs system was hit",
+      "body": [
+        "Abnormal access to the Korea Customs Service's traveler-declaration system was found Dec 22 and made public Dec 25. Data on about **860,000 people** is believed exposed, AI Times (a Korean AI news outlet) reports."
+      ]
+    },
+    {
+      "kicker": "What's exposed",
+      "title": "Names, birthdates, passport digits",
+      "body": [
+        "The data believed exposed includes name, date of birth, the **first 3 digits** of the passport number, some declaration details, number of accompanying family and crew status. The **last 6 digits** of the passport number were masked."
+      ]
+    },
+    {
+      "kicker": "How far back",
+      "title": "About five years of data",
+      "body": [
+        "The system opened in 2021, so about **five years** of traveler data is presumed exposed. The article does not say how many of those records were actually accessed."
+      ]
+    },
+    {
+      "kicker": "The AI question",
+      "title": "Why does customs suspect AI?",
+      "body": [
+        "Customs suspects an AI-based attack but did not say **why** it reached that view or who was behind it. It is unclear whether AI helped a human hacker or an AI agent acted on its own."
+      ]
+    },
+    {
+      "kicker": "The response",
+      "title": "Alerts and a regulator report",
+      "body": [
+        "Customs chief Lee Jong-wook led an emergency meeting on Dec 24. It reported the case on Dec 25 to the Personal Information Protection Commission (Korea's data-privacy regulator) and sent **KakaoTalk** (Korea's dominant messenger) notices to all suspected victims."
+      ]
+    },
+    {
+      "kicker": "Next steps",
+      "title": "Customs plans to seek a joint check",
+      "body": [
+        "Customs plans to ask the National Intelligence Service and **KISA** (Korea Internet & Security Agency, the state cybersecurity body) for a joint check. Whether it will explain the AI suspicion is not stated."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Abnormal access to the Korea Customs Service traveler-declaration system was found Dec 22 and made public Dec 25. About 860,000 people's data is believed exposed. AI Times is described only as a Korean AI news outlet."
+    },
+    {
+      "source": 0,
+      "text": "Fields believed exposed (the article says 추정, believed): name, date of birth, first 3 digits of the passport number, some declaration details, number of accompanying family, crew status. The last 6 passport digits were masked."
+    },
+    {
+      "source": 0,
+      "text": "The system opened in 2021, so about five years of data are presumed exposed. The sentence that the article does not say how many records were accessed is the writer's note on what the brief lists."
+    },
+    {
+      "source": 0,
+      "text": "The attack is suspected to be AI-based. Customs did not say why it judged it AI-based or who was behind it; it is unclear whether AI assisted a human hacker or an AI agent attacked on its own."
+    },
+    {
+      "source": 0,
+      "text": "Emergency meeting on Dec 24 led by Customs chief Lee Jong-wook; reported to the Personal Information Protection Commission on Dec 25; KakaoTalk notices sent to all suspected victims. The glosses of the commission and KakaoTalk are the writer's plain-words explanations."
+    },
+    {
+      "source": 0,
+      "text": "Customs plans to request (요청할 계획) a joint check from the National Intelligence Service and KISA (Korea Internet & Security Agency). The gloss 'state cybersecurity body' and the line that an explanation is not stated are the writer's wording."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI Times",
+      "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+      "title_en": "Korea Customs Service: personal data of 860,000 travelers leaked in suspected AI hacking attack",
+      "language": "Korean",
+      "date": "Dec 26, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218874"
+    }
+  ],
+  "caption": "Korea Customs Service says data on about 860,000 travelers is believed exposed in an attack it suspects used AI.\n\nAI Times reports that abnormal access to the customs traveler-declaration system was found Dec 22 and made public Dec 25. Customs did not say why it judged the attack AI-based or who was behind it.\n\n→ Fields believed exposed are name, date of birth, first 3 digits of the passport number, some declaration details, number of accompanying family and crew status; the last 6 digits were masked\n→ The system opened in 2021, so about five years of data are presumed exposed\n→ Customs reported it to the Personal Information Protection Commission and sent KakaoTalk notices to all suspected victims; it plans to ask the National Intelligence Service and KISA for a joint check\n\nIf an attack is only suspected to be AI-driven, how much should we ask officials to show?\n\nSource: AI Times, \"Korea Customs Service: personal data of 860,000 travelers leaked in suspected AI hacking attack\" (in Korean), Dec 26, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#KoreaAI",
+    "#Customs",
+    "#DataBreach"
+  ],
+  "threads_caption": "Korea Customs Service says data on about 860,000 travelers is believed exposed in an attack it suspects used AI.\n\nCustoms did not say why it suspects AI or who was behind it.\n\nSource: AI Times, \"Korea Customs Service: personal data of 860,000 travelers leaked in suspected AI hacking attack\" (in Korean). #KoreaAI"
+}
