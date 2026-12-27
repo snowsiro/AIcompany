@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-27-evening-mckinsey-ai-token-bill",
+  "date": "2026-12-27",
+  "category": "ECONOMY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "GLOBAL AI · ECONOMY",
+    "headline": [
+      "**30X** THE AI USE,",
+      "6X THE BILL"
+    ],
+    "hook_options": [
+      [
+        "**30X** THE AI USE,",
+        "6X THE BILL"
+      ],
+      [
+        "MCKINSEY CALLS",
+        "TOP **AI** USERS"
+      ],
+      [
+        "CHEAPER **AI**,",
+        "BIGGER BILL"
+      ],
+      [
+        "ACCENTURE CAPS AI,",
+        "MCKINSEY **WON'T**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "claim",
+      "myth-flip",
+      "rivalry"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "It names the topic (AI use and its bill) and the stake in one glance, and the 30x and 6x are both on slide 2, with the TNW caveat that they are unverified. Slide 2 and slide 5 deliver the tension that McKinsey calls heavy users yet wants use to keep rising. The claim hook needs slide 2, the myth-flip needs slide 3, the rivalry hook needs slide 5. No reader-impact hook: the article covers one firm's internal AI spending and what other firms capped, and states no effect on ordinary readers' costs, tools or choices.",
+    "image_prompt": "Cinematic abstract scene of a tall glowing amber meter or gauge climbing steeply in a dark room, beside a rising stack of thousands of tiny luminous square blocks that grow in number toward the top, the blocks multiplying much faster than a thin bar beside them. Cool haze, faint grid of light, shallow depth of field. Main subject in the upper half, lower third fading into deep black shadow. No text, no letters, no logos, no people.",
+    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EN4kNZ6lpLIedWCCE6HjOeeh2U/hf_20261227_182017_e27bb421-37e5-4bfc-9272-f9ca05bd2b17.png"
+  },
+  "slides": [
+    {
+      "kicker": "The calls",
+      "title": "McKinsey's finance chief is calling users",
+      "body": [
+        "McKinsey reportedly has finance chief Yuval Atsmon and tech leader Kate Smaje calling its **top 1% of AI users** to ask if they can use less, the FT reported. No hard cap. A dashboard shows usage and cost."
+      ]
+    },
+    {
+      "kicker": "The numbers",
+      "title": "Use up about 30x, bill up about 6x",
+      "body": [
+        "TNW reports McKinsey's token use, the small text units AI firms bill by, rose about **30x** from January to September. The bill rose about **6x**. TNW has not verified this. On those numbers, a token cost about 80% less."
+      ]
+    },
+    {
+      "kicker": "Waste or value?",
+      "title": "Heavy use is not always waste",
+      "body": [
+        "By May, McKinsey used about **5 trillion tokens a month**; 10% of users made up 65%. One person used AI agents to cut a planning job from six weeks to a week and a half. Others left tools on the priciest model."
+      ]
+    },
+    {
+      "kicker": "The tension",
+      "title": "It wants use to keep going up",
+      "body": [
+        "Smaje said at a London media event: \"We want consumption to keep going up, and it will keep going up.\" McKinsey expects its token bill to **double over the next year** and teaches staff to pick cheaper models for simple jobs."
+      ]
+    },
+    {
+      "kicker": "Other firms",
+      "title": "Others set limits",
+      "body": [
+        "Accenture capped Claude spending at **$29 a month** per person in October. Apple cut some engineers' daily AI budgets from **$300 to $200**. Amazon set no cap but warned against tokenmaxxing: using AI as much as possible, with little regard for the result."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "McKinsey's finance chief Yuval Atsmon and technology leader Kate Smaje have been calling the top 1% of users, the Financial Times reported on 23 December, to ask if they can use less. 'Global consulting firm' is the writer's descriptor of McKinsey."
+    },
+    {
+      "source": 0,
+      "text": "McKinsey has not set a hard limit, the FT reported. A dashboard shows each consultant how much they use, what it costs, and how they compare with colleagues. Very few people spend more than $1,000 a month."
+    },
+    {
+      "source": 0,
+      "text": "McKinsey's use of tokens, the small units of text that AI companies bill for, rose about 30 times between January and September. The bill rose about six times. TNW has not independently verified the figures. On those numbers, TNW says a token cost McKinsey about 80% less on average in September than in January."
+    },
+    {
+      "source": 0,
+      "text": "In a November article on AI costs, McKinsey said that by May it was using about five trillion tokens a month. Roughly 10% of users accounted for 65% of that. One person used AI agents to cut a staff planning job from about six weeks to 1.5 weeks. Many others left their tools on the most expensive model."
+    },
+    {
+      "source": 0,
+      "text": "Smaje said at a media event in London, per Business Insider on 6 December: 'We want consumption to keep going up, and it will keep going up.' McKinsey teaches staff to pick cheaper AI models for simple jobs and expects its token bill to double over the next year."
+    },
+    {
+      "source": 0,
+      "text": "Accenture capped Claude spending at $29 a month per person in October. Apple cut daily AI budgets for some engineers from $300 to $200. Amazon has set no cap but warned engineers against tokenmaxxing, using AI as much as possible with little regard for the result."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Next Web",
+      "title": "McKinsey on its AI spending: 'We want consumption to keep going up'",
+      "date": "Dec 27, 2026",
+      "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
+    }
+  ],
+  "caption": "McKinsey's AI use is reportedly up about 30x between January and September, while its AI bill is up about 6x.\n\nThe Next Web, reporting a Financial Times story, says McKinsey's finance chief is calling the firm's top 1% of AI users to ask if they can use less. There is no hard cap, and the firm still says it wants use to keep rising. TNW has not verified the figures.\n\n→ Per TNW: token use up about 30x from January to September, the bill up about 6x\n→ A dashboard shows each consultant their usage and cost; McKinsey expects its token bill to double over the next year\n→ Accenture capped Claude spending at $29 a month per person; Apple cut some engineers' daily AI budgets from $300 to $200\n\nIf your company gave everyone AI tools, who is watching the bill?\n\nSource: The Next Web, \"McKinsey on its AI spending: 'We want consumption to keep going up'\", Dec 27, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#McKinsey",
+    "#AICosts",
+    "#Tokens"
+  ],
+  "threads_caption": "McKinsey's AI use is reportedly up about 30x between January and September, while its bill is up about 6x (per TNW; unverified).\n\nIts finance chief is calling top users, but there is no cap and the firm wants use to keep rising.\n\nSource: The Next Web, \"McKinsey on its AI spending: 'We want consumption to keep going up'\". #McKinsey"
+}
