@@ -1,0 +1,119 @@
+{
+  "id": "2026-12-27-softbank-sb-energy-ipo",
+  "date": "2026-12-27",
+  "category": "ECONOMY",
+  "status": "ready",
+  "korean_refs": [],
+  "cover": {
+    "tag": "JAPAN AI · ECONOMY",
+    "headline": [
+      "OHIO'S AI CAMPUS",
+      "PLANS 90% **DEBT**"
+    ],
+    "hook_options": [
+      [
+        "OHIO'S AI CAMPUS",
+        "PLANS 90% **DEBT**"
+      ],
+      [
+        "$500B CAMPUS,",
+        "PLANS 90% **DEBT**"
+      ],
+      [
+        "SOFTBANK PUTS AN",
+        "AI IPO ON **HOLD**"
+      ],
+      [
+        "SOFTBANK'S AI IPO",
+        "HIT THE **BRAKES**"
+      ]
+    ],
+    "hook_types": [
+      "number",
+      "number",
+      "claim",
+      "claim"
+    ],
+    "hook_type": "number",
+    "hook_pick_reason": "It pairs the cost of the AI build-out with a hard number and a place, and 'PLANS' matches slide 4 and the filing: Ohio is planned as 90% debt and 10% equity, not yet a fact. The $500B version scores higher on the floor but drops the Ohio name, so this is the clearer read. The claim hooks are true (slide 2) but carry no number. No reader-impact hook: the article covers SoftBank's financing and states no effect on ordinary readers' costs, tools or choices.",
+    "image_prompt": "Cinematic night aerial view of a vast, half-built data center campus on flat farmland, long rows of dark server halls with a few glowing amber windows, tall cranes and gas power stacks with faint flames in the distance, cold blue haze over the fields, a heavy storm front on the horizon. Main subject in the upper half, lower third fading into deep black shadow. No text, no letters, no logos, no people.",
+    "image_url": ""
+  },
+  "slides": [
+    {
+      "kicker": "The pause",
+      "title": "SoftBank shelves an IPO",
+      "body": [
+        "SoftBank, Japan's tech investment giant, has put the IPO of SB Energy, its energy and data center unit, on hold. **Bloomberg reported**, citing people familiar. SB Energy had planned to raise **$5B-$7B** and says it will list when markets improve."
+      ]
+    },
+    {
+      "kicker": "The campus",
+      "title": "A $500B site in Ohio",
+      "body": [
+        "SB Energy leads the AI data center build at the **PORTS-Pike Technology Campus** in Ohio: 17 buildings plus gas power, a **$500B** project. OpenAI signed a $430B, 20-year lease for 8GW there."
+      ]
+    },
+    {
+      "kicker": "The debt",
+      "title": "Ohio is planned as 90% debt",
+      "body": [
+        "SB Energy's filing says it needs about **$176B** of capex over roughly six years. Ohio is planned as **90% debt** and 10% equity. SoftBank has also invested $64.6B in OpenAI."
+      ]
+    },
+    {
+      "kicker": "Same week, not cause",
+      "title": "Nvidia's guarantees, S&P's cut",
+      "body": [
+        "Nvidia offered up to **$105B** in guarantees on 4.25GW of the 8GW. On Dec 22, S&P cut Nvidia's rating from AA to AA-. The article lists these alongside the IPO news and does not say they caused the delay."
+      ]
+    },
+    {
+      "kicker": "What's next",
+      "title": "2028 target unchanged",
+      "body": [
+        "SB Energy says its **2028** target for the first facility is unchanged. SoftBank is reportedly weighing more Malaysia capacity in case Ohio slips by years. The article does not say SoftBank confirmed that."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "source": 0,
+      "text": "Bloomberg reported on Dec 25, citing anonymous sources, that SoftBank put on hold the IPO of SB Energy, which leads its AI data center build in Ohio (relayed by AI타임스). SB Energy had planned to raise $5B-$7B and says it will pursue the IPO when markets improve. The glosses of SoftBank and SB Energy are the writer's plain words."
+    },
+    {
+      "source": 0,
+      "text": "The Ohio PORTS-Pike Technology Campus is a $500B project with 17 data center buildings and gas power. OpenAI signed a $430B, 20-year lease for 8GW at the site."
+    },
+    {
+      "source": 0,
+      "text": "SB Energy's filing says about $176B of capex is needed over roughly six years; Ohio is planned as 90% debt and 10% equity. SoftBank has invested $64.6B in OpenAI."
+    },
+    {
+      "source": 0,
+      "text": "Nvidia offered up to $105B in guarantees on 4.25GW of the 8GW; S&P cut Nvidia's rating from AA to AA- on Dec 22. The article does not state a causal link to the IPO delay."
+    },
+    {
+      "source": 0,
+      "text": "SB Energy says its 2028 first-facility target is unchanged. SoftBank is reportedly weighing more Malaysia capacity in case Ohio slips by years; the article reports this without confirmation from SoftBank."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AI타임스 (relaying Bloomberg)",
+      "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
+      "title_en": "'All-in on OpenAI' SoftBank shelves IPO of data center unit as borrowing burden grows",
+      "language": "Korean",
+      "date": "Dec 26, 2026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218887"
+    }
+  ],
+  "caption": "SoftBank has put the IPO of SB Energy, its AI data center unit, on hold, Bloomberg reported.\n\nSB Energy leads the build of a $500B Ohio campus where OpenAI signed a lease. The IPO would have raised $5B-$7B, and Bloomberg's report relies on anonymous sources.\n\n→ SB Energy's filing says Ohio is planned as 90% debt and 10% equity, with about $176B of capex over roughly six years\n→ OpenAI signed a $430B, 20-year lease for 8GW at the site\n→ SB Energy says its 2028 first-facility target is unchanged\n\nCan an AI build-out this big run mostly on borrowed money?\n\nSource: AI타임스 (relaying Bloomberg), \"'All-in on OpenAI' SoftBank shelves IPO of data center unit as borrowing burden grows\" (in Korean), Dec 26, 2026.\n\nFollow @ai.news.company for daily AI news. Weekly digest: link in bio.",
+  "hashtags": [
+    "#AINews",
+    "#SoftBank",
+    "#SBEnergy",
+    "#OpenAI"
+  ],
+  "threads_caption": "SoftBank has put the IPO of SB Energy, its AI data center unit, on hold, Bloomberg reported, citing people familiar.\n\nOhio's $500B campus is planned as 90% debt.\n\nSource: AI타임스 (relaying Bloomberg), \"'All-in on OpenAI' SoftBank shelves IPO of data center unit as borrowing burden grows\" (in Korean). #SoftBank"
+}
