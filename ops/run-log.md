@@ -2,6 +2,19 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [저녁 보고] 2026-12-27
+처리 1건 (ready 1) · 실패 0건
+결정할 일
+1. **PR 병합 필요**: 이 런은 병합하지 않음(플레이북 9단계). 20:57 슬롯 점검이 자체 팩트체크 후 `render` 체크 커밋을 기다려 병합·게시
+2. 게시물: `2026-12-27-evening-mckinsey-ai-token-bill` (GLOBAL AI · ECONOMY, 훅 "30X THE AI USE, 6X THE BILL", hook 8). 소스는 The Next Web 1건(FT 12-23 보도를 인용, FT 원문은 못 읽음). 30x·6x는 TNW가 "미확인"이라 밝힌 수치라 슬라이드·캡션에 unverified로 표기. 첫 검수 fact 불합격(기간 "since January", FT/TNW 귀속) → 2차 불합격(토큰맥싱 정의 한 구절) → 3차 통과. hook 8·brand 통과(brand 첫 판정은 초안 기준, 이후 문구 수정은 표현 정리뿐). 참고(비차단): 커버에 McKinsey 이름 없음, 독자 영향 훅 없음. 카테고리 WORK 미지원이라 ECONOMY 사용
+3. TNW 게시 시각 2026-12-27 17:28 UTC, ready 시점(약 19:55 Vienna = 18:55 UTC) 기준 약 1.5시간 전
+4. 커버 크레딧: 오늘 저녁 2, 아침 2 → 합계 4/6
+5. 환경: 참고 계정 OAuth 190 지속, 후보는 뉴스 소스만. 렌더는 `npm ci` 후 CHROMIUM_PATH 지정 필요. 예비 주제: Asia-Pacific 사이버 경계(TechCrunch 12-27, 중국 결제업체 50곳+ AI 보조 공격 주장) 등. 12-20 주간 모음 ready·광주 자율주행 blocked, 12-26 MiniMax blocked 건은 아직 미처리
+자세한 기록
+- 19:16 시작, 넘어온 ready 단일 글 없음(아침 글 published)
+- 후보 16개 `ops/candidates/2026-12-27-evening.json` (신규 8, 이월 8). 실패 소스: Euractiv, Tech.eu, EC, Meta AI, JoongAng, Reuters/Nikkei 등 구글 뉴스 리다이렉트
+- 주제 선정: McKinsey AI 토큰 청구서 (점수 7, fresh +2)
+
 ## [아침 보고] 2026-12-27
 처리 1건 (ready 1) · 실패 0건
 성과: 수집 안 됨 (ops/metrics/2026-12-27.json 없음, 최신 파일은 12-19)
