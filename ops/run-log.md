@@ -2,6 +2,22 @@
 
 Newest first. Format is in CLAUDE.md ("보고").
 
+## [아침 보고] 2026-12-27
+처리 1건 (ready 1) · 실패 0건
+성과: 수집 안 됨 (ops/metrics/2026-12-27.json 없음, 최신 파일은 12-19)
+결정할 일
+1. **PR 병합 필요**: 이 런은 병합하지 않음. 13:57 슬롯 전에 병합돼야 게시됨
+2. **환경**: 참고 계정 10곳 전부 OAuth 오류 190(IG 토큰 무효), 환경에 IG_USER_ID/IG_ACCESS_TOKEN 없음. 뉴스 소스만으로 선정. 토큰 점검 필요
+3. 게시물: `2026-12-27-softbank-sb-energy-ipo` (JAPAN AI · ECONOMY, 훅 "OHIO'S AI CAMPUS PLANS 90% DEBT", hook 7). SoftBank가 OpenAI 오하이오 데이터센터를 짓는 SB Energy IPO를 보류(Bloomberg 보도, 익명 취재원). 소스는 AI타임스 1건(Bloomberg 원문은 읽지 못해 "relaying Bloomberg"로 표기). 1차 fact 불합격(커버 "IS 90% DEBT"는 계획인데 사실처럼 씀) → "PLANS"로 수정 후 2차 fact·hook(7)·brand 전부 통과. 참고(비차단): 커버에 IPO 보류 소식 없음, 독자 영향 훅 없음, 카테고리 ECONOMY 사용(태그가 일본이지만 본문은 오하이오)
+4. 커버 크레딧: 오늘 2/6 (Higgsfield 직접 생성, 디자이너 서브에이전트는 도구가 없어 메인 세션에서 생성)
+5. 일요일 주간 모음: 건너뜀 (지난 월~토 게시 글 2개뿐, 3개 필요)
+6. 환경 메모: 기본 Playwright chromium(1194)이 없어 `CHROMIUM_PATH=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`로 렌더. 12-20 주간 모음 ready 상태와 12-20 광주 자율주행 blocked 건은 아직 미처리
+7. 예비 주제(저녁 런용): Japan FRONTia 피지컬 AI 예산(8577억 엔), Ant Ling-3.3-flash. 파일: `posts/_backlog/2026-12-27-*.md`
+자세한 기록
+- 넘어온 ready 단일 글 없음. 12-27 스캔이 main에 없어 morning-scan 워크플로를 실행, 약 2분 내 도착
+- 후보 9개 `ops/candidates/2026-12-27.json` (모두 12-25~27 기사, 한국·유럽 소식 적음, 참고 계정 데이터 없음)
+- 주제 선정: SoftBank SB Energy IPO 보류 (점수 약 8)
+
 ## [저녁 보고] 2026-12-26
 처리 2건 (ready 1 · blocked 1) · 실패 0건
 결정할 일
