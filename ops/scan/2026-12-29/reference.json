@@ -1,0 +1,66 @@
+{
+ "fetched_at": "2026-12-29T10:45:44.380Z",
+ "hours": 48,
+ "accounts": [
+  {
+   "username": "ai.trend.kr",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AUTFysfzDRGkEQM07rHn7kX]",
+   "posts": []
+  },
+  {
+   "username": "sdk.kim.builds",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace Aut7Tz7LiO_7-9sciK2amg2]",
+   "posts": []
+  },
+  {
+   "username": "moodmode.ai",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AxWJxvJn0lAP18-iQuLDdPG]",
+   "posts": []
+  },
+  {
+   "username": "trenddalkak.ai",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AmiOEGeDM4HC_jRt75KzoTS]",
+   "posts": []
+  },
+  {
+   "username": "prompt_what",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AU3PEE-GoulZcejEfuXYD5m]",
+   "posts": []
+  },
+  {
+   "username": "ai_freaks.kr",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace ALAHeKZ76gZBvHNFiCCz13F]",
+   "posts": []
+  },
+  {
+   "username": "ai.brief.kr",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AJcis9_QG8ridc7jwgQArGH]",
+   "posts": []
+  },
+  {
+   "username": "ai.ainow",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace AZnAlG0LzFlI3tDsOmOs4dz]",
+   "posts": []
+  },
+  {
+   "username": "mktg.with.ai",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace ANZAHBWHRbUyQq_RhB9kq3S]",
+   "posts": []
+  },
+  {
+   "username": "ddalkkak.mag",
+   "ok": false,
+   "error": "OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [GET /17841480764991937; subcode 460; trace A5-74Nd5gjQSY3zUfMbJYHm]",
+   "posts": []
+  }
+ ]
+}
